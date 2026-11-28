@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T20:16:58+00:00",
+ "checked_at": "2026-11-28T20:25:00+00:00",
  "internal_problems": [],
  "patterns": [
   {
@@ -187,8 +187,8 @@
   {
    "pattern": "transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id={v}",
    "sample": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=124594798503-50",
-   "result": "refused",
-   "detail": "HTTP 429 twice (rate limit; the page itself exists)",
+   "result": "ok",
+   "detail": "HTTP 200 organisation detail - Transparency register - European Union",
    "urls_on_site": 5065
   },
   {
