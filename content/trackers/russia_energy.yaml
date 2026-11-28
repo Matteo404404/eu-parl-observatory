@@ -1,0 +1,17 @@
+# Tracker: Russia and energy
+# Membership is automatic: organisations whose own register entry (name, acronym, goals or
+# followed EU files) mentions Russia, or the Russian energy companies Gazprom, Rosneft, Lukoil, Rosatom, Novatek or Nord Stream.
+# include/exclude change that by hand. Every entry needs a reason a reader can check.
+# reported_elsewhere lists press investigations. Add only articles you have opened and read;
+# they are shown as reporting, apart from the data, and never counted.
+id: russia_energy
+title: Russia and energy
+terms: "Russia, or the Russian energy companies Gazprom, Rosneft, Lukoil, Rosatom, Novatek or Nord Stream"
+include: []
+exclude: []
+reported_elsewhere: []
+# - outlet: "Name of the outlet"
+#   date: "YYYY-MM-DD"
+#   title: "Headline"
+#   url: "https://..."
+#   summary: "One neutral sentence on what the article reports."

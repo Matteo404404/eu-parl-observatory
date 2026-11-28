@@ -1,0 +1,19 @@
+# Tracker: Gambling
+# Membership is automatic: organisations whose own register entry (name, acronym, goals or
+# followed EU files) mentions gambling, betting, casinos or lotteries.
+# include/exclude change that by hand. Every entry needs a reason a reader can check.
+# reported_elsewhere lists press investigations. Add only articles you have opened and read;
+# they are shown as reporting, apart from the data, and never counted.
+id: gambling
+title: Gambling
+terms: "gambling, betting, casinos or lotteries"
+include: []
+exclude:
+  - register_id: "113712937115-73"
+    reason: "Online retailer. Matched only because its goals name its parent, the French retail group Casino."
+reported_elsewhere: []
+# - outlet: "Name of the outlet"
+#   date: "YYYY-MM-DD"
+#   title: "Headline"
+#   url: "https://..."
+#   summary: "One neutral sentence on what the article reports."

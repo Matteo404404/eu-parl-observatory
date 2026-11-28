@@ -1,0 +1,17 @@
+# Tracker: Pharma
+# Membership is automatic: organisations whose own register entry (name, acronym, goals or
+# followed EU files) mentions pharmaceuticals, medicinal products, generic medicines, clinical trials or vaccines.
+# include/exclude change that by hand. Every entry needs a reason a reader can check.
+# reported_elsewhere lists press investigations. Add only articles you have opened and read;
+# they are shown as reporting, apart from the data, and never counted.
+id: pharma
+title: Pharma
+terms: "pharmaceuticals, medicinal products, generic medicines, clinical trials or vaccines"
+include: []
+exclude: []
+reported_elsewhere: []
+# - outlet: "Name of the outlet"
+#   date: "YYYY-MM-DD"
+#   title: "Headline"
+#   url: "https://..."
+#   summary: "One neutral sentence on what the article reports."

@@ -1,0 +1,17 @@
+# Tracker: Defence
+# Membership is automatic: organisations whose own register entry (name, acronym, goals or
+# followed EU files) mentions the defence industry or market, military, armaments, arms exports, weapons, munitions or NATO.
+# include/exclude change that by hand. Every entry needs a reason a reader can check.
+# reported_elsewhere lists press investigations. Add only articles you have opened and read;
+# they are shown as reporting, apart from the data, and never counted.
+id: defense
+title: Defence
+terms: "the defence industry or market, military, armaments, arms exports, weapons, munitions or NATO"
+include: []
+exclude: []
+reported_elsewhere: []
+# - outlet: "Name of the outlet"
+#   date: "YYYY-MM-DD"
+#   title: "Headline"
+#   url: "https://..."
+#   summary: "One neutral sentence on what the article reports."

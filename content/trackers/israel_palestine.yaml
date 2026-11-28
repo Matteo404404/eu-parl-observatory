@@ -1,0 +1,17 @@
+# Tracker: Israel and Palestine
+# Membership is automatic: organisations whose own register entry (name, acronym, goals or
+# followed EU files) mentions Israel, Palestine, Gaza, the West Bank, the Knesset, Hamas, Zionism or the two-state solution.
+# include/exclude change that by hand. Every entry needs a reason a reader can check.
+# reported_elsewhere lists press investigations. Add only articles you have opened and read;
+# they are shown as reporting, apart from the data, and never counted.
+id: israel_palestine
+title: Israel and Palestine
+terms: "Israel, Palestine, Gaza, the West Bank, the Knesset, Hamas, Zionism or the two-state solution"
+include: []
+exclude: []
+reported_elsewhere: []
+# - outlet: "Name of the outlet"
+#   date: "YYYY-MM-DD"
+#   title: "Headline"
+#   url: "https://..."
+#   summary: "One neutral sentence on what the article reports."
