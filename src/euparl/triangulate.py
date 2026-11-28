@@ -40,11 +40,26 @@ def _country_code(raw: str | None) -> str:
     return s[:2].upper() if len(s) >= 2 else s
 
 
+# The EP vocabulary puts the qualifier after the role (CHAIR_VICE_COMMITTEE).
+_ROLE_LABELS = {
+    "RAPPORTEUR_SHADOW_REPORT": "shadow rapporteur (report)",
+    "RAPPORTEUR_SHADOW_OPINION": "shadow rapporteur (opinion)",
+    "RAPPORTEUR_OPINION": "rapporteur (opinion)",
+    "MEMBER_DELEGATION_OFFICIAL": "member of an official delegation",
+    "MEMBER_NEGOTIATION_INTERINSTITUTIONAL": "member of an interinstitutional negotiation team",
+    "CHAIR_VICE_DELEGATION": "delegation vice-chair",
+    "CHAIR_VICE_COMMITTEE": "committee vice-chair",
+    "CHAIR_DELEGATION": "delegation chair",
+    "CHAIR_COMMITTEE": "committee chair",
+    "PRESIDENT_VICE": "Vice-President of Parliament",
+}
+
+
 def _role_label(capacity: str) -> str:
     if not capacity:
         return ""
     tail = capacity.split("/")[-1]
-    return tail.replace("_", " ").lower()
+    return _ROLE_LABELS.get(tail.upper(), tail.replace("_", " ").lower())
 
 
 class ParsedIndex:
