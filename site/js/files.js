@@ -1,9 +1,8 @@
-import { esc, fmt, loadJson, mepHref, orgHref, fileHref, setupPage, sortableTable, csvDownload, sourceLink } from "./page.js";
+import { esc, fmt, loadJson, mepHref, orgHref, fileHref, oeilUrl, setupPage, setTitle, sortableTable, csvDownload, sourceLink } from "./page.js";
 
 setupPage();
 const view = document.getElementById("view");
 const key = new URLSearchParams(location.search).get("f");
-const oeil = (ref) => `https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=${encodeURIComponent(ref)}`;
 const METHOD = {
   reference: "linked by the EP",
   title_code: "code in declaration title",
@@ -17,7 +16,7 @@ if (!key) await renderIndex();
 else await renderFile(key);
 
 async function renderIndex() {
-  document.title = "Legislative files · EU Parl Observatory";
+  setTitle("Legislative files");
   const data = await loadJson("data/files/index.json");
   const m = data.match_methods || {};
   const matched = Object.entries(m).filter(([k]) => k !== "unmatched").reduce((a, [, v]) => a + v, 0);
@@ -26,6 +25,7 @@ async function renderIndex() {
       <span class="section-kicker">Per legislative file</span>
       <h1>Legislative files</h1>
       <p class="page-lead">Every file named in a member’s conflict-of-interest declaration: who declared, in which role, and how the main roll-call votes went by group.</p>
+      <p class="page-source">Sources: European Parliament declarations (Open Data), HowTheyVote.eu roll-call votes (ODbL), Commission meetings log. Each file links its official procedure file.</p>
     </div>
     <div class="page-note">A declaration and a vote are shown side by side as two documented facts. They do not show that one caused the other. ${fmt(matched)} of ${fmt(matched + (m.unmatched || 0))} declarations are tied to a file; most of the rest are for positions such as delegation membership, which have no file.</div>
     <div class="page-toolbar">
@@ -42,8 +42,9 @@ async function renderIndex() {
     { key: "meps", label: "MEPs", num: true },
     { key: "votes", label: "Main votes", num: true },
     { key: "ec_meetings", label: "Commission meetings naming it", num: true },
+    { key: "oeil", label: "Official file", csv: (r) => oeilUrl(r.reference || r.key), render: (r) => sourceLink(oeilUrl(r.reference || r.key), "Legislative Observatory") },
   ];
-  const table = sortableTable(document.getElementById("table"), columns, data.files, { sortKey: "declarations" });
+  const table = sortableTable(document.getElementById("table"), columns, data.files, { sortKey: "declarations", pageSize: 100 });
   const q = document.getElementById("q");
   const filtered = () => {
     const s = q.value.trim().toLowerCase();
@@ -67,16 +68,16 @@ async function renderFile(k) {
     return;
   }
   const ref = f.reference || k;
-  document.title = `${ref} · EU Parl Observatory`;
+  setTitle(ref);
   const decl = f.declarations || [];
   const votes = f.votes || [];
   const ec = f.ec_meetings || [];
   view.innerHTML = `
-    <p><a href="files.html">← All files</a></p>
+    <p class="crumb"><a href="files.html">← All files</a></p>
     <div class="page-head">
       <span class="section-kicker">Legislative file ${esc(ref)}</span>
       <h1>${esc(f.title || ref)}</h1>
-      <div class="source-chip-row">${sourceLink(oeil(ref), "Legislative Observatory (OEIL)")}</div>
+      <p class="page-source">Official procedure file: ${sourceLink(oeilUrl(ref), "Legislative Observatory")}</p>
     </div>
     <div class="fact-row">
       <div class="fact"><strong>${fmt(decl.length)}</strong><span>conflict-of-interest declarations</span></div>
@@ -99,12 +100,12 @@ async function renderFile(k) {
     </section>
     <section class="page-section">
       <h2>MEP meetings with interest representatives</h2>
-      <p class="meta">Not collected yet: the Parliament’s meeting pages refuse automated requests. See the data page for the import route.</p>
+      <p class="meta">Not collected yet: the Parliament’s meeting pages refuse automated requests. See the <a href="data.html">data page</a> for the import route.</p>
     </section>`;
   sortableTable(
     document.getElementById("decl"),
     [
-      { key: "name", label: "MEP", render: (d) => `<a href="${mepHref(d.mep_id)}">${esc(d.name)}</a>` },
+      { key: "name", label: "MEP", render: (d) => `<a href="${mepHref(d.mep_id)}#conflicts">${esc(d.name)}</a>` },
       { key: "group", label: "Group" },
       { key: "role", label: "Role" },
       { key: "date", label: "Date" },
@@ -122,7 +123,7 @@ function voteItem(v) {
     .sort()
     .map(([g, c]) => `<span>${esc(g)}: ${fmt(c.FOR)} for · ${fmt(c.AGAINST)} against · ${fmt(c.ABSTENTION)} abst.</span>`)
     .join("");
-  return `<li><strong>${esc(v.date)}</strong> · ${esc(v.title)}${v.result ? ` · ${esc(v.result)}` : ""} <a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">vote record</a><div class="group-votes">${groups}</div></li>`;
+  return `<li><strong>${esc(v.date)}</strong> · ${esc(v.title)}${v.result ? ` · ${esc(v.result)}` : ""} ${sourceLink(v.url, "Vote record")}<div class="group-votes">${groups}</div></li>`;
 }
 
 function ecItem(m) {

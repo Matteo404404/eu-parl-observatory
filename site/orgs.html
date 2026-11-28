@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Organisations · EU Parl Observatory</title>
+  <meta name="description" content="Browse the EU Transparency Register: declared lobbying costs, staff, EP passes, Commission meetings and MEP declarations naming each organisation." />
+  <meta property="og:title" content="Organisations · EU Parl Observatory" />
+  <meta property="og:description" content="Browse the EU Transparency Register: declared lobbying costs, staff, EP passes, Commission meetings and MEP declarations naming each organisation." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/orgs.html" />
+  <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/orgs.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">EU Transparency Register</span>
+      <h1>Organisations</h1>
+      <p class="page-lead">Every organisation in the EU Transparency Register, with what it declared and how often it met the Commission. Open one for its finances, meetings and the MEPs whose declarations name it.</p>
+      <p class="page-source">Sources: <a class="src" href="https://transparency-register.europa.eu/" target="_blank" rel="noopener noreferrer">EU Transparency Register</a> open data (self-declared, not verified) and the <a class="src" href="https://ec.europa.eu/transparencyinitiative/meetings/" target="_blank" rel="noopener noreferrer">Commission meetings log</a>.</p>
+    </div>
+    <div id="charts"></div>
+    <section class="page-section">
+      <h2>All registered organisations</h2>
+      <p class="meta">Lobbying costs are the upper bound of the band each organisation declared for its latest closed financial year.</p>
+      <div class="page-toolbar">
+        <input type="search" id="q" placeholder="Search name, acronym or register id" aria-label="Search organisations" />
+        <select id="tag" aria-label="Topic tag"><option value="">All topic tags</option></select>
+        <select id="country" aria-label="Country"><option value="">All countries</option></select>
+        <button type="button" class="btn btn-sm" id="csv">Download CSV</button>
+      </div>
+      <p class="count-line" id="count" aria-live="polite"></p>
+      <div id="table"></div>
+    </section>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
+  </main>
+  <script src="js/orgs.js" type="module"></script>
+</body>
+</html>

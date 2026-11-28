@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Conflict-of-interest declarations · EU Parl Observatory</title>
+  <meta name="description" content="Conflict-of-interest declarations MEPs file before taking a role on a legislative file, with the PDF text and the official source." />
+  <meta property="og:title" content="Conflict-of-interest declarations · EU Parl Observatory" />
+  <meta property="og:description" content="Conflict-of-interest declarations MEPs file before taking a role on a legislative file, with the PDF text and the official source." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/declarations.html" />
+  <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/declarations.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">Members’ declarations</span>
+      <h1>Conflict-of-interest declarations</h1>
+      <p class="page-lead">Before a member takes a role on a legislative file, such as rapporteur or shadow rapporteur, they file a declaration saying whether they are aware of a conflict of interest. This page collects all of them.</p>
+      <p class="page-source">Source: <a class="src" href="https://data.europarl.europa.eu/" target="_blank" rel="noopener noreferrer">European Parliament Open Data</a>, each declaration with its PDF.</p>
+    </div>
+    <p class="note">A declaration stating a conflict is the member’s own disclosure, which the rules require; it is not a finding of wrongdoing. Most declarations state no conflict.</p>
+    <div id="view"><div class="fact-row" id="facts"></div><div id="charts"></div></div>
+    <section class="page-section">
+      <h2>Legislative files with the most declarations</h2>
+      <p class="meta">Files are counted by the number of declarations naming them. Many declarations on one file usually means many shadow rapporteurs, not a problem with the file.</p>
+      <div id="files"></div>
+    </section>
+    <section class="page-section">
+      <h2>Members by number of declarations filed</h2>
+      <p class="meta">Every member with at least one declaration. Members file one declaration per role on a file, so this count shows how many roles a member took on. “Stating a conflict” is the member’s own disclosure. Neither number ranks anyone’s integrity; sort by any column.</p>
+      <div id="meps"></div>
+    </section>
+    <section class="page-section">
+      <h2>Declarations</h2>
+      <div class="page-toolbar">
+        <input type="search" id="q" placeholder="Search MEP, role or file code" aria-label="Search declarations" />
+        <select id="filter" aria-label="Filter declarations"><option value="all">All declarations</option><option value="aware">Stating a conflict</option><option value="file">Tied to a legislative file</option></select>
+        <button type="button" class="btn btn-sm" id="csv">Download CSV</button>
+      </div>
+      <p class="count-line" id="count" aria-live="polite"></p>
+      <div id="feed"></div>
+    </section>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
+  </main>
+  <script src="js/declarations.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Money · EU Parl Observatory</title>
+  <meta name="description" content="Europarty contributions and donations (APPF), MEPs’ declared outside income and register budgets, each with its official source." />
+  <meta property="og:title" content="Money · EU Parl Observatory" />
+  <meta property="og:description" content="Europarty contributions and donations (APPF), MEPs’ declared outside income and register budgets, each with its official source." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/money.html" />
+  <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/money.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">Funding</span>
+      <h1>Money</h1>
+      <p class="page-lead">Who funds the European political parties, what outside income members declare, and what organisations declare spending on lobbying.</p>
+      <p class="page-source">Sources: APPF, members’ declarations, EU Transparency Register.</p>
+    </div>
+    <section class="page-section" id="appf">
+      <h2>Europarty funding</h2>
+      <p class="meta">Contributions and donations to European political parties, as published by the Authority for European Political Parties and Foundations. Files for 2025 and 2026 are not collected: the APPF file server refused automated requests on 2026-11-28.</p>
+      <div class="page-toolbar"><label>Financial year <select id="appf-year"></select></label><button type="button" class="btn btn-sm" id="appf-csv">Download contributors CSV</button></div>
+      <div id="appf-chart"></div>
+      <h3>Largest contributors and donors</h3>
+      <div id="appf-donors"></div>
+      <p class="meta" id="appf-source"></p>
+    </section>
+    <section class="page-section">
+      <h2>Members’ declared outside income and ties</h2>
+      <div id="mep-money"></div>
+    </section>
+    <section class="page-section">
+      <h2>Figures from official registers</h2>
+      <p class="meta">Europarty totals from the APPF and the largest declared lobbying budgets in the Transparency Register (self-declared upper bands).</p>
+      <div id="official"></div>
+    </section>
+    <section class="page-section">
+      <h2>Where to look up EU grants</h2>
+      <div id="lookups"></div>
+    </section>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
+  </main>
+  <script src="js/money.js" type="module"></script>
+</body>
+</html>

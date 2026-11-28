@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Methodology · EU Parl Observatory</title>
+  <meta name="description" content="How the EU Parl Observatory builds its data, what each figure means and does not mean, and what is not collected." />
+  <meta property="og:title" content="Methodology · EU Parl Observatory" />
+  <meta property="og:description" content="How the EU Parl Observatory builds its data, what each figure means and does not mean, and what is not collected." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/methodology.html" />
+  <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/methodology.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">About the data</span>
+      <h1>Methodology</h1>
+      <p class="page-lead">How public records become the figures on this site, and what they do not mean.</p>
+      <p class="page-source">Full text: <a class="src" href="https://github.com/Matteo404404/eu-parl-observatory/blob/main/docs/METHODOLOGY.md" target="_blank" rel="noopener noreferrer">METHODOLOGY.md</a> · <a class="src" href="https://github.com/Matteo404404/eu-parl-observatory/blob/main/docs/LEGAL.md" target="_blank" rel="noopener noreferrer">Legal notice</a></p>
+    </div>
+    <section class="page-section">
+      <h2>Evidence standard</h2>
+      <ul class="plain-list">
+        <li>The site publishes declared ties and public records. It makes no allegation of corruption, criminal conduct or illegality, and never claims that a tie caused a vote.</li>
+        <li>Each fact links the record it comes from: a register entry, a declaration PDF, a vote record or an official page.</li>
+        <li>Three kinds of evidence are kept apart: the member’s own declaration, the organisation’s register entry, and official logs (Commission meetings, APPF, votes).</li>
+        <li>Lists sorted by a count say what the count is. A count of declarations or ties is a count of records, not a measure of suspicion.</li>
+      </ul>
+    </section>
+    <section class="page-section" id="tags">
+      <h2>Topic tags on organisations</h2>
+      <p>Tags are keyword rules applied to text each organisation declares in the register: its name, acronym, goals and the EU files it follows, never the register’s broad policy-area boxes. Known false friends are excluded and no rule refers to religion or origin. A tag is a search aid, not a finding; false positives are possible.</p>
+    </section>
+    <section class="page-section">
+      <h2>Members’ declarations</h2>
+      <p><strong>Conflict-of-interest declarations</strong> come from the Parliament’s Open Data, with the text of each PDF. A declaration is tied to a legislative file by the Parliament’s own link, a procedure code in the title or text, or the file title matching exactly one HowTheyVote procedure. Each row records the rule used.</p>
+      <p><strong>Declarations of private interests</strong> are read from the PDF by fixed rules; every item keeps its exact source line. The yearly figure adds only euro amounts stated monthly (×12) or yearly.</p>
+      <p><strong>Events paid by third parties</strong>: only dates and Transparency Register numbers are read; an organisation is named only when its register number is given.</p>
+    </section>
+    <section class="page-section">
+      <h2>Votes</h2>
+      <p>Turnout is the share of the term’s roll-call votes in which the member voted for, against or abstained. Votes with the group majority is the share of votes in which the member voted like most of their group; ties within a group are not compared and non-attached members have no group figure. Source: HowTheyVote.eu (ODbL).</p>
+    </section>
+    <section class="page-section">
+      <h2>Trackers</h2>
+      <p>Each tracker lists organisations whose register text mentions the topic. Member ties count only declared paid events naming the organisation by register number, and declaration lines that name it with its register number, its acronym, or a registered name no other organisation shares. Other name matches are listed as “not confirmed” and not counted. Press reporting is listed separately and never counted.</p>
+    </section>
+    <section class="page-section">
+      <h2>Not collected</h2>
+      <ul class="plain-list">
+        <li>MEP meetings with interest representatives: the Parliament’s pages refuse automated requests.</li>
+        <li>APPF files for 2025 and 2026: the APPF file server refuses automated requests.</li>
+        <li>Gifts: not parsed.</li>
+        <li>Lobbying below the register’s thresholds or by unregistered actors.</li>
+      </ul>
+    </section>
+    <section class="page-section" id="glossary">
+      <h2>Glossary</h2>
+      <div id="concepts"></div>
+    </section>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
+  </main>
+  <script src="js/methodology.js" type="module"></script>
+</body>
+</html>

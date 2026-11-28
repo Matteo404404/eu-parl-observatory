@@ -4,61 +4,43 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Commission meetings · EU Parl Observatory</title>
-  <meta name="description" content="Timeline and subject search across the meetings of Commissioners, cabinets and directors-general with interest representatives." />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/pages.css" />
+  <meta name="description" content="Every meeting the European Commission published between its Commissioners, cabinets and directors-general and interest representatives." />
+  <meta property="og:title" content="Commission meetings · EU Parl Observatory" />
+  <meta property="og:description" content="Every meeting the European Commission published between its Commissioners, cabinets and directors-general and interest representatives." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/meetings.html" />
+  <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/meetings.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-text">
-          <strong>EU Parl Observatory</strong>
-          <small>Transparency data explorer</small>
-        </span>
-      </a>
-      <button type="button" id="theme-toggle" class="icon-btn header-icon-btn" aria-label="Toggle theme" title="Toggle theme">◐</button>
-      <button type="button" id="nav-toggle" class="icon-btn header-icon-btn nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
-      <nav class="main-nav" aria-label="Pages">
-        <a href="index.html">Overview</a>
-        <a href="interests.html">Interests</a>
-        <a href="files.html">Files</a>
-        <a href="trackers.html">Trackers</a>
-        <a href="meetings.html" aria-current="page" class="active">Meetings</a>
-        <a href="changes.html">Changes</a>
-        <a href="data.html">Data</a>
-      </nav>
-    </div>
-  </header>
-  <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Pages">
-    <a href="index.html">Overview</a>
-    <a href="interests.html">Interests</a>
-    <a href="files.html">Files</a>
-    <a href="trackers.html">Trackers</a>
-    <a href="meetings.html">Meetings</a>
-    <a href="changes.html">Changes</a>
-    <a href="data.html">Data</a>
-  </nav>
   <main id="main" class="wrap page-main">
     <div class="page-head">
       <span class="section-kicker">European Commission</span>
       <h1>Commission meetings with interest representatives</h1>
-      <p class="page-lead">Every meeting the Commission published for its Commissioners, their cabinets and directors-general in the current mandate, searchable by subject, organisation and cabinet.</p>
+      <p class="page-lead">Every meeting the Commission published for its Commissioners, their cabinets and directors-general in the current mandate, searchable by subject, organisation and office.</p>
+      <p class="page-source"><span id="src">Source: Commission transparency log.</span></p>
     </div>
-    <div class="page-note">The Commission publishes these meetings itself. A meeting is a documented contact; the log does not record what was said.</div>
-    <div class="page-toolbar">
-      <input type="search" id="q" placeholder="Search subject or organisation" aria-label="Search meetings" />
-      <select id="cab" aria-label="Cabinet"><option value="">All cabinets</option></select>
-      <button type="button" class="btn btn-ghost btn-sm" id="csv">Download CSV</button>
-    </div>
-    <p class="meta" id="count"></p>
-    <div class="timeline-bars" id="bars" role="img" aria-label="Meetings per month"></div>
-    <div class="timeline-axis" id="axis"></div>
-    <ul class="item-list" id="list" style="margin-top:1rem"></ul>
-    <div class="pager"><button type="button" class="btn btn-ghost btn-sm" id="more">Show more</button></div>
-    <p class="meta" id="src"></p>
+    <p class="note">The Commission publishes these meetings itself. A meeting is a documented contact; the log does not record what was said.</p>
+    <div id="cabinets"></div>
+    <section class="page-section">
+      <h2>All meetings</h2>
+      <div class="page-toolbar">
+        <input type="search" id="q" placeholder="Search subject or organisation" aria-label="Search meetings" />
+        <select id="cab" aria-label="Commission office"><option value="">All offices</option></select>
+        <button type="button" class="btn btn-sm" id="csv">Download CSV</button>
+      </div>
+      <p class="count-line" id="count" aria-live="polite"></p>
+      <div id="chart"></div>
+      <ul class="item-list" id="list"></ul>
+      <p class="pager"><button type="button" class="btn btn-sm" id="more">Show more</button></p>
+    </section>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
   </main>
   <script src="js/meetings.js" type="module"></script>
 </body>

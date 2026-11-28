@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Network map · EU Parl Observatory</title>
+  <meta name="description" content="A map of MEPs and the organisations named in their financial declarations." />
+  <meta property="og:title" content="Network map · EU Parl Observatory" />
+  <meta property="og:description" content="A map of MEPs and the organisations named in their financial declarations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/network.html" />
+  <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/network.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script src="js/vendor/layout-base.js" defer></script>
+  <script src="js/vendor/cose-base.js" defer></script>
+  <script src="js/vendor/dagre.min.js" defer></script>
+  <script src="js/vendor/cytoscape.min.js" defer></script>
+  <script src="js/vendor/cytoscape-dagre.js" defer></script>
+  <script src="js/vendor/cytoscape-fcose.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">Declared ties</span>
+      <h1>Network map</h1>
+      <p class="page-lead">MEPs and the organisations named in their financial declarations, drawn as a network. Tap a circle or square to see its name and open its page.</p>
+      <p class="page-source">Sources: Where’s My MEP and European Parliament declarations.</p>
+    </div>
+    <div class="network-shell">
+      <form class="network-controls" onsubmit="return false">
+        <fieldset><legend>Scope</legend>
+          <label><input type="radio" name="scope" value="hubs" checked /> Most-named organisations</label>
+          <label><input type="radio" name="scope" value="extended" /> Wider</label>
+          <label><input type="radio" name="scope" value="full" /> Everything</label>
+        </fieldset>
+        <fieldset><legend>Ties</legend>
+          <label><input type="radio" name="flow" value="paid" checked /> Paid ties and meetings</label>
+          <label><input type="radio" name="flow" value="receives" /> Money received</label>
+          <label><input type="radio" name="flow" value="all" /> All, including unpaid</label>
+        </fieldset>
+        <fieldset><legend>Layout</legend>
+          <label><input type="radio" name="layout" value="constellation" checked /> Clusters</label>
+          <label><input type="radio" name="layout" value="flow" /> Left to right</label>
+        </fieldset>
+        <label>Group <select id="group" class="field"><option value="">All groups</option></select></label>
+        <label><input type="checkbox" id="labels" /> Show names</label>
+        <button type="button" class="btn btn-sm" id="fit">Fit to view</button>
+        <div id="legend"></div>
+      </form>
+      <div>
+        <div class="cy-wrap"><div id="cy" class="cy-mount" role="img" aria-label="Network of MEPs and organisations"></div><p class="cy-status" id="status">Loading…</p></div>
+        <p class="meta" id="selected" aria-live="polite">Tap a circle or square to see its name and open its page.</p>
+      </div>
+    </div>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
+  </main>
+  <script src="js/network.js" type="module"></script>
+</body>
+</html>

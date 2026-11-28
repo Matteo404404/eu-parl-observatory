@@ -2,434 +2,79 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="Search European Parliament dossier conflict declarations with full PDF text, EU Transparency Register entries and MEP outside-income data, each linked to its official source." />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta property="og:title" content="EU Parl Observatory — dossier conflicts &amp; lobby data" />
-  <meta property="og:description" content="The public archive for legislative dossier conflict-of-interest declarations, EU lobby register, and MEP transparency data." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EU Parl Observatory: European Parliament transparency data with sources</title>
+  <meta name="description" content="Declarations, lobby register entries, Commission meetings, europarty funding and votes for the European Parliament, each linked to its official source." />
+  <meta property="og:title" content="EU Parl Observatory: European Parliament transparency data with sources" />
+  <meta property="og:description" content="Declarations, lobby register entries, Commission meetings, europarty funding and votes for the European Parliament, each linked to its official source." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/" />
-  <meta name="twitter:card" content="summary" />
   <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/" />
-  <title>EU Parl Observatory — dossier conflicts &amp; EU lobby data</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <script src="js/vendor/layout-base.js" defer></script>
-  <script src="js/vendor/cose-base.js" defer></script>
-  <script src="js/vendor/dagre.min.js" defer></script>
-  <script src="js/vendor/cytoscape.min.js" defer></script>
-  <script src="js/vendor/cytoscape-dagre.js" defer></script>
-  <script src="js/vendor/cytoscape-fcose.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script>
+    // Old single-page links (#mep/…, #org/…, #conflicts…) go to their own pages now.
+    (function () {
+      var h = location.hash, m;
+      if ((m = h.match(/^#mep\/(\d+)/))) return location.replace("mep.html?id=" + m[1]);
+      if ((m = h.match(/^#org\/([^/?#]+)/))) return location.replace("org.html?id=" + m[1]);
+      if ((m = h.match(/^#procedure\/(.+)$/))) return location.replace("files.html?f=" + m[1]);
+      var map = { analytics: "", conflicts: "declarations.html", profiles: "meps.html", funding: "money.html", groups: "groups.html", lobby: "orgs.html", network: "network.html", sources: "data.html#sources", methodology: "methodology.html", concepts: "methodology.html#glossary", ecosystem: "orgs.html" };
+      var target = map[h.slice(1)];
+      if (target) location.replace(target);
+    })();
+  </script>
 </head>
 <body>
-  <div id="toast" class="toast hidden" role="status"></div>
-
-  <div id="compare-bar" class="compare-bar hidden">
-    <span class="compare-label">Compare</span>
-    <div id="compare-slots" class="compare-slots"></div>
-    <button type="button" id="compare-go" class="btn btn-primary btn-sm">Open</button>
-    <button type="button" id="compare-clear" class="icon-btn" aria-label="Clear">✕</button>
-  </div>
-
-  <dialog id="command-palette" class="cmdk" aria-label="Search">
-    <div class="cmdk-inner">
-      <div class="search-box cmdk-search">
-        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
-        <input type="search" id="cmdk-input" placeholder="MEP, organisation, dossier code (e.g. 2025/2145)…" autocomplete="off" />
-        <kbd class="cmdk-hint">esc</kbd>
-      </div>
-      <div id="cmdk-results" class="cmdk-results"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">European Parliament, 10th term</span>
+      <h1>Who declares what, who meets whom, and who funds whom</h1>
+      <p class="page-lead">A source-linked archive of public European Parliament transparency records: members’ own declarations, the EU Transparency Register, Commission meeting logs, europarty funding and roll-call votes. Every figure links to the official record it comes from.</p>
+      <p class="page-source">Data built <span id="updated">—</span>. Independent project, not affiliated with EU institutions.</p>
     </div>
-  </dialog>
+    <div class="fact-row" id="facts" aria-label="What the archive holds"></div>
 
-  <dialog id="shortcuts-dialog" class="shortcuts-dlg" aria-label="Keyboard shortcuts">
-    <div class="shortcuts-inner">
-      <div class="shortcuts-head">
-        <h2>Keyboard shortcuts</h2>
-        <button type="button" id="shortcuts-close" class="icon-btn" aria-label="Close">✕</button>
+    <section class="page-section">
+      <h2>Start here</h2>
+      <div class="entry-grid">
+        <div class="entry"><h3><a href="meps.html">MEPs</a></h3><p>Search all 10th-term members. Each profile has declared interests, conflict declarations, votes and assistants.</p></div>
+        <div class="entry"><h3><a href="orgs.html">Organisations</a></h3><p>Browse the EU Transparency Register: declared lobbying costs, staff, EP passes, Commission meetings.</p></div>
+        <div class="entry"><h3><a href="files.html">Legislative files</a></h3><p>Every file named in a conflict declaration, with who declared and how the groups voted.</p></div>
+        <div class="entry"><h3><a href="declarations.html">Conflict declarations</a></h3><p>Declarations members file before taking a role on a file, with the PDF text.</p></div>
+        <div class="entry"><h3><a href="trackers.html">Topic trackers</a></h3><p>Ten topics, one method: organisations, money, meetings and members’ documented ties.</p></div>
+        <div class="entry"><h3><a href="money.html">Money</a></h3><p>Europarty contributions and donations, members’ declared outside income, register budgets.</p></div>
       </div>
-      <dl class="shortcuts-list">
-        <div><dt><kbd>⌘</kbd><kbd>K</kbd></dt><dd>Search MEPs & orgs</dd></div>
-        <div><dt><kbd>/</kbd></dt><dd>Focus MEP search</dd></div>
-        <div><dt><kbd>↑</kbd><kbd>↓</kbd></dt><dd>Navigate list</dd></div>
-        <div><dt><kbd>Enter</kbd></dt><dd>Open selected MEP</dd></div>
-        <div><dt><kbd>?</kbd></dt><dd>This panel</dd></div>
-        <div><dt><kbd>Esc</kbd></dt><dd>Close panels</dd></div>
-      </dl>
-    </div>
-  </dialog>
-
-  <div id="graph-tooltip" class="graph-tooltip hidden"></div>
-  <div id="overlay" class="overlay hidden" aria-hidden="true"></div>
-
-  <aside id="mep-drawer" class="drawer" aria-hidden="true" aria-labelledby="drawer-title">
-    <div class="drawer-header">
-      <div>
-        <p class="drawer-eyebrow">MEP profile</p>
-        <h2 id="drawer-title" class="drawer-title">—</h2>
-      </div>
-      <button type="button" id="drawer-close" class="icon-btn" aria-label="Close">✕</button>
-    </div>
-    <div id="drawer-body" class="drawer-body">
-      <div class="skeleton-block"></div>
-      <div class="skeleton-block short"></div>
-      <div class="skeleton-block"></div>
-    </div>
-  </aside>
-
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-text">
-          <strong>EU Parl Observatory</strong>
-          <small>Transparency data explorer</small>
-        </span>
-      </a>
-      <button type="button" id="cmdk-trigger" class="header-search-btn" aria-label="Search">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
-        <span>Search</span>
-        <kbd>⌘K</kbd>
-      </button>
-      <button type="button" id="theme-toggle" class="icon-btn header-icon-btn" aria-label="Toggle theme" title="Toggle theme">◐</button>
-      <button type="button" id="nav-toggle" class="icon-btn header-icon-btn nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
-      <nav class="main-nav" aria-label="Sections">
-        <a href="#analytics" data-nav="analytics">Analytics</a>
-        <a href="#conflicts" data-nav="conflicts">Conflicts</a>
-        <a href="#profiles" data-nav="profiles">Explore</a>
-        <a href="#funding" data-nav="funding">Funding</a>
-        <a href="#groups" data-nav="groups">Groups</a>
-        <a href="#lobby" data-nav="lobby">Register</a>
-        <a href="#network" data-nav="network">Network</a>
-        <a href="trackers.html">Trackers</a>
-      </nav>
-    </div>
-  </header>
-
-  <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Mobile sections">
-    <a href="#analytics" data-nav="analytics">Analytics</a>
-    <a href="#conflicts" data-nav="conflicts">Conflicts</a>
-    <a href="#profiles" data-nav="profiles">Explore MEPs</a>
-    <a href="#funding" data-nav="funding">Funding</a>
-    <a href="#groups" data-nav="groups">EP groups</a>
-    <a href="#lobby" data-nav="lobby">Register</a>
-    <a href="#network" data-nav="network">Network</a>
-    <a href="#sources" data-nav="sources">Sources</a>
-    <a href="interests.html">Declared interests</a>
-    <a href="files.html">Legislative files</a>
-    <a href="trackers.html">Trackers</a>
-    <a href="meetings.html">Commission meetings</a>
-    <a href="changes.html">What changed</a>
-    <a href="data.html">Data downloads</a>
-  </nav>
-
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow">European Parliament · Term 10</p>
-        <h1>Lobbying &amp; dossier conflicts,<br />one search</h1>
-        <p class="hero-lead" id="hero-lead">
-          Search legislative dossier conflict declarations, MEP outside income, and the EU transparency register in one place.
-        </p>
-        <div class="hero-actions">
-          <a href="#analytics" class="btn btn-primary">View analytics</a>
-          <a href="#conflicts" class="btn btn-ghost">Dossier conflicts</a>
-          <a href="#profiles" class="btn btn-ghost">Explore MEPs</a>
-        </div>
-        <p class="hero-pages">More: <a href="interests.html">Declared interests</a> · <a href="files.html">Legislative files</a> · <a href="trackers.html">Topic trackers</a> · <a href="meetings.html">Commission meetings</a> · <a href="changes.html">What changed</a> · <a href="data.html">Data downloads</a></p>
-      </div>
-      <div id="stats" class="hero-stats" aria-label="Statistics">
-        <div class="stat-card" data-stat="lobby_organizations">
-          <span class="stat-value" data-value="0">0</span>
-          <span class="stat-label">Register orgs</span>
-        </div>
-        <div class="stat-card" data-stat="lobby_tagged">
-          <span class="stat-value" data-value="0">0</span>
-          <span class="stat-label">Topic-tagged</span>
-        </div>
-        <div class="stat-card" data-stat="mep_count">
-          <span class="stat-value" data-value="0">0</span>
-          <span class="stat-label">MEPs</span>
-        </div>
-        <div class="stat-card" data-stat="curated_meps">
-          <span class="stat-value" data-value="0">0</span>
-          <span class="stat-label">With declarations</span>
-        </div>
-        <div class="stat-card stat-card-accent" data-stat="conflict_declarations">
-          <span class="stat-value" data-value="0">0</span>
-          <span class="stat-label">Dossier rows</span>
-        </div>
-      </div>
-      <div id="pipeline-status" class="pipeline-status archive-strip-wrap" aria-label="Archive snapshot"></div>
-    </div>
-  </section>
-
-  <main class="wrap">
-    <section id="analytics" class="section section-analytics">
-      <div class="section-head">
-        <span class="section-kicker">Overview</span>
-        <h2>What the data shows</h2>
-        <p class="section-desc">Live aggregates from official sources — click any bar to filter the register or explorer.</p>
-      </div>
-      <div id="analytics-dashboard" class="analytics-dashboard"></div>
+      <p class="meta">Also: <a href="interests.html">declared interests</a> · <a href="meetings.html">Commission meetings</a> · <a href="votes.html">votes</a> · <a href="groups.html">political groups</a> · <a href="network.html">network map</a> · <a href="changes.html">what changed</a> · <a href="data.html">data downloads</a></p>
     </section>
 
-    <section id="methodology" class="section section-method">
-      <div class="method-banner">
-        <div class="method-copy">
-          <h2>How to read this archive</h2>
-          <p>Every number comes from a public source: EU Transparency Register, EP Open Data, Commission meeting logs, APPF party funding, and Where's My MEP declarations. Topic tags on organisations are automatic keyword matches on register text, not accusations.</p>
-        </div>
-        <div class="evidence-legend" id="evidence-legend">
-          <div class="legend-item"><span class="badge-evidence aggregated">Declaration</span> From EP / Where's My MEP financial data</div>
-          <div class="legend-item"><span class="badge-evidence register">Register</span> Transparency Register self-declaration</div>
-          <div class="legend-item"><span class="badge-evidence documented">Official</span> APPF, EC meetings, EP conflict dossiers</div>
-        </div>
-      </div>
+    <section class="page-section">
+      <h2>How to read it</h2>
+      <ul class="plain-list">
+        <li>Everything shown is a public record: what members declared, what organisations entered in the register, what the Commission logged.</li>
+        <li>Registered lobbying is legal. A declared tie, payment or meeting is a documented fact, not evidence of wrongdoing or influence.</li>
+        <li>Lists sorted by a count say what the count measures. A high count means more records, not more suspicion.</li>
+        <li>Topic tags on organisations are keyword matches on their own register text, used as a search aid.</li>
+      </ul>
+      <p class="meta">Details: <a href="methodology.html">methodology</a>.</p>
     </section>
 
-    <section id="conflicts" class="section section-conflicts">
-      <div class="section-head">
-        <span class="section-kicker">Official · Dossier conflicts</span>
-        <h2>Conflict-of-interest declarations</h2>
-        <p class="section-desc" id="conflicts-intro">Per legislative dossier — MEPs declare whether they see a conflict before rapporteur / shadow roles.</p>
-      </div>
-      <div id="conflicts-dashboard" class="conflicts-dashboard"></div>
+    <section class="page-section">
+      <h2>Not collected, and why</h2>
+      <ul class="plain-list">
+        <li><strong>MEP meetings with interest representatives.</strong> The Parliament’s meeting pages refused automated requests on 2026-11-28, so profiles say “not collected yet” and link the Parliament’s own page.</li>
+        <li><strong>APPF europarty files for 2025 and 2026.</strong> The APPF file server refused automated requests on 2026-11-28; the site shows 2020 to 2024.</li>
+        <li><strong>Gifts.</strong> Not shown: an earlier list was keyword hits in PDFs, not parsed gifts.</li>
+        <li><strong>Unregistered lobbying.</strong> Out of scope: the register only covers organisations that registered.</li>
+      </ul>
     </section>
-
-    <section id="profiles" class="section section-feature">
-      <div class="section-head">
-        <span class="section-kicker">01 · Explorer</span>
-        <h2>MEP profiles</h2>
-        <p class="section-desc"><span id="profile-progress">MEPs · search and filter below</span></p>
-      </div>
-
-      <div class="explorer-shell">
-        <div class="explorer-sidebar">
-          <div class="search-box">
-            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
-            <input type="search" id="profile-search" placeholder="Search name, country, party…" autocomplete="off" />
-          </div>
-
-          <div class="control-row">
-            <select id="profile-sort" class="select-compact" aria-label="Sort">
-              <option value="links_paid">Paid ties first</option>
-              <option value="links_total">Most links</option>
-              <option value="conflicts">Most conflicts</option>
-              <option value="conflicts_aware">Declared conflict first</option>
-              <option value="outside_income">Outside income</option>
-              <option value="name">Name A–Z</option>
-            </select>
-            <label class="toggle">
-              <input type="checkbox" id="profile-paid-only" />
-              <span>Paid only</span>
-            </label>
-            <label class="toggle">
-              <input type="checkbox" id="profile-conflicts-only" />
-              <span>Conflicts</span>
-            </label>
-            <button type="button" id="profile-export" class="btn btn-ghost btn-sm" title="Export filtered list as CSV">Export</button>
-          </div>
-
-          <div id="active-filters" class="active-filters hidden" aria-live="polite"></div>
-
-          <div id="profile-filter-row" class="filter-row">
-            <div id="profile-group-chips" class="chip-row" role="toolbar" aria-label="Filter by EP group"></div>
-            <button type="button" id="profile-saved-chip" class="chip chip-saved" title="Show bookmarked MEPs">★ Saved</button>
-          </div>
-          <div id="profile-committee-chips" class="chip-row scroll-x" role="toolbar" aria-label="Filter by committee"></div>
-          <select id="profile-group" class="visually-hidden" aria-hidden="true" tabindex="-1"><option value="">All</option></select>
-
-          <p class="mobile-explorer-hint" id="mobile-explorer-hint">Tap a MEP to open their full profile</p>
-          <div id="profile-list" class="mep-list" role="listbox" aria-label="MEP list"></div>
-          <button type="button" id="profile-more" class="btn btn-ghost btn-block hidden">Show more</button>
-        </div>
-
-        <div class="explorer-preview" id="explorer-preview">
-          <div class="preview-empty">
-            <div class="preview-empty-icon">◎</div>
-            <h3>Select a MEP</h3>
-            <p>Click any row to load their full declaration map — grouped by money flow, meetings, and roles.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="concepts" class="section">
-      <div class="section-head">
-        <span class="section-kicker">02 · Concepts</span>
-        <h2>How EU lobbying works</h2>
-      </div>
-      <div id="glossary-list" class="accordion-list"></div>
-      <details class="appendix" id="topic-briefings-wrap">
-        <summary>Editorial briefings</summary>
-        <div id="topic-briefings" class="accordion-list"></div>
-      </details>
-    </section>
-
-    <section id="funding" class="section">
-      <div class="section-head">
-        <span class="section-kicker">03 · Funding</span>
-        <h2>Official budgets</h2>
-      </div>
-      <div id="funding-official" class="card-grid"></div>
-      <div id="appf-donors-panel" class="appf-donors-panel hidden">
-        <div class="appf-head">
-          <h3 class="subsection-title">Europarty funding (APPF)</h3>
-          <select id="appf-year" class="select-compact" aria-label="Financial year"></select>
-        </div>
-        <div id="appf-funding-chart" class="appf-chart"></div>
-        <p class="meta appf-chart-legend"><span class="appf-legend-swatch legal"></span> Legal · <span class="appf-legend-swatch natural"></span> Natural persons</p>
-        <div id="appf-donors-list" class="donor-grid"></div>
-      </div>
-      <details class="appendix">
-        <summary>Reference lookups</summary>
-        <div id="funding-reference" class="card-grid compact-grid"></div>
-      </details>
-    </section>
-
-    <section id="ecosystem" class="section section-ecosystem hidden">
-      <div class="section-head">
-        <span class="section-kicker">Investigation · Curated</span>
-        <h2>Documented organisation networks</h2>
-        <p class="section-desc">Editorial profiles with source links — click to open the register entry or linked MEPs.</p>
-      </div>
-      <div id="ecosystem-panel" class="ecosystem-grid"></div>
-    </section>
-
-    <section id="groups" class="section">
-      <div class="section-head">
-        <span class="section-kicker">04 · Groups</span>
-        <h2>EP political groups</h2>
-      </div>
-      <div id="groups-panel"></div>
-      <div id="groups-narratives" class="groups-narratives"></div>
-      <div class="chart-legend">
-        <span><i style="background:#fbbf24"></i>Receives</span>
-        <span><i style="background:#60a5fa"></i>Meetings</span>
-        <span><i style="background:#f87171"></i>Advisory</span>
-        <span><i style="background:#64748b"></i>Unpaid</span>
-      </div>
-      <div id="group-flow-chart" class="bar-chart-panel"></div>
-      <p class="meta" id="matrix-note"></p>
-      <div id="tag-heatmap" class="heatmap-wrap"></div>
-    </section>
-
-    <section id="lobby" class="section">
-      <div class="section-head">
-        <span class="section-kicker">05 · Register</span>
-        <h2>Transparency Register</h2>
-        <p id="lobby-count" class="section-desc">—</p>
-      </div>
-      <div class="search-box lobby-search">
-        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
-        <input type="search" id="lobby-search" placeholder="Search organisations…" />
-      </div>
-      <div id="lobby-tag-chips" class="chip-row scroll-x"></div>
-      <div class="control-row">
-        <select id="lobby-country" class="select-compact"><option value="">All countries</option></select>
-        <select id="lobby-sort" class="select-compact">
-          <option value="budget">Budget ↓</option>
-          <option value="accredited">Staff ↓</option>
-          <option value="mep_links">MEP links ↓</option>
-          <option value="ec_meetings">EC meetings ↓</option>
-          <option value="name">Name</option>
-        </select>
-        <select id="lobby-tag" class="visually-hidden" aria-hidden="true" tabindex="-1"><option value="">All</option></select>
-      </div>
-      <div id="lobby-list" class="lobby-list"></div>
-      <button type="button" id="lobby-more" class="btn btn-ghost btn-block hidden">Load more</button>
-    </section>
-
-    <section id="network" class="section">
-      <div class="section-head">
-        <span class="section-kicker">06 · Network</span>
-        <h2>Declaration map</h2>
-        <p id="network-note" class="section-desc">Paid outside roles and disclosed lobby meetings only — key register hubs first.</p>
-      </div>
-      <div class="network-shell">
-        <div class="network-controls">
-          <button type="button" id="network-load" class="btn btn-primary btn-block">Load map</button>
-          <p class="network-control-label">Scope</p>
-          <div class="pill-group network-scope-pills" id="network-scope-pills" role="toolbar">
-            <button type="button" class="pill active" data-scope="hubs" title="Top linked organisations + their MEPs">Key hubs</button>
-            <button type="button" class="pill" data-scope="extended">Extended</button>
-            <button type="button" class="pill" data-scope="full">Full set</button>
-          </div>
-          <select id="network-scope" class="visually-hidden" tabindex="-1"><option value="hubs">hubs</option></select>
-          <p class="network-control-label">Layout</p>
-          <div class="pill-group network-layout-pills" id="network-layout-pills" role="toolbar">
-            <button type="button" class="pill active" data-layout="constellation">Constellation</button>
-            <button type="button" class="pill" data-layout="flow">Flow map</button>
-          </div>
-          <select id="network-layout" class="visually-hidden" tabindex="-1"><option value="constellation" selected>constellation</option><option value="flow">flow</option></select>
-          <p class="network-control-label">Flow type</p>
-          <div id="network-group-chips" class="chip-row compact"></div>
-          <select id="network-group" class="visually-hidden" tabindex="-1"><option value="">All groups</option></select>
-          <div class="pill-group" id="network-flow-pills" role="toolbar">
-            <button type="button" class="pill active" data-flow="paid">Paid + meetings</button>
-            <button type="button" class="pill" data-flow="receives">Money</button>
-            <button type="button" class="pill" data-flow="meets">Meetings</button>
-            <button type="button" class="pill" data-flow="all">All</button>
-          </div>
-          <select id="network-flow" class="visually-hidden" tabindex="-1"><option value="paid">paid</option></select>
-          <label class="toggle"><input type="checkbox" id="network-labels" /><span>Labels</span></label>
-          <div class="network-actions">
-            <button type="button" id="network-fit" class="btn btn-ghost btn-sm">Fit view</button>
-            <button type="button" id="network-reset" class="btn btn-ghost btn-sm">Reset</button>
-          </div>
-        </div>
-        <div id="cy-wrap" class="cy-wrap">
-          <div id="cy-legend" class="cy-legend hidden" aria-hidden="true">
-            <span><i class="flow-swatch receives"></i> Money</span>
-            <span><i class="flow-swatch meets"></i> Meetings</span>
-            <span><i class="flow-swatch paid"></i> Paid role</span>
-            <span class="cy-legend-mep">● MEP</span>
-            <span class="cy-legend-org">◆ Org</span>
-          </div>
-          <div id="cy-hud" class="cy-hud hidden" aria-live="polite">
-            <span id="cy-hud-label">Hover or tap a node</span>
-          </div>
-          <p id="cy-hint" class="cy-hint hidden">Drag to pan · scroll or pinch to zoom · tap MEP for profile</p>
-          <div id="cy-loading" class="cy-loading hidden" aria-live="polite">
-            <span class="cy-placeholder-ring" aria-hidden="true"></span>
-            <span id="cy-loading-text">Building flow map…</span>
-          </div>
-          <div id="cy" class="cy-mount" role="img" aria-label="Declaration network map"></div>
-          <div class="cy-placeholder" id="cy-placeholder">
-            <span class="cy-placeholder-ring" aria-hidden="true"></span>
-            <p>Load the map to explore <strong id="network-edge-count">1,581</strong> declaration ties</p>
-            <p class="meta">Key hubs view shows the most-linked organisations first</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="sources" class="section">
-      <div class="section-head">
-        <span class="section-kicker">07 · Sources</span>
-        <h2>Primary data</h2>
-      </div>
-      <div id="sources-list" class="source-grid"></div>
-    </section>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
   </main>
-
-  <button type="button" id="back-top" class="back-top" aria-label="Back to top">↑</button>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>Updated <span id="updated-at">—</span> · Not affiliated with EU institutions</p>
-      <div class="footer-links">
-        <a href="https://github.com/Matteo404404/eu-parl-observatory/blob/main/docs/LEGAL.md">Legal</a>
-        <a href="https://github.com/Matteo404404/eu-parl-observatory/blob/main/docs/METHODOLOGY.md">Methodology</a>
-        <a href="https://github.com/Matteo404404/eu-parl-observatory/blob/main/docs/SECURITY.md">Security</a>
-        <a href="https://github.com/Matteo404404/eu-parl-observatory/issues">Report an error</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/app.js" type="module"></script>
+  <script src="js/home.js" type="module"></script>
 </body>
 </html>

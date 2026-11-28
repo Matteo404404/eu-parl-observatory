@@ -1,4 +1,5 @@
-import { esc, fmt, eur, eurRange, loadJson, mepHref, orgHref, registerUrl, setupPage, sortableTable, csvDownload, sourceLink, safeUrl } from "./page.js";
+import { esc, fmt, eur, eurRange, loadJson, mepHref, orgHref, registerUrl, setupPage, setTitle, sortableTable, csvDownload, sourceLink, safeUrl } from "./page.js";
+import { monthColumns } from "./charts.js";
 
 setupPage();
 const view = document.getElementById("view");
@@ -17,9 +18,9 @@ async function renderIndex() {
       <p class="page-lead">One page per topic, built the same way for every topic: the registered organisations whose own register entry mentions it, their declared money and staff, their meetings with the Commission, and members of the European Parliament tied to them by documented declarations.</p>
     </div>
     <div class="page-note">Every topic uses the same evidence standard and the same wording. An organisation appears because its own register text mentions the topic; that includes companies, associations, campaigners and critics alike, and says nothing about its position. Member ties are declarations only: an event paid by the organisation, or a line in the member’s declaration of interests naming it.</div>
-    <div class="card-grid">${data.trackers
+    <div class="entry-grid">${data.trackers
       .map(
-        (t) => `<a class="page-card" href="trackers.html?t=${encodeURIComponent(t.id)}"><h3>${esc(t.title)}</h3><p>${fmt(t.organisations)} organisations · ${fmt(t.ec_meetings)} Commission meetings · ${fmt(t.members_tied)} ${t.members_tied === 1 ? "member" : "members"} with documented ties</p></a>`
+        (t) => `<div class="entry"><h3><a href="trackers.html?t=${encodeURIComponent(t.id)}">${esc(t.title)}</a></h3><p>${fmt(t.organisations)} organisations · ${fmt(t.ec_meetings)} Commission meetings · ${fmt(t.members_tied)} ${t.members_tied === 1 ? "member" : "members"} with documented ties</p></div>`
       )
       .join("")}</div>`;
 }
@@ -32,12 +33,10 @@ async function renderTracker(id) {
     view.innerHTML = '<p class="meta">Unknown tracker. <a href="trackers.html">All trackers</a></p>';
     return;
   }
-  document.title = `${t.title} tracker · EU Parl Observatory`;
+  setTitle(`${t.title} tracker`);
   const tot = t.totals;
-  const months = Object.entries(t.meetings_by_month || {});
-  const max = Math.max(1, ...months.map(([, v]) => v));
   view.innerHTML = `
-    <p><a href="trackers.html">← All trackers</a></p>
+    <p class="crumb"><a href="trackers.html">← All trackers</a></p>
     <div class="page-head">
       <span class="section-kicker">Tracker</span>
       <h1>${esc(t.title)}</h1>
@@ -64,7 +63,7 @@ async function renderTracker(id) {
     <section class="page-section">
       <h2>Meetings with the European Commission</h2>
       <p class="meta">Meetings of Commissioners, their cabinets and directors-general with these organisations, by month. Source: Commission transparency log.</p>
-      ${months.length ? `<div class="timeline-bars" role="img" aria-label="Meetings per month">${months.map(([m, v]) => `<span title="${esc(m)}: ${v}" style="height:${(100 * v) / max}%"></span>`).join("")}</div><div class="timeline-axis"><span>${esc(months[0][0])}</span><span>${esc(months[months.length - 1][0])}</span></div>` : '<p class="meta">No Commission meetings recorded.</p>'}
+      ${monthColumns(t.meetings_by_month, { title: "Commission meetings with these organisations per month", sub: "Number of meetings by meeting date.", what: "meetings" })}
       <div class="page-toolbar"><input type="search" id="mq" placeholder="Search meeting subjects" aria-label="Search meeting subjects" /></div>
       <ul class="item-list" id="meetings"></ul>
     </section>
@@ -100,7 +99,7 @@ async function renderTracker(id) {
 
     <section class="page-section">
       <h2>Sources</h2>
-      <div class="source-chip-row">${sourceLink("https://transparency-register.europa.eu/", "EU Transparency Register")}${sourceLink("https://ec.europa.eu/transparency-initiative/meetings/", "Commission meetings log")}${sourceLink("https://www.europarl.europa.eu/meps/en/home", "MEP declarations")}</div>
+      <div class="src-row">${sourceLink("https://transparency-register.europa.eu/", "EU Transparency Register")}${sourceLink("https://ec.europa.eu/transparencyinitiative/meetings/", "Commission meetings log")}${sourceLink("https://www.europarl.europa.eu/meps/en/home", "MEP declarations")}</div>
       <p class="meta">Data built ${esc((t.generated_at || "").slice(0, 10))}. Download every dataset on the <a href="data.html">data page</a>.</p>
     </section>`;
 

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Votes · EU Parl Observatory</title>
+  <meta name="description" content="Roll-call turnout and votes with the group majority for every MEP of the 10th term, from HowTheyVote.eu." />
+  <meta property="og:title" content="Votes · EU Parl Observatory" />
+  <meta property="og:description" content="Roll-call turnout and votes with the group majority for every MEP of the 10th term, from HowTheyVote.eu." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/votes.html" />
+  <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/votes.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">Plenary</span>
+      <h1>Votes</h1>
+      <p class="page-lead">How often each member took part in roll-call votes this term, and how often they voted with the majority of their political group.</p>
+      <p class="page-source"><span id="source">Source: HowTheyVote.eu (ODbL).</span></p>
+    </div>
+    <p class="note">Voting against one’s group is a normal part of parliamentary work, and “did not vote” can mean absent or present without voting. These figures describe participation; they say nothing about integrity.</p>
+    <div class="fact-row" id="facts"></div>
+    <div id="charts"></div>
+    <section class="page-section">
+      <h2>Every member</h2>
+      <div class="page-toolbar">
+        <input type="search" id="q" placeholder="Search name or country" aria-label="Search MEPs" />
+        <select id="group" aria-label="Political group"><option value="">All groups</option></select>
+        <button type="button" class="btn btn-sm" id="csv">Download CSV</button>
+      </div>
+      <p class="count-line" id="count"></p>
+      <div id="table"></div>
+    </section>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
+  </main>
+  <script src="js/votes.js" type="module"></script>
+</body>
+</html>

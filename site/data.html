@@ -3,59 +3,40 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Data downloads · EU Parl Observatory</title>
-  <meta name="description" content="Download every dataset this site is built from, as JSON or CSV, with sources and licences." />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/pages.css" />
+  <title>Data and sources · EU Parl Observatory</title>
+  <meta name="description" content="Download every dataset behind the EU Parl Observatory, and see which official sources each comes from." />
+  <meta property="og:title" content="Data and sources · EU Parl Observatory" />
+  <meta property="og:description" content="Download every dataset behind the EU Parl Observatory, and see which official sources each comes from." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matteo404404.github.io/eu-parl-observatory/data.html" />
+  <link rel="canonical" href="https://matteo404404.github.io/eu-parl-observatory/data.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-text">
-          <strong>EU Parl Observatory</strong>
-          <small>Transparency data explorer</small>
-        </span>
-      </a>
-      <button type="button" id="theme-toggle" class="icon-btn header-icon-btn" aria-label="Toggle theme" title="Toggle theme">◐</button>
-      <button type="button" id="nav-toggle" class="icon-btn header-icon-btn nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
-      <nav class="main-nav" aria-label="Pages">
-        <a href="index.html">Overview</a>
-        <a href="interests.html">Interests</a>
-        <a href="files.html">Files</a>
-        <a href="trackers.html">Trackers</a>
-        <a href="meetings.html">Meetings</a>
-        <a href="changes.html">Changes</a>
-        <a href="data.html" aria-current="page" class="active">Data</a>
-      </nav>
-    </div>
-  </header>
-  <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Pages">
-    <a href="index.html">Overview</a>
-    <a href="interests.html">Interests</a>
-    <a href="files.html">Files</a>
-    <a href="trackers.html">Trackers</a>
-    <a href="meetings.html">Meetings</a>
-    <a href="changes.html">Changes</a>
-    <a href="data.html">Data</a>
-  </nav>
   <main id="main" class="wrap page-main">
     <div class="page-head">
       <span class="section-kicker">Open data</span>
-      <h1>Data downloads</h1>
-      <p class="page-lead">Every file this site is built from. CSV files open in any spreadsheet; JSON files are what the pages load. Cite the original publisher named next to each file.</p>
+      <h1>Data and sources</h1>
+      <p class="page-lead">Every file this site is built from, and the sources behind them. CSV files open in any spreadsheet; JSON files are what the pages load. Cite the original publisher named next to each file.</p>
+      <p class="page-source">Code and pipeline: <a class="src" href="https://github.com/Matteo404404/eu-parl-observatory" target="_blank" rel="noopener noreferrer">GitHub repository</a>.</p>
     </div>
-    <div class="page-note">Register figures are self-declared by each organisation. Declarations are the members’ own. Vote data is from HowTheyVote.eu under the Open Database Licence (ODbL), which asks for attribution and share-alike for derived databases.</div>
+    <p class="note">Register figures are self-declared by each organisation. Declarations are the members’ own. Vote data is from HowTheyVote.eu under the Open Database Licence (ODbL), which asks for attribution and share-alike for derived databases.</p>
+    <section class="page-section" id="sources"><h2>Sources</h2><div id="sources-list"></div></section>
     <section class="page-section"><h2>Tables (CSV)</h2><div id="csv"></div></section>
     <section class="page-section"><h2>Site data (JSON)</h2><div id="json"></div></section>
     <section class="page-section">
       <h2>Sources not collected automatically</h2>
-      <ul class="item-list">
+      <ul class="plain-list">
         <li>MEP meetings with interest representatives and APPF europarty files refuse automated requests. Pages or files saved by hand can be imported with <code>tscrape ep-meetings import</code> and <code>tscrape appf import</code>; see the project documentation.</li>
       </ul>
     </section>
+    <noscript><p class="note">This site loads its data with JavaScript. Every dataset is also available as a file on the data page: data.html.</p></noscript>
   </main>
   <script src="js/data.js" type="module"></script>
 </body>
