@@ -100,3 +100,16 @@ python -m euparl.cli audit
 ```
 
 Reports rows with PDF text, files on disk, and rough download estimates. Not shown on the public website.
+
+
+## Stage 2 additions
+
+**Declarations of private interests (DPI).** Read from the PDF text already downloaded, by fixed rules (no model reads them for publication). Sections (A)-(G) are found by their letters and items by their numbers, so one rule set covers all languages. Every item keeps its exact source line and the PDF link. The yearly figure adds only amounts written in euro as monthly (x12) or yearly; other amounts are listed but not summed. Items that appear in both section B and C count once. 738 of 741 MEPs have a readable declaration; 13 newer PDFs have no text layer, and the previous version is shown with a note.
+
+**Events paid by third parties (DAT).** Only language-independent facts are read: the attendance dates and any Transparency Register number. An organisation is named only when the declaration gives its register number.
+
+**Legislative files.** A declaration is tied to a file by, in order: the EP's own link, a procedure code in the title or text, or the file title written in the declaration matching exactly one HowTheyVote procedure title (exact, prefix, or 75% of words, never an older own-initiative report). Each row records the rule used. Votes shown next to a declaration are the file's main roll-call votes on or after the declaration date. A vote next to a declaration is two facts side by side, not a cause.
+
+**Topic tags and trackers.** Tags come from an organisation's own name, acronym, goals and followed EU files, never from the register's broad policy-area boxes, with phrase rules and known false friends excluded; no rule refers to religion or origin. Trackers list the field and words that matched. Curated include and exclude lists live in `content/trackers/`, each entry with a reason. Member ties count only declared paid events naming the organisation by register number, declaration lines containing the organisation's full registered name (12+ characters, not part of a longer name), and declared meetings once collected. Press reporting is listed separately and never counted.
+
+**Commission meetings, assistants, changes.** Commission meetings come from the Commission's own log. Assistants are the names the Parliament lists per MEP, as copied by Parltrack (ODbL); nothing else is linked to them. "What changed" compares each build with the previous one.

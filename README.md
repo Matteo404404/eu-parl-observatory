@@ -15,7 +15,11 @@ The committed build (`site/data/stats.json`, `site/data/conflicts_summary.json`)
 - 10,803 per-dossier conflict-of-interest declaration rows from 689 MEPs, all with PDF text
 - Current-term roll-call turnout and group loyalty per MEP from HowTheyVote (ODbL): 5,036 votes since 2024-07-16, non-attached MEPs excluded from loyalty
 - Self-declared register finances per organisation (lobbying costs, budget, revenue, EU grants, funding sources, clients, consultancies hired, staff, memberships) in `site/data/org_finance/`
-- Commission meeting logs (dataset 2429) and APPF europarty funding
+- Commission meeting logs (dataset 2429), searchable on `site/meetings.html`, and APPF europarty funding
+- Structured declarations of private interests for 738 MEPs and event-attendance declarations for 158 (`site/interests.html`, profile tab)
+- 651 legislative files named in conflict declarations, with main votes by group and the member's own vote after each declaration (`site/files.html`)
+- Ten topic trackers with curated lists in `content/trackers/` (`site/trackers.html`)
+- Assistants per MEP from Parltrack, CSV downloads and a catalogue (`site/data.html`), and a build-to-build change log (`site/changes.html`)
 
 The register, MEP roster and Commission meetings were fetched on 2026-11-28. The conflict declarations, Where's My MEP profiles, HowTheyVote and APPF data date from the last full local scrape in July 2026.
 
@@ -46,7 +50,7 @@ pip install -e ../transparent-scrape
 
 ```bash
 euparl fetch    # register XML, EP MEP roster, APPF, Commission meetings into data/
-euparl build    # triangulate into site/data/*.json
+euparl build    # triangulate into site/data/*.json (run `tscrape ep-declarations structure --out data` first for declared interests)
 euparl audit    # conflict PDF ingest stats (local only)
 ```
 
@@ -73,7 +77,7 @@ Then open http://127.0.0.1:8765 and hard-refresh after each build.
 ## Layout
 
 ```text
-content/           Curated YAML (glossary, groups, funding notes, source lists)
+content/           Curated YAML (glossary, groups, funding notes, source lists, tracker include/exclude/press lists)
 data/raw/          Downloaded XML/PDF/XLSX (gitignored)
 data/parsed/       Normalised JSON from transparent-scrape (gitignored)
 data/processed/    Build intermediates (gitignored)
