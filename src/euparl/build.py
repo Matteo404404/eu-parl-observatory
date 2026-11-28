@@ -24,8 +24,8 @@ from euparl.insights import (
     build_key_concepts,
     build_conflicts_summary,
     build_dossier_index,
-    build_gifts_spotlight,
     build_org_extras,
+    build_org_finance,
     build_org_mep_index,
     build_register_tag_matrix,
     mep_detail_export,
@@ -37,7 +37,10 @@ from euparl.enrichment import (
     load_epdb_status,
     load_parltrack_meps,
     load_parltrack_status,
+    link_meetings,
+    load_ep_meetings,
     load_voting_summary,
+    register_name_index,
     parltrack_for_mep,
     voting_for_mep,
 )
@@ -51,6 +54,20 @@ def _write_json(path: Path, obj: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=2)
+
+
+def write_org_finance_shards(payload: dict) -> None:
+    """One small file per last two digits of the register id, so an org page loads ~1% of it."""
+    out_dir = SITE_DATA / "org_finance"
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    out_dir.mkdir(parents=True)
+    shards: dict[str, dict] = {}
+    for rid, row in (payload.get("by_register_id") or {}).items():
+        shards.setdefault(rid[-2:], {})[rid] = row
+    for key, rows in shards.items():
+        with (out_dir / f"{key}.json").open("w", encoding="utf-8") as f:
+            json.dump({"source": payload.get("source"), "by_register_id": rows}, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def write_site_seo(conflicts_summary: dict) -> None:
@@ -294,6 +311,17 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
     parltrack_status = load_parltrack_status(DATA_PARSED)
     epdb_status = load_epdb_status(DATA_PARSED)
 
+    ep_meetings = load_ep_meetings(DATA_PARSED)
+    if ep_meetings:
+        orgs = lobby_payload.get("organizations") or []
+        orgs_by_id = {o["register_id"]: o for o in orgs if o.get("register_id")}
+        names = register_name_index(orgs)
+        for m in triangulated:
+            payload = ep_meetings.get(str(m.get("mep_identifier")))
+            if payload:
+                m["ep_meetings"] = link_meetings(payload, orgs_by_id, names)
+                m.setdefault("totals", {})["declared_lobby_meetings_count"] = m["ep_meetings"]["count"]
+
     mep_network = build_mep_network(triangulated, lobby_payload.get("organizations") or [])
     group_summaries = build_group_summaries(triangulated)
     tag_matrix = build_register_tag_matrix(triangulated, lobby_payload.get("organizations") or [])
@@ -325,9 +353,10 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
     )
     conflicts_summary = build_conflicts_summary(triangulated)
     dossier_index = build_dossier_index(triangulated)
-    gifts_spotlight = build_gifts_spotlight(triangulated)
     stats["conflict_declarations"] = conflicts_summary.get("total_declarations") or 0
     stats["conflict_aware"] = conflicts_summary.get("awareness_declared") or 0
+    stats["mep_meetings_collected"] = sum(1 for m in triangulated if m.get("ep_meetings"))
+    analytics.setdefault("coverage", {})["mep_meetings_collected"] = stats["mep_meetings_collected"]
 
     glossary_payload = build_key_concepts(
         stats=stats,
@@ -412,12 +441,12 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
     _write_json(SITE_DATA / "conflicts_summary.json", conflicts_summary)
     _write_json(SITE_DATA / "dossier_index.json", dossier_index)
     write_site_seo(conflicts_summary)
-    _write_json(SITE_DATA / "gifts_spotlight.json", gifts_spotlight)
     if appf_payload:
         _write_json(SITE_DATA / "appf_funding.json", appf_payload)
     if ec_payload:
         _write_json(SITE_DATA / "ec_meetings_summary.json", ec_payload)
     _write_json(SITE_DATA / "org_extras.json", org_extras)
+    write_org_finance_shards(build_org_finance(lobby_payload.get("organizations") or []))
     if voting_summary:
         _write_json(
             SITE_DATA / "voting_summary.json",
@@ -431,7 +460,10 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
                     "fetched_at",
                     "vote_count",
                     "mep_count",
-                    "top_rebels",
+                    "term",
+                    "since",
+                    "ranking_min_votes",
+                    "lowest_loyalty",
                 )
             },
         )

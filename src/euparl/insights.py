@@ -241,7 +241,7 @@ def build_key_concepts(
                 "sources": [
                     {
                         "label": "APPF donations register",
-                        "url": appf.get("source_url") or "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+                        "url": appf.get("source_url") or "https://www.appf.europa.eu/en/donations-and-contributions",
                     }
                 ],
                 "_generated": True,
@@ -412,7 +412,7 @@ def mep_index_row(
         "links_total": len(links),
         "links_paid": len(paid),
         "outside_income_max": totals.get("declared_outside_income_eur_max"),
-        "meetings": totals.get("declared_lobby_meetings_count") or 0,
+        "meetings": totals.get("declared_lobby_meetings_count"),  # None = not collected
         "conflicts": len((m.get("declarations") or {}).get("conflicts_of_interest") or []),
         "conflicts_pdf": sum(
             1
@@ -430,25 +430,10 @@ def mep_index_row(
         "opensanctions": bool(m.get("opensanctions")),
         "procedures": procedures[:6],
         "mandate_active": m.get("mandate_active"),
-        "rcv_participated": (voting or {}).get("rcv_participated"),
-        "rebel_votes": (voting or {}).get("rebel_votes"),
-        "rebel_rate": (voting or {}).get("rebel_rate"),
+        "votes_cast": (voting or {}).get("votes_cast"),
+        "turnout": (voting or {}).get("turnout"),
+        "group_loyalty": (voting or {}).get("group_loyalty"),
     }
-
-
-def _compact_meetings(links: list[dict]) -> list[dict[str, Any]]:
-    out = []
-    for link in links:
-        if link.get("flow") != "meets":
-            continue
-        out.append(
-            {
-                "organization": link.get("organization"),
-                "date": link.get("date"),
-                "subject": (link.get("plain_label") or "")[:200],
-            }
-        )
-    return out[:20]
 
 
 def mep_detail_export(
@@ -483,7 +468,7 @@ def mep_detail_export(
         ],
         "money_at_a_glance": m.get("money_at_a_glance") or [],
         "lobby_links": links,
-        "meetings_sample": _compact_meetings(links),
+        "ep_meetings": m.get("ep_meetings") or {"collected": False},
         "outside_activities": (decl.get("outside_activities") or [])[:35],
         "gifts_hospitality": (decl.get("gifts_hospitality") or [])[:25],
         "committees": m.get("committees") or [],
@@ -669,7 +654,9 @@ def build_analytics(
             "license": (voting_summary or {}).get("license"),
             "vote_count": (voting_summary or {}).get("vote_count"),
             "mep_count": (voting_summary or {}).get("mep_count"),
-            "top_rebels": (voting_summary or {}).get("top_rebels") or [],
+            "since": (voting_summary or {}).get("since"),
+            "ranking_min_votes": (voting_summary or {}).get("ranking_min_votes"),
+            "lowest_loyalty": (voting_summary or {}).get("lowest_loyalty") or [],
         }
         if voting_summary
         else None,
@@ -868,23 +855,53 @@ def build_dossier_index(profiles: list[dict]) -> dict[str, Any]:
     }
 
 
-def build_gifts_spotlight(profiles: list[dict]) -> dict[str, Any]:
-    rows: list[dict[str, Any]] = []
-    for mep in profiles:
-        gifts = (mep.get("declarations") or {}).get("gifts_hospitality") or []
-        if not gifts:
+def _range(amount: dict | None) -> list | None:
+    if not amount:
+        return None
+    return [amount.get("min"), amount.get("max")]
+
+
+def build_org_finance(organizations: list[dict]) -> dict[str, Any]:
+    """Register money fields per organisation for the site (all self-declared)."""
+    from datetime import datetime, timezone
+
+    by_id: dict[str, dict[str, Any]] = {}
+    for org in organizations:
+        rid = org.get("register_id")
+        if not rid:
             continue
-        rows.append(
-            {
-                "id": str(mep.get("mep_identifier")),
-                "name": mep.get("name"),
-                "group": mep.get("political_group"),
-                "count": len(gifts),
-                "sample": gifts[:3],
-            }
-        )
-    rows.sort(key=lambda x: -x["count"])
-    return {"mep_count": len(rows), "top": rows[:16]}
+        fin = org.get("finance") or {}
+        named = lambda rows: [[r["name"], *(_range(r.get("amount_eur")) or [None, None])] for r in rows or []]  # noqa: E731
+        row = {
+            "kind": fin.get("kind"),
+            "period": [fin.get("period_start"), fin.get("period_end")] if fin.get("period_start") else None,
+            "lobby_costs": _range(fin.get("lobby_costs_eur")),
+            "total_budget": _range(fin.get("total_budget_eur")),
+            "revenue": _range(fin.get("revenue_eur")),
+            "eu_grants": named(fin.get("eu_grants")),
+            "eu_grants_total": fin.get("eu_grants_total_eur"),
+            "funding_sources": fin.get("funding_sources"),
+            "contributions": named(fin.get("contributions")),
+            "clients": named(fin.get("clients")),
+            "intermediaries": named(fin.get("intermediaries")),
+            "staff_persons": org.get("staff_persons"),
+            "staff_fte": org.get("staff_fte"),
+            "ep_accredited": org.get("accredited_persons"),
+            "member_of": (org.get("member_of") or "")[:300],
+            "has_members": (org.get("has_members") or "")[:300],
+            "intergroups": (org.get("intergroups") or "")[:300],
+            "registered": org.get("registration_date"),
+            "updated": org.get("last_update"),
+        }
+        row = {k: v for k, v in row.items() if v not in (None, "", [])}
+        if row:
+            by_id[rid] = row
+    return {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "source": "EU Transparency Register (self-declared by each organisation)",
+        "org_count": len(by_id),
+        "by_register_id": by_id,
+    }
 
 
 def build_org_extras(

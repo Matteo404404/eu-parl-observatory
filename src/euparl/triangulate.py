@@ -144,11 +144,8 @@ def _money_glance(ep: dict, wmm: dict, fin: dict, conflicts: dict) -> list[str]:
         lines.append(
             f"Receives €{top.get('income_eur'):,}/yr — {top.get('organization', top.get('role', ''))[:60]}".replace(",", ".")
         )
-    meetings = wmm.get("meetings_count") or len(wmm.get("meetings") or [])
-    if meetings:
-        lines.append(f"{meetings} disclosed lobby meetings (last 6 months, WMM)")
-    elif wmm.get("has_no_meetings"):
-        lines.append("No disclosed lobby meetings in last 6 months (WMM)")
+    # Meetings come from the EP's own pages (ep_meetings), added in build; WMM meeting
+    # lists were never parsed, so they must not produce a "no meetings" line.
 
     pdf_count = fin.get("pdf_count") or 0
     if pdf_count:
@@ -182,9 +179,8 @@ def build_mep_profile(mep_id: str, index: ParsedIndex) -> dict[str, Any]:
         for a in (wmm.get("activities") or [])
         if a.get("is_gift")
     ]
-    for decl in fin.get("declarations") or []:
-        for g in decl.get("gifts_hospitality_heuristic") or []:
-            gifts.append({"line": g.get("line"), "amount_eur": g.get("amount_eur")})
+    # The keyword hits in financial PDFs (gifts_hospitality_heuristic) are not parsed
+    # gifts, so they stay out of profiles until a real parser exists.
 
     conflict_rows = []
     for d in conflicts.get("declarations") or []:
@@ -270,7 +266,7 @@ def build_mep_profile(mep_id: str, index: ParsedIndex) -> dict[str, Any]:
         },
         "lobby_links": lobby_links,
         "totals": {
-            "declared_lobby_meetings_count": meeting_count,
+            "declared_lobby_meetings_count": None,  # set in build from ep_meetings
             "declared_outside_income_eur_min": wmm.get("income_min_eur"),
             "declared_outside_income_eur_max": wmm.get("income_max_eur"),
             "financial_pdf_count": fin.get("pdf_count") or 0,
@@ -291,7 +287,7 @@ def build_mep_profile(mep_id: str, index: ParsedIndex) -> dict[str, Any]:
         "declarations_url": slug_urls[1],
         "summary": (
             f"Auto-triangulated profile. WMM: {'yes' if wmm else 'no'}. "
-            f"{paid_count} paid role(s), {meeting_count} meeting(s), "
+            f"{paid_count} paid role(s), "
             f"{fin.get('pdf_count') or 0} financial PDF(s), {len(conflict_rows)} conflict row(s)."
         ),
         "sources": [
@@ -302,7 +298,7 @@ def build_mep_profile(mep_id: str, index: ParsedIndex) -> dict[str, Any]:
                 else []
             ),
             *(
-                [{"title": "APPF europarty funding", "url": "https://www.appf.europa.eu/", "publisher": "APPF"}]
+                [{"title": "APPF europarty funding", "url": "https://www.appf.europa.eu/en/donations-and-contributions", "publisher": "APPF"}]
                 if appf_row
                 else []
             ),
@@ -458,7 +454,7 @@ def build_appf_site_payload(parsed_dir: Path) -> dict[str, Any]:
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "years": years,
         "by_year": by_year,
-        "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+        "source_url": "https://www.appf.europa.eu/en/donations-and-contributions",
     }
 
 
