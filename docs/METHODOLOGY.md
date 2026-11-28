@@ -60,7 +60,13 @@ Dashboard counts (flows, top linked orgs, income bands, cabinet meeting volumes)
 
 ## Structural metrics
 
-**Rebellion rate (live):** HowTheyVote ODbL export — % of roll-call votes against political group majority, shown per MEP and in analytics.
+**Turnout and group loyalty (live):** HowTheyVote ODbL export, roll-call votes since the start of the 10th term (2024-07-16) only. Turnout is the share of listed roll-call votes in which the MEP voted for, against or abstained; "did not vote" can mean absent or present without voting. Group loyalty is the share of votes in which the MEP voted like the majority of their political group; a tie inside the group gives no majority and the vote is not compared. Non-attached (NI) MEPs have no group and get no loyalty figure. The analytics list of lowest loyalty needs at least 500 votes cast. Voting against one's group is normal parliamentary work and says nothing about integrity.
+
+**Declared meetings:** shown only for MEPs whose EP meetings page was collected. Otherwise the profile says the data is not collected yet. An organisation name links to a register entry only when the EP page itself links that entry, or when the name equals exactly one register name (ignoring case and spacing).
+
+**Gifts:** not shown. The earlier list was keyword hits in declaration PDFs, not parsed gifts.
+
+**Register finances:** lobbying costs, total budget, revenue, EU grants, funding sources, contributions, clients, consultancies hired, staff and memberships come from the latest closed financial year in the Transparency Register XML. They are self-declared by each organisation and not verified.
 
 **Co-voting graph (planned):** group assortativity, modularity, full network from roll-call data. Same framework as separate polarization research code; not built in the site yet.
 

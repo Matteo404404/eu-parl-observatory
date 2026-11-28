@@ -13,7 +13,8 @@ The committed build (`site/data/stats.json`, `site/data/conflicts_summary.json`)
 - 18,144 Transparency Register organisations, 11,525 of them auto-tagged by topic keywords
 - 747 MEPs of the 10th term, with lazy-loaded profiles in `site/data/mep/`
 - 10,803 per-dossier conflict-of-interest declaration rows from 689 MEPs, all with PDF text
-- 24,313 roll-call votes summarised from HowTheyVote (ODbL)
+- Current-term roll-call turnout and group loyalty per MEP from HowTheyVote (ODbL): 5,036 votes since 2024-07-16, non-attached MEPs excluded from loyalty
+- Self-declared register finances per organisation (lobbying costs, budget, revenue, EU grants, funding sources, clients, consultancies hired, staff, memberships) in `site/data/org_finance/`
 - Commission meeting logs (dataset 2429) and APPF europarty funding
 
 The register, MEP roster and Commission meetings were fetched on 2026-11-28. The conflict declarations, Where's My MEP profiles, HowTheyVote and APPF data date from the last full local scrape in July 2026.
@@ -97,8 +98,10 @@ The runner has no conflict PDFs or Where's My MEP data, so a full refresh has to
 ## Limits
 
 - The register is self-declared and incomplete by design; topic tags are keyword matches, not judgments.
-- APPF download URLs in transparent-scrape currently return 403 or 404, so APPF data is not refreshed.
+- APPF files moved to new paths, which transparent-scrape now uses (2025 and 2026 added), but the APPF CDN answered HTTP 403 to non-browser clients on 2026-11-28, so the site still shows 2020–2024.
 - EPDB and Integrity Watch are status probes only.
+- MEP meetings with interest representatives are not collected yet. `tscrape ep-meetings fetch` exists, but on 2026-11-28 the EP CDN answered HTTP 403 to non-browser clients, so profiles say "not collected yet".
+- Gifts are not shown: the earlier list was keyword hits in declaration PDFs, not parsed gifts.
 
 ## Documentation
 

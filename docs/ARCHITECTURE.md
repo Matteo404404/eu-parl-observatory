@@ -61,7 +61,7 @@ Triangulation (observatory only): match org names to REG ids, link MEP → europ
 | APPF party funding XLSX | link europarty ↔ EP group |
 | EP conflict declarations PDF + API | `declarations.*`, conflict rows (~10.4k dossiers) |
 | EC meetings dataset 2429 | org ↔ Commission edges |
-| HowTheyVote + Parltrack (ODbL) | rebellion stats, external MEP links |
+| HowTheyVote + Parltrack (ODbL) | current-term turnout and group loyalty, external MEP links |
 | Integrity Watch / EPDB (probe only) | optional enrichment when APIs stable |
 
 Scraper outputs **facts from sources**. Observatory outputs **the public archive** (merged, sourced, static site).
@@ -77,7 +77,7 @@ Scraper outputs **facts from sources**. Observatory outputs **the public archive
 - Site: hero stats, analytics dashboard, lobby browse, MEP explorer, glossary, network graph, sources, legal
 - Curated YAML profiles for documented ties (journalism + official sources)
 - Static GitHub Pages deploy (vanilla JS, no per-MEP HTML templates)
-- HowTheyVote rebellion stats + Parltrack external links (ODbL)
+- HowTheyVote current-term turnout and group loyalty + Parltrack external links (ODbL)
 - Conflict PDF text ingest complete locally (~10,414 rows with text)
 
 ### Phase 2 (next)

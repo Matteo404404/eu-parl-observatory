@@ -13,7 +13,7 @@ Every aggregate on the public site should be traceable to one of these sources o
 | Organisations (XML) | https://transparency-register.europa.eu/odplastorganisationxml_en | Daily |
 | Accredited persons (XML) | https://transparency-register.europa.eu/odplastaccreditedxml_en | Daily |
 
-**Fields used:** name, REG id, category, country, goals, interests, budget range, EP accredited headcount, legislative proposal text.
+**Fields used:** name, REG id, category, country, goals, interests, budget range, EP accredited headcount, legislative proposal text, and from the latest closed financial year: lobbying costs, total budget, revenue, EU grants, funding sources, contributions, clients, consultancies hired, staff (persons and FTE), memberships, intergroups, registration and update dates. Site files: `org_finance/NN.json`, sharded by the last two digits of the register id.
 
 **Attribution:** European Union Transparency Register. Organisation self-declarations; not verified by this project.
 
@@ -85,8 +85,10 @@ cd ../eu-parl-observatory && python -m euparl.cli build
 
 | Item | Value |
 |------|-------|
-| Source | APPF public reports (XLSX / structured exports) |
+| Source | APPF public reports (XLSX / structured exports), https://www.appf.europa.eu/en/donations-and-contributions |
 | Site use | Europarty funding totals, top donors by year (`appf_funding.json`) |
+
+Files moved to `/telastatic/cmsdata/` in 2026; transparent-scrape now uses the new paths and lists 2025 and 2026 donation tables. On 2026-11-28 the APPF CDN answered HTTP 403 to non-browser clients, so the site still shows 2020–2024.
 
 ---
 
@@ -97,9 +99,21 @@ cd ../eu-parl-observatory && python -m euparl.cli build
 | Site | https://howtheyvote.eu |
 | License | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | Ingest | `tscrape howtheyvote fetch` or `tscrape postprocess` (transparent-scrape) |
-| Site use | Per-MEP rebel vote counts, analytics top rebels |
+| Site use | Per-MEP turnout and group loyalty for the current term, analytics list of lowest loyalty (NI excluded) |
 
-Roll-call participation and votes against political group majority. Descriptive statistics only; not a measure of integrity or wrongdoing.
+Current-term roll-call turnout and votes with or against the political group majority. Descriptive statistics only; not a measure of integrity or wrongdoing. See METHODOLOGY.md.
+
+---
+
+## MEP meetings with interest representatives (EP pages)
+
+| Item | Value |
+|------|-------|
+| Source | Each MEP's "past meetings" page on europarl.europa.eu |
+| Ingest | `tscrape ep-meetings fetch --out data` (resumable, ~1 request/s) |
+| Site use | Meetings tab on MEP profiles; register links on exact match only |
+
+Status 2026-11-28: not collected. The EP CDN answers HTTP 403 to non-browser clients on these pages, and the batch stops instead of disguising its client. Profiles say "not collected yet".
 
 ---
 
@@ -157,12 +171,12 @@ Acceptable source types:
 | EC meetings 2429 | Register org drawer, analytics cabinet chart |
 | APPF party_details | Funding section, europarty bars |
 | MEP committees / mandate | Profile overview |
-| WMM income + gifts | Profile income tab, gifts spotlight |
+| WMM income | Profile income tab |
 | Register interests + accredited staff | Register drawer |
 | Curated ecosystem orgs | Networks section |
 | Conflict dossier rows + excerpts | Conflicts dashboard and profile tab |
 | OpenSanctions | PEP link on profile when present |
-| HowTheyVote rebellion stats | MEP profile, analytics dashboard (ODbL) |
+| HowTheyVote turnout and group loyalty | MEP profile, analytics dashboard (ODbL) |
 | Parltrack MEP index | External profile links (ODbL) |
 | EPDB probe | Sources section status note |
 
@@ -173,9 +187,9 @@ Acceptable source types:
 | Dataset | Command / source | Value |
 |---------|------------------|-------|
 | EC meetings 1419 / 1924 | `tscrape ec-meetings fetch --dataset …` | Historical Commission access |
-| APPF 2025 | `tscrape appf fetch --years 2025` | Updated europarty funding |
+| APPF 2025, 2026 | `tscrape appf fetch --years 2025,2026` (blocked by APPF CDN; table layout not yet parsed) | Updated europarty funding |
 | Mandate backfill | `tscrape postprocess --enrich-mandates` | `mandate_active` for all MEPs |
-| Roll-call co-voting graph | HTV CSV (in use for rebellion stats) | Full network metrics, not built yet |
+| Roll-call co-voting graph | HTV CSV (in use for turnout and loyalty) | Full network metrics, not built yet |
 | Integrity Watch bulk | when datahub reopens | Additional PEP/sanctions context |
 | EPDB vote history | when API SSL/endpoints stable | Council alignment aggregates |
 
