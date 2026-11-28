@@ -1,0 +1,369 @@
+{
+ "checked_at": "2026-11-28T20:16:58+00:00",
+ "internal_problems": [],
+ "patterns": [
+  {
+   "pattern": "cordis.europa.eu/",
+   "sample": "https://cordis.europa.eu/",
+   "result": "ok",
+   "detail": "HTTP 200 CORDIS | European Commission",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "data.europarl.europa.eu/",
+   "sample": "https://data.europarl.europa.eu/",
+   "result": "ok",
+   "detail": "HTTP 200 ",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "data.europarl.europa.eu/distribution/doc/{id}",
+   "sample": "https://data.europarl.europa.eu/distribution/doc/DCI-257099-2026-03-24-544468_it.pdf",
+   "result": "ok",
+   "detail": "file download",
+   "urls_on_site": 398
+  },
+  {
+   "pattern": "data.europarl.europa.eu/distribution/doc/{id}",
+   "sample": "https://data.europarl.europa.eu/distribution/doc/DCI-257083-2025-12-04-514445_pt.pdf",
+   "result": "ok",
+   "detail": "file download",
+   "urls_on_site": 398
+  },
+  {
+   "pattern": "ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/fts",
+   "sample": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/fts",
+   "result": "ok",
+   "detail": "HTTP 200 EU Funding & Tenders Portal",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "ec.europa.eu/transparencyinitiative/meetings/",
+   "sample": "https://ec.europa.eu/transparencyinitiative/meetings/",
+   "result": "ok",
+   "detail": "HTTP 200 European Commission - Transparency on meetings and missions",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "github.com/{id}/eu-parl-observatory",
+   "sample": "https://github.com/Matteo404404/eu-parl-observatory",
+   "result": "ok",
+   "detail": "HTTP 200 GitHub - Matteo404404/eu-parl-observatory: Searchable archiv",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "github.com/{id}/eu-parl-observatory/blob/main/docs/LEGAL.md",
+   "sample": "https://github.com/Matteo404404/eu-parl-observatory/blob/main/docs/LEGAL.md",
+   "result": "ok",
+   "detail": "HTTP 200 eu-parl-observatory/docs/LEGAL.md at main · Matteo404404/eu-",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "github.com/{id}/eu-parl-observatory/blob/main/docs/METHODOLOGY.md",
+   "sample": "https://github.com/Matteo404404/eu-parl-observatory/blob/main/docs/METHODOLOGY.md",
+   "result": "ok",
+   "detail": "HTTP 200 eu-parl-observatory/docs/METHODOLOGY.md at main · Matteo4044",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "github.com/{id}/eu-parl-observatory/issues",
+   "sample": "https://github.com/Matteo404404/eu-parl-observatory/issues",
+   "result": "ok",
+   "detail": "HTTP 200 Issues · Matteo404404/eu-parl-observatory · GitHub",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "howtheyvote.eu/",
+   "sample": "https://howtheyvote.eu/",
+   "result": "ok",
+   "detail": "HTTP 200 European Parliament vote results · HowTheyVote.eu",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "howtheyvote.eu/members/{id}",
+   "sample": "https://howtheyvote.eu/members/197800",
+   "result": "ok",
+   "detail": "HTTP 200 Eero HEINÄLUOMA · Member of the European Parliament · Votes ",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "howtheyvote.eu/members/{id}",
+   "sample": "https://howtheyvote.eu/members/256805",
+   "result": "ok",
+   "detail": "HTTP 200 Li ANDERSSON · Member of the European Parliament · Votes · H",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "howtheyvote.eu/votes/{id}",
+   "sample": "https://howtheyvote.eu/votes/179203",
+   "result": "ok",
+   "detail": "HTTP 200 Guidelines for the employment policies of the Member States ",
+   "urls_on_site": 32
+  },
+  {
+   "pattern": "howtheyvote.eu/votes/{id}",
+   "sample": "https://howtheyvote.eu/votes/193313",
+   "result": "ok",
+   "detail": "HTTP 200 Amending Regulation (EU) No 575/2013 on prudential requireme",
+   "urls_on_site": 32
+  },
+  {
+   "pattern": "lobbyfacts.eu/",
+   "sample": "https://lobbyfacts.eu/",
+   "result": "ok",
+   "detail": "HTTP 200 Search | lobbyfacts",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "oeil.europarl.europa.eu/oeil/en/procedure-file?reference={v}",
+   "sample": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2142(INI)",
+   "result": "ok",
+   "detail": "HTTP 200 Procedure File: 2025/2142(INI) | Legislative Observatory | E",
+   "urls_on_site": 48
+  },
+  {
+   "pattern": "oeil.europarl.europa.eu/oeil/en/procedure-file?reference={v}",
+   "sample": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2085(INI)",
+   "result": "ok",
+   "detail": "HTTP 200 Procedure File: 2025/2085(INI) | Legislative Observatory | E",
+   "urls_on_site": 48
+  },
+  {
+   "pattern": "oeil.europarl.europa.eu/oeil/en/search",
+   "sample": "https://oeil.europarl.europa.eu/oeil/en/search",
+   "result": "ok",
+   "detail": "HTTP 200 Search | Legislative Observatory | European Parliament",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "oeil.europarl.europa.eu/oeil/en/search?fullText.term={v}",
+   "sample": "https://oeil.europarl.europa.eu/oeil/en/search?fullText.term=2026%2F0068",
+   "result": "ok",
+   "detail": "HTTP 200, Showing 1 of 1 results for 2026/0068",
+   "urls_on_site": 96
+  },
+  {
+   "pattern": "oeil.europarl.europa.eu/oeil/en/search?fullText.term={v}",
+   "sample": "https://oeil.europarl.europa.eu/oeil/en/search?fullText.term=2025%2F0826",
+   "result": "ok",
+   "detail": "HTTP 200, Showing 1 of 1 results for 2025/0826",
+   "urls_on_site": 96
+  },
+  {
+   "pattern": "opendatacommons.org/licenses/odbl/{id}/",
+   "sample": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "result": "ok",
+   "detail": "HTTP 200 Open Data Commons Open Database License (ODbL) v1.0 — Open D",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "parltrack.eu/",
+   "sample": "https://parltrack.eu/",
+   "result": "down",
+   "detail": "HTTP 502",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "transparency-register.europa.eu/",
+   "sample": "https://transparency-register.europa.eu/",
+   "result": "ok",
+   "detail": "HTTP 200 Loading https://transparency-register.europa.eu/index_en",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "transparency-register.europa.eu/guidance/guidelines_en",
+   "sample": "https://transparency-register.europa.eu/guidance/guidelines_en",
+   "result": "ok",
+   "detail": "HTTP 200 Guidelines - Transparency register - European Union",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id={v}",
+   "sample": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=217279891610-54",
+   "result": "ok",
+   "detail": "HTTP 200 organisation detail - Transparency register - European Union",
+   "urls_on_site": 5065
+  },
+  {
+   "pattern": "transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id={v}",
+   "sample": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=124594798503-50",
+   "result": "refused",
+   "detail": "HTTP 429 twice (rate limit; the page itself exists)",
+   "urls_on_site": 5065
+  },
+  {
+   "pattern": "transparency.eu/",
+   "sample": "https://transparency.eu/",
+   "result": "ok",
+   "detail": "HTTP 200 Home - Transparency International EU",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "www.appf.europa.eu/en/donations-and-contributions",
+   "sample": "https://www.appf.europa.eu/en/donations-and-contributions",
+   "result": "refused",
+   "detail": "HTTP 403 (host refuses automated browsers)",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/{id}/{id}",
+   "sample": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/cfba30f2-180f-4b4a-a8a7-3adb0084eeb6_1743157200851.pdf",
+   "result": "ok",
+   "detail": "file download",
+   "urls_on_site": 2
+  },
+  {
+   "pattern": "www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/{id}/{id}",
+   "sample": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/deb78045-bb4d-4db8-92e3-55a20053c72c_1736778018551.pdf",
+   "result": "ok",
+   "detail": "file download",
+   "urls_on_site": 2
+  },
+  {
+   "pattern": "www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/{id}/{id}",
+   "sample": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/e13e0272-bdf7-4945-afbf-02970a019721_1740042000681.pdf",
+   "result": "ok",
+   "detail": "file download",
+   "urls_on_site": 33
+  },
+  {
+   "pattern": "www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/{id}/{id}",
+   "sample": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/6b95fece-fd10-4940-87ea-870398b32667_1739782801182.pdf",
+   "result": "ok",
+   "detail": "file download",
+   "urls_on_site": 33
+  },
+  {
+   "pattern": "www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/{id}/{id}",
+   "sample": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/fb191ab1-c489-47fc-bdc6-49d457205200_1765358760506.pdf",
+   "result": "ok",
+   "detail": "file download",
+   "urls_on_site": 738
+  },
+  {
+   "pattern": "www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/{id}/{id}",
+   "sample": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ba8a6f22-8a91-46bb-bc98-3f7ddb436829_1725006001313.pdf",
+   "result": "ok",
+   "detail": "file download",
+   "urls_on_site": 738
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/home",
+   "sample": "https://www.europarl.europa.eu/meps/en/home",
+   "result": "ok",
+   "detail": "HTTP 200 Home | MEPs | European Parliament",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/search",
+   "sample": "https://www.europarl.europa.eu/meps/en/search",
+   "result": "ok",
+   "detail": "HTTP 200 Advanced search | Search | MEPs | European Parliament",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/{id}",
+   "sample": "https://www.europarl.europa.eu/meps/en/101039",
+   "result": "ok",
+   "detail": "HTTP 200 Home | Paolo BORCHIA | MEPs | European Parliament",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/{id}",
+   "sample": "https://www.europarl.europa.eu/meps/en/125027",
+   "result": "ok",
+   "detail": "HTTP 200 Home | Esteban GONZÁLEZ PONS | MEPs | European Parliament",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/{id}/{name}/assistants",
+   "sample": "https://www.europarl.europa.eu/meps/en/197800/EERO_HEINALUOMA/assistants",
+   "result": "ok",
+   "detail": "HTTP 200 Assistants | Eero HEINÄLUOMA | MEPs | European Parliament",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/{id}/{name}/assistants",
+   "sample": "https://www.europarl.europa.eu/meps/en/256805/LI_ANDERSSON/assistants",
+   "result": "ok",
+   "detail": "HTTP 200 Assistants | Li ANDERSSON | MEPs | European Parliament",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/{id}/{name}/declarations",
+   "sample": "https://www.europarl.europa.eu/meps/en/256805/LI_ANDERSSON/declarations",
+   "result": "ok",
+   "detail": "HTTP 200 Declarations | Li ANDERSSON | MEPs | European Parliament",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/{id}/{name}/declarations",
+   "sample": "https://www.europarl.europa.eu/meps/en/125027/ESTEBAN_GONZALEZ_PONS/declarations",
+   "result": "ok",
+   "detail": "HTTP 200 Declarations | Esteban GONZÁLEZ PONS | MEPs | European Parli",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/{id}/{name}/meetings/past",
+   "sample": "https://www.europarl.europa.eu/meps/en/197800/EERO_HEINALUOMA/meetings/past",
+   "result": "ok",
+   "detail": "HTTP 200 Past meetings | Eero HEINÄLUOMA | MEPs | European Parliament",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.europarl.europa.eu/meps/en/{id}/{name}/meetings/past",
+   "sample": "https://www.europarl.europa.eu/meps/en/125027/ESTEBAN_GONZALEZ_PONS/meetings/past",
+   "result": "ok",
+   "detail": "HTTP 200 Past meetings | Esteban GONZÁLEZ PONS | MEPs | European Parl",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.opensanctions.org/",
+   "sample": "https://www.opensanctions.org/",
+   "result": "ok",
+   "detail": "HTTP 200 OpenSanctions: The open database of sanctions, PEPs and watc",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "www.opensanctions.org/entities/{id}/",
+   "sample": "https://www.opensanctions.org/entities/Q16089810/",
+   "result": "ok",
+   "detail": "HTTP 200 Romana Tomc – OpenSanctions",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.opensanctions.org/entities/{id}/",
+   "sample": "https://www.opensanctions.org/entities/Q2794709/",
+   "result": "ok",
+   "detail": "HTTP 200 Esteban González Pons – OpenSanctions",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.wheresmymep.eu/",
+   "sample": "https://www.wheresmymep.eu/",
+   "result": "ok",
+   "detail": "HTTP 200 WheresMyMEP, MEP attendance, outside income & votes in the E",
+   "urls_on_site": 1
+  },
+  {
+   "pattern": "www.wheresmymep.eu/mep/{id}",
+   "sample": "https://www.wheresmymep.eu/mep/256805",
+   "result": "ok",
+   "detail": "HTTP 200 Li ANDERSSON MEP, Attendance, Votes & Activity | WheresMyMEP",
+   "urls_on_site": 5
+  },
+  {
+   "pattern": "www.wheresmymep.eu/mep/{id}",
+   "sample": "https://www.wheresmymep.eu/mep/101039",
+   "result": "ok",
+   "detail": "HTTP 200 Paolo BORCHIA MEP, Attendance, Votes & Activity | WheresMyME",
+   "urls_on_site": 5
+  }
+ ],
+ "hosts_down": {
+  "parltrack.eu": {
+   "status": "HTTP 502",
+   "checked_at": "2026-11-28"
+  }
+ }
+}
