@@ -1663,7 +1663,7 @@ function renderGroupSummaries(curated) {
       <span class="group-code">${escapeHtml(g.code)}</span>
       <p class="meta">${g.documented}/${g.mep_count} documented</p>
       <p><strong>${g.with_outside_income}</strong> outside income · <strong>${g.link_total}</strong> links</p>
-      <p class="meta" style="margin-top:0.5rem;font-size:0.72rem">Click to explore →</p>
+      <p class="meta" style="margin-top:0.5rem;font-size:0.75rem">Click to explore →</p>
     </article>`
     )
     .join("")}</div>`;
