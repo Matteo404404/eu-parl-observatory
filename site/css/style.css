@@ -2744,6 +2744,7 @@ kbd {
 
 .org-finance .income-row { display: flex; justify-content: space-between; gap: 0.75rem; }
 .org-free-text { white-space: pre-line; }
+.source-line-inline { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; overflow-wrap: anywhere; }
 .linked-org-btn {
   background: none;
   border: 0;

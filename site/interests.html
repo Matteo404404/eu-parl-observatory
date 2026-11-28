@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Declared interests · EU Parl Observatory</title>
+  <meta name="description" content="Outside income, roles, holdings, third-party support and paid events from MEPs’ own declarations." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>EU Parl Observatory</strong>
+          <small>Transparency data explorer</small>
+        </span>
+      </a>
+      <button type="button" id="theme-toggle" class="icon-btn header-icon-btn" aria-label="Toggle theme" title="Toggle theme">◐</button>
+      <button type="button" id="nav-toggle" class="icon-btn header-icon-btn nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Pages">
+        <a href="index.html">Overview</a>
+        <a href="interests.html" aria-current="page" class="active">Interests</a>
+        <a href="files.html">Files</a>
+        <a href="trackers.html">Trackers</a>
+        <a href="meetings.html">Meetings</a>
+        <a href="changes.html">Changes</a>
+        <a href="data.html">Data</a>
+      </nav>
+    </div>
+  </header>
+  <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Pages">
+    <a href="index.html">Overview</a>
+    <a href="interests.html">Interests</a>
+    <a href="files.html">Files</a>
+    <a href="trackers.html">Trackers</a>
+    <a href="meetings.html">Meetings</a>
+    <a href="changes.html">Changes</a>
+    <a href="data.html">Data</a>
+  </nav>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">Members’ own declarations</span>
+      <h1>Declared interests</h1>
+      <p class="page-lead">Outside activities, income, holdings, support from third parties and events paid by third parties, read from each MEP’s latest declaration of private interests and their declarations of attendance at events.</p>
+    </div>
+    <div class="page-note">
+      These are the members’ own declarations, as filed with the European Parliament. The annual figure adds only amounts written in euro as monthly or yearly; amounts in other currencies or without a clear period are counted in the “not summed” column and shown in full on each profile. A declared role or income is a documented fact, not a finding of wrongdoing.
+    </div>
+    <div class="page-toolbar">
+      <input type="search" id="q" placeholder="Search name, country, group" aria-label="Search" />
+      <select id="group" aria-label="Political group"><option value="">All groups</option></select>
+      <button type="button" class="btn btn-ghost btn-sm" id="csv">Download CSV</button>
+    </div>
+    <p class="meta" id="count"></p>
+    <div id="table"></div>
+  </main>
+  <script src="js/interests.js" type="module"></script>
+</body>
+</html>

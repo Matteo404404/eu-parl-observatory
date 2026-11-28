@@ -1199,6 +1199,8 @@ function renderMepDetailContent(m) {
     { id: "links", label: "Organisations", count: (m.lobby_links || []).length },
     { id: "income", label: "Income", count: (m.outside_activities || []).length + (m.gifts_hospitality || []).length },
     { id: "meetings", label: "Meetings", count: m.ep_meetings?.collected ? m.ep_meetings.count : null },
+    { id: "interests", label: "Declared interests", count: m.interests ? m.interests.outside_roles + m.interests.holdings + m.interests.third_party_support + m.interests.paid_events : null },
+    { id: "filevotes", label: "Declared files", count: (m.declared_file_votes || []).length },
     { id: "conflicts", label: "Conflicts", count: conflictCount },
   ];
 
@@ -1274,6 +1276,8 @@ function renderMepDetailContent(m) {
   }
   if (!incomePane) incomePane = '<p class="meta">No outside income rows exported for this MEP.</p>';
   const meetingsPane = renderMepMeetings(m);
+  const interestsPane = renderMepInterests(m);
+  const fileVotesPane = renderDeclaredFileVotes(m);
 
   let linksPane = `${tabsHtml}<div class="flow-cards">${cards || '<p class="meta">No organisation links in declarations.</p>'}</div>`;
   let conflictsPane = renderConflictCards(conflicts);
@@ -1303,8 +1307,74 @@ function renderMepDetailContent(m) {
     <div class="profile-pane${activeProfileTab === "links" ? " active" : ""}" data-pane="links">${linksPane}</div>
     <div class="profile-pane${activeProfileTab === "income" ? " active" : ""}" data-pane="income">${incomePane}</div>
     <div class="profile-pane${activeProfileTab === "meetings" ? " active" : ""}" data-pane="meetings">${meetingsPane}</div>
+    <div class="profile-pane${activeProfileTab === "interests" ? " active" : ""}" data-pane="interests">${interestsPane}</div>
+    <div class="profile-pane${activeProfileTab === "filevotes" ? " active" : ""}" data-pane="filevotes">${fileVotesPane}</div>
     <div class="profile-pane${activeProfileTab === "conflicts" ? " active" : ""}" data-pane="conflicts">${conflictsPane}</div>
   `;
+}
+
+const DPI_SECTIONS = [
+  ["paid_outside_activities", "Paid activities alongside the mandate"],
+  ["memberships_and_other_activities", "Board memberships and other outside activities"],
+  ["holdings", "Holdings in companies or partnerships"],
+  ["third_party_support", "Support from third parties (staff, money, material)"],
+  ["other_interests", "Other interests"],
+  ["previous_occupations", "Occupations in the three years before taking office"],
+  ["additional_information", "Additional information"],
+];
+const PERIOD_LABEL = { monthly: "per month", yearly: "per year", one_off: "one-off", per_session: "per session" };
+
+function renderMepInterests(m) {
+  const s = m.interests;
+  if (!s) return '<p class="meta">No readable declaration of private interests for this MEP.</p>';
+  const item = (it) => {
+    const money =
+      it.amount != null
+        ? `<strong>${escapeHtml(fmt(it.amount))} ${escapeHtml(it.currency || "")}</strong> ${escapeHtml(PERIOD_LABEL[it.period] || "")}`
+        : it.unpaid
+          ? '<span class="meta">no income declared</span>'
+          : "";
+    return `<div class="income-row"><div>${escapeHtml(it.text || "")} ${money}</div><div class="meta source-line-inline">Source line: ${escapeHtml(it.source_line || "")}</div></div>`;
+  };
+  const sections = DPI_SECTIONS.filter(([k]) => (s.sections?.[k] || []).length)
+    .map(([k, label]) => `<h4 class="pane-subtitle">${escapeHtml(label)}</h4><div class="income-list">${s.sections[k].map(item).join("")}</div>`)
+    .join("");
+  const events = (s.attendance || [])
+    .map((a) => {
+      const who = (a.third_parties || [])
+        .map((t) => `<button type="button" class="linked-org-btn" data-register-id="${escapeHtml(t.register_id)}">${escapeHtml(t.name || t.register_id)}</button>`)
+        .join(", ");
+      const when = a.attended_from ? `${a.attended_from}${a.attended_to && a.attended_to !== a.attended_from ? ` to ${a.attended_to}` : ""}` : "dates not read";
+      return `<div class="income-row"><div><span class="badge-evidence documented">Declared event</span> ${escapeHtml(when)}${who ? ` · paid by ${who}` : " · third party named in the PDF only"}</div><div class="meta">${sourceLink(a.pdf_url, "Attendance declaration PDF")}</div></div>`;
+    })
+    .join("");
+  return `<p class="meta">The member’s own declaration of private interests${s.declared_on ? `, dated ${escapeHtml(s.declared_on)}` : ""}${s.is_latest_filed === false ? " (the newest filed version has no readable text, so the previous one is shown)" : ""}. Each item shows the exact line it was read from.</p>
+    <div class="metric-strip metric-strip-compact">
+      <div class="metric-box"><strong>${s.annual_outside_income_eur ? formatEur(s.annual_outside_income_eur) : "—"}</strong><span>Declared outside income per year (EUR, monthly/yearly amounts only)</span></div>
+      <div class="metric-box"><strong>${s.outside_roles}</strong><span>Outside roles</span></div>
+      <div class="metric-box"><strong>${s.paid_events}</strong><span>Events paid by third parties</span></div>
+    </div>
+    ${sections || '<p class="meta">The declaration lists no outside activities.</p>'}
+    ${events ? `<h4 class="pane-subtitle">Events attended with travel or stay paid by a third party</h4><p class="meta">Organisation names appear only when the declaration gives a Transparency Register number.</p><div class="income-list">${events}</div>` : ""}
+    <div class="source-chip-row">${sourceLink(s.dpi_url, "Source: declaration of private interests (PDF)")}<a class="source-chip" href="interests.html"><span class="source-chip-label">Compare all MEPs</span><span class="source-chip-domain">this site</span></a></div>`;
+}
+
+const POSITION_LABEL = { FOR: "voted for", AGAINST: "voted against", ABSTENTION: "abstained", DID_NOT_VOTE: "did not vote" };
+
+function renderDeclaredFileVotes(m) {
+  const rows = m.declared_file_votes || [];
+  if (!rows.length) return '<p class="meta">No conflict-of-interest declaration of this MEP is tied to a legislative file.</p>';
+  const items = rows
+    .map((r) => {
+      const votes = (r.votes || []).length
+        ? r.votes
+            .map((v) => `<div class="meta">${escapeHtml(v.date)} · ${escapeHtml(v.title)}: <strong>${escapeHtml(POSITION_LABEL[v.position] || "no record")}</strong> <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">vote record</a></div>`)
+            .join("")
+        : '<div class="meta">No main roll-call vote on this file in the vote data.</div>';
+      return `<div class="income-row"><div><a href="files.html?f=${encodeURIComponent(r.procedure)}">${escapeHtml(r.reference || r.procedure)}</a> ${escapeHtml(r.title || "")}</div><div class="meta">Declared ${escapeHtml(r.declared_on || "")} as ${escapeHtml(r.role || "")}: ${r.aware ? "declared a conflict" : "no conflict declared"} · ${sourceLink(r.source_url, "Declaration PDF")}</div>${votes}</div>`;
+    })
+    .join("");
+  return `<p class="meta">What the member declared for each file and how the member voted in its main roll-call votes. These are two documented facts side by side, not a cause and effect.</p><div class="income-list">${items}</div>`;
 }
 
 function renderMepMeetings(m) {

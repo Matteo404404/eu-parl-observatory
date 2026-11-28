@@ -1,0 +1,76 @@
+/* Standalone pages: shared layout on top of style.css */
+.page-main { padding-top: 6rem; padding-bottom: 4rem; }
+.page-head { margin-bottom: 1.5rem; }
+.page-head h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 0.3rem 0 0.6rem; }
+.page-lead { color: var(--muted); max-width: 70ch; font-size: 1rem; line-height: 1.55; }
+.page-note {
+  border-left: 3px solid var(--accent);
+  background: var(--surface-2);
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  max-width: 80ch;
+  margin: 1rem 0;
+}
+.page-toolbar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; }
+.page-toolbar input[type="search"],
+.page-toolbar select {
+  font: inherit;
+  font-size: 0.875rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: inherit;
+  min-width: 0;
+}
+.page-toolbar input[type="search"] { flex: 1 1 14rem; }
+.page-section { margin: 2.25rem 0; }
+.page-section > h2 { font-size: 1.25rem; margin: 0 0 0.6rem; }
+.table-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; max-height: 75vh; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.data-table th, .data-table td { padding: 0.55rem 0.7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+.data-table th { background: var(--surface-2); position: sticky; top: 0; z-index: 1; }
+.data-table th button { all: unset; cursor: pointer; font-weight: 600; font-size: 0.8125rem; }
+.data-table th button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.data-table .num { text-align: right; white-space: nowrap; }
+.data-table a { color: var(--accent); }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 0.75rem; }
+.page-card {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  color: inherit;
+  text-decoration: none;
+}
+a.page-card:hover { border-color: var(--accent); }
+.page-card h3 { margin: 0 0 0.35rem; font-size: 1rem; }
+.page-card p { margin: 0; font-size: 0.875rem; color: var(--muted); line-height: 1.45; }
+.fact-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0; }
+.fact { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 0.6rem 0.8rem; min-width: 8rem; }
+.fact strong { display: block; font-size: 1.15rem; }
+.fact span { font-size: 0.8125rem; color: var(--muted); }
+.item-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+.item-list li { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 0.55rem 0.7rem; font-size: 0.875rem; line-height: 1.45; overflow-wrap: anywhere; }
+.item-list .meta { display: block; font-size: 0.8125rem; margin-top: 0.15rem; }
+.source-line { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; color: var(--muted); display: block; margin-top: 0.25rem; overflow-wrap: anywhere; }
+.timeline-bars { display: flex; align-items: flex-end; gap: 2px; height: 120px; margin: 0.75rem 0 0.25rem; }
+.timeline-bars span { flex: 1; background: var(--accent); border-radius: 2px 2px 0 0; min-height: 1px; }
+.timeline-axis { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted); }
+.label-reporting { display: inline-block; font-size: 0.75rem; padding: 0.1rem 0.45rem; border-radius: 999px; border: 1px solid var(--amber); color: var(--amber); }
+.pos-FOR { color: var(--green); }
+.pos-AGAINST { color: #f87171; }
+.pos-ABSTENTION { color: var(--amber); }
+.group-votes { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+.group-votes span { font-size: 0.75rem; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 0.15rem 0.4rem; }
+.pager { margin-top: 0.75rem; }
+@media (max-width: 640px) {
+  .page-main { padding-top: 5rem; }
+  .data-table { font-size: 0.8125rem; }
+  .data-table th, .data-table td { padding: 0.45rem 0.5rem; }
+}
+.skip-link { position: absolute; left: -9999px; top: 0; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 100; background: var(--surface); padding: 0.5rem 0.75rem; border-radius: 8px; }
