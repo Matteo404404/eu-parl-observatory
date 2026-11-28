@@ -10,6 +10,8 @@ from euparl.accredited_xml import aggregate_by_org, load_accredited
 from urllib.parse import quote
 
 from euparl.config import DATA_PARSED, DATA_PROCESSED, DATA_RAW, ROOT, SITE, SITE_DATA, SITE_URL
+from euparl.catalog import write_catalog, write_csvs
+from euparl.changes import snapshot, write_changes
 from euparl.content_loader import load_curated
 from euparl.extras import build_stage2
 from euparl.ep_api import fetch_enriched_meps, fetch_meps_term
@@ -253,6 +255,8 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
     if not org_xml.exists():
         raise FileNotFoundError(f"missing {org_xml}, run fetch first")
 
+    previous = snapshot(SITE_DATA)  # before anything is overwritten, for the "what changed" page
+
     print("parsing lobby register...")
     lobby_payload = process_lobbies(org_xml, accred_xml)
     _write_json(DATA_PROCESSED / "organizations.json", lobby_payload)
@@ -396,13 +400,10 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
     for old in mep_dir.glob("*.json"):
         old.unlink()
 
-    stage2 = build_stage2(triangulated, lobby_payload.get("organizations") or [], DATA_PARSED, DATA_RAW, SITE_DATA)
+    stage2 = build_stage2(triangulated, lobby_payload.get("organizations") or [], DATA_PARSED, DATA_RAW, SITE_DATA, ROOT / "content")
     stats.update(stage2["stats"])
     _write_json(SITE_DATA / "meps.json", {"meps": meps})
-    _write_json(
-        SITE_DATA / "mep_index.json",
-        {
-            "meps": [
+    mep_index_rows = [
                 {
                     **mep_index_row(
                         m,
@@ -411,9 +412,8 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
                     **(stage2["index"].get(str(m.get("mep_identifier"))) or {}),
                 }
                 for m in triangulated
-            ]
-        },
-    )
+    ]
+    _write_json(SITE_DATA / "mep_index.json", {"meps": mep_index_rows})
     for m in triangulated:
         mid = str(m.get("mep_identifier"))
         pt_row = parltrack_for_mep(mid, parltrack_meps)
@@ -567,6 +567,18 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
             ],
         },
     )
+    write_csvs(
+        SITE_DATA,
+        organizations=lobby_payload["organizations"],
+        finance=stage2["finance"],
+        profiles=triangulated,
+        mep_index=mep_index_rows,
+        interests=stage2["interests"],
+        files=stage2["files_index"],
+        ec_meetings=stage2["ec_meetings"],
+    )
+    write_changes(SITE_DATA, previous, snapshot(SITE_DATA))
+    write_catalog(SITE_DATA)
     print(f"site data written to {SITE_DATA}")
 
 

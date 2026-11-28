@@ -137,10 +137,13 @@ def build_files(profiles: list[dict], raw_dir: Path, ec_meetings: list[dict]) ->
                     "role": d["role"],
                     "aware": d["aware"],
                     "source_url": d["source_url"],
+                    # only votes on or after the declaration: "how the member then voted"
                     "votes": [
                         {"date": v["date"], "title": v["title"], "url": v["url"], "position": positions.get((v["vote_id"], d["mep_id"]))}
                         for v in f["votes"]
+                        if not d["date"] or v["date"] >= d["date"]
                     ],
+                    "earlier_votes": sum(1 for v in f["votes"] if d["date"] and v["date"] < d["date"]),
                 }
             )
     return files, per_mep

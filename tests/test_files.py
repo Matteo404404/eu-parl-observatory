@@ -32,6 +32,17 @@ def test_build_files_pairs_declaration_with_member_vote(tmp_path: Path):
     assert per_mep["7"][0]["votes"][0]["position"] == "FOR"
 
 
+def test_votes_before_the_declaration_are_not_paired(tmp_path: Path):
+    htv = tmp_path / "howtheyvote"
+    htv.mkdir()
+    _gz(htv / "votes.csv.gz", ["id", "timestamp", "display_title", "procedure_reference", "procedure_title", "is_main", "result"], [
+        ["1", "2024-02-27 12:00:00", "First reading", "2023/0124(COD)", "Detergents", "True", "ADOPTED"]])
+    _gz(htv / "member_votes.csv.gz", ["vote_id", "member_id", "position", "country_code", "group_code"], [["1", "7", "FOR", "CZE", "ECR"]])
+    profiles = [{"mep_identifier": "7", "declarations": {"conflicts_of_interest": [{"procedure": "2023/0124", "date": "2025-01-13"}]}}]
+    _, per_mep = build_files(profiles, tmp_path, [])
+    assert per_mep["7"][0]["votes"] == [] and per_mep["7"][0]["earlier_votes"] == 1
+
+
 def test_ec_meeting_title_match_needs_full_title():
     files = {"2024/0061": {"title": "European Defence Industry Programme"}, "2024/0001": {"title": "Short"}}
     hits = match_ec_meetings([{"subject": "Discussion on the European Defence Industry Programme (EDIP)"}, {"subject": "Short talk"}], files)

@@ -9,8 +9,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from euparl.assistants import load_assistants
 from euparl.files import build_files
+from euparl.insights import TAG_LABELS, build_org_finance
 from euparl.interests import summarise
+from euparl.trackers import build_tracker, load_topic_config
 
 
 def write_compact(path: Path, obj: Any) -> None:
@@ -31,6 +34,7 @@ def build_stage2(
     parsed_dir: Path,
     raw_dir: Path,
     site_data: Path,
+    content_dir: Path | None = None,
 ) -> dict[str, Any]:
     now = datetime.now(timezone.utc).isoformat()
     orgs_by_id = {o["register_id"]: o for o in organizations if o.get("register_id")}
@@ -41,7 +45,7 @@ def build_stage2(
     for m in profiles:
         mid = str(m.get("mep_identifier"))
         s = summarise(m.get("declarations_structured"), orgs_by_id)
-        if not s:
+        if not s or not s.get("dpi_url"):
             continue
         interests[mid] = s
         rows.append(
@@ -95,7 +99,55 @@ def build_stage2(
     )
     write_compact(site_data / "files" / "index.json", {"generated_at": now, "files": index, "match_methods": dict(methods)})
 
-    detail = {mid: {"interests": interests.get(mid), "declared_file_votes": per_mep_votes.get(mid) or []} for mid in {str(m.get("mep_identifier")) for m in profiles}}
+    # 4. topic trackers
+    finance = build_org_finance(organizations)["by_register_id"]
+    ec_by = ec.get("by_register_id") or {}
+    _reset_dir(site_data / "trackers")
+    tracker_index = []
+    for topic, label in TAG_LABELS.items():
+        cfg = load_topic_config(content_dir or parsed_dir.parent.parent / "content", topic)
+        t = build_tracker(topic, label, cfg, organizations, finance, ec_by, profiles, interests)
+        t["generated_at"] = now
+        write_compact(site_data / "trackers" / f"{topic}.json", t)
+        tracker_index.append({"id": topic, "title": t["title"], "terms": t["terms"], **t["totals"], "reported_elsewhere": len(t["reported_elsewhere"])})
+    write_compact(site_data / "trackers" / "index.json", {"generated_at": now, "trackers": tracker_index})
+
+    # 5. Commission meetings: timeline and subject search
+    cabinets = sorted({(m.get("cabinet") or "").strip() for m in ec.get("meetings") or []} - {""})
+    cab_index = {c: i for i, c in enumerate(cabinets)}
+    write_compact(
+        site_data / "commission_meetings.json",
+        {
+            "generated_at": now,
+            "fetched_at": ec.get("fetched_at"),
+            "source_url": "https://ec.europa.eu/transparency-initiative/meetings/",
+            "cabinets": cabinets,
+            "columns": ["date", "subject", "cabinet", "location", "organisations"],
+            "rows": [
+                [
+                    m.get("date"),
+                    (m.get("subject") or "")[:300],
+                    cab_index.get((m.get("cabinet") or "").strip()),
+                    m.get("location"),
+                    [[e.get("name"), e.get("register_id")] for e in m.get("entities") or []],
+                ]
+                for m in sorted(ec.get("meetings") or [], key=lambda m: m.get("date") or "", reverse=True)
+            ],
+        },
+    )
+
+    # 6. assistants (Parltrack copy of the EP pages)
+    mep_ids = {str(m.get("mep_identifier")) for m in profiles}
+    assistants = load_assistants(raw_dir / "parltrack" / "ep_meps.json", mep_ids)
+
+    detail = {
+        mid: {
+            "interests": interests.get(mid),
+            "declared_file_votes": per_mep_votes.get(mid) or [],
+            "assistants": assistants.get(mid),
+        }
+        for mid in mep_ids
+    }
     index_extra = {
         r["id"]: {
             "annual_outside_income_eur": r["annual_outside_income_eur"],
@@ -104,4 +156,12 @@ def build_stage2(
         }
         for r in rows
     }
-    return {"detail": detail, "index": index_extra, "stats": {"procedure_match_methods": dict(methods), "files": len(files)}}
+    return {
+        "detail": detail,
+        "index": index_extra,
+        "stats": {"procedure_match_methods": dict(methods), "files": len(files)},
+        "interests": interests,
+        "files_index": index,
+        "ec_meetings": ec.get("meetings") or [],
+        "finance": finance,
+    }
