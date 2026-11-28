@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data downloads · EU Parl Observatory</title>
+  <meta name="description" content="Download every dataset this site is built from, as JSON or CSV, with sources and licences." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>EU Parl Observatory</strong>
+          <small>Transparency data explorer</small>
+        </span>
+      </a>
+      <button type="button" id="theme-toggle" class="icon-btn header-icon-btn" aria-label="Toggle theme" title="Toggle theme">◐</button>
+      <button type="button" id="nav-toggle" class="icon-btn header-icon-btn nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Pages">
+        <a href="index.html">Overview</a>
+        <a href="interests.html">Interests</a>
+        <a href="files.html">Files</a>
+        <a href="trackers.html">Trackers</a>
+        <a href="meetings.html">Meetings</a>
+        <a href="changes.html">Changes</a>
+        <a href="data.html" aria-current="page" class="active">Data</a>
+      </nav>
+    </div>
+  </header>
+  <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Pages">
+    <a href="index.html">Overview</a>
+    <a href="interests.html">Interests</a>
+    <a href="files.html">Files</a>
+    <a href="trackers.html">Trackers</a>
+    <a href="meetings.html">Meetings</a>
+    <a href="changes.html">Changes</a>
+    <a href="data.html">Data</a>
+  </nav>
+  <main id="main" class="wrap page-main">
+    <div class="page-head">
+      <span class="section-kicker">Open data</span>
+      <h1>Data downloads</h1>
+      <p class="page-lead">Every file this site is built from. CSV files open in any spreadsheet; JSON files are what the pages load. Cite the original publisher named next to each file.</p>
+    </div>
+    <div class="page-note">Register figures are self-declared by each organisation. Declarations are the members’ own. Vote data is from HowTheyVote.eu under the Open Database Licence (ODbL), which asks for attribution and share-alike for derived databases.</div>
+    <section class="page-section"><h2>Tables (CSV)</h2><div id="csv"></div></section>
+    <section class="page-section"><h2>Site data (JSON)</h2><div id="json"></div></section>
+    <section class="page-section">
+      <h2>Sources not collected automatically</h2>
+      <ul class="item-list">
+        <li>MEP meetings with interest representatives and APPF europarty files refuse automated requests. Pages or files saved by hand can be imported with <code>tscrape ep-meetings import</code> and <code>tscrape appf import</code>; see the project documentation.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="js/data.js" type="module"></script>
+</body>
+</html>

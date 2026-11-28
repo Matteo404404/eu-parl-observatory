@@ -1201,6 +1201,7 @@ function renderMepDetailContent(m) {
     { id: "meetings", label: "Meetings", count: m.ep_meetings?.collected ? m.ep_meetings.count : null },
     { id: "interests", label: "Declared interests", count: m.interests ? m.interests.outside_roles + m.interests.holdings + m.interests.third_party_support + m.interests.paid_events : null },
     { id: "filevotes", label: "Declared files", count: (m.declared_file_votes || []).length },
+    { id: "assistants", label: "Assistants", count: m.assistants ? m.assistants.groups.reduce((a, g) => a + g.names.length, 0) : null },
     { id: "conflicts", label: "Conflicts", count: conflictCount },
   ];
 
@@ -1278,6 +1279,7 @@ function renderMepDetailContent(m) {
   const meetingsPane = renderMepMeetings(m);
   const interestsPane = renderMepInterests(m);
   const fileVotesPane = renderDeclaredFileVotes(m);
+  const assistantsPane = renderAssistants(m);
 
   let linksPane = `${tabsHtml}<div class="flow-cards">${cards || '<p class="meta">No organisation links in declarations.</p>'}</div>`;
   let conflictsPane = renderConflictCards(conflicts);
@@ -1309,6 +1311,7 @@ function renderMepDetailContent(m) {
     <div class="profile-pane${activeProfileTab === "meetings" ? " active" : ""}" data-pane="meetings">${meetingsPane}</div>
     <div class="profile-pane${activeProfileTab === "interests" ? " active" : ""}" data-pane="interests">${interestsPane}</div>
     <div class="profile-pane${activeProfileTab === "filevotes" ? " active" : ""}" data-pane="filevotes">${fileVotesPane}</div>
+    <div class="profile-pane${activeProfileTab === "assistants" ? " active" : ""}" data-pane="assistants">${assistantsPane}</div>
     <div class="profile-pane${activeProfileTab === "conflicts" ? " active" : ""}" data-pane="conflicts">${conflictsPane}</div>
   `;
 }
@@ -1344,7 +1347,7 @@ function renderMepInterests(m) {
       const who = (a.third_parties || [])
         .map((t) => `<button type="button" class="linked-org-btn" data-register-id="${escapeHtml(t.register_id)}">${escapeHtml(t.name || t.register_id)}</button>`)
         .join(", ");
-      const when = a.attended_from ? `${a.attended_from}${a.attended_to && a.attended_to !== a.attended_from ? ` to ${a.attended_to}` : ""}` : "dates not read";
+      const when = a.attended_from ? `${a.attended_from}${a.attended_to && a.attended_to !== a.attended_from ? ` to ${a.attended_to}` : ""}` : "dates given in the PDF";
       return `<div class="income-row"><div><span class="badge-evidence documented">Declared event</span> ${escapeHtml(when)}${who ? ` · paid by ${who}` : " · third party named in the PDF only"}</div><div class="meta">${sourceLink(a.pdf_url, "Attendance declaration PDF")}</div></div>`;
     })
     .join("");
@@ -1359,6 +1362,16 @@ function renderMepInterests(m) {
     <div class="source-chip-row">${sourceLink(s.dpi_url, "Source: declaration of private interests (PDF)")}<a class="source-chip" href="interests.html"><span class="source-chip-label">Compare all MEPs</span><span class="source-chip-domain">this site</span></a></div>`;
 }
 
+function renderAssistants(m) {
+  const a = m.assistants;
+  const epPage = m.declarations_url ? m.declarations_url.replace(/\/declarations$/, "/assistants") : "";
+  if (!a) return `<p class="meta">No assistants listed in the collected data.</p>${epPage ? `<div class="source-chip-row">${sourceLink(epPage, "EP page: assistants")}</div>` : ""}`;
+  const groups = a.groups
+    .map((g) => `<h4 class="pane-subtitle">${escapeHtml(g.type)}</h4><div class="income-list">${g.names.map((n) => `<div class="income-row">${escapeHtml(n)}</div>`).join("")}</div>`)
+    .join("");
+  return `<p class="meta">Staff the Parliament lists on the MEP’s page, as copied by Parltrack${a.updated ? ` on ${escapeHtml(a.updated.slice(0, 10))}` : ""}. Names only; no other data is linked to them.</p>${groups}<div class="source-chip-row">${sourceLink(a.source_url, "Parltrack (ODbL)")}${epPage ? sourceLink(epPage, "EP page: assistants") : ""}</div>`;
+}
+
 const POSITION_LABEL = { FOR: "voted for", AGAINST: "voted against", ABSTENTION: "abstained", DID_NOT_VOTE: "did not vote" };
 
 function renderDeclaredFileVotes(m) {
@@ -1370,8 +1383,8 @@ function renderDeclaredFileVotes(m) {
         ? r.votes
             .map((v) => `<div class="meta">${escapeHtml(v.date)} · ${escapeHtml(v.title)}: <strong>${escapeHtml(POSITION_LABEL[v.position] || "no record")}</strong> <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">vote record</a></div>`)
             .join("")
-        : '<div class="meta">No main roll-call vote on this file in the vote data.</div>';
-      return `<div class="income-row"><div><a href="files.html?f=${encodeURIComponent(r.procedure)}">${escapeHtml(r.reference || r.procedure)}</a> ${escapeHtml(r.title || "")}</div><div class="meta">Declared ${escapeHtml(r.declared_on || "")} as ${escapeHtml(r.role || "")}: ${r.aware ? "declared a conflict" : "no conflict declared"} · ${sourceLink(r.source_url, "Declaration PDF")}</div>${votes}</div>`;
+        : `<div class="meta">No main roll-call vote on this file after the declaration in the vote data${r.earlier_votes ? ` (${r.earlier_votes} earlier vote${r.earlier_votes > 1 ? "s" : ""} not paired)` : ""}.</div>`;
+      return `<div class="income-row"><div><a href="files.html?f=${encodeURIComponent(r.procedure)}">${escapeHtml(r.reference || r.procedure)}</a> ${escapeHtml(r.title || "(title not in the vote data)")}</div><div class="meta">Declared ${escapeHtml(r.declared_on || "")} as ${escapeHtml(r.role || "")}: ${r.aware ? "declared a conflict" : "no conflict declared"} · ${sourceLink(r.source_url, "Declaration PDF")}</div>${votes}</div>`;
     })
     .join("");
   return `<p class="meta">What the member declared for each file and how the member voted in its main roll-call votes. These are two documented facts side by side, not a cause and effect.</p><div class="income-list">${items}</div>`;

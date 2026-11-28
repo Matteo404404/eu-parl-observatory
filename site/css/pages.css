@@ -4,8 +4,8 @@
 .page-head h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 0.3rem 0 0.6rem; }
 .page-lead { color: var(--muted); max-width: 70ch; font-size: 1rem; line-height: 1.55; }
 .page-note {
-  border-left: 3px solid var(--accent);
-  background: var(--surface-2);
+  border: 1px solid var(--border);
+  background: var(--accent-soft);
   padding: 0.75rem 0.9rem;
   border-radius: 8px;
   font-size: 0.875rem;
@@ -74,3 +74,4 @@ a.page-card:hover { border-color: var(--accent); }
 }
 .skip-link { position: absolute; left: -9999px; top: 0; }
 .skip-link:focus { left: 1rem; top: 1rem; z-index: 100; background: var(--surface); padding: 0.5rem 0.75rem; border-radius: 8px; }
+.page-head .section-kicker { color: var(--accent-2); }
