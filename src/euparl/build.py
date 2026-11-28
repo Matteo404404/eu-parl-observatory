@@ -11,6 +11,7 @@ from urllib.parse import quote
 
 from euparl.config import DATA_PARSED, DATA_PROCESSED, DATA_RAW, ROOT, SITE, SITE_DATA, SITE_URL
 from euparl.content_loader import load_curated
+from euparl.extras import build_stage2
 from euparl.ep_api import fetch_enriched_meps, fetch_meps_term
 from euparl.lobby_xml import load_organizations
 from euparl.insights import (
@@ -395,15 +396,20 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
     for old in mep_dir.glob("*.json"):
         old.unlink()
 
+    stage2 = build_stage2(triangulated, lobby_payload.get("organizations") or [], DATA_PARSED, DATA_RAW, SITE_DATA)
+    stats.update(stage2["stats"])
     _write_json(SITE_DATA / "meps.json", {"meps": meps})
     _write_json(
         SITE_DATA / "mep_index.json",
         {
             "meps": [
-                mep_index_row(
-                    m,
-                    voting=voting_for_mep(str(m.get("mep_identifier")), voting_summary),
-                )
+                {
+                    **mep_index_row(
+                        m,
+                        voting=voting_for_mep(str(m.get("mep_identifier")), voting_summary),
+                    ),
+                    **(stage2["index"].get(str(m.get("mep_identifier"))) or {}),
+                }
                 for m in triangulated
             ]
         },
@@ -413,11 +419,14 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
         pt_row = parltrack_for_mep(mid, parltrack_meps)
         _write_json(
             mep_dir / f"{mid}.json",
-            mep_detail_export(
-                m,
-                voting=voting_for_mep(mid, voting_summary),
-                external_links=external_links_for_mep(mid, pt_row),
-            ),
+            {
+                **mep_detail_export(
+                    m,
+                    voting=voting_for_mep(mid, voting_summary),
+                    external_links=external_links_for_mep(mid, pt_row),
+                ),
+                **stage2["detail"].get(mid, {}),
+            },
         )
     _write_json(
         DATA_PROCESSED / "mep_profiles_full.json",
