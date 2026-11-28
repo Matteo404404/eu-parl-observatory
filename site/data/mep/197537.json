@@ -980,7 +980,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0847",
@@ -990,7 +991,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2026-02-10-533157_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -1000,7 +1002,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2025-11-25-510906_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -1010,7 +1013,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2026-02-10-533158_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -1027,7 +1031,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -1044,7 +1049,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -1061,7 +1067,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -1078,7 +1085,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0420",
@@ -1088,7 +1096,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2026-03-18-542829_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -1105,7 +1114,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -1140,7 +1150,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -1150,7 +1161,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2026-06-02-563279_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -1160,7 +1172,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2026-01-14-525036_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -1177,7 +1190,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0124",
@@ -1187,14 +1201,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2025-01-13-429604_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-27",
-          "title": "Detergents and surfactants",
-          "url": "https://howtheyvote.eu/votes/164487",
-          "position": "ABSTENTION"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0176",
@@ -1217,7 +1225,8 @@
           "url": "https://howtheyvote.eu/votes/170621",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0408",
@@ -1234,7 +1243,8 @@
           "url": "https://howtheyvote.eu/votes/190096",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -1244,7 +1254,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2025-07-16-482460_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -1254,7 +1265,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2025-09-30-496266_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -1264,7 +1276,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2026-03-26-544774_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0266",
@@ -1274,20 +1287,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2024-09-20-398561_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Accounting of greenhouse gas emissions of transport services",
-          "url": "https://howtheyvote.eu/votes/166959",
-          "position": "AGAINST"
-        },
-        {
-          "date": "2024-04-11",
-          "title": "2022 discharge: Agency for Support for BEREC (BEREC Office)",
-          "url": "https://howtheyvote.eu/votes/167164",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2023/0290",
@@ -1297,14 +1298,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2024-11-27-418594_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Safety of toys and repealing Directive 2009/48/EC",
-          "url": "https://howtheyvote.eu/votes/166171",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2666",
@@ -1314,7 +1309,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197537-2025-05-05-460397_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0129",
@@ -1331,7 +1327,42 @@
           "url": "https://howtheyvote.eu/votes/178147",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Peter BROZ",
+          "Silvie ROMANOVA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Anar KUCERA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Eva BRENOVA",
+          "Katerina WEISSOVA",
+          "Lucie DIPPENAAR",
+          "Michal KOPECKY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Petr PINKA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:59+00:00",
+    "source_url": "https://parltrack.eu/mep/197537"
+  }
 }

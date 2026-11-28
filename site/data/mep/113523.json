@@ -173,5 +173,48 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "FEDELICA BORG MANGION",
+          "Jurgen XERRI",
+          "TRISTAN AZZOPARDI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Aaron CARUANA",
+          "Edward BONELLO",
+          "Isabelle TANTI",
+          "Kevin VELLA",
+          "Matthew ZAMMIT",
+          "Sergio CARBONARO",
+          "Sergio MALLIA",
+          "Stephen ATTARD",
+          "William VELLA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Jeannine GIGLIO",
+          "Joseph TANTI",
+          "Martina Hanna MICALLEF",
+          "THE GREEN HAND LIMITED"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Anita PORTELLI"
+        ]
+      }
+    ],
+    "updated": "2026-05-29T00:30:37+00:00",
+    "source_url": "https://parltrack.eu/mep/113523"
+  }
 }

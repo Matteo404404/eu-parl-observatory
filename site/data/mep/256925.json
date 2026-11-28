@@ -353,7 +353,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2025-05-06-460585_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2074",
@@ -363,7 +364,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2026-04-23-552118_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2124",
@@ -380,7 +382,8 @@
           "url": "https://howtheyvote.eu/votes/190658",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -397,7 +400,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0250",
@@ -414,7 +418,8 @@
           "url": "https://howtheyvote.eu/votes/192434",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2086",
@@ -431,7 +436,8 @@
           "url": "https://howtheyvote.eu/votes/181564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2125",
@@ -448,7 +454,8 @@
           "url": "https://howtheyvote.eu/votes/181339",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2081",
@@ -465,7 +472,8 @@
           "url": "https://howtheyvote.eu/votes/173897",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2057",
@@ -482,7 +490,35 @@
           "url": "https://howtheyvote.eu/votes/171157",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Emilie Jeanne DUBOIS",
+          "Jeanne Constance Yvonne DILLIES",
+          "Paul-Louis Marie Frederic BOREAU DE ROINCE",
+          "Victor Paul Hans Arnaud LASTÉCOUÈRES"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Damien LEFEVRE"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "EXPERTELIA OUEST CONSEIL"
+        ]
+      }
+    ],
+    "updated": "2026-04-28T00:30:56+00:00",
+    "source_url": "https://parltrack.eu/mep/256925"
+  }
 }

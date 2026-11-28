@@ -189,5 +189,34 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Beata Katarzyna SOBKIEWICZ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dawid WACHOWIAK",
+          "Jacek WILK",
+          "Jan KRYSIAK",
+          "Ksenia WOJCIK",
+          "Pawel Stanislaw WYRZYKOWSKI",
+          "Teresa PRACOWNIK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Maria POKORA"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:24:44+00:00",
+    "source_url": "https://parltrack.eu/mep/257067"
+  }
 }

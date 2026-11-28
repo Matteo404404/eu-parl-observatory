@@ -148,5 +148,42 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jaroslava SPANRING"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Hannes STRASSER",
+          "Manuel KLEINLERCHER"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Peter KROTKY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Moser und Partner Steuerberatung GmbH"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "WTG Dr. Reinold - Mag. Veith Steuerberatungs GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-05-02T00:27:35+00:00",
+    "source_url": "https://parltrack.eu/mep/256842"
+  }
 }

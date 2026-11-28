@@ -472,7 +472,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2142",
@@ -489,7 +490,8 @@
           "url": "https://howtheyvote.eu/votes/182510",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0594",
@@ -499,7 +501,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-188096-2026-01-13-523961_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0073",
@@ -516,7 +519,8 @@
           "url": "https://howtheyvote.eu/votes/189916",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0541",
@@ -526,7 +530,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-188096-2026-01-13-523963_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0394",
@@ -536,7 +541,35 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-188096-2026-03-17-542597_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anu SIEBERK",
+          "Ketly TATTAR",
+          "Natalja VIILMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alla PODDUBNJAK,",
+          "Terje PIIRMANN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "OU TISZA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:28+00:00",
+    "source_url": "https://parltrack.eu/mep/188096"
+  }
 }

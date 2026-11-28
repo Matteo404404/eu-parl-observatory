@@ -291,7 +291,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2026-02-13-533920_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -301,7 +302,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2026-02-13-533918_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2011/0102",
@@ -318,7 +320,8 @@
           "url": "https://howtheyvote.eu/votes/189929",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2124",
@@ -335,7 +338,8 @@
           "url": "https://howtheyvote.eu/votes/190658",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -358,7 +362,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0053",
@@ -368,14 +373,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2024-09-27-401100_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Driving licences",
-          "url": "https://howtheyvote.eu/votes/165088",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0399",
@@ -385,7 +384,42 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2026-03-09-540236_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Agnieszka PRZYBOROWICZ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Artur Michal SAPINSKI",
+          "Ewa MRUGALA",
+          "Katarzyna RYSZ-JECZKOWSKA",
+          "Paulina SOWA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BIURO KONSULTINGOWO - KSIEGOWE MALGORZATA MARTKO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:17+00:00",
+    "source_url": "https://parltrack.eu/mep/96791"
+  }
 }

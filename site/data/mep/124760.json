@@ -401,7 +401,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124760-2025-11-03-503233_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0387",
@@ -411,7 +412,8 @@
       "role": "rapporteur",
       "aware": true,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124760-2024-12-17-425114_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0384",
@@ -421,7 +423,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124760-2026-04-13-548741_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0155",
@@ -438,7 +441,8 @@
           "url": "https://howtheyvote.eu/votes/192445",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0540",
@@ -448,7 +452,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124760-2026-01-07-522108_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -458,7 +463,40 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124760-2026-03-16-541440_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "MATÉO PAUL ROLAND LEROY",
+          "Tancrède Ange Charles Alain BOVERO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Benoit VARDON",
+          "Eve FROGER"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Sixte LABOUCHE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EXPERT ARA"
+        ]
+      }
+    ],
+    "updated": "2026-05-28T00:37:21+00:00",
+    "source_url": "https://parltrack.eu/mep/124760"
+  }
 }

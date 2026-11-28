@@ -284,7 +284,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257101-2024-11-13-414654_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2216",
@@ -294,7 +295,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257101-2025-12-02-512608_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0101",
@@ -317,7 +319,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0132",
@@ -346,7 +349,8 @@
           "url": "https://howtheyvote.eu/votes/184418",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2074",
@@ -356,7 +360,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257101-2025-06-23-474017_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2085",
@@ -373,7 +378,44 @@
           "url": "https://howtheyvote.eu/votes/183124",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALESSANDRO COLOMBO",
+          "Alessandra BUFFA",
+          "Giacomo FERRETTI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Lia MANZELLA",
+          "Tiziana GUERRISI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Matteo CASANOVI"
+        ]
+      }
+    ],
+    "updated": "2026-04-14T00:31:12+00:00",
+    "source_url": "https://parltrack.eu/mep/257101"
+  }
 }

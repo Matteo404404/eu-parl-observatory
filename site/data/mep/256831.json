@@ -534,7 +534,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256831-2026-02-05-531747_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -551,7 +552,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -561,7 +563,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256831-2026-01-21-527131_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2003",
@@ -571,7 +574,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256831-2026-03-13-541087_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2059",
@@ -581,7 +585,41 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256831-2025-10-10-498652_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Edith Roswitha EXENBERGER",
+          "Martin HASSL",
+          "Simon LECHNER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "PATRICIA FALCH"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Daniel Viktor MULLER",
+          "MATTHIAS LUDWIG LUNG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BDO AUSTRIA GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:38+00:00",
+    "source_url": "https://parltrack.eu/mep/256831"
+  }
 }

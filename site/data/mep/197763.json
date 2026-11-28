@@ -340,7 +340,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0902",
@@ -352,18 +353,53 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197763-2025-09-12-491555_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
-          "url": "https://howtheyvote.eu/votes/147456",
-          "position": "AGAINST"
-        },
-        {
           "date": "2025-11-25",
           "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
           "url": "https://howtheyvote.eu/votes/181511",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Marian DURIS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Ján KECSKÉS",
+          "Michaela RIAPOSOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Lea LAUKOVA",
+          "Lubomir HUDO",
+          "Lukas KOPAC",
+          "Petra ADAMCOVA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Radovan FASUNG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ACCUBE S.R.O."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:39+00:00",
+    "source_url": "https://parltrack.eu/mep/197763"
+  }
 }

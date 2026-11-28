@@ -507,5 +507,39 @@
     ],
     "paid_events": 8
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dirk Helmer EHNTS",
+          "Marco OBERTI",
+          "Mirko Leon SENNER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Judith Ildiko BENDA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dennis Daniel NEUBERT",
+          "Diyar AGU",
+          "Paula RAUCH"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GRUBER Birgit"
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:25:35+00:00",
+    "source_url": "https://parltrack.eu/mep/124858"
+  }
 }

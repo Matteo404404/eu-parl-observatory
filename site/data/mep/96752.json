@@ -440,7 +440,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-03-25-544655_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0406",
@@ -450,7 +451,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-04-13-548637_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -460,7 +462,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-04-29-553416_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0226",
@@ -470,20 +473,8 @@
       "role": "rapporteur shadow report",
       "aware": true,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-03-24-450014_de.pdf",
-      "votes": [
-        {
-          "date": "2024-02-07",
-          "title": "Plants obtained by certain new genomic techniques and their food and feed",
-          "url": "https://howtheyvote.eu/votes/164047",
-          "position": "AGAINST"
-        },
-        {
-          "date": "2024-04-24",
-          "title": "Plants obtained by certain new genomic techniques and their food and feed",
-          "url": "https://howtheyvote.eu/votes/168478",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/2052",
@@ -500,7 +491,8 @@
           "url": "https://howtheyvote.eu/votes/178500",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0214",
@@ -517,7 +509,8 @@
           "url": "https://howtheyvote.eu/votes/171138",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0318",
@@ -534,7 +527,8 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -557,7 +551,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2132",
@@ -567,7 +562,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-11-04-503835_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0227",
@@ -577,14 +573,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-11-18-508882_de.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of plant reproductive material",
-          "url": "https://howtheyvote.eu/votes/168558",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0410",
@@ -594,7 +584,8 @@
       "role": "rapporteur shadow report",
       "aware": true,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-03-10-540321_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0405",
@@ -604,7 +595,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-03-11-540616_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0417",
@@ -614,7 +606,44 @@
       "role": "rapporteur shadow report",
       "aware": true,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-03-16-541299_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Corinna HARTMANN",
+          "JOHANNA MELSHEIMER",
+          "Lena WIETHEGER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Cataldo CARUSO",
+          "Stefanie Gabi SIFFT"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andrea BESTE",
+          "Elena MARTIN",
+          "Gesche ALDICK",
+          "Maria-Therese EIBLMEIER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "THEKLA BAUWENS"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:13+00:00",
+    "source_url": "https://parltrack.eu/mep/96752"
+  }
 }

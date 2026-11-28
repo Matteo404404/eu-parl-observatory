@@ -360,7 +360,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256924-2026-06-01-560963_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -383,7 +384,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0420",
@@ -393,7 +395,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256924-2026-05-27-560397_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0061",
@@ -416,7 +419,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -426,7 +430,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256924-2025-09-26-495254_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -436,7 +441,28 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256924-2025-12-04-514370_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Charles-Henri Joseph QUILLIARD",
+          "Damien GRASSET",
+          "Jean François Bernard Marie Régis DE SAULIEU DE LA CHOMONERIE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ACIEM"
+        ]
+      }
+    ],
+    "updated": "2026-06-02T00:45:02+00:00",
+    "source_url": "https://parltrack.eu/mep/256924"
+  }
 }

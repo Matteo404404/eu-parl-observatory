@@ -477,7 +477,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2026-06-08-565214_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0101",
@@ -494,7 +495,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0418",
@@ -504,7 +506,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2026-03-24-544399_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -514,7 +517,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2026-03-24-544398_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0133",
@@ -524,7 +528,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2025-10-21-500964_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0134",
@@ -534,7 +539,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2025-10-21-500966_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -544,7 +550,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2026-04-21-551477_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0013",
@@ -554,7 +561,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2026-05-05-555543_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0177",
@@ -564,7 +572,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2025-10-07-497875_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0085",
@@ -574,14 +583,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257096-2024-09-26-395357_it.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "Substantiation and communication of explicit environmental claims (Green Claims Directive)",
-          "url": "https://howtheyvote.eu/votes/166226",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0311",
@@ -598,7 +601,44 @@
           "url": "https://howtheyvote.eu/votes/184174",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "DAVIDE PARIS",
+          "MAICOL COCCO",
+          "Rebecca PREVIDI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Angelica VANICORE",
+          "Beatrice Maria FERRERO",
+          "Elvira ROMAGNOLI",
+          "Francesca GAMBARINI",
+          "Giulio FAVALINI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "ORMA COMUNICAZIONE SOC COOP"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "STUDIO MANGINI FERRARO E ASSOCIATI"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:31+00:00",
+    "source_url": "https://parltrack.eu/mep/257096"
+  }
 }

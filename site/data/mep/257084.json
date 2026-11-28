@@ -584,7 +584,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2030",
@@ -607,7 +608,8 @@
           "url": "https://howtheyvote.eu/votes/179841",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2019",
@@ -630,7 +632,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2146",
@@ -647,7 +650,8 @@
           "url": "https://howtheyvote.eu/votes/190656",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -664,7 +668,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -687,7 +692,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -704,7 +710,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -721,7 +728,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2040",
@@ -738,7 +746,8 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2026",
@@ -748,7 +757,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257084-2026-05-06-555943_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2057",
@@ -765,7 +775,42 @@
           "url": "https://howtheyvote.eu/votes/171157",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "BERNARD WILFRED KRZYŻOWSKI",
+          "Sonia Katarzyna FLENDRICH"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Beata Roza BORKOWSKA",
+          "ZUZANNA GENOWEFA KACORZYK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Joanna HUMERCZYK",
+          "Mirosław SALITA",
+          "Sylwia KOWALSKA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "KSIEGOWOSC NGO PLUS SPOLKA ZOO"
+        ]
+      }
+    ],
+    "updated": "2026-05-11T22:36:09+00:00",
+    "source_url": "https://parltrack.eu/mep/257084"
+  }
 }

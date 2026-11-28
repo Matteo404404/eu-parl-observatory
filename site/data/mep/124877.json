@@ -415,7 +415,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -432,7 +433,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2154",
@@ -449,7 +451,8 @@
           "url": "https://howtheyvote.eu/votes/190402",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2155",
@@ -466,7 +469,8 @@
           "url": "https://howtheyvote.eu/votes/190339",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0321",
@@ -483,7 +487,8 @@
           "url": "https://howtheyvote.eu/votes/178336",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2095",
@@ -500,7 +505,8 @@
           "url": "https://howtheyvote.eu/votes/184393",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0035",
@@ -517,7 +523,8 @@
           "url": "https://howtheyvote.eu/votes/177025",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0429",
@@ -546,7 +553,8 @@
           "url": "https://howtheyvote.eu/votes/189270",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0008",
@@ -556,14 +564,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2024-11-19-416413_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Statistics on population and housing",
-          "url": "https://howtheyvote.eu/votes/168469",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2080",
@@ -580,7 +582,8 @@
           "url": "https://howtheyvote.eu/votes/182797",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2008/0090",
@@ -590,7 +593,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-09-02-489186_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -600,7 +604,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-09-02-489256_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2137",
@@ -617,7 +622,8 @@
           "url": "https://howtheyvote.eu/votes/186375",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0305",
@@ -634,7 +640,8 @@
           "url": "https://howtheyvote.eu/votes/183058",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0059",
@@ -644,7 +651,35 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2026-04-29-553491_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Lilla SZYMANSKA",
+          "Piotr Andrzej ZAJĄC"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Adrian MUSIAL",
+          "Andrzej HUTNIK",
+          "Katarzyna POREBINSKA-KUREK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "KANCELARIA KSIEGOWO-PODATKOWA T.STASINSKA,J.WIDERA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:30:14+00:00",
+    "source_url": "https://parltrack.eu/mep/124877"
+  }
 }

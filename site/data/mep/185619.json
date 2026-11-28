@@ -603,7 +603,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2026-03-10-540486_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -638,7 +639,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0133",
@@ -648,7 +650,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-10-21-501249_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0134",
@@ -658,7 +661,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-10-21-501250_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -675,7 +679,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -698,7 +703,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -721,7 +727,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2015",
@@ -738,7 +745,8 @@
           "url": "https://howtheyvote.eu/votes/186902",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2058",
@@ -755,7 +763,8 @@
           "url": "https://howtheyvote.eu/votes/186169",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0421",
@@ -765,7 +774,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2026-04-21-551517_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0131",
@@ -775,14 +785,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-12-04-420861_de.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
-          "url": "https://howtheyvote.eu/votes/166879",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0131",
@@ -792,14 +796,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-01-28-433675_de.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
-          "url": "https://howtheyvote.eu/votes/166879",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0129",
@@ -809,14 +807,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413864_de.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Compulsory licensing for crisis management and amending Regulation (EC) 816/2006",
-          "url": "https://howtheyvote.eu/votes/166202",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0126",
@@ -826,14 +818,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413862_de.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Unitary supplementary protection certificate for plant protection products",
-          "url": "https://howtheyvote.eu/votes/164705",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0127",
@@ -843,14 +829,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413859_de.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Unitary supplementary certificate for medicinal products",
-          "url": "https://howtheyvote.eu/votes/164612",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0128",
@@ -860,14 +840,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413861_de.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Supplementary protection certificate for plant protection products (recast)",
-          "url": "https://howtheyvote.eu/votes/164605",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0130",
@@ -877,14 +851,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413863_de.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Supplementary protection certificate for medicinal products (recast)",
-          "url": "https://howtheyvote.eu/votes/164600",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0133",
@@ -894,14 +862,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413866_de.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Standard essential patents",
-          "url": "https://howtheyvote.eu/votes/165167",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0085",
@@ -911,14 +873,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-05-21-464561_de.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "Substantiation and communication of explicit environmental claims (Green Claims Directive)",
-          "url": "https://howtheyvote.eu/votes/166226",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0404",
@@ -928,7 +884,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2026-04-15-549991_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Steffen ENGLING",
+          "Tara Olga HADVIGER",
+          "Torben DAVID"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Marieke ERLENSTEDT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:30:16+00:00",
+    "source_url": "https://parltrack.eu/mep/185619"
+  }
 }

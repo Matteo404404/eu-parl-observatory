@@ -571,7 +571,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-06-08-564962_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -581,7 +582,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-12-19-519890_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -591,7 +593,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-10-29-502483_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0037",
@@ -608,7 +611,8 @@
           "url": "https://howtheyvote.eu/votes/189252",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -618,7 +622,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-12-19-519886_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0275",
@@ -635,7 +640,8 @@
           "url": "https://howtheyvote.eu/votes/171166",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0001",
@@ -652,7 +658,8 @@
           "url": "https://howtheyvote.eu/votes/184106",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0004",
@@ -669,7 +676,8 @@
           "url": "https://howtheyvote.eu/votes/186520",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0004",
@@ -686,7 +694,8 @@
           "url": "https://howtheyvote.eu/votes/186520",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0038",
@@ -703,7 +712,8 @@
           "url": "https://howtheyvote.eu/votes/189257",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0097",
@@ -713,7 +723,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-05-18-558048_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0073",
@@ -730,7 +741,8 @@
           "url": "https://howtheyvote.eu/votes/189916",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0066",
@@ -747,7 +759,8 @@
           "url": "https://howtheyvote.eu/votes/189919",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2115",
@@ -757,7 +770,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-01-16-525680_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0232",
@@ -767,7 +781,49 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-11-07-504815_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Adrien Gregori Balthazar GRAFFAGNINO",
+          "INÈS FLEUR MICHEL",
+          "MÉLISSA CHUQUET",
+          "Salma GARTITE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Maguy GENTA",
+          "Jennifer Emilie RICHARD",
+          "Valentin Rene Armand FABRE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jérémy SENATORE"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Eric BROCARDI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AKONEO EXPERTISE COMPTABLE (ex COMPTA&EXPERTS)"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:29+00:00",
+    "source_url": "https://parltrack.eu/mep/256869"
+  }
 }

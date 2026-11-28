@@ -600,7 +600,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-245018-2025-10-29-502531_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -610,7 +611,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-245018-2025-11-13-507049_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2074",
@@ -620,7 +622,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-245018-2025-11-13-507048_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0207",
@@ -637,7 +640,8 @@
           "url": "https://howtheyvote.eu/votes/190027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0227",
@@ -647,14 +651,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-245018-2024-11-25-417396_fr.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of plant reproductive material",
-          "url": "https://howtheyvote.eu/votes/168558",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0228",
@@ -664,14 +662,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-245018-2024-11-25-417397_fr.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of forest reproductive material",
-          "url": "https://howtheyvote.eu/votes/168422",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2086",
@@ -688,7 +680,43 @@
           "url": "https://howtheyvote.eu/votes/181564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Basile Jean Theophile GHESQUIERE",
+          "Marie Renée FINOT",
+          "Marius Guy André Hugues GIRARD-BARBOT",
+          "PALOMA AGATHE MARINE BIESSY"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Charles KERIVEL",
+          "Maxime Charles-Albert Francois HERRMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Monique DAUBIER",
+          "William BENAISSA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SAS LIMONGI CONSEIL"
+        ]
+      }
+    ],
+    "updated": "2026-06-06T00:25:15+00:00",
+    "source_url": "https://parltrack.eu/mep/245018"
+  }
 }

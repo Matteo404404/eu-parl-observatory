@@ -5,7 +5,7 @@
     "mep_published": 740,
     "mep_scaffold": 1,
     "lobby_orgs": 18144,
-    "lobby_tagged": 11525,
+    "lobby_tagged": 5060,
     "accredited_total": 8864,
     "with_conflicts": 689,
     "total_conflict_rows": 10803,
@@ -45,16 +45,16 @@
     "over_50k": 26
   },
   "tag_counts": {
-    "defense": 3645,
-    "agriculture": 5322,
-    "finance": 3313,
-    "fossil_fuels": 802,
-    "big_tech": 1825,
-    "pharma": 1115,
-    "tobacco": 193,
-    "russia_energy": 441,
-    "israel_palestine": 123,
-    "gambling": 35
+    "finance": 1261,
+    "pharma": 727,
+    "big_tech": 1024,
+    "agriculture": 1389,
+    "tobacco": 145,
+    "defense": 569,
+    "fossil_fuels": 274,
+    "russia_energy": 130,
+    "israel_palestine": 87,
+    "gambling": 37
   },
   "top_linked_orgs": [
     {
@@ -207,61 +207,61 @@
     "by_tag": [
       {
         "tag": "agriculture",
-        "register_orgs": 5322,
-        "ec_meetings": 6130,
-        "mep_link_mentions": 60
-      },
-      {
-        "tag": "defense",
-        "register_orgs": 3645,
-        "ec_meetings": 6130,
-        "mep_link_mentions": 42
+        "register_orgs": 1389,
+        "ec_meetings": 2150,
+        "mep_link_mentions": 10
       },
       {
         "tag": "finance",
-        "register_orgs": 3313,
-        "ec_meetings": 6182,
-        "mep_link_mentions": 68
+        "register_orgs": 1261,
+        "ec_meetings": 2936,
+        "mep_link_mentions": 20
       },
       {
         "tag": "big_tech",
-        "register_orgs": 1825,
-        "ec_meetings": 3167,
-        "mep_link_mentions": 20
+        "register_orgs": 1024,
+        "ec_meetings": 1473,
+        "mep_link_mentions": 16
       },
       {
         "tag": "pharma",
-        "register_orgs": 1115,
-        "ec_meetings": 1094,
-        "mep_link_mentions": 6
+        "register_orgs": 727,
+        "ec_meetings": 770,
+        "mep_link_mentions": 2
+      },
+      {
+        "tag": "defense",
+        "register_orgs": 569,
+        "ec_meetings": 806,
+        "mep_link_mentions": 11
       },
       {
         "tag": "fossil_fuels",
-        "register_orgs": 802,
-        "ec_meetings": 1636,
-        "mep_link_mentions": 20
-      },
-      {
-        "tag": "russia_energy",
-        "register_orgs": 441,
-        "ec_meetings": 586,
-        "mep_link_mentions": 8
+        "register_orgs": 274,
+        "ec_meetings": 631,
+        "mep_link_mentions": 18
       },
       {
         "tag": "tobacco",
-        "register_orgs": 193,
-        "ec_meetings": 95,
+        "register_orgs": 145,
+        "ec_meetings": 82,
         "mep_link_mentions": 0
       },
       {
+        "tag": "russia_energy",
+        "register_orgs": 130,
+        "ec_meetings": 246,
+        "mep_link_mentions": 8
+      },
+      {
         "tag": "israel_palestine",
-        "register_orgs": 123,
-        "ec_meetings": 122,
+        "register_orgs": 87,
+        "ec_meetings": 115,
         "mep_link_mentions": 5
       },
       {
         "tag": "gambling",
-        "register_orgs": 35,
+        "register_orgs": 37,
         "ec_meetings": 32,
         "mep_link_mentions": 0
       }

@@ -584,7 +584,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197408-2026-01-16-525718_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0385",
@@ -594,7 +595,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197408-2026-02-27-538167_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0385",
@@ -604,7 +606,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197408-2026-03-12-540835_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -621,7 +624,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2008",
@@ -638,7 +642,57 @@
           "url": "https://howtheyvote.eu/votes/177697",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Angela BÖSEN",
+          "Gregor Gustaf NÄGELI",
+          "RUTH MARIA MARTHA SOPHIA RAHMANN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Julie Katharina FELDER",
+          "Nikolas Christian GENÄHR",
+          "SIMON RICHARD LAMPE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Arne Christian SCHMIDT",
+          "Felix SCHÖNEBECK"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:56+00:00",
+    "source_url": "https://parltrack.eu/mep/197408"
+  }
 }

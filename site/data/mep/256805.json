@@ -839,7 +839,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-12-12-516861_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -849,7 +850,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-12-12-516862_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -884,7 +886,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -919,7 +922,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0385",
@@ -929,7 +933,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-03-19-542970_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -939,7 +944,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-01-28-528816_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0421",
@@ -949,7 +955,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-03-18-542703_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0008",
@@ -959,14 +966,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-01-27-433402_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Statistics on population and housing",
-          "url": "https://howtheyvote.eu/votes/168469",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0380",
@@ -983,7 +984,8 @@
           "url": "https://howtheyvote.eu/votes/190938",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0380",
@@ -1000,7 +1002,8 @@
           "url": "https://howtheyvote.eu/votes/190938",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2654",
@@ -1017,7 +1020,8 @@
           "url": "https://howtheyvote.eu/votes/179617",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2654",
@@ -1027,14 +1031,8 @@
       "role": "member delegation official",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-10-27-501991_en.pdf",
-      "votes": [
-        {
-          "date": "2025-10-09",
-          "title": "Second World Summit for Social Development",
-          "url": "https://howtheyvote.eu/votes/179617",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0266",
@@ -1044,20 +1042,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2024-10-16-407321_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Accounting of greenhouse gas emissions of transport services",
-          "url": "https://howtheyvote.eu/votes/166959",
-          "position": null
-        },
-        {
-          "date": "2024-04-11",
-          "title": "2022 discharge: Agency for Support for BEREC (BEREC Office)",
-          "url": "https://howtheyvote.eu/votes/167164",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2023/0266",
@@ -1067,20 +1053,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-07-02-477780_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Accounting of greenhouse gas emissions of transport services",
-          "url": "https://howtheyvote.eu/votes/166959",
-          "position": null
-        },
-        {
-          "date": "2024-04-11",
-          "title": "2022 discharge: Agency for Support for BEREC (BEREC Office)",
-          "url": "https://howtheyvote.eu/votes/167164",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0090",
@@ -1097,7 +1071,8 @@
           "url": "https://howtheyvote.eu/votes/180954",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0006",
@@ -1109,18 +1084,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-01-27-433411_en.pdf",
       "votes": [
         {
-          "date": "2024-12-19",
-          "title": "Amending Directive 2009/38/EC as regards the establishment and functioning of European Works Councils and the effective enforcement of transnational information and consultation rights",
-          "url": "https://howtheyvote.eu/votes/171364",
-          "position": "FOR"
-        },
-        {
           "date": "2025-10-09",
           "title": "Establishment and functioning of European Works Councils - effective enforcement",
           "url": "https://howtheyvote.eu/votes/179280",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2584",
@@ -1130,7 +1100,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-04-16-457030_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0154",
@@ -1147,7 +1118,28 @@
           "url": "https://howtheyvote.eu/votes/179203",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Aleksi Veli Olavi KARPPINEN",
+          "Niina Maria Hannele ILOLA",
+          "Pauli Johannes HUOTARI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RVA K.A. KOSKISEN TILI"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:31+00:00",
+    "source_url": "https://parltrack.eu/mep/256805"
+  }
 }

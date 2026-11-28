@@ -152,5 +152,18 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Fran STOJAKOVIC",
+          "Mateja MEDLOBI"
+        ]
+      }
+    ],
+    "updated": "2025-12-02T00:23:31+00:00",
+    "source_url": "https://parltrack.eu/mep/197441"
+  }
 }

@@ -898,7 +898,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -915,7 +916,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2013/0072",
@@ -925,7 +927,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256870-2026-02-05-531692_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2090",
@@ -942,7 +945,8 @@
           "url": "https://howtheyvote.eu/votes/182511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0847",
@@ -952,7 +956,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256870-2026-01-19-526621_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -969,7 +974,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -979,7 +985,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256870-2026-01-14-524959_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -989,7 +996,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256870-2026-03-23-543526_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -999,7 +1007,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256870-2025-10-02-496898_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0271",
@@ -1009,14 +1018,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256870-2024-10-14-406752_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "Use of railway infrastructure capacity in the single European railway area, amending Directive 2012/34/EU and repealing Regulation (EU) No 913/2010",
-          "url": "https://howtheyvote.eu/votes/166227",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2124",
@@ -1033,7 +1036,8 @@
           "url": "https://howtheyvote.eu/votes/190658",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -1050,7 +1054,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0424",
@@ -1060,7 +1065,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256870-2026-03-23-543527_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0011",
@@ -1077,7 +1083,42 @@
           "url": "https://howtheyvote.eu/votes/179221",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CLÉMENT JEAN PIERRE LEFEVRE",
+          "Claudie Véronique Nicole GILOT",
+          "Thibaut Philippe Francois CAULIER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Maguy GENTA",
+          "Jennifer Emilie RICHARD",
+          "Valentin Rene Armand FABRE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Francine LEMONNIER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SARL AS.C Accompagnement Service Point Conseil"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:24:57+00:00",
+    "source_url": "https://parltrack.eu/mep/256870"
+  }
 }

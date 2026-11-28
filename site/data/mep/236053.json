@@ -377,7 +377,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-236053-2026-05-20-559361_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0068",
@@ -387,7 +388,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-236053-2026-06-02-560881_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0039",
@@ -410,7 +412,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -427,7 +430,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2103",
@@ -444,7 +448,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -467,7 +472,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -477,7 +483,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-236053-2025-09-23-494415_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -494,7 +501,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2088",
@@ -511,7 +519,8 @@
           "url": "https://howtheyvote.eu/votes/183021",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0148",
@@ -528,7 +537,8 @@
           "url": "https://howtheyvote.eu/votes/177061",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -545,7 +555,35 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "MEÏSSA BENOTMANE",
+          "MÉGANE MARIE ELIZABETH DUBORGEL",
+          "NATHAN COLLE",
+          "SARA NUR KHETTABI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Pauline SAUNIER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SARL AS.C Accompagnement Service Point Conseil"
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:29:15+00:00",
+    "source_url": "https://parltrack.eu/mep/236053"
+  }
 }

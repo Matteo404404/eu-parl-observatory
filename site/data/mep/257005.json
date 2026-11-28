@@ -362,5 +362,37 @@
     ],
     "paid_events": 25
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ivan LEHOTSKÝ",
+          "Martin KOSTELNIČÁK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Michal MOJTO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dusan KOVACIK",
+          "Ivan BIELIK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AUDITAX AD s.r.o"
+        ]
+      }
+    ],
+    "updated": "2026-05-08T22:25:00+00:00",
+    "source_url": "https://parltrack.eu/mep/257005"
+  }
 }

@@ -253,5 +253,30 @@
     ],
     "paid_events": 2
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Christopher Patrick MACKIN",
+          "Lucie NUNO CADOVA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Hana STULAJTEROVA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "PRO FACTUM TAX SRO"
+        ]
+      }
+    ],
+    "updated": "2025-12-02T00:23:18+00:00",
+    "source_url": "https://parltrack.eu/mep/118949"
+  }
 }

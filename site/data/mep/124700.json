@@ -744,7 +744,8 @@
           "url": "https://howtheyvote.eu/votes/186380",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0362",
@@ -754,7 +755,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124700-2026-03-11-540622_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -771,7 +773,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -788,7 +791,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -805,7 +809,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -822,7 +827,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -857,7 +863,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0238",
@@ -867,7 +874,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124700-2026-02-16-534117_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -877,7 +885,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124700-2024-10-10-405322_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -887,7 +896,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124700-2025-02-26-443570_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2133",
@@ -904,7 +914,8 @@
           "url": "https://howtheyvote.eu/votes/184187",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0315",
@@ -914,14 +925,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124700-2024-12-04-418710_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "European cross-border associations",
-          "url": "https://howtheyvote.eu/votes/166262",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0358",
@@ -931,7 +936,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124700-2026-02-16-534118_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2016/0397",
@@ -941,7 +947,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124700-2024-09-26-400825_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0176",
@@ -964,7 +971,8 @@
           "url": "https://howtheyvote.eu/votes/170621",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0599",
@@ -981,7 +989,8 @@
           "url": "https://howtheyvote.eu/votes/169898",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2027",
@@ -998,7 +1007,8 @@
           "url": "https://howtheyvote.eu/votes/176731",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2120",
@@ -1015,7 +1025,8 @@
           "url": "https://howtheyvote.eu/votes/178281",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2121",
@@ -1032,7 +1043,8 @@
           "url": "https://howtheyvote.eu/votes/178389",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2654",
@@ -1049,7 +1061,8 @@
           "url": "https://howtheyvote.eu/votes/179617",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2654",
@@ -1059,14 +1072,8 @@
       "role": "member delegation official",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124700-2025-10-14-499172_en.pdf",
-      "votes": [
-        {
-          "date": "2025-10-09",
-          "title": "Second World Summit for Social Development",
-          "url": "https://howtheyvote.eu/votes/179617",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2131",
@@ -1083,7 +1090,35 @@
           "url": "https://howtheyvote.eu/votes/183122",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CRISTIAN VOICU",
+          "Malle KUULER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Karine OGANESJAN",
+          "Margarita KORNOSEVA",
+          "Nikolai RETSKIN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "LASTORY OU"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:29:29+00:00",
+    "source_url": "https://parltrack.eu/mep/124700"
+  }
 }

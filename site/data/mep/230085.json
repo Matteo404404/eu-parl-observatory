@@ -312,7 +312,46 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-230085-2026-03-10-540414_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Giovanna DE LISO",
+          "Giuseppe LICINIO",
+          "Veniero Adriano FUSCO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "DANIELA NUVOLI",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Claudia CAMPANELLI",
+          "Francesca MALAFOGLIA",
+          "Marzia BONACCI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Fabio SANTORO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:02+00:00",
+    "source_url": "https://parltrack.eu/mep/230085"
+  }
 }

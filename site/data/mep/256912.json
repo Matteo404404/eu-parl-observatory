@@ -364,7 +364,8 @@
           "url": "https://howtheyvote.eu/votes/173690",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -399,7 +400,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -416,7 +418,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2048",
@@ -433,7 +436,8 @@
           "url": "https://howtheyvote.eu/votes/180953",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -450,7 +454,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2239",
@@ -467,7 +472,8 @@
           "url": "https://howtheyvote.eu/votes/190564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2036",
@@ -477,7 +483,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256912-2026-06-01-561867_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2004",
@@ -487,7 +494,23 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256912-2026-04-14-549743_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Amaryllis Elsa QUEZADA SERRES",
+          "Fiona Heather Marie VANSTON",
+          "Florine GUERRERO",
+          "Hicham TOUILI-IDRISSI"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:05+00:00",
+    "source_url": "https://parltrack.eu/mep/256912"
+  }
 }

@@ -439,7 +439,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-34232-2025-09-24-494832_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -449,7 +450,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-34232-2025-09-24-494833_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0084",
@@ -459,7 +461,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-34232-2024-10-01-402766_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2042",
@@ -476,7 +479,8 @@
           "url": "https://howtheyvote.eu/votes/181566",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -486,7 +490,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-34232-2025-12-17-519251_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0202",
@@ -498,18 +503,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-34232-2024-09-11-396530_en.pdf",
       "votes": [
         {
-          "date": "2024-04-10",
-          "title": "Laying down additional procedural rules relating to the enforcement of Regulation (EU) 2016/679",
-          "url": "https://howtheyvote.eu/votes/167003",
-          "position": null
-        },
-        {
           "date": "2025-10-21",
           "title": "General Data Protection Regulation: additional procedural rules relating to the enforcement of the Regulation",
           "url": "https://howtheyvote.eu/votes/179820",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0321",
@@ -526,7 +526,8 @@
           "url": "https://howtheyvote.eu/votes/178336",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -536,7 +537,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-34232-2025-09-18-493121_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0172",
@@ -546,7 +548,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-34232-2025-11-05-504170_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -569,7 +572,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0542",
@@ -579,7 +583,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-34232-2025-12-17-519180_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -596,7 +601,42 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Georgi Yakov NENCHEV",
+          "Lidiya Rumenova SIMOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Janet PASHALIEVA-GOROVA",
+          "Kamen TODOROV",
+          "Stoyan SLAVOV",
+          "Yoan IVANOV"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "DIGITAL VENTURES LTD."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Elena BALABINA"
+        ]
+      }
+    ],
+    "updated": "2026-05-22T00:35:41+00:00",
+    "source_url": "https://parltrack.eu/mep/34232"
+  }
 }

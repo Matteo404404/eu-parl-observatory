@@ -461,7 +461,8 @@
           "url": "https://howtheyvote.eu/votes/181564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0413",
@@ -478,7 +479,36 @@
           "url": "https://howtheyvote.eu/votes/179804",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "LUKAS WOLFSJÄGER",
+          "Marlene Elisabeth STROEHM",
+          "Nathalie FELTES"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Anton PITZL",
+          "Georg RATH",
+          "Lukas KARNER-NEUMAYER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BDO AUSTRIA GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:03+00:00",
+    "source_url": "https://parltrack.eu/mep/197648"
+  }
 }

@@ -336,7 +336,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197647-2026-01-26-528226_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -359,7 +360,46 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dan Andrei TIMOFTE",
+          "Raluca-Daniela COVERCIN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Roxana-Teodora PATRUT"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Romulus-Catalin GEORGESCU",
+          "Ștefan Alexandru MANDU"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "EUROPEAN NETWORK MANAGEMENT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SLABACU"
+        ]
+      }
+    ],
+    "updated": "2026-04-29T00:31:28+00:00",
+    "source_url": "https://parltrack.eu/mep/197647"
+  }
 }

@@ -416,7 +416,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0387",
@@ -426,7 +427,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197402-2024-09-10-396223_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0387",
@@ -436,7 +438,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197402-2024-12-06-421679_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0101",
@@ -459,7 +462,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0155",
@@ -476,7 +480,8 @@
           "url": "https://howtheyvote.eu/votes/192445",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0404",
@@ -505,7 +510,8 @@
           "url": "https://howtheyvote.eu/votes/186921",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2015/0188",
@@ -522,7 +528,8 @@
           "url": "https://howtheyvote.eu/votes/171703",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0290",
@@ -539,7 +546,8 @@
           "url": "https://howtheyvote.eu/votes/177335",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0594",
@@ -549,7 +557,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197402-2026-01-16-525691_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0142",
@@ -559,7 +568,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197402-2026-04-08-547795_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0012",
@@ -569,7 +579,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197402-2026-03-11-540597_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0011",
@@ -579,7 +590,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197402-2026-03-11-540596_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0343",
@@ -589,7 +601,30 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197402-2026-06-01-560983_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALEXANDER PETER MUSKUS",
+          "Elin Maria ELFSTROM",
+          "Emil Cornelius KAELLQVIST",
+          "Jacob Nils Emil KAELLMAN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Anna Sofia Lovisa PALMGREN",
+          "Karl Dag ELFSTROM"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:29:47+00:00",
+    "source_url": "https://parltrack.eu/mep/197402"
+  }
 }

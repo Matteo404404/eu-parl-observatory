@@ -633,7 +633,8 @@
           "url": "https://howtheyvote.eu/votes/186380",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2042",
@@ -650,7 +651,8 @@
           "url": "https://howtheyvote.eu/votes/181566",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2118",
@@ -660,7 +662,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-10-15-499687_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2118",
@@ -670,7 +673,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2026-02-04-531584_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2118",
@@ -680,7 +684,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2026-03-05-539751_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -690,7 +695,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2026-05-19-559141_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0376",
@@ -700,14 +706,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-09-26-400850_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Amending the Directive on alternative dispute resolution for consumer disputes",
-          "url": "https://howtheyvote.eu/votes/166083",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0375",
@@ -717,14 +717,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-09-26-401043_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Discontinuation of the European ODR Platform",
-          "url": "https://howtheyvote.eu/votes/166086",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0124",
@@ -734,14 +728,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-09-26-400855_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-27",
-          "title": "Detergents and surfactants",
-          "url": "https://howtheyvote.eu/votes/164487",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0131",
@@ -751,7 +739,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-10-15-499683_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0375",
@@ -763,18 +752,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-11-18-416198_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Statute and funding of European political parties and foundations",
-          "url": "https://howtheyvote.eu/votes/147411",
-          "position": null
-        },
-        {
           "date": "2025-10-21",
           "title": "Statute and funding of European political parties and European political foundations",
           "url": "https://howtheyvote.eu/votes/179824",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0318",
@@ -791,7 +775,8 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0023",
@@ -808,7 +793,8 @@
           "url": "https://howtheyvote.eu/votes/178406",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2037",
@@ -825,7 +811,8 @@
           "url": "https://howtheyvote.eu/votes/177742",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0156",
@@ -835,14 +822,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2026-05-19-559097_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Establishing the Union Customs Code and the European Union Customs Authority, and repealing Regulation (EU) No 952/2013",
-          "url": "https://howtheyvote.eu/votes/166049",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Georgiana-Catalina HUSMAN",
+          "Iulia-Diana RACOVITA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Iulia Natalia IONIȚĂ",
+          "Lavinia LUKACSI",
+          "Mădălina Mariana CRISTEA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Red Marketing SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "D&C CONTA SRL"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:20+00:00",
+    "source_url": "https://parltrack.eu/mep/257115"
+  }
 }

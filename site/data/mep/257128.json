@@ -579,7 +579,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2026-02-05-529277_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -589,7 +590,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2025-12-16-516482_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0238",
@@ -599,7 +601,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2026-02-11-533070_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -616,7 +619,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2120",
@@ -633,7 +637,8 @@
           "url": "https://howtheyvote.eu/votes/190052",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2184",
@@ -643,7 +648,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2026-01-21-526797_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2038",
@@ -660,7 +666,8 @@
           "url": "https://howtheyvote.eu/votes/186909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0599",
@@ -677,7 +684,8 @@
           "url": "https://howtheyvote.eu/votes/169898",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2121",
@@ -694,7 +702,43 @@
           "url": "https://howtheyvote.eu/votes/178389",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ARLESIANA ELISA COSTANZO",
+          "FRANCESCA CREA",
+          "FRANCESCA OLIVETTO FACCHINETTO",
+          "GIANPIERO D'AMICIS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Chiara MINNITI",
+          "Francesca Immacolata BAGNATO",
+          "Michele GULLACE",
+          "Roberta MEDURI",
+          "Rosa GIULIVO",
+          "Sara BRACCIOROSSO",
+          "Simone LACAVA",
+          "Stefania ERACLINI",
+          "Ylenia MUSOLINO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Domenico PRIOLO"
+        ]
+      }
+    ],
+    "updated": "2026-06-07T00:28:38+00:00",
+    "source_url": "https://parltrack.eu/mep/257128"
+  }
 }

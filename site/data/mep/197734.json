@@ -132,5 +132,31 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandra KOTSOFITI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Christos ANGELOPOULOS",
+          "Eleni PETROPOULOU",
+          "Smaroula EFTHYMIOU-TSARA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Evangelia DIMOULIA"
+        ]
+      }
+    ],
+    "updated": "2026-02-12T00:29:03+00:00",
+    "source_url": "https://parltrack.eu/mep/197734"
+  }
 }

@@ -528,7 +528,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-05-29-560462_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -538,7 +539,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-12-11-516784_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -548,7 +550,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-02-538666_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -558,7 +561,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-11-18-508630_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -568,7 +572,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-20-543012_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0172",
@@ -578,7 +583,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-10-30-502756_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2074",
@@ -588,7 +594,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-10-22-501485_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0235",
@@ -598,7 +605,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-12-08-515800_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2052",
@@ -615,7 +623,8 @@
           "url": "https://howtheyvote.eu/votes/178500",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -638,7 +647,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -650,18 +660,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-10-30-475816_fr.pdf",
       "votes": [
         {
-          "date": "2025-10-08",
-          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
-          "url": "https://howtheyvote.eu/votes/179558",
-          "position": "FOR"
-        },
-        {
           "date": "2025-12-16",
           "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0399",
@@ -671,7 +676,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-04-30-553552_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0421",
@@ -681,7 +687,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-16-541475_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2014",
@@ -698,7 +705,8 @@
           "url": "https://howtheyvote.eu/votes/177739",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2040",
@@ -715,7 +723,8 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2666",
@@ -725,7 +734,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-04-14-456064_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2125",
@@ -742,7 +752,8 @@
           "url": "https://howtheyvote.eu/votes/181339",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0391",
@@ -752,7 +763,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-16-541473_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0393",
@@ -762,7 +774,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-17-542625_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Quentin LIMONGI",
+          "Thomas Alert DU CHALARD DE TAVEAU"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Franck MANDAROUX",
+          "Georges-Henri MOREAU",
+          "Thibault KERLIRZIN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EXPERTELIA OUEST CONSEIL"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:35+00:00",
+    "source_url": "https://parltrack.eu/mep/197691"
+  }
 }

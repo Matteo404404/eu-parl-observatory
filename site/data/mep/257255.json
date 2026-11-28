@@ -484,7 +484,8 @@
           "url": "https://howtheyvote.eu/votes/175252",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2090",
@@ -501,7 +502,8 @@
           "url": "https://howtheyvote.eu/votes/182511",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0847",
@@ -511,7 +513,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257255-2026-02-25-537713_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0103",
@@ -528,7 +531,8 @@
           "url": "https://howtheyvote.eu/votes/182483",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -540,18 +544,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257255-2025-10-13-498861_en.pdf",
       "votes": [
         {
-          "date": "2025-10-08",
-          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
-          "url": "https://howtheyvote.eu/votes/179558",
-          "position": "FOR"
-        },
-        {
           "date": "2025-12-16",
           "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0417",
@@ -561,7 +560,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257255-2026-03-05-539652_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2110",
@@ -578,7 +578,8 @@
           "url": "https://howtheyvote.eu/votes/186518",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2167",
@@ -595,7 +596,8 @@
           "url": "https://howtheyvote.eu/votes/192602",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0319",
@@ -605,14 +607,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257255-2025-10-13-498853_en.pdf",
-      "votes": [
-        {
-          "date": "2025-10-08",
-          "title": "Strengthening of the position of farmers in the food supply chain",
-          "url": "https://howtheyvote.eu/votes/179275",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0319",
@@ -622,14 +618,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257255-2026-02-25-537715_en.pdf",
-      "votes": [
-        {
-          "date": "2025-10-08",
-          "title": "Strengthening of the position of farmers in the food supply chain",
-          "url": "https://howtheyvote.eu/votes/179275",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0237",
@@ -639,7 +629,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257255-2026-03-05-539654_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0413",
@@ -656,7 +647,8 @@
           "url": "https://howtheyvote.eu/votes/179804",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2017",
@@ -673,7 +665,8 @@
           "url": "https://howtheyvote.eu/votes/177723",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2021",
@@ -690,7 +683,8 @@
           "url": "https://howtheyvote.eu/votes/177814",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0260",
@@ -713,7 +707,39 @@
           "url": "https://howtheyvote.eu/votes/192473",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Marina ANTONOVA",
+          "Radomir Vladimirov RALEV"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Viktoria MARINOVA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "ADLINE EOOD"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "DZZD DOMINATOR"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:29:30+00:00",
+    "source_url": "https://parltrack.eu/mep/257255"
+  }
 }

@@ -360,7 +360,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0071",
@@ -383,7 +384,8 @@
           "url": "https://howtheyvote.eu/votes/177337",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2022",
@@ -400,7 +402,43 @@
           "url": "https://howtheyvote.eu/votes/175563",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Agota-Dorottya DEMETER",
+          "Eszter KUCSINKA",
+          "Fanni SÁRKÁNY"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AKOS BENCE GAT",
+          "Beatrix VAJNA-SALFAI",
+          "Imola VÁRHELYINÉ HORVÁTH",
+          "Sebestyén Máté TÉR"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Bence Zsolt ROZGONYI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EUROLIV KFT."
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:25:45+00:00",
+    "source_url": "https://parltrack.eu/mep/28150"
+  }
 }

@@ -311,7 +311,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257087-2026-03-04-539278_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -321,7 +322,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257087-2025-12-02-512653_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0326",
@@ -338,7 +340,8 @@
           "url": "https://howtheyvote.eu/votes/182470",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0318",
@@ -355,7 +358,8 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2134",
@@ -365,7 +369,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257087-2025-11-03-503311_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2009",
@@ -382,7 +387,39 @@
           "url": "https://howtheyvote.eu/votes/178397",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Eva Cecilia Johanna EMILSSON",
+          "Hedda Matilda FREDMARK",
+          "IDA MARIA LIMBÄCK",
+          "Joel Mattias GÖTHBERG",
+          "LARS TOBIAS ÖHGREN JOHANSSON",
+          "Lina Linnea HAMMARSTRÖM",
+          "Linnea Eva Sofia ENGLUND DAVIDSSON",
+          "Lisen Anna Maria BOSTRÖM",
+          "Matilda Gry SJÖLIN SKOG",
+          "Miguel Eduardo LARGO VERGARA",
+          "Mimmi Åsa Charlotta ODIN EKMAN",
+          "Moa Elin Ellinor JOHANSSON",
+          "Muna MOHAMUD AHMED",
+          "Per Johan HILMERSSON",
+          "Sam Damian FAKHRAIE ARDEKANI",
+          "Sara Margareta ÅBERG",
+          "Shaho Pishko SHAMSI",
+          "Shiva SAMADI",
+          "Tamar KHATCHADOURIAN",
+          "Zeynep Dilek KARASIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:51+00:00",
+    "source_url": "https://parltrack.eu/mep/257087"
+  }
 }

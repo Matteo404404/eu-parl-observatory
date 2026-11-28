@@ -718,7 +718,65 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96756-2026-05-06-555859_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the vice-presidency",
+        "names": [
+          "Jill MAASSEN",
+          "Patrick SANDMANN"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Claudia Gerda HOFFMANN",
+          "LEONIE HANSEN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Clémence Marie Rita HAAS",
+          "Ievgeniia RAZUMKOVA DUFOUR",
+          "Julie Katharina FELDER",
+          "Nikolas Christian GENÄHR",
+          "SIMON RICHARD LAMPE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Florian-Paul WEYAND",
+          "Sandra ESSER"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "THEKLA BAUWENS"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-05-07T22:36:57+00:00",
+    "source_url": "https://parltrack.eu/mep/96756"
+  }
 }

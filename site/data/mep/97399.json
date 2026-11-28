@@ -383,7 +383,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97399-2026-05-20-559347_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0408",
@@ -400,7 +401,8 @@
           "url": "https://howtheyvote.eu/votes/186380",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0362",
@@ -410,7 +412,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97399-2026-02-25-536349_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2030",
@@ -433,7 +436,8 @@
           "url": "https://howtheyvote.eu/votes/179841",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -443,7 +447,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97399-2026-03-05-539277_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -460,7 +465,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2237",
@@ -477,7 +483,8 @@
           "url": "https://howtheyvote.eu/votes/190051",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0805",
@@ -487,7 +494,24 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97399-2025-06-20-473263_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Brendan George Simon VAN MIL",
+          "Emma-Sophie Charlotte Elisabeth Joël EKELMANS",
+          "Hendrik Johan VAN EGMOND",
+          "Max Otto RUNGE",
+          "Meike MAY"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:45:31+00:00",
+    "source_url": "https://parltrack.eu/mep/97399"
+  }
 }

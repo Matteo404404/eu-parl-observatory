@@ -373,7 +373,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204129-2026-03-13-541151_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -383,7 +384,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204129-2026-02-01-529649_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -393,7 +395,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204129-2026-02-01-529650_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2120",
@@ -410,7 +413,8 @@
           "url": "https://howtheyvote.eu/votes/190052",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2120",
@@ -427,7 +431,8 @@
           "url": "https://howtheyvote.eu/votes/178281",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0435",
@@ -450,7 +455,43 @@
           "url": "https://howtheyvote.eu/votes/186091",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Filip KAVRAN",
+          "Hrvoje PLEIC",
+          "KLARA KATIČIĆ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Helena ZIDARIC",
+          "Josip KARDUM",
+          "Josip PERISA",
+          "Nives JURIC"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "PREINDL MEDIA, VL. INES PREINDL RADISIC"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ZENIM PROMET D.O.O."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:18+00:00",
+    "source_url": "https://parltrack.eu/mep/204129"
+  }
 }

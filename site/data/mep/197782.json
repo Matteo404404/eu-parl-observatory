@@ -545,7 +545,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2026-01-15-525430_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0039",
@@ -568,7 +569,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -578,7 +580,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2025-10-28-502222_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -588,7 +591,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2025-11-04-503544_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -598,7 +602,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2025-11-04-503637_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0418",
@@ -608,7 +613,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2026-02-23-536354_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -618,7 +624,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2026-02-23-536353_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0385",
@@ -628,7 +635,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2026-02-18-535747_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -638,7 +646,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2026-01-15-525431_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -648,7 +657,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197782-2026-01-15-525429_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -671,7 +681,62 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Barbara BOSMA",
+          "BÉLA BEN HULSMAN",
+          "Charlotte Margriet SMILDE",
+          "Durmus Ali YURTSEVEN",
+          "Fleur DIEPSTRATEN",
+          "Jef VAN CLEYNENBREUGEL",
+          "Jesse Willem VAN DER MEULEN",
+          "Joeri Petronel Josef MAAS",
+          "LILIAN GONÇALVES SIMÕES",
+          "Matthew William HOGARTH",
+          "Merel BLAAUW",
+          "Murielle Pernille POSTHUMA",
+          "Nadine Daphne VAN DER WOLK",
+          "Piet Hajo RUIG",
+          "SOPHIE CATHERINE EVÉ VAN DE WEG",
+          "Susanne Camille STEVENHAGEN",
+          "Tim Cornelis MATTHIJSEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Henderikus Joannes- Henri GEERTS"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Kenville Sergio KLEINMOEDIG",
+          "Razia GAZIETA",
+          "Tom DE BRUIJN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "TIMMERMANS ACCOUNTANCY"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "TIMMERMANS ACCOUNTANCY"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:36+00:00",
+    "source_url": "https://parltrack.eu/mep/197782"
+  }
 }

@@ -637,7 +637,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2026-01-19-526557_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -647,7 +648,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2026-01-19-526559_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2079",
@@ -664,7 +666,8 @@
           "url": "https://howtheyvote.eu/votes/175594",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0133",
@@ -674,7 +677,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-10-09-498375_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0134",
@@ -684,7 +688,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-10-09-498377_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -694,7 +699,58 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2026-03-09-540121_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALEJANDRO CORDERO RODRIGUEZ",
+          "Constantin Alexander Johannes TREULEBEN-VON GANS",
+          "Leonie DECKER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Julie Katharina FELDER",
+          "Nikolas Christian GENÄHR",
+          "SIMON RICHARD LAMPE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jessica Sophia SIBER",
+          "Michael KIENZLER",
+          "Pascal SCHWARZ"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RECHTSANWALT CHRISTIAN ABERLE"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-05-20T00:33:14+00:00",
+    "source_url": "https://parltrack.eu/mep/28223"
+  }
 }

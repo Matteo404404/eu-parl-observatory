@@ -501,7 +501,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-05-08-461173_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0112",
@@ -511,14 +512,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2024-10-07-404739_es.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Early intervention measures, conditions for resolution and financing of resolution action (BRRD3)",
-          "url": "https://howtheyvote.eu/votes/168493",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0115",
@@ -528,14 +523,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2024-10-07-404740_es.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Scope of deposit protection, use of deposit guarantee schemes funds, cross-border cooperation, and transparency (DGSD2)",
-          "url": "https://howtheyvote.eu/votes/168569",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0130",
@@ -545,7 +534,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-09-29-495811_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -555,7 +545,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-12-17-519112_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -572,7 +563,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -589,7 +581,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2049",
@@ -606,7 +599,8 @@
           "url": "https://howtheyvote.eu/votes/183108",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -616,7 +610,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-09-29-495814_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2072",
@@ -633,7 +628,8 @@
           "url": "https://howtheyvote.eu/votes/181544",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2072",
@@ -650,7 +646,8 @@
           "url": "https://howtheyvote.eu/votes/181544",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0158",
@@ -662,18 +659,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-06-13-471914_es.pdf",
       "votes": [
         {
-          "date": "2023-11-22",
-          "title": "VAT rules relating to taxable persons who facilitate distance sales of imported goods and the application of the special scheme for distance sales of goods imported from third territories or third countries and special arrangements for declaration and payment of import VAT",
-          "url": "https://howtheyvote.eu/votes/160061",
-          "position": null
-        },
-        {
           "date": "2025-07-08",
           "title": "VAT: taxable persons, special scheme and special arrangements for declaration and payment, relating to distance sales of imported goods",
           "url": "https://howtheyvote.eu/votes/177665",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2078",
@@ -690,7 +682,8 @@
           "url": "https://howtheyvote.eu/votes/177229",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -700,7 +693,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2026-02-11-533466_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2009",
@@ -717,7 +711,59 @@
           "url": "https://howtheyvote.eu/votes/178397",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alicia SORLI YUSTE",
+          "Alvaro PAVON ROMERO",
+          "Arturo VILLARROYA GONZÁLEZ",
+          "BIBIANA CARRETO PÉREZ BARBADILLO",
+          "CARLOS CAMPILLO PEREZ",
+          "CECILIA MARIA NIETO EGIDO",
+          "Carla Alejandra SARABIA VILLAR",
+          "Carlos CASTILLO MARTIN",
+          "Fernando Jose NUNEZ-ROBRES PATINO",
+          "IGNACIO CAMPILLO PEREZ",
+          "Ivan DE VARGAS PAPADOPULOS",
+          "Ivan PIÑA BLANCO",
+          "JAVIER RAFAEL SANCHEZ VILLALBA",
+          "Javier POZA LLORENTE",
+          "Jorge MARTINEZ GALVAN",
+          "Jose Manuel DIEZ YSASI",
+          "MARIA CHECA SESMERO",
+          "Maria del Rocio OYA NAVARRO",
+          "Miguel GARCIA PICAZO",
+          "PAULA PEREZ RUBIO",
+          "Pablo ZUAZO PRADEL",
+          "RAFAEL NAVAS ESLAVA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Alfonso IRIARTE MUNOZ-SECA",
+          "Fernando PAZ CRISTOBAL",
+          "Jimena BAÑUELOS SANTAMARIA",
+          "Jose Maria SANCHEZ GARCIA",
+          "Juan FONTAN LUCIO-VILLEGAS",
+          "Paula Bernardina HIDALGO DE LA CRUZ",
+          "Yolanda ALMAGRO ALCANTARA"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "MAJER CONSULTING SL"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:48:26+00:00",
+    "source_url": "https://parltrack.eu/mep/257029"
+  }
 }

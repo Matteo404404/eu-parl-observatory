@@ -391,7 +391,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256986-2026-02-26-538002_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -401,7 +402,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256986-2025-11-26-511152_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -418,7 +420,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -428,7 +431,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256986-2026-01-28-527264_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -445,7 +449,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -462,7 +467,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2167",
@@ -479,7 +485,37 @@
           "url": "https://howtheyvote.eu/votes/192602",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexios PISINOS",
+          "Panayiotis PANTELIDES"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gloria ARGYROU",
+          "Konstantinos MAVRI",
+          "Leontios CHRISTODOULOU",
+          "Marios CONSTANTINOU",
+          "Mikaella MELANIDOU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Kyriakos CHRISTOFIDES"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:05:03+00:00",
+    "source_url": "https://parltrack.eu/mep/256986"
+  }
 }

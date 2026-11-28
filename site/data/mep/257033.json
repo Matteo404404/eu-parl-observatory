@@ -305,7 +305,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257033-2025-09-08-490346_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0040",
@@ -322,7 +323,8 @@
           "url": "https://howtheyvote.eu/votes/181522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0085",
@@ -332,7 +334,22 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257033-2026-06-09-565333_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anne Viola Ulrica Maria HELGESSON WAMMEN-JENSEN",
+          "Ludvig VRAADAL",
+          "SIGNE HAUGAARD SIMONSEN"
+        ]
+      }
+    ],
+    "updated": "2026-06-11T00:26:00+00:00",
+    "source_url": "https://parltrack.eu/mep/257033"
+  }
 }

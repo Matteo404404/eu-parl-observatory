@@ -287,7 +287,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2180",
@@ -297,7 +298,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256863-2026-02-26-538023_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -307,7 +309,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256863-2026-01-07-522120_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2209",
@@ -324,7 +327,54 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anikó MAKKAI-KOVÁCS",
+          "DÁNIEL BALOGH",
+          "MILÁN CMARITS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "DÓRA GREFF",
+          "Flora Monozlai",
+          "Márton Ádám HAJDU"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "BARNA VAJK MÉSZÁROS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Kompasz Strategiai es Kommunikacios kft"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SZ&Partners Korlátolt Felelősségű Társaság"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "SZ&Partners Korlátolt Felelősségű Társaság"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:13+00:00",
+    "source_url": "https://parltrack.eu/mep/256863"
+  }
 }

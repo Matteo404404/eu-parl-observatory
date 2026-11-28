@@ -739,7 +739,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -756,7 +757,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -773,7 +775,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2021",
@@ -802,7 +805,8 @@
           "url": "https://howtheyvote.eu/votes/179934",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2020",
@@ -819,7 +823,8 @@
           "url": "https://howtheyvote.eu/votes/175116",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2044",
@@ -829,7 +834,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197426-2025-02-21-442329_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2067",
@@ -846,7 +852,8 @@
           "url": "https://howtheyvote.eu/votes/177027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2262",
@@ -863,7 +870,8 @@
           "url": "https://howtheyvote.eu/votes/189909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2262",
@@ -880,7 +888,8 @@
           "url": "https://howtheyvote.eu/votes/189909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2243",
@@ -897,7 +906,8 @@
           "url": "https://howtheyvote.eu/votes/186645",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2243",
@@ -914,7 +924,8 @@
           "url": "https://howtheyvote.eu/votes/186645",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0372",
@@ -926,18 +937,70 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197426-2024-10-20-407257_de.pdf",
       "votes": [
         {
-          "date": "2023-02-14",
-          "title": "Electoral rights of mobile Union citizens in European Parliament elections",
-          "url": "https://howtheyvote.eu/votes/152552",
-          "position": "FOR"
-        },
-        {
           "date": "2025-06-17",
           "title": "Electoral rights of mobile Union citizens in European Parliament elections",
           "url": "https://howtheyvote.eu/votes/177034",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Gina BRAUN-FRIDERICI",
+          "JULIUS PETER REICHEL",
+          "Samuel Alois Abraham GLAAB"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Julie Katharina FELDER",
+          "Nikolas Christian GENÄHR",
+          "SIMON RICHARD LAMPE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Frederik PECHAN",
+          "Jonathan STEIL",
+          "Torsten SCHELD",
+          "YEHEZKIEL DAYEN JULIO LASUT"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "FIRSTGRADE Libertus-Schotte GbR"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:29:17+00:00",
+    "source_url": "https://parltrack.eu/mep/197426"
+  }
 }

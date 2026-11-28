@@ -228,7 +228,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-112748-2026-03-12-540912_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0409",
@@ -238,7 +239,39 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-112748-2026-03-12-540913_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Fran STOJAKOVIC",
+          "Nikolina BRKOVIC STANCHEVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Svetozar SARKANJAC"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "WEB j.d.o.o."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BUGA d.o.o."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:17+00:00",
+    "source_url": "https://parltrack.eu/mep/112748"
+  }
 }

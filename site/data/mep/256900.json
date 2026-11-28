@@ -162,5 +162,19 @@
     ],
     "paid_events": 4
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandre Simon ISRAEL",
+          "Carola Johanna EKLUNDH",
+          "James William HOLLAND"
+        ]
+      }
+    ],
+    "updated": "2026-04-15T00:27:42+00:00",
+    "source_url": "https://parltrack.eu/mep/256900"
+  }
 }

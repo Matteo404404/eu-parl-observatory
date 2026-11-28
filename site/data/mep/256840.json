@@ -460,7 +460,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0078",
@@ -470,7 +471,35 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256840-2026-05-04-553902_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anna URBANOVÁ",
+          "Michal KOVARIK",
+          "Pavel TREJBAL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Adam HOLUB",
+          "Jan TLAMYCHA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jan PEKAREK"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:44:05+00:00",
+    "source_url": "https://parltrack.eu/mep/256840"
+  }
 }

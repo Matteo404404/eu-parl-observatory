@@ -541,7 +541,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24942-2026-01-29-529097_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -551,7 +552,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24942-2026-04-19-550499_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0198",
@@ -561,7 +563,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24942-2024-11-16-415245_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0245",
@@ -584,7 +587,8 @@
           "url": "https://howtheyvote.eu/votes/177334",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2114",
@@ -601,7 +605,8 @@
           "url": "https://howtheyvote.eu/votes/179295",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2010",
@@ -611,7 +616,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24942-2025-10-20-501053_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0246",
@@ -621,7 +627,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24942-2025-12-22-520093_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -631,7 +638,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24942-2026-02-02-530014_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0259",
@@ -641,7 +649,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24942-2026-03-02-538761_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0259",
@@ -651,7 +660,41 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24942-2026-03-03-539207_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Duran MATAMOROS MESTRE",
+          "Luis Antonio VILACHA FERNANDEZ",
+          "Oriol CASES VILA",
+          "VIOLETA CHOUCIÑO VEIGA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Maria Pilar MARTINEZ VAZQUEZ"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Anton LEZCANO GONZALEZ"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "MES ADVOCATS I GESTIO SLP"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:40+00:00",
+    "source_url": "https://parltrack.eu/mep/24942"
+  }
 }

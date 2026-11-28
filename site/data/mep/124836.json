@@ -388,7 +388,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124836-2026-03-27-545077_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -398,7 +399,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124836-2026-02-03-530910_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0448",
@@ -408,7 +410,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124836-2024-09-17-397845_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0448",
@@ -418,7 +421,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124836-2024-09-19-397844_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -441,7 +445,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0232",
@@ -453,18 +458,48 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124836-2024-09-20-398609_de.pdf",
       "votes": [
         {
-          "date": "2024-04-10",
-          "title": "Soil Monitoring and Resilience (Soil Monitoring Directive)",
-          "url": "https://howtheyvote.eu/votes/167486",
-          "position": "FOR"
-        },
-        {
           "date": "2025-10-23",
           "title": "Soil Monitoring and Resilience (Soil Monitoring Law)",
           "url": "https://howtheyvote.eu/votes/180520",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Gina HORST",
+          "Paul Jonas ESCHENBURG",
+          "Verena ORGLER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Angelika SCHARTEL",
+          "Judith SCHAEFER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ASWR Steuerberatungsgesellschaft mbH & Co. KG"
+        ]
+      }
+    ],
+    "updated": "2026-05-29T00:39:44+00:00",
+    "source_url": "https://parltrack.eu/mep/124836"
+  }
 }

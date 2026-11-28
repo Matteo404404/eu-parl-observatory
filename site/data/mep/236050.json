@@ -660,7 +660,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -670,7 +671,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-236050-2026-03-16-541399_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0238",
@@ -680,7 +682,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-236050-2026-03-19-542871_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2184",
@@ -690,7 +693,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-236050-2026-01-21-526782_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0073",
@@ -707,7 +711,8 @@
           "url": "https://howtheyvote.eu/votes/189916",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2016/0397",
@@ -717,7 +722,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-236050-2024-09-30-402356_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2041",
@@ -727,7 +733,39 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-236050-2026-04-28-553188_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandre José Pierre PALIX"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jerome COCHET",
+          "Valérie BOCHET"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:48+00:00",
+    "source_url": "https://parltrack.eu/mep/236050"
+  }
 }

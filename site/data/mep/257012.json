@@ -514,7 +514,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -524,7 +525,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2026-01-30-529497_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -534,7 +536,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-12-09-515995_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0187",
@@ -551,7 +554,8 @@
           "url": "https://howtheyvote.eu/votes/173708",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0329",
@@ -561,7 +565,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2024-09-30-402320_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0540",
@@ -571,7 +576,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2026-02-09-532200_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -588,7 +594,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -605,7 +612,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0371",
@@ -622,7 +630,8 @@
           "url": "https://howtheyvote.eu/votes/179213",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0059",
@@ -639,7 +648,8 @@
           "url": "https://howtheyvote.eu/votes/189597",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2120",
@@ -656,7 +666,8 @@
           "url": "https://howtheyvote.eu/votes/178281",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -673,7 +684,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -683,7 +695,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-05-26-466206_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0305",
@@ -700,7 +713,8 @@
           "url": "https://howtheyvote.eu/votes/183058",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2060",
@@ -717,7 +731,36 @@
           "url": "https://howtheyvote.eu/votes/181520",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alfredo ALMENDRO MARTINEZ",
+          "Clara SANCHEZ-CALERO MORALES",
+          "Pedro CHAVES GIRALDOS",
+          "Rosa VALIENTE ARGUDO",
+          "Tarek ARABI BUSTOS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jose Antonio CASTRO ROMAN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "A QUO S. COOP. MAD."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:31+00:00",
+    "source_url": "https://parltrack.eu/mep/257012"
+  }
 }

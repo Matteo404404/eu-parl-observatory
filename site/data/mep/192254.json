@@ -498,7 +498,8 @@
           "url": "https://howtheyvote.eu/votes/181566",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0441",
@@ -508,14 +509,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-192254-2026-04-24-552212_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Measures to facilitate consular protection for unrepresented citizens of the Union in third countries",
-          "url": "https://howtheyvote.eu/votes/168631",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0315",
@@ -532,7 +527,8 @@
           "url": "https://howtheyvote.eu/votes/177650",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0670",
@@ -542,7 +538,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-192254-2024-11-14-414975_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0670",
@@ -552,7 +549,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-192254-2024-11-15-415113_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0329",
@@ -562,7 +560,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-192254-2024-09-23-398916_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0248",
@@ -572,7 +571,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-192254-2024-12-04-420488_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0248",
@@ -582,7 +582,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-192254-2026-02-20-536143_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2044",
@@ -592,7 +593,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-192254-2025-03-14-448074_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2067",
@@ -609,7 +611,8 @@
           "url": "https://howtheyvote.eu/votes/177027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0900",
@@ -626,7 +629,8 @@
           "url": "https://howtheyvote.eu/votes/191581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0900",
@@ -643,7 +647,8 @@
           "url": "https://howtheyvote.eu/votes/191581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2262",
@@ -660,7 +665,8 @@
           "url": "https://howtheyvote.eu/votes/189909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2012",
@@ -677,7 +683,8 @@
           "url": "https://howtheyvote.eu/votes/178399",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0059",
@@ -694,7 +701,8 @@
           "url": "https://howtheyvote.eu/votes/189597",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2135",
@@ -711,7 +719,8 @@
           "url": "https://howtheyvote.eu/votes/190917",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0372",
@@ -723,18 +732,33 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-192254-2024-11-07-413147_en.pdf",
       "votes": [
         {
-          "date": "2023-02-14",
-          "title": "Electoral rights of mobile Union citizens in European Parliament elections",
-          "url": "https://howtheyvote.eu/votes/152552",
-          "position": null
-        },
-        {
           "date": "2025-06-17",
           "title": "Electoral rights of mobile Union citizens in European Parliament elections",
           "url": "https://howtheyvote.eu/votes/177034",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Angelika Maria HAGELOCH"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Clariana Veronica TORRES MATHEOLI",
+          "Paul Maria Johan Robert BELIEN",
+          "Xavier Victor E EVERAERT"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:02+00:00",
+    "source_url": "https://parltrack.eu/mep/192254"
+  }
 }

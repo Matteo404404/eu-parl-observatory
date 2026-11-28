@@ -563,7 +563,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -580,7 +581,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2048",
@@ -597,7 +599,8 @@
           "url": "https://howtheyvote.eu/votes/180953",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2049",
@@ -614,7 +617,8 @@
           "url": "https://howtheyvote.eu/votes/183108",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2239",
@@ -631,7 +635,8 @@
           "url": "https://howtheyvote.eu/votes/190564",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -641,7 +646,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257060-2025-12-02-512787_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2004",
@@ -651,7 +657,51 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257060-2026-04-15-549929_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dominik Piotr ŁAGOWSKI",
+          "Jakub Wojciech PIASECKI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Dawid Nahajowski"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Damian WALCZYK",
+          "Iwona SUS",
+          "Kamil STELMACH",
+          "Kamila MAZUR",
+          "Krzysztof PLACZEK",
+          "Marek Tomasz MAZUR"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "ALL IN AGENCY SPÓŁKA Z. O.O.",
+          "Simon PORTER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Irena PALKA"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:29:41+00:00",
+    "source_url": "https://parltrack.eu/mep/257060"
+  }
 }

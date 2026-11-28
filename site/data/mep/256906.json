@@ -480,7 +480,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256906-2026-03-10-540251_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -490,7 +491,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256906-2026-03-10-540250_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -500,7 +502,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256906-2026-03-19-543040_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2142",
@@ -517,7 +520,8 @@
           "url": "https://howtheyvote.eu/votes/182510",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0199",
@@ -527,7 +531,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256906-2025-10-07-497658_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0224",
@@ -537,7 +542,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256906-2025-10-07-497654_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0214",
@@ -547,7 +553,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256906-2025-10-07-497656_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0215",
@@ -557,7 +564,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256906-2025-10-07-497661_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0219",
@@ -567,7 +575,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256906-2025-10-07-497826_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "HUGO JOAO-VICTOR PEREIRA",
+          "Jean-Christophe PARIS",
+          "Julianne Marie AUBERTOT"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Charles KERIVEL",
+          "Maxime Charles-Albert Francois HERRMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Laurianne PÉRIÉ"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SAS LIMONGI CONSEIL"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:12+00:00",
+    "source_url": "https://parltrack.eu/mep/256906"
+  }
 }

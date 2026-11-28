@@ -658,7 +658,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197433-2026-02-12-533533_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -668,7 +669,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197433-2026-01-19-526526_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -678,7 +680,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197433-2025-04-15-456347_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0245",
@@ -688,7 +691,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197433-2024-09-19-398440_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2059",
@@ -698,7 +702,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197433-2025-04-15-456344_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2059",
@@ -708,7 +713,44 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197433-2025-04-15-456349_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Annika MEMMEL",
+          "Simina-Andreea MCDONAGH-DIȚ",
+          "Victoria ROYSTON"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Luca GERHARZ",
+          "Nils CLAASEN",
+          "Tale Marie MEIS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:48+00:00",
+    "source_url": "https://parltrack.eu/mep/197433"
+  }
 }

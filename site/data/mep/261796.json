@@ -487,7 +487,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2026-02-25-537621_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -504,7 +505,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -521,7 +523,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -531,7 +534,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2026-02-25-537610_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -541,7 +545,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2024-11-08-413453_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -558,7 +563,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0106",
@@ -568,7 +574,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-12-02-512756_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0349",
@@ -578,7 +585,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2026-02-16-534141_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2120",
@@ -595,7 +603,8 @@
           "url": "https://howtheyvote.eu/votes/178281",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2654",
@@ -612,7 +621,8 @@
           "url": "https://howtheyvote.eu/votes/179617",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2131",
@@ -629,7 +639,8 @@
           "url": "https://howtheyvote.eu/votes/183122",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0090",
@@ -646,7 +657,8 @@
           "url": "https://howtheyvote.eu/votes/180954",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2183",
@@ -663,7 +675,40 @@
           "url": "https://howtheyvote.eu/votes/186089",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Elisa MONNIER",
+          "Lucas Léon René LANGRENEZ",
+          "Mayol Marie Jean Wulfran BOUDOUX D'HAUTEFEUILLE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Marie-Nathalie LEGRAND-GONCALVES"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:11+00:00",
+    "source_url": "https://parltrack.eu/mep/261796"
+  }
 }

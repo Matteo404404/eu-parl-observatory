@@ -294,7 +294,8 @@
           "url": "https://howtheyvote.eu/votes/181522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0326",
@@ -311,7 +312,8 @@
           "url": "https://howtheyvote.eu/votes/182470",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -321,7 +323,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2026-02-12-533571_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -331,7 +334,34 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2025-10-16-499876_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Aku Aleksei Joakim AARVA",
+          "Sara Emma Pauliina ANTTILA",
+          "Torlach Richard GRANT"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Petra Pauliina JARVIMAA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RVA K.A. KOSKISEN TILI"
+        ]
+      }
+    ],
+    "updated": "2026-04-19T00:30:10+00:00",
+    "source_url": "https://parltrack.eu/mep/98219"
+  }
 }

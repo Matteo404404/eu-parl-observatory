@@ -1039,7 +1039,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-03-09-540160_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0265",
@@ -1049,7 +1050,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-02-13-533732_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0039",
@@ -1072,7 +1074,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0158",
@@ -1089,7 +1092,8 @@
           "url": "https://howtheyvote.eu/votes/177666",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -1099,7 +1103,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-02-19-535884_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -1116,7 +1121,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -1133,7 +1139,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -1143,7 +1150,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-03-04-539312_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -1153,7 +1161,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-04-07-547644_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0311",
@@ -1163,7 +1172,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-12-17-519113_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0312",
@@ -1173,7 +1183,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-12-17-519116_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -1190,7 +1201,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -1213,7 +1225,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -1225,18 +1238,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-11-03-503121_en.pdf",
       "votes": [
         {
-          "date": "2025-10-22",
-          "title": "General budget of the European Union for the financial year 2026 – all sections",
-          "url": "https://howtheyvote.eu/votes/180153",
-          "position": "FOR"
-        },
-        {
           "date": "2025-11-26",
           "title": "2026 budgetary procedure: joint text",
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/2220",
@@ -1246,14 +1254,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2024-07-24-388519_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Guidelines for the 2025 Budget – Section III",
-          "url": "https://howtheyvote.eu/votes/166131",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2108",
@@ -1270,7 +1272,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -1280,7 +1283,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-03-04-539308_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -1290,7 +1294,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-03-04-539319_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -1300,7 +1305,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-05-04-554200_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0574",
@@ -1310,7 +1316,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-11-12-507028_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0238",
@@ -1320,7 +1327,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-01-20-526843_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0238",
@@ -1330,7 +1338,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-03-05-539741_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0238",
@@ -1340,7 +1349,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-05-04-554196_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0544",
@@ -1350,7 +1360,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-04-07-547645_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0321",
@@ -1367,7 +1378,8 @@
           "url": "https://howtheyvote.eu/votes/180663",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0321",
@@ -1384,7 +1396,8 @@
           "url": "https://howtheyvote.eu/votes/180663",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0348",
@@ -1394,7 +1407,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-02-13-533731_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2210",
@@ -1404,7 +1418,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-12-12-516978_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2106",
@@ -1421,7 +1436,8 @@
           "url": "https://howtheyvote.eu/votes/178400",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0326",
@@ -1438,7 +1454,8 @@
           "url": "https://howtheyvote.eu/votes/182470",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -1461,7 +1478,8 @@
           "url": "https://howtheyvote.eu/votes/189581",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0260",
@@ -1484,7 +1502,8 @@
           "url": "https://howtheyvote.eu/votes/189596",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -1494,7 +1513,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2026-04-30-553627_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2116",
@@ -1511,7 +1531,8 @@
           "url": "https://howtheyvote.eu/votes/178731",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2116",
@@ -1528,7 +1549,8 @@
           "url": "https://howtheyvote.eu/votes/178731",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2134",
@@ -1538,7 +1560,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-10-29-502529_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2249",
@@ -1548,7 +1571,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-12-12-516972_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0071",
@@ -1558,14 +1582,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-04-02-452944_en.pdf",
-      "votes": [
-        {
-          "date": "2023-04-19",
-          "title": "Methods and procedure for making available own resources based on the Emissions Trading System, the Carbon Border Adjustment Mechanism and reallocated profits and on the measures to meet cash requirements",
-          "url": "https://howtheyvote.eu/votes/154192",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0580",
@@ -1575,7 +1593,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-11-12-506865_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0581",
@@ -1585,7 +1604,43 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197448-2025-11-12-506866_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jonas Roland ILLIGMANN",
+          "Lydia KOŘINEK",
+          "Tamara VAGNER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Cataldo CARUSO",
+          "Stefanie Gabi SIFFT"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Julius SILBERNAGEL",
+          "Leon MEYER",
+          "Matthias ULLRICH"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:34+00:00",
+    "source_url": "https://parltrack.eu/mep/197448"
+  }
 }

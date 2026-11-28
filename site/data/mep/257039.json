@@ -407,7 +407,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257039-2026-01-28-528967_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -417,7 +418,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257039-2026-01-16-525772_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2130",
@@ -427,7 +429,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257039-2026-01-28-523529_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2130",
@@ -437,7 +440,55 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257039-2026-03-06-540023_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "AMALIA ANAYA DELGADO",
+          "RAFAEL HERACLIO LOPEZ JIMENEZ",
+          "SOFIA BARAHONA SANCHEZ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ALEJANDRO TRUJILLO SUÁREZ",
+          "ANA LETICIA ARENAS CONDE BANDRES",
+          "ANTONIO ALBALADEJO ROMAN",
+          "Adrian LOPEZ LIJO",
+          "Alejandro LOPEZ HERNANDEZ",
+          "Annibale FERRINI",
+          "CRISTINA DE RAMON ORTIZ",
+          "Carolina PEREZ SAN GREGORIO",
+          "Diego VIUDEZ PÉREZ",
+          "IGNACIO DE LOYOLA GONZÁLEZ CONTRERAS",
+          "Javier FERNÁNDEZ-MORIS FERNÁNDEZ",
+          "Jorge-Luis DE SICART LARROTCHA",
+          "Jose Luis CONCEJERO LASSO DE LA VEGA",
+          "Juan DEL RIO-HORTEGA PEREZ",
+          "MARIO SANZ GALACHO",
+          "Maria De Los Reyes ARANDA GARCIA - ALBI",
+          "Maria HERNANDEZ JIMENEZ",
+          "Maria VOLAIT JORDI",
+          "Marta FERNANDEZ DE CORDOBA BOTIA",
+          "Mauricio Enrique MAGAZ VAN NES",
+          "NATALIA SOFÍA ARÁN NEWELL",
+          "Rodrigo BARREIRO REGUEIRO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GERBONSA Y ESCANDELL, S.L."
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:29:47+00:00",
+    "source_url": "https://parltrack.eu/mep/257039"
+  }
 }

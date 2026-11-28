@@ -491,7 +491,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257048-2026-01-12-523829_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0159",
@@ -514,7 +515,8 @@
           "url": "https://howtheyvote.eu/votes/173903",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0287",
@@ -531,7 +533,8 @@
           "url": "https://howtheyvote.eu/votes/192448",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -541,7 +544,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257048-2026-02-24-537574_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0318",
@@ -558,7 +562,8 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2121",
@@ -575,7 +580,8 @@
           "url": "https://howtheyvote.eu/votes/178389",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2125",
@@ -592,7 +598,8 @@
           "url": "https://howtheyvote.eu/votes/181339",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0202",
@@ -609,7 +616,8 @@
           "url": "https://howtheyvote.eu/votes/192447",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0133",
@@ -626,7 +634,30 @@
           "url": "https://howtheyvote.eu/votes/171704",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Bianca ROSA AZEVEDO",
+          "Roberto COSTA PACHECO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Goncalo VILLAS-BÔAS",
+          "Nelson Augusto DE SOUSA PINTO",
+          "Teresa Mafalda GONÇALVES JARDIM DE FREITAS ARAÚJO",
+          "Tiago Joao BORBINHA RAMALHO"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:25:04+00:00",
+    "source_url": "https://parltrack.eu/mep/257048"
+  }
 }

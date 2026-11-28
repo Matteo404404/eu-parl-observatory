@@ -455,7 +455,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256964-2026-06-07-564518_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2019",
@@ -478,7 +479,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -495,7 +497,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0222",
@@ -505,7 +508,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256964-2025-12-09-516210_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -515,7 +519,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256964-2025-12-08-515520_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -532,7 +537,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0404",
@@ -561,7 +567,8 @@
           "url": "https://howtheyvote.eu/votes/186921",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0404",
@@ -590,7 +597,8 @@
           "url": "https://howtheyvote.eu/votes/186921",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0176",
@@ -613,7 +621,8 @@
           "url": "https://howtheyvote.eu/votes/170621",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2167",
@@ -630,7 +639,8 @@
           "url": "https://howtheyvote.eu/votes/192602",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -647,7 +657,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2036",
@@ -664,7 +675,8 @@
           "url": "https://howtheyvote.eu/votes/178291",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2183",
@@ -681,7 +693,50 @@
           "url": "https://howtheyvote.eu/votes/186089",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNAMARIA BUONDONNO",
+          "Covadonga SOLARES MORALES",
+          "DYLAN RENÉ MOLLARD",
+          "Eléonore Anne-Daphné Sophie Evelyn Guislaine WEMAERE",
+          "Emely Imke BERGEMANN",
+          "Ernst Gerhard Joachim WILCKE",
+          "Jonathan Xavier C RENAUX",
+          "KAMILLA SOLIEVA",
+          "Ken PLAS",
+          "Laurens Frans P DE MEYER",
+          "Linde Emma VAN DE KOOLWIJK",
+          "Louisa Mary KELLY",
+          "Matondo Charlotte BECHERT",
+          "Philip Sebastian MAURER",
+          "RIJK JOHANNES WILLERS",
+          "Rina HAJDARI",
+          "Sanne Maria DE BIE",
+          "Teun JANSSEN",
+          "Valentina CARACCI"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Lina ABRAHAM"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:28:32+00:00",
+    "source_url": "https://parltrack.eu/mep/256964"
+  }
 }

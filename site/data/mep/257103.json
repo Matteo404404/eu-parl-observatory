@@ -282,7 +282,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2026-02-05-531742_ro.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2003",
@@ -292,7 +293,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2026-03-10-540378_ro.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0108",
@@ -309,7 +311,45 @@
           "url": "https://howtheyvote.eu/votes/180979",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Nicoleta-Mihaela GHIȚĂ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andreea-Mihaela SANDU",
+          "Cătălina ANDREI",
+          "David Ioan ANGHEL",
+          "Florin PAVEL",
+          "Maria MUȘAT",
+          "Marin RADULESCU",
+          "Marius GEORGESCU",
+          "Sebastian Adrian SILVESTRU"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "SC EUROCONSULTING SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "FIX CONTABILITATE & EXPERTIZA"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:29:42+00:00",
+    "source_url": "https://parltrack.eu/mep/257103"
+  }
 }

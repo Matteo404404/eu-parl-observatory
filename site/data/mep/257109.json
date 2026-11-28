@@ -304,7 +304,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257109-2025-12-03-513180_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -314,7 +315,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257109-2026-03-12-540863_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2142",
@@ -331,7 +333,8 @@
           "url": "https://howtheyvote.eu/votes/182510",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2209",
@@ -348,7 +351,8 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2115",
@@ -358,7 +362,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257109-2025-06-18-472840_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2115",
@@ -368,7 +373,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257109-2025-10-13-498946_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2134",
@@ -378,7 +384,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257109-2025-11-03-503303_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Viriana ROSATO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Chiara CATALANO",
+          "FABRIZIO STEFANELLI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alessandro Fabrizio MOIO",
+          "Federico Aroldo TORRI TARELLI",
+          "Simona VITALI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SUPINI ASSOCIATI"
+        ]
+      }
+    ],
+    "updated": "2026-04-10T00:31:08+00:00",
+    "source_url": "https://parltrack.eu/mep/257109"
+  }
 }

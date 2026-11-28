@@ -355,7 +355,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256980-2026-02-11-533269_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -372,7 +373,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -389,7 +391,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -399,7 +402,59 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256980-2025-10-20-500994_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALICE CAROLINE JACOBI",
+          "Gina Vanessa GERICKE",
+          "Moritz Alexander LÜTTICH"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Clémence Marie Rita HAAS",
+          "Julie Katharina FELDER",
+          "Nikolas Christian GENÄHR",
+          "SIMON RICHARD LAMPE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gereon RYSSEL",
+          "Kai VON DOMBROWSKI",
+          "Michael OTTO"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:14:19+00:00",
+    "source_url": "https://parltrack.eu/mep/256980"
+  }
 }

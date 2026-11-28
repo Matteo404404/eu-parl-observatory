@@ -583,7 +583,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0524",
@@ -618,7 +619,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0245",
@@ -641,7 +643,8 @@
           "url": "https://howtheyvote.eu/votes/177334",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0259",
@@ -651,7 +654,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197738-2026-03-12-540926_pt.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0259",
@@ -661,7 +665,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197738-2026-03-12-540928_pt.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0209",
@@ -671,14 +676,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197738-2024-10-17-407602_pt.pdf",
-      "votes": [
-        {
-          "date": "2024-04-23",
-          "title": "Payment services and electronic money services in the Internal Market",
-          "url": "https://howtheyvote.eu/votes/168337",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0158",
@@ -690,18 +689,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197738-2025-06-18-472864_pt.pdf",
       "votes": [
         {
-          "date": "2023-11-22",
-          "title": "VAT rules relating to taxable persons who facilitate distance sales of imported goods and the application of the special scheme for distance sales of goods imported from third territories or third countries and special arrangements for declaration and payment of import VAT",
-          "url": "https://howtheyvote.eu/votes/160061",
-          "position": "FOR"
-        },
-        {
           "date": "2025-07-08",
           "title": "VAT: taxable persons, special scheme and special arrangements for declaration and payment, relating to distance sales of imported goods",
           "url": "https://howtheyvote.eu/votes/177665",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2209",
@@ -718,7 +712,8 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2666",
@@ -728,7 +723,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197738-2025-06-18-472863_pt.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2666",
@@ -738,7 +734,42 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197738-2025-09-01-488836_pt.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ivo Luis AZEVEDO DA COSTA SANTOS",
+          "Samuel Joao CAETANO VILELA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Goncalo VILLAS-BÔAS",
+          "Nelson Augusto DE SOUSA PINTO",
+          "Teresa Mafalda GONÇALVES JARDIM DE FREITAS ARAÚJO",
+          "Tiago Joao BORBINHA RAMALHO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "BLAT CREATIVE POWERHOUSE LDA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "DAVICONTA - GESTAO, UNIPESSOAL LDA"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:30:40+00:00",
+    "source_url": "https://parltrack.eu/mep/197738"
+  }
 }

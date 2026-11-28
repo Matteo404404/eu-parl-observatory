@@ -343,7 +343,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257093-2026-02-12-533538_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0406",
@@ -353,7 +354,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257093-2026-03-23-543476_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2023",
@@ -363,7 +365,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257093-2026-03-25-544720_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2008",
@@ -380,7 +383,8 @@
           "url": "https://howtheyvote.eu/votes/177697",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -397,7 +401,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2011",
@@ -414,7 +419,8 @@
           "url": "https://howtheyvote.eu/votes/186407",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2029",
@@ -424,7 +430,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257093-2026-04-22-551790_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "FEDERICA QUINTILIANI",
+          "Simone SIMARI",
+          "Vassilis KESSIDIS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Emidio BOLLETINI",
+          "Fiorella CECCACCI",
+          "Francesco Pio COLOSI",
+          "Giancarlo PELLACCHIA",
+          "Marco GAMBINI-ROSSANO",
+          "Nicolino MALERBA",
+          "Susanna FULGI",
+          "Vincenzo CACCIOPPOLI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Stefano MASARIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:37+00:00",
+    "source_url": "https://parltrack.eu/mep/257093"
+  }
 }

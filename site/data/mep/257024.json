@@ -483,7 +483,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257024-2026-03-13-541116_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -500,7 +501,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -510,7 +512,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257024-2026-01-14-524932_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2104",
@@ -527,7 +530,8 @@
           "url": "https://howtheyvote.eu/votes/175535",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -537,7 +541,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257024-2026-02-24-537299_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -547,7 +552,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257024-2026-02-24-537292_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -564,7 +570,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0275",
@@ -581,7 +588,8 @@
           "url": "https://howtheyvote.eu/votes/171166",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -591,7 +599,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257024-2026-01-14-524973_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2124",
@@ -608,7 +617,8 @@
           "url": "https://howtheyvote.eu/votes/190658",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0409",
@@ -618,7 +628,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257024-2026-03-23-543544_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0410",
@@ -635,7 +646,8 @@
           "url": "https://howtheyvote.eu/votes/179801",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0413",
@@ -652,7 +664,59 @@
           "url": "https://howtheyvote.eu/votes/179804",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alicia SORLI YUSTE",
+          "Alvaro PAVON ROMERO",
+          "Arturo VILLARROYA GONZÁLEZ",
+          "BIBIANA CARRETO PÉREZ BARBADILLO",
+          "CARLOS CAMPILLO PEREZ",
+          "CECILIA MARIA NIETO EGIDO",
+          "Carla Alejandra SARABIA VILLAR",
+          "Carlos CASTILLO MARTIN",
+          "Fernando Jose NUNEZ-ROBRES PATINO",
+          "IGNACIO CAMPILLO PEREZ",
+          "Ivan DE VARGAS PAPADOPULOS",
+          "Ivan PIÑA BLANCO",
+          "JAVIER RAFAEL SANCHEZ VILLALBA",
+          "Javier POZA LLORENTE",
+          "Jorge MARTINEZ GALVAN",
+          "Jose Manuel DIEZ YSASI",
+          "MARIA CHECA SESMERO",
+          "Maria del Rocio OYA NAVARRO",
+          "Miguel GARCIA PICAZO",
+          "PAULA PEREZ RUBIO",
+          "Pablo ZUAZO PRADEL",
+          "RAFAEL NAVAS ESLAVA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Alfonso IRIARTE MUNOZ-SECA",
+          "Fernando PAZ CRISTOBAL",
+          "Jimena BAÑUELOS SANTAMARIA",
+          "Jose Maria SANCHEZ GARCIA",
+          "Juan FONTAN LUCIO-VILLEGAS",
+          "Paula Bernardina HIDALGO DE LA CRUZ",
+          "Yolanda ALMAGRO ALCANTARA"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "MAJER CONSULTING SL"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:11+00:00",
+    "source_url": "https://parltrack.eu/mep/257024"
+  }
 }

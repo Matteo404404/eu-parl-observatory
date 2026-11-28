@@ -319,7 +319,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197831-2026-03-23-543381_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2083",
@@ -336,7 +337,8 @@
           "url": "https://howtheyvote.eu/votes/179423",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2017",
@@ -353,7 +355,59 @@
           "url": "https://howtheyvote.eu/votes/177723",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alicia SORLI YUSTE",
+          "Alvaro PAVON ROMERO",
+          "Arturo VILLARROYA GONZÁLEZ",
+          "BIBIANA CARRETO PÉREZ BARBADILLO",
+          "CARLOS CAMPILLO PEREZ",
+          "CECILIA MARIA NIETO EGIDO",
+          "Carla Alejandra SARABIA VILLAR",
+          "Carlos CASTILLO MARTIN",
+          "Fernando Jose NUNEZ-ROBRES PATINO",
+          "IGNACIO CAMPILLO PEREZ",
+          "Ivan DE VARGAS PAPADOPULOS",
+          "Ivan PIÑA BLANCO",
+          "JAVIER RAFAEL SANCHEZ VILLALBA",
+          "Javier POZA LLORENTE",
+          "Jorge MARTINEZ GALVAN",
+          "Jose Manuel DIEZ YSASI",
+          "MARIA CHECA SESMERO",
+          "Maria del Rocio OYA NAVARRO",
+          "Miguel GARCIA PICAZO",
+          "PAULA PEREZ RUBIO",
+          "Pablo ZUAZO PRADEL",
+          "RAFAEL NAVAS ESLAVA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Alfonso IRIARTE MUNOZ-SECA",
+          "Fernando PAZ CRISTOBAL",
+          "Jimena BAÑUELOS SANTAMARIA",
+          "Jose Maria SANCHEZ GARCIA",
+          "Juan FONTAN LUCIO-VILLEGAS",
+          "Paula Bernardina HIDALGO DE LA CRUZ",
+          "Yolanda ALMAGRO ALCANTARA"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "MAJER CONSULTING SL"
+        ]
+      }
+    ],
+    "updated": "2026-05-11T22:37:32+00:00",
+    "source_url": "https://parltrack.eu/mep/197831"
+  }
 }

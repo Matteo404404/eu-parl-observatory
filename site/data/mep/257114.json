@@ -406,7 +406,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-05-22-559628_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0400",
@@ -416,7 +417,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-03-11-540722_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2179",
@@ -426,7 +428,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2025-12-11-516810_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2212",
@@ -436,7 +439,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-03-19-543147_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0237",
@@ -446,7 +450,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-01-29-529214_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2089",
@@ -456,7 +461,47 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-02-10-533206_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandra BURNEA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alexandra MAIDAN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Ana Maria MIRCESCU",
+          "Daniela-Nicoleta ILIES",
+          "Tania VALACHE",
+          "Viorel GOGA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "BRODESIGN ART CONCEPT SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "PROFICONT SYNERGY SRL"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:51:39+00:00",
+    "source_url": "https://parltrack.eu/mep/257114"
+  }
 }

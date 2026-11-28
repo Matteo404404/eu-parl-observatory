@@ -348,7 +348,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256883-2026-05-13-557804_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0012",
@@ -358,7 +359,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256883-2026-03-20-543219_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0011",
@@ -368,7 +370,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256883-2026-03-18-542762_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -378,7 +381,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256883-2025-09-02-489161_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2139",
@@ -388,7 +392,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256883-2025-09-02-489163_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2139",
@@ -398,7 +403,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256883-2026-03-26-544708_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2007",
@@ -415,7 +421,34 @@
           "url": "https://howtheyvote.eu/votes/183177",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Arthur Gilbert Maurice PINON",
+          "BRYAN JEAN-LOUIS DANIELLE ROBERT PECQUEUR",
+          "Emma Pauline MINOT"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-06-11T00:27:55+00:00",
+    "source_url": "https://parltrack.eu/mep/256883"
+  }
 }

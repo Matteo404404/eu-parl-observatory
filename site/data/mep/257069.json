@@ -329,7 +329,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257069-2024-11-13-414668_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0132",
@@ -358,7 +359,8 @@
           "url": "https://howtheyvote.eu/votes/184418",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0321",
@@ -375,7 +377,8 @@
           "url": "https://howtheyvote.eu/votes/180663",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0540",
@@ -385,7 +388,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257069-2026-01-21-527124_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0213",
@@ -395,7 +399,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257069-2024-11-13-414670_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -405,7 +410,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257069-2025-12-08-515518_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2135",
@@ -422,7 +428,8 @@
           "url": "https://howtheyvote.eu/votes/190917",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2008/0140",
@@ -432,7 +439,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257069-2024-10-28-410444_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2666",
@@ -442,7 +450,34 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257069-2025-07-22-484202_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Adam Krzysztof ZIELIŃSKI",
+          "Dariusz Piotr SZADY"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Damian Grzegorz DZIEZYC",
+          "JANUSZ WITOLD WISZNIOWSKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "FIN TIME sp. z o.o."
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:53:00+00:00",
+    "source_url": "https://parltrack.eu/mep/257069"
+  }
 }

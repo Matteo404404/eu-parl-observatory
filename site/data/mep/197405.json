@@ -584,7 +584,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2015",
@@ -601,7 +602,8 @@
           "url": "https://howtheyvote.eu/votes/186902",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -611,20 +613,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197405-2026-05-06-555771_en.pdf",
-      "votes": [
-        {
-          "date": "2026-03-26",
-          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
-          "url": "https://howtheyvote.eu/votes/189333",
-          "position": "DID_NOT_VOTE"
-        },
-        {
-          "date": "2026-03-26",
-          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
-          "url": "https://howtheyvote.eu/votes/189581",
-          "position": "DID_NOT_VOTE"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0260",
@@ -634,20 +624,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197405-2026-05-06-555808_en.pdf",
-      "votes": [
-        {
-          "date": "2026-03-26",
-          "title": "Non-application of customs duties on imports of certain goods",
-          "url": "https://howtheyvote.eu/votes/189313",
-          "position": "DID_NOT_VOTE"
-        },
-        {
-          "date": "2026-03-26",
-          "title": "Non-application of customs duties on imports of certain goods",
-          "url": "https://howtheyvote.eu/votes/189596",
-          "position": "DID_NOT_VOTE"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/2007",
@@ -664,7 +642,29 @@
           "url": "https://howtheyvote.eu/votes/183177",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANNA FREJA CARLE",
+          "Filip Henrik BERTILSSON",
+          "OLIVER HÅKAN FERDINAND ANDERSSON"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Anna Sofia Lovisa PALMGREN",
+          "Karl Dag ELFSTROM"
+        ]
+      }
+    ],
+    "updated": "2026-05-07T22:37:16+00:00",
+    "source_url": "https://parltrack.eu/mep/197405"
+  }
 }

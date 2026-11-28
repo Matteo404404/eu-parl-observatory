@@ -354,7 +354,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0463",
@@ -371,7 +372,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0463",
@@ -388,7 +390,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2013",
@@ -398,7 +401,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2026-05-05-555328_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2044",
@@ -408,7 +412,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2025-03-17-448432_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2067",
@@ -425,7 +430,8 @@
           "url": "https://howtheyvote.eu/votes/177027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2262",
@@ -442,7 +448,8 @@
           "url": "https://howtheyvote.eu/votes/189909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2012",
@@ -459,7 +466,8 @@
           "url": "https://howtheyvote.eu/votes/178399",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2012",
@@ -476,7 +484,58 @@
           "url": "https://howtheyvote.eu/votes/178399",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Maciej SZOTA",
+          "Patrycja Kamila KOTECKA-ZIOBRO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dariusz LIGEZA",
+          "Grzegorz KMIECIK",
+          "Jacek MIKETA",
+          "Michal SIPIKA",
+          "Olaf PEST",
+          "Paulina SLIWINSKA",
+          "Pawel JAWORSKI",
+          "Weronika Maria WYDRA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Cezary WASIK"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "FOLLOW DIGITAL SOLUTIONS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Agnieszka KOJS"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Agnieszka KOJS"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:23+00:00",
+    "source_url": "https://parltrack.eu/mep/197516"
+  }
 }

@@ -249,5 +249,34 @@
     ],
     "paid_events": 1
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Petr KAROLA",
+          "Roman CUCELA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Daniel KRAL",
+          "Filip ZACHARIAS",
+          "Jan EXNER",
+          "Milos SKACEL",
+          "Vitek PROKOP"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Romana BABKOVA"
+        ]
+      }
+    ],
+    "updated": "2026-05-21T00:28:12+00:00",
+    "source_url": "https://parltrack.eu/mep/23699"
+  }
 }

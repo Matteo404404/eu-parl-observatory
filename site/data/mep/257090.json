@@ -317,7 +317,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257090-2026-01-30-529438_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0406",
@@ -327,7 +328,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257090-2026-03-26-544748_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2085",
@@ -344,7 +346,8 @@
           "url": "https://howtheyvote.eu/votes/183124",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2215",
@@ -354,7 +357,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257090-2026-03-25-544516_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0391",
@@ -364,7 +368,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257090-2026-03-17-542428_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0393",
@@ -374,7 +379,30 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257090-2026-03-17-542518_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aleksander Lowe PRUITT",
+          "Gustaf Erik SAMUELSSON",
+          "Hans Donald Jesper WALLBERG",
+          "ISABELL LINN HÄGG",
+          "Jack Dimitris Sean DIMAKIS FRIBERG",
+          "Jens Licht VORNØE",
+          "Jesper Nielsen KATZ",
+          "Karl Filip Wilhelm LINNERT",
+          "Kristina Sofia Ingrid SKOGBERG",
+          "NIMA ASHRAF",
+          "Richard Matts Bruno BYFAELT"
+        ]
+      }
+    ],
+    "updated": "2026-05-16T00:32:12+00:00",
+    "source_url": "https://parltrack.eu/mep/257090"
+  }
 }

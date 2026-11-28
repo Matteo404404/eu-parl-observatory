@@ -282,7 +282,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -305,7 +306,8 @@
           "url": "https://howtheyvote.eu/votes/189581",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2053",
@@ -322,7 +324,37 @@
           "url": "https://howtheyvote.eu/votes/190668",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "David Francois NEYSKENS",
+          "EUNICE KAPINGA VITA BONITA",
+          "EVI NOORTJE MUSCUS",
+          "Gerlof BIERMA",
+          "Hauke HOFFMANN",
+          "Marjolein BREYSENS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Tanju BALCI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "TIMMERMANS ACCOUNTANCY"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:30:02+00:00",
+    "source_url": "https://parltrack.eu/mep/256983"
+  }
 }

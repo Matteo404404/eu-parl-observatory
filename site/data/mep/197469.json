@@ -902,7 +902,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2025-09-12-491569_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0084",
@@ -912,7 +913,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2025-07-08-479507_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2216",
@@ -922,7 +924,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2026-03-13-541024_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -939,7 +942,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0132",
@@ -968,7 +972,8 @@
           "url": "https://howtheyvote.eu/votes/184418",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0441",
@@ -978,14 +983,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2026-03-21-543310_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Measures to facilitate consular protection for unrepresented citizens of the Union in third countries",
-          "url": "https://howtheyvote.eu/votes/168631",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0074",
@@ -1002,7 +1001,8 @@
           "url": "https://howtheyvote.eu/votes/178401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -1019,7 +1019,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0404",
@@ -1048,7 +1049,8 @@
           "url": "https://howtheyvote.eu/votes/186921",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0404",
@@ -1077,7 +1079,8 @@
           "url": "https://howtheyvote.eu/votes/186921",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0542",
@@ -1087,7 +1090,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2025-12-17-519280_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -1104,7 +1108,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0035",
@@ -1121,7 +1126,8 @@
           "url": "https://howtheyvote.eu/votes/177025",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0051",
@@ -1138,7 +1144,8 @@
           "url": "https://howtheyvote.eu/votes/172114",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -1148,7 +1155,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2025-12-18-519281_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -1158,7 +1166,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2026-01-15-525674_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0250",
@@ -1175,7 +1184,8 @@
           "url": "https://howtheyvote.eu/votes/192434",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2014",
@@ -1192,7 +1202,8 @@
           "url": "https://howtheyvote.eu/votes/177739",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0248",
@@ -1202,7 +1213,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2024-11-29-419581_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0429",
@@ -1214,24 +1226,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2026-03-13-541023_en.pdf",
       "votes": [
         {
-          "date": "2026-03-11",
-          "title": "Proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2021/1232 as regards the extension of its period of application",
-          "url": "https://howtheyvote.eu/votes/186941",
-          "position": "DID_NOT_VOTE"
-        },
-        {
-          "date": "2026-03-11",
-          "title": "Proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2021/1232 as regards the extension of its period of application",
-          "url": "https://howtheyvote.eu/votes/186972",
-          "position": "DID_NOT_VOTE"
-        },
-        {
           "date": "2026-03-26",
           "title": "Proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2021/1232 as regards the extension of its period of application",
           "url": "https://howtheyvote.eu/votes/189270",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/2135",
@@ -1248,7 +1249,8 @@
           "url": "https://howtheyvote.eu/votes/190917",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2040",
@@ -1265,7 +1267,8 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2040",
@@ -1282,7 +1285,8 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0343",
@@ -1292,7 +1296,22 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197469-2026-06-02-563316_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anamaria POPOVICI",
+          "Laura Janine VAN KESTEREN",
+          "Peter SMETS"
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:27:42+00:00",
+    "source_url": "https://parltrack.eu/mep/197469"
+  }
 }

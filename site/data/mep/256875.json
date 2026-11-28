@@ -468,7 +468,8 @@
           "url": "https://howtheyvote.eu/votes/175252",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2035",
@@ -478,7 +479,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256875-2026-05-08-556551_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -513,7 +515,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2048",
@@ -530,7 +533,8 @@
           "url": "https://howtheyvote.eu/votes/180953",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0438",
@@ -547,7 +551,8 @@
           "url": "https://howtheyvote.eu/votes/181995",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0184",
@@ -570,7 +575,8 @@
           "url": "https://howtheyvote.eu/votes/178424",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0120",
@@ -587,7 +593,8 @@
           "url": "https://howtheyvote.eu/votes/186376",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0059",
@@ -597,7 +604,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256875-2026-05-12-557169_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -607,7 +615,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256875-2025-12-03-512999_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -617,7 +626,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256875-2026-06-10-512553_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0260",
@@ -640,7 +650,8 @@
           "url": "https://howtheyvote.eu/votes/192473",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0260",
@@ -663,7 +674,8 @@
           "url": "https://howtheyvote.eu/votes/192473",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2046",
@@ -673,7 +685,39 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256875-2026-05-08-556549_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Loic Thierry Georges SALIOU",
+          "Marlon Jean Henri VANDAMME"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Brice MORELLO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:40+00:00",
+    "source_url": "https://parltrack.eu/mep/256875"
+  }
 }

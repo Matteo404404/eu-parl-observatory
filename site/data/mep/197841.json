@@ -469,7 +469,35 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197841-2025-12-12-517073_lt.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "GRETA BALTIKAUSKAITĖ",
+          "Gintare LABOTAKYTE-DOMARKIENE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dominykas JUSKYS",
+          "Greta LASYTE",
+          "Simona NEDZINSKAITE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "UAB Gaudera"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:10+00:00",
+    "source_url": "https://parltrack.eu/mep/197841"
+  }
 }

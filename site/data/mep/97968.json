@@ -439,7 +439,8 @@
           "url": "https://howtheyvote.eu/votes/173690",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -449,7 +450,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97968-2026-01-26-528029_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2150",
@@ -466,7 +468,8 @@
           "url": "https://howtheyvote.eu/votes/190396",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2147",
@@ -483,7 +486,8 @@
           "url": "https://howtheyvote.eu/votes/190183",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2110",
@@ -500,7 +504,8 @@
           "url": "https://howtheyvote.eu/votes/186518",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2151",
@@ -517,7 +522,8 @@
           "url": "https://howtheyvote.eu/votes/190203",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2152",
@@ -534,7 +540,8 @@
           "url": "https://howtheyvote.eu/votes/190292",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2167",
@@ -551,7 +558,48 @@
           "url": "https://howtheyvote.eu/votes/192602",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Bilyana Stoyanova CHONKOVA",
+          "Tsvetan Kotsev DIMITROV",
+          "YOANNA BORISOVA VERGILOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Kaloyan SUHORUKOV",
+          "Kristiyan DONCHEV",
+          "Vesela VASILEVA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Nikolay ENEV"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "DASKALOVA Maria"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "DASKALOVA Maria"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:53+00:00",
+    "source_url": "https://parltrack.eu/mep/97968"
+  }
 }

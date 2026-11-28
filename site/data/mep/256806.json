@@ -541,7 +541,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2025-07-23-484492_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -558,7 +559,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -568,7 +570,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2024-09-26-400749_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -578,7 +581,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2025-09-24-494686_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -588,7 +592,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2025-09-24-494755_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0670",
@@ -598,7 +603,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2024-11-04-411134_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -608,7 +614,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2026-01-28-528749_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0258",
@@ -618,7 +625,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2026-02-03-531224_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0372",
@@ -630,18 +638,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2024-09-16-397214_en.pdf",
       "votes": [
         {
-          "date": "2023-02-14",
-          "title": "Electoral rights of mobile Union citizens in European Parliament elections",
-          "url": "https://howtheyvote.eu/votes/152552",
-          "position": null
-        },
-        {
           "date": "2025-06-17",
           "title": "Electoral rights of mobile Union citizens in European Parliament elections",
           "url": "https://howtheyvote.eu/votes/177034",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2008/0140",
@@ -651,7 +654,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2024-11-04-411133_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2125",
@@ -668,7 +672,8 @@
           "url": "https://howtheyvote.eu/votes/181339",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0128",
@@ -685,7 +690,8 @@
           "url": "https://howtheyvote.eu/votes/170671",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2117",
@@ -695,7 +701,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2025-09-24-494687_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0256",
@@ -705,7 +712,36 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256806-2025-12-18-519636_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jero Mikko JOKISAARI",
+          "Matias Konsta Valtteri AHO",
+          "Oskari Emil KEMPPI",
+          "Tuomo Viktor HAONPERÄ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Chico Kazadi MUYA",
+          "Frans Eino Ilmari VIHMAKOSKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RVA K.A. KOSKISEN TILI"
+        ]
+      }
+    ],
+    "updated": "2026-05-30T00:47:33+00:00",
+    "source_url": "https://parltrack.eu/mep/256806"
+  }
 }

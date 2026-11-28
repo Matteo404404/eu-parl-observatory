@@ -211,7 +211,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -221,7 +222,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197690-2026-02-23-536263_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -231,7 +233,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197690-2026-02-02-529866_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0237",
@@ -241,7 +244,29 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197690-2026-02-24-537558_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "François Louis Charles André Marie VUILLEMIN",
+          "Gauthier Moise Andre BOUCHET",
+          "Hugo CORNET-CALDERON",
+          "Massimo SBLENDORIO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      }
+    ],
+    "updated": "2026-04-09T00:30:39+00:00",
+    "source_url": "https://parltrack.eu/mep/197690"
+  }
 }

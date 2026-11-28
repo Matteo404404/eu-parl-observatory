@@ -511,7 +511,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -521,7 +522,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256935-2026-01-13-524030_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0222",
@@ -531,7 +533,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256935-2025-12-09-515883_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -541,7 +544,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256935-2025-12-05-514599_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2124",
@@ -558,7 +562,8 @@
           "url": "https://howtheyvote.eu/votes/190658",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -568,7 +573,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256935-2026-01-22-527356_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2105",
@@ -585,7 +591,8 @@
           "url": "https://howtheyvote.eu/votes/176981",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2115",
@@ -595,7 +602,44 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256935-2025-06-16-472209_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Arzu MOUCHTAR",
+          "LINA KRIMMEL",
+          "Sonja MOLINA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Anne NIEKRENZ",
+          "Hermann SIEMS",
+          "Mareike GRAPKE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-05-13T22:33:58+00:00",
+    "source_url": "https://parltrack.eu/mep/256935"
+  }
 }

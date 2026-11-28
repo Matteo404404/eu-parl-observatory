@@ -415,7 +415,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -425,7 +426,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257063-2026-01-16-525693_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -442,7 +444,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -452,7 +455,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257063-2026-04-23-552031_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2023",
@@ -462,7 +466,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257063-2026-05-04-553898_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -485,7 +490,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2074",
@@ -495,7 +501,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257063-2025-04-01-452532_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2666",
@@ -505,7 +512,36 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257063-2025-08-28-488082_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Claudia OLIVEIRA",
+          "José Gusmão",
+          "Nuno Miguel PEDROSA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Barbara MILAGRE RANITO",
+          "Gonçalo PEREIRA MARQUES FILIPE",
+          "Helga Raquel TAVARES GONCALVES CALCADA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Ana Patricia FERNANDES VELOSO"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:27:40+00:00",
+    "source_url": "https://parltrack.eu/mep/257063"
+  }
 }

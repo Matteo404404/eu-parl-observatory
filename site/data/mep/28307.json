@@ -615,7 +615,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28307-2026-02-13-533880_pt.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -650,7 +651,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -660,7 +662,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28307-2024-09-27-401253_pt.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2053",
@@ -677,7 +680,8 @@
           "url": "https://howtheyvote.eu/votes/177664",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0187",
@@ -694,7 +698,8 @@
           "url": "https://howtheyvote.eu/votes/173708",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0456",
@@ -711,7 +716,8 @@
           "url": "https://howtheyvote.eu/votes/171160",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0315",
@@ -728,7 +734,8 @@
           "url": "https://howtheyvote.eu/votes/177650",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -745,7 +752,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0055",
@@ -762,7 +770,8 @@
           "url": "https://howtheyvote.eu/votes/178425",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0074",
@@ -779,7 +788,8 @@
           "url": "https://howtheyvote.eu/votes/178401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0180",
@@ -802,7 +812,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -819,7 +830,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -836,7 +848,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0322",
@@ -859,7 +872,8 @@
           "url": "https://howtheyvote.eu/votes/184191",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0155",
@@ -876,7 +890,29 @@
           "url": "https://howtheyvote.eu/votes/192445",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Afonso MOURA DE ABREU",
+          "Joana Filipa RIBEIRO SOARES DIAS",
+          "Rui Carlos MORAIS LAGE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "José Pedro OLIVEIRA DA SILVA PINTO",
+          "Pedro Daniel PALMA DOS SANTOS"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:43+00:00",
+    "source_url": "https://parltrack.eu/mep/28307"
+  }
 }

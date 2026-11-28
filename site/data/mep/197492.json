@@ -191,7 +191,45 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197492-2026-03-30-545311_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Mateusz BORATYNSKI",
+          "Sylwia SMIECHOWSKA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Filip BLASZCZYK",
+          "Igor KRZYZOSTANIAK",
+          "Jakub SALOMON",
+          "Jakub WOJCIECHOWSKI",
+          "Maja MORDAK",
+          "Michal KOSMALSKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Biuro Rachunkowe KONSENS Sp. z o.o."
+        ]
+      }
+    ],
+    "updated": "2026-04-23T00:23:56+00:00",
+    "source_url": "https://parltrack.eu/mep/197492"
+  }
 }

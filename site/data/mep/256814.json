@@ -344,7 +344,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256814-2026-01-27-528266_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -354,7 +355,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256814-2026-05-27-560217_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -364,7 +366,41 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256814-2025-10-07-497885_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ema JAGRIČ",
+          "Ksenija FLEGAR",
+          "Rok TUŠ",
+          "Simona PURKAT"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Dominik STRAKL"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Luka NAGLIC"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ZDENKO VELE SP"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:27+00:00",
+    "source_url": "https://parltrack.eu/mep/256814"
+  }
 }

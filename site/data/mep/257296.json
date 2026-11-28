@@ -357,7 +357,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257296-2026-02-05-531736_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -374,7 +375,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -391,7 +393,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -408,7 +411,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -418,7 +422,44 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257296-2026-01-23-527606_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "RONAN QUINN",
+          "SARAH KATHRYN CUSACK",
+          "SIOBHÁN CATHERINE GOLDEN",
+          "Sean RYAN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Edel GOVERN",
+          "Joe FOX",
+          "Pamela PRYLE",
+          "Timothy GAFFNEY"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "THE COMMUNICATIONS CLINIC LTD"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "IRISH FARM ACCOUNTS CO-OPERATIVE SOCIETY LTD"
+        ]
+      }
+    ],
+    "updated": "2026-05-02T00:25:04+00:00",
+    "source_url": "https://parltrack.eu/mep/257296"
+  }
 }

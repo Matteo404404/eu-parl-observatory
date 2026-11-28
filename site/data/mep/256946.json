@@ -635,7 +635,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256946-2026-04-10-548503_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2124",
@@ -652,7 +653,8 @@
           "url": "https://howtheyvote.eu/votes/190658",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -675,7 +677,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2014",
@@ -692,7 +695,8 @@
           "url": "https://howtheyvote.eu/votes/177739",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0394",
@@ -702,7 +706,40 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256946-2026-02-11-533073_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jakob EYER",
+          "Sara ZWATZ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "HENRI OLE HOLTERMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Michael HANUSCHKE",
+          "Petra DÜRING"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "THEKLA BAUWENS"
+        ]
+      }
+    ],
+    "updated": "2026-04-14T00:30:57+00:00",
+    "source_url": "https://parltrack.eu/mep/256946"
+  }
 }

@@ -208,7 +208,31 @@
           "url": "https://howtheyvote.eu/votes/179275",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Boglárka HORVÁTH",
+          "David Csaba MEZEI",
+          "Petra PASZTOR-PAULIK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AKOS BENCE GAT",
+          "Beatrix VAJNA-SALFAI",
+          "Imola VÁRHELYINÉ HORVÁTH",
+          "Sebestyén Máté TÉR"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:23:35+00:00",
+    "source_url": "https://parltrack.eu/mep/260724"
+  }
 }

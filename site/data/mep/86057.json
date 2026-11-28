@@ -221,7 +221,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-86057-2026-02-10-533143_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0059",
@@ -231,7 +232,47 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-86057-2024-09-10-396340_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Sabina Weronika GRZANKA",
+          "Tadeusz Piotr JARCZYK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Joanna MARCELA",
+          "Karolina SHMIDT"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "FAT FROGS MEDIA S. Chodkowski U. Kwaśniewska Spółk"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Pawel JAROMIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:56+00:00",
+    "source_url": "https://parltrack.eu/mep/86057"
+  }
 }

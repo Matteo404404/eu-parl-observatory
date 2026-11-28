@@ -339,7 +339,8 @@
           "url": "https://howtheyvote.eu/votes/186380",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -349,7 +350,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124850-2026-03-03-539166_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -359,7 +361,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124850-2026-01-13-523952_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2022",
@@ -382,7 +385,8 @@
           "url": "https://howtheyvote.eu/votes/175675",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0023",
@@ -399,7 +403,8 @@
           "url": "https://howtheyvote.eu/votes/178406",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0212",
@@ -409,7 +414,56 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124850-2025-07-07-479360_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anna PASHANSKA",
+          "Eleonora Nikolaycheva GUIGOVA-NOSKER",
+          "Nikolinka DOTSEVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Hristo TODOROV",
+          "Ivan BANKOV",
+          "Nikolay NIKOLOV",
+          "Olga PEYCHEVA",
+          "Veselina SAPUNDZHIEVA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Nikolay ENEV"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Net Compt ood"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "KRISTA PA OOD"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "DASKALOVA Maria"
+        ]
+      }
+    ],
+    "updated": "2026-05-05T22:34:43+00:00",
+    "source_url": "https://parltrack.eu/mep/124850"
+  }
 }

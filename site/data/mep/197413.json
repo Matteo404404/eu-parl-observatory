@@ -503,7 +503,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197413-2025-12-23-519976_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -515,18 +516,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197413-2025-10-23-500162_en.pdf",
       "votes": [
         {
-          "date": "2025-10-22",
-          "title": "General budget of the European Union for the financial year 2026 – all sections",
-          "url": "https://howtheyvote.eu/votes/180153",
-          "position": "FOR"
-        },
-        {
           "date": "2025-11-26",
           "title": "2026 budgetary procedure: joint text",
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0210",
@@ -538,18 +534,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197413-2025-10-23-500962_en.pdf",
       "votes": [
         {
-          "date": "2025-10-22",
-          "title": "General budget of the European Union for the financial year 2026 – all sections",
-          "url": "https://howtheyvote.eu/votes/180153",
-          "position": "FOR"
-        },
-        {
           "date": "2025-11-26",
           "title": "2026 budgetary procedure: joint text",
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0135",
@@ -566,7 +557,8 @@
           "url": "https://howtheyvote.eu/votes/177735",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0541",
@@ -576,7 +568,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197413-2025-12-09-515499_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2213",
@@ -586,7 +579,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197413-2026-03-12-540484_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0074",
@@ -603,7 +597,48 @@
           "url": "https://howtheyvote.eu/votes/171425",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dora MIKETEK",
+          "KRISTINA IVANČIĆ",
+          "TOMISLAV TEŠKI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "MARÍA CARPINTERO LANCHO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "MARIJA HODALJ",
+          "Matej LACIC"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "ATAUCTUS D.O.O.",
+          "SIZE d.o.o."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ZENIM PROMET D.O.O."
+        ]
+      }
+    ],
+    "updated": "2026-05-16T00:30:59+00:00",
+    "source_url": "https://parltrack.eu/mep/197413"
+  }
 }

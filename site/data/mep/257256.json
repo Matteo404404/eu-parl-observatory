@@ -193,14 +193,40 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257256-2024-10-08-404788_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "European Maritime Safety Agency and repealing Regulation (EC) No 1406/2002",
-          "url": "https://howtheyvote.eu/votes/166146",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ventzyslava TRENCHEVA",
+          "Vyara Angelova ALEKSANDROVA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Myugey Sunay SALIEVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Adem CHAKALOV",
+          "Georgi IVANOV"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EURO ELITKONSULT EOOD"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:28:51+00:00",
+    "source_url": "https://parltrack.eu/mep/257256"
+  }
 }

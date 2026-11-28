@@ -313,7 +313,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256957-2024-09-30-402397_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -348,7 +349,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -365,7 +367,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -375,7 +378,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256957-2026-01-27-528632_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0329",
@@ -385,7 +389,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256957-2024-09-30-402399_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0371",
@@ -402,7 +407,8 @@
           "url": "https://howtheyvote.eu/votes/179213",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0059",
@@ -419,7 +425,8 @@
           "url": "https://howtheyvote.eu/votes/189597",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -429,7 +436,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256957-2026-04-21-551588_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Daniel James PADDOCK",
+          "Jonathan Noël RUDOLPH"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Matthias KORNEK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alexandra WRENCZYCKI",
+          "Jana KARP",
+          "Justine WRENCZYCKI",
+          "Ulrike HOHM"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:46:59+00:00",
+    "source_url": "https://parltrack.eu/mep/256957"
+  }
 }

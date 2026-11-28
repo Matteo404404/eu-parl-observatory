@@ -460,7 +460,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-23-543428_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -470,7 +471,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-23-543426_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0213",
@@ -480,7 +482,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2025-07-10-480280_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2086",
@@ -497,7 +500,8 @@
           "url": "https://howtheyvote.eu/votes/181564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2666",
@@ -507,7 +511,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2025-04-14-455921_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0391",
@@ -517,7 +522,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-16-541459_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0393",
@@ -527,7 +533,52 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-17-542489_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Arcangelo SIMIOLI",
+          "Fausto TERRANA",
+          "MARIANNA PANZARINO",
+          "VICTORIA KARAM"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "DANIELA NUVOLI",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alessia CONTI",
+          "Simone BUONOMO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "BEYOND SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Giansandro TODESCAN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:41+00:00",
+    "source_url": "https://parltrack.eu/mep/257169"
+  }
 }

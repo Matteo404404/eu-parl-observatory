@@ -422,7 +422,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2026-02-23-537208_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -432,7 +433,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2025-10-16-500023_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -442,7 +444,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2025-10-22-501235_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0172",
@@ -452,7 +455,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2025-10-17-500113_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0399",
@@ -462,7 +466,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2026-02-23-537207_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0290",
@@ -472,14 +477,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2024-09-18-398169_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Safety of toys and repealing Directive 2009/48/EC",
-          "url": "https://howtheyvote.eu/votes/166171",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2037",
@@ -496,7 +495,8 @@
           "url": "https://howtheyvote.eu/votes/177742",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0314",
@@ -506,14 +506,40 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2024-10-29-410748_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Use of the Internal Market Information System and the Single Digital Gateway for the purposes of certain requirements laid down by the Directive on European cross-border associations",
-          "url": "https://howtheyvote.eu/votes/166260",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Akim VAN DER VOORT",
+          "Chiara Victoria GERNGROSS",
+          "Elisabeth MINKOW",
+          "Lars RITTER",
+          "Nikoloz TOKHVADZE",
+          "Peter John BERRY",
+          "SANDRA GRAF",
+          "SOPHIE NIMMERVOLL"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "IRYNA VASKAN",
+          "Simon BECKE"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "AGL WIRTSCHAFTSTREUHAND UND STEUERBERATUNG"
+        ]
+      }
+    ],
+    "updated": "2026-04-21T00:32:41+00:00",
+    "source_url": "https://parltrack.eu/mep/256839"
+  }
 }

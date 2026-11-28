@@ -247,7 +247,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-123562-2026-05-08-556502_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0329",
@@ -257,7 +258,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-123562-2024-09-30-402230_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2075",
@@ -267,7 +269,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-123562-2026-01-28-528883_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0371",
@@ -284,7 +287,8 @@
           "url": "https://howtheyvote.eu/votes/179213",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0059",
@@ -301,7 +305,8 @@
           "url": "https://howtheyvote.eu/votes/189597",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0120",
@@ -318,7 +323,30 @@
           "url": "https://howtheyvote.eu/votes/186376",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aleksander Lowe PRUITT",
+          "Gustaf Erik SAMUELSSON",
+          "Hans Donald Jesper WALLBERG",
+          "ISABELL LINN HÄGG",
+          "Jack Dimitris Sean DIMAKIS FRIBERG",
+          "Jens Licht VORNØE",
+          "Jesper Nielsen KATZ",
+          "Karl Filip Wilhelm LINNERT",
+          "Kristina Sofia Ingrid SKOGBERG",
+          "NIMA ASHRAF",
+          "Richard Matts Bruno BYFAELT"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:30:07+00:00",
+    "source_url": "https://parltrack.eu/mep/123562"
+  }
 }

@@ -556,7 +556,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0101",
@@ -579,7 +580,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2150",
@@ -596,7 +598,8 @@
           "url": "https://howtheyvote.eu/votes/190396",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0441",
@@ -606,14 +609,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190574-2026-05-04-554340_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Measures to facilitate consular protection for unrepresented citizens of the Union in third countries",
-          "url": "https://howtheyvote.eu/votes/168631",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0045",
@@ -648,7 +645,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -665,7 +663,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2049",
@@ -682,7 +681,8 @@
           "url": "https://howtheyvote.eu/votes/183108",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2239",
@@ -699,7 +699,8 @@
           "url": "https://howtheyvote.eu/votes/190564",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2078",
@@ -716,7 +717,8 @@
           "url": "https://howtheyvote.eu/votes/177229",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2036",
@@ -726,7 +728,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190574-2026-05-04-554320_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2023",
@@ -743,7 +746,8 @@
           "url": "https://howtheyvote.eu/votes/175396",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2018",
@@ -760,7 +764,8 @@
           "url": "https://howtheyvote.eu/votes/177763",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -770,7 +775,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190574-2025-06-03-468489_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -780,7 +786,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190574-2025-09-11-468493_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2251",
@@ -790,7 +797,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190574-2026-03-03-539173_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2251",
@@ -800,7 +808,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190574-2026-05-04-554344_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2005",
@@ -810,7 +819,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190574-2026-05-04-554318_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2004",
@@ -820,7 +830,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190574-2026-05-04-554329_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dirk CROLS",
+          "Weronika Alicja BIELAK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Axel WEBER",
+          "Esteve Germán PARTING SANCHEZ",
+          "Hartmut VOGT",
+          "Marvin NEUMANN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:30+00:00",
+    "source_url": "https://parltrack.eu/mep/190574"
+  }
 }

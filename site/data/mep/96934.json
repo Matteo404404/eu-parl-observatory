@@ -252,5 +252,38 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Mara LESINA",
+          "Maris BERZINS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Elina BIVINA",
+          "Janis KARALIS",
+          "Tomass PILDEGOVICS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "BRUCOOP SC"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Anita ZELTITE"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:29:00+00:00",
+    "source_url": "https://parltrack.eu/mep/96934"
+  }
 }

@@ -522,7 +522,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197580-2026-05-20-559351_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0039",
@@ -545,7 +546,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0524",
@@ -580,7 +582,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2169",
@@ -590,7 +593,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197580-2026-03-18-542792_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0420",
@@ -600,7 +604,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197580-2026-03-18-542811_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -610,7 +615,45 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197580-2026-04-14-549583_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Francesco Maria GIANI PENNATI",
+          "LEONARDO OLIVETTI",
+          "Lorenzo BONARDI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Christian COLOMBO",
+          "Claudia BARTESAGHI",
+          "Emanuela ROSSI DI MARIGNANO",
+          "Pietro NALIN",
+          "RICCARDO VILLA",
+          "Vincenzo MARRA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "STUDIO ADVICE ASSOCIATI SRL SOCIETA' TRA PROFESSIO"
+        ]
+      },
+      {
+        "type": "Trainees",
+        "names": [
+          "Gabriel GUALTIERI"
+        ]
+      }
+    ],
+    "updated": "2026-06-11T00:29:30+00:00",
+    "source_url": "https://parltrack.eu/mep/197580"
+  }
 }

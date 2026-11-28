@@ -1166,7 +1166,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2026-05-06-555883_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -1176,7 +1177,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2025-11-20-509602_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -1186,7 +1188,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2025-09-15-492488_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2118",
@@ -1196,7 +1199,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2025-11-14-507451_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2026",
@@ -1213,7 +1217,8 @@
           "url": "https://howtheyvote.eu/votes/178334",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -1223,7 +1228,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2026-04-10-548493_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2111",
@@ -1233,7 +1239,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2025-09-15-492491_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2004",
@@ -1243,7 +1250,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2026-05-22-559777_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2085",
@@ -1260,7 +1268,8 @@
           "url": "https://howtheyvote.eu/votes/183124",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2135",
@@ -1277,7 +1286,8 @@
           "url": "https://howtheyvote.eu/votes/190917",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2248",
@@ -1287,7 +1297,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2026-03-03-538888_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2061",
@@ -1297,7 +1308,50 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190713-2026-06-11-565746_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jack Charles Thomas PORTER",
+          "MILA VALENTINA WÖLFER",
+          "Pia-Maria TRAVAŠ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "MARÍA CARPINTERO LANCHO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Flamur LLADROVCI",
+          "Guenther BITSCHNAU",
+          "Thomas GOISER"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "BRAINTRUST MARKETING SERVICES GESELLSCHAFT M.B.H.",
+          "JMC-JOSEF MANTL COMMUNICATIONS GmbH",
+          "Software Development Reichhart GmbH"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BDO AUSTRIA GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:27:19+00:00",
+    "source_url": "https://parltrack.eu/mep/190713"
+  }
 }

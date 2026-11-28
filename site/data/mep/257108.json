@@ -249,7 +249,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0318",
@@ -266,7 +267,51 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Gian Marco LAMBERTINI",
+          "Marcello MANGOLINI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alessia ROTTA",
+          "Georgia GERVASUTI",
+          "Gianluca VERASANI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Ciao Comunicazione SRL",
+          "JUMP SRL COMUNICAZIONE MEDIA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Bruno CALZIA"
+        ]
+      }
+    ],
+    "updated": "2026-04-10T00:24:23+00:00",
+    "source_url": "https://parltrack.eu/mep/257108"
+  }
 }

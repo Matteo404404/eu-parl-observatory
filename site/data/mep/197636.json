@@ -212,5 +212,33 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Adriana-Roxana ANDRONIC",
+          "Calina-Diana BERCEAN",
+          "Georgeta VOINEA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Ionut IONASCU",
+          "Monica Alexandra MANGU",
+          "Tudor-Cristian SOAITA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SLABACU"
+        ]
+      }
+    ],
+    "updated": "2026-04-29T00:25:18+00:00",
+    "source_url": "https://parltrack.eu/mep/197636"
+  }
 }

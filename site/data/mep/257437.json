@@ -379,7 +379,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2103",
@@ -396,7 +397,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0283",
@@ -413,7 +415,8 @@
           "url": "https://howtheyvote.eu/votes/190097",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2169",
@@ -423,7 +426,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257437-2025-10-22-501461_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -440,7 +444,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2049",
@@ -457,7 +462,23 @@
           "url": "https://howtheyvote.eu/votes/183108",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Eric Johan Valter SIHVOLA",
+          "JOSELINE TUYISABE",
+          "Jonathan DE VRIENDT",
+          "Noor Kathelijne Anissa Maria ASSA"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:30:02+00:00",
+    "source_url": "https://parltrack.eu/mep/257437"
+  }
 }

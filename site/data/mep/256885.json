@@ -412,7 +412,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256885-2026-03-17-542634_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0399",
@@ -422,7 +423,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256885-2026-03-23-543475_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2006",
@@ -439,7 +441,35 @@
           "url": "https://howtheyvote.eu/votes/177532",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Cristina ABELLAN BUSTOS",
+          "Kasper Xavier L VANPOUCKE",
+          "Tessa GEUDENS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Bram DHOOGHE",
+          "Ine Hilde GORIS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "MC ACCOUNTING BVBA"
+        ]
+      }
+    ],
+    "updated": "2026-04-09T00:31:42+00:00",
+    "source_url": "https://parltrack.eu/mep/256885"
+  }
 }

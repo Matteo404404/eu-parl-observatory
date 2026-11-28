@@ -532,7 +532,8 @@
           "url": "https://howtheyvote.eu/votes/175252",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -549,7 +550,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -566,7 +568,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2012",
@@ -576,7 +579,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257258-2026-05-06-555785_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -586,7 +590,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257258-2025-10-14-499256_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -596,7 +601,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257258-2025-06-04-469887_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2060",
@@ -613,7 +619,8 @@
           "url": "https://howtheyvote.eu/votes/181520",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2021",
@@ -630,7 +637,8 @@
           "url": "https://howtheyvote.eu/votes/177814",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2181",
@@ -640,7 +648,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257258-2025-10-14-499257_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2254",
@@ -650,7 +659,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257258-2026-02-02-529951_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2252",
@@ -660,7 +670,40 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257258-2026-02-02-529949_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANASTASIA KAMINSKA",
+          "Boryana KAPCHINA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Tsvetanka MLADENOVA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Gergana KREKMANOVA",
+          "SIC MUNDUS ADVISORY LTD"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BALKANS CONSULT Ltd."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:38+00:00",
+    "source_url": "https://parltrack.eu/mep/257258"
+  }
 }

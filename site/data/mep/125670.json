@@ -239,7 +239,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125670-2026-05-13-557631_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0420",
@@ -249,7 +250,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125670-2026-03-19-542878_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0418",
@@ -259,7 +261,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125670-2026-03-25-544721_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -269,7 +272,45 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125670-2026-03-25-544722_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANDREA BINANTI",
+          "Giovanni BONAVERA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "MARÍA CARPINTERO LANCHO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Carlo CASSANI",
+          "Emanuele SERINA",
+          "Francesco BORSIERI",
+          "Guglielmo MINA",
+          "Luca PIACENTINI",
+          "Michela ANTONIOLI",
+          "Simone PALEARI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ELDA srl"
+        ]
+      }
+    ],
+    "updated": "2026-05-13T22:34:21+00:00",
+    "source_url": "https://parltrack.eu/mep/125670"
+  }
 }

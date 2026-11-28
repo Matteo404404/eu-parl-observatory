@@ -405,7 +405,8 @@
           "url": "https://howtheyvote.eu/votes/173690",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0258",
@@ -422,7 +423,8 @@
           "url": "https://howtheyvote.eu/votes/172102",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0071",
@@ -445,7 +447,8 @@
           "url": "https://howtheyvote.eu/votes/177337",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2022",
@@ -462,7 +465,8 @@
           "url": "https://howtheyvote.eu/votes/175563",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -479,7 +483,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0180",
@@ -502,7 +507,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0251",
@@ -519,7 +525,8 @@
           "url": "https://howtheyvote.eu/votes/182479",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0108",
@@ -536,7 +543,8 @@
           "url": "https://howtheyvote.eu/votes/180979",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2024",
@@ -553,7 +561,8 @@
           "url": "https://howtheyvote.eu/votes/177786",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2069",
@@ -563,7 +572,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257155-2025-04-04-453882_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2117",
@@ -573,7 +583,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257155-2025-09-04-489886_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2257",
@@ -583,7 +594,52 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257155-2026-02-06-532047_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALESSIA PIRISI",
+          "Aldo SIMONELLI",
+          "Giovanni PAGANO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Caterina RISTORI",
+          "Dafina Natasha SAVIC",
+          "Dario SOLDI",
+          "Davide D'ANTONI",
+          "Diego DESTRO",
+          "Luca Biagio Raimondo PATANÈ",
+          "Sandro GORI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Christian GARGIULO",
+          "Eduardo SICILIANO",
+          "Giuseppe BUOMPANE",
+          "Giuseppe GIORNO",
+          "Lea DI LUCCHIO",
+          "SEIFEDDINE DRIDI",
+          "Salvatore MUSELLA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Ivan FIERRO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:48+00:00",
+    "source_url": "https://parltrack.eu/mep/257155"
+  }
 }

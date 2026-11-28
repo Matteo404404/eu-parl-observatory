@@ -182,7 +182,35 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-37324-2026-05-07-556235_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ana-Maria CAIA",
+          "Andreea-Teodora CHILAN",
+          "Daniel-Alexandru NANCU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Cristian DAVID",
+          "Iuliana Manuela BADANOIU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ASAT CONSULTING (EX TAX ADVISORY & CONSULTING SRL)"
+        ]
+      }
+    ],
+    "updated": "2026-05-07T22:36:33+00:00",
+    "source_url": "https://parltrack.eu/mep/37324"
+  }
 }

@@ -509,7 +509,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2026-02-26-537930_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -519,7 +520,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-09-23-494523_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -542,7 +544,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0574",
@@ -552,7 +555,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-11-24-510646_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2053",
@@ -569,7 +573,8 @@
           "url": "https://howtheyvote.eu/votes/177664",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -586,7 +591,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2211",
@@ -596,7 +602,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-11-07-504794_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0348",
@@ -606,7 +613,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2026-02-10-533080_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2261",
@@ -616,7 +624,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2026-03-11-540523_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -626,7 +635,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-10-01-496705_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2116",
@@ -643,7 +653,8 @@
           "url": "https://howtheyvote.eu/votes/178731",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0158",
@@ -655,18 +666,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-06-05-470131_en.pdf",
       "votes": [
         {
-          "date": "2023-11-22",
-          "title": "VAT rules relating to taxable persons who facilitate distance sales of imported goods and the application of the special scheme for distance sales of goods imported from third territories or third countries and special arrangements for declaration and payment of import VAT",
-          "url": "https://howtheyvote.eu/votes/160061",
-          "position": null
-        },
-        {
           "date": "2025-07-08",
           "title": "VAT: taxable persons, special scheme and special arrangements for declaration and payment, relating to distance sales of imported goods",
           "url": "https://howtheyvote.eu/votes/177665",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2051",
@@ -683,7 +689,8 @@
           "url": "https://howtheyvote.eu/votes/183022",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2249",
@@ -693,7 +700,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2026-02-10-533086_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0199",
@@ -703,7 +711,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-09-23-494530_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0224",
@@ -713,7 +722,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-09-23-494528_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0214",
@@ -723,7 +733,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-09-23-494527_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0215",
@@ -733,7 +744,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-09-23-494524_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0219",
@@ -743,7 +755,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2025-09-23-494525_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0407",
@@ -755,18 +768,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2024-11-20-416711_en.pdf",
       "votes": [
         {
-          "date": "2023-11-22",
-          "title": "Common system of value added tax (VAT): rules for the digital age",
-          "url": "https://howtheyvote.eu/votes/160068",
-          "position": null
-        },
-        {
           "date": "2025-02-12",
           "title": "VAT: rules for the digital age",
           "url": "https://howtheyvote.eu/votes/171706",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2020/0148",
@@ -776,14 +784,47 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257010-2024-11-20-416713_en.pdf",
-      "votes": [
-        {
-          "date": "2021-03-10",
-          "title": "Administrative cooperation in the field of taxation",
-          "url": "https://howtheyvote.eu/votes/128861",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Michal LUCIAK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Tomas ADAMEC",
+          "Viktor FUDALA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Martin KROK",
+          "Radana HOLOCSI",
+          "Veronika GULASOVA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "SComms s.r.o."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ADP audit tax accounting s.r.o."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:02+00:00",
+    "source_url": "https://parltrack.eu/mep/257010"
+  }
 }

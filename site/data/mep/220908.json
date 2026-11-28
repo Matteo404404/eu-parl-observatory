@@ -207,7 +207,45 @@
           "url": "https://howtheyvote.eu/votes/181566",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Gasper PECAR",
+          "Žan ŽALEC"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Dominik STRAKL"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Viktor KIRN"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "PRAVI MOSKI, Tadej Plohl s.p."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "MARKOMA"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:45:36+00:00",
+    "source_url": "https://parltrack.eu/mep/220908"
+  }
 }

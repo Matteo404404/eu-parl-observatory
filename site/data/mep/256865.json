@@ -194,7 +194,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256865-2026-01-16-525743_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0544",
@@ -204,7 +205,35 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256865-2025-12-03-513236_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANDRÁS SZABOLCSI",
+          "FRANCESCO PETTINARI",
+          "Karolina Bożena DUTKIEWICZ-GARCIA",
+          "Marton VEGH"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "MUUW Pictures Korlátolt Felelősségű Társaság"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SZ&Partners Korlátolt Felelősségű Társaság"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:55+00:00",
+    "source_url": "https://parltrack.eu/mep/256865"
+  }
 }

@@ -237,5 +237,25 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Kaja Karolina DZIEDZINSKA",
+          "Laurent Albert Rene GUINIOT",
+          "Vianney Marie Joseph Thomas VONDERSCHER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:27:51+00:00",
+    "source_url": "https://parltrack.eu/mep/197628"
+  }
 }

@@ -537,7 +537,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -554,7 +555,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -564,7 +566,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256813-2026-01-16-525746_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2169",
@@ -574,7 +577,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256813-2026-02-05-531816_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2110",
@@ -591,7 +595,8 @@
           "url": "https://howtheyvote.eu/votes/173801",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0166",
@@ -601,7 +606,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256813-2024-11-07-413316_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dorde BOJOVIC",
+          "Simon DREVEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Indira CIBRALIC",
+          "Jelena STRBAC",
+          "Marike GRUBAR"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "KLIPING D.O.O."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Silva FRANTAR GRAH"
+        ]
+      }
+    ],
+    "updated": "2026-04-17T00:32:02+00:00",
+    "source_url": "https://parltrack.eu/mep/256813"
+  }
 }

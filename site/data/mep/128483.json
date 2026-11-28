@@ -420,7 +420,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -437,7 +438,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -454,7 +456,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0180",
@@ -477,7 +480,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0322",
@@ -500,7 +504,8 @@
           "url": "https://howtheyvote.eu/votes/184191",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0183",
@@ -517,7 +522,8 @@
           "url": "https://howtheyvote.eu/votes/189251",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -540,7 +546,8 @@
           "url": "https://howtheyvote.eu/votes/189581",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0260",
@@ -563,7 +570,8 @@
           "url": "https://howtheyvote.eu/votes/189596",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0012",
@@ -573,7 +581,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-128483-2026-03-10-540361_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0011",
@@ -583,7 +592,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-128483-2026-03-10-540363_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0251",
@@ -600,7 +610,8 @@
           "url": "https://howtheyvote.eu/votes/182479",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0192",
@@ -610,7 +621,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-128483-2025-11-17-508498_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0108",
@@ -627,7 +639,49 @@
           "url": "https://howtheyvote.eu/votes/180979",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "JUAN IGNACIO OYARZÚ",
+          "Steffen BECKMANN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Gerald BERTL"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Carsten BECK",
+          "Franziska MANLIK",
+          "Márton Béla MECHTL"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "SYNTAGMA Strategies GmbH",
+          "Wolf-Rudiger MOLZER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft",
+          "WTG Dr. Reinold - Mag. Veith Steuerberatungs GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:22+00:00",
+    "source_url": "https://parltrack.eu/mep/128483"
+  }
 }

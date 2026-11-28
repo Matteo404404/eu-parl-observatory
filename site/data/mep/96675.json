@@ -561,7 +561,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -571,7 +572,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2026-01-13-524124_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0418",
@@ -581,7 +583,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2026-03-30-545386_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -591,7 +594,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2026-03-30-545384_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2004",
@@ -601,7 +605,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2025-02-17-441069_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0235",
@@ -611,7 +616,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2026-01-13-524123_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0448",
@@ -621,7 +627,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2024-10-14-406702_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0224",
@@ -638,7 +645,8 @@
           "url": "https://howtheyvote.eu/votes/177737",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0098",
@@ -648,7 +656,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2024-10-15-407132_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2127",
@@ -665,7 +674,8 @@
           "url": "https://howtheyvote.eu/votes/192528",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2126",
@@ -682,7 +692,8 @@
           "url": "https://howtheyvote.eu/votes/192483",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0106",
@@ -692,7 +703,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2025-09-05-490105_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0106",
@@ -702,7 +714,30 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96675-2025-09-29-495812_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AMANDA ELISABET ANNIE ARLEKLO",
+          "Beata Teresia THOR",
+          "Hedda Linn BERKESAND",
+          "Jeanette PERMAN",
+          "Joakim Erik Emanuel TENGBLAD SOEDER",
+          "LINNEA EMILIA LAGERQVIST",
+          "Lou Alexandra REGEN",
+          "Nils Axel SANDIN",
+          "Nils Daniel HÖGLUND",
+          "Paula Isabella Vitalievna SAVINA",
+          "Ulrika EKFELDT"
+        ]
+      }
+    ],
+    "updated": "2026-05-13T22:31:14+00:00",
+    "source_url": "https://parltrack.eu/mep/96675"
+  }
 }

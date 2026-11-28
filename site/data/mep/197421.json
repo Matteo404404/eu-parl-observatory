@@ -384,7 +384,22 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Corey Samantha CUNNINGHAM",
+          "Elissavet KAVALIERAKI",
+          "ROMANE ALINE K MARTENS"
+        ]
+      }
+    ],
+    "updated": "2026-05-22T00:36:09+00:00",
+    "source_url": "https://parltrack.eu/mep/197421"
+  }
 }

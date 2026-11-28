@@ -418,7 +418,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257025-2026-05-05-555592_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0379",
@@ -428,14 +429,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257025-2024-09-30-402186_da.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Amending Regulation (EU) 2016/1011 as regards the scope of the rules for benchmarks, the use in the Union of benchmarks provided by an administrator located in a third country, and certain reporting requirements",
-          "url": "https://howtheyvote.eu/votes/168559",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0264",
@@ -445,7 +440,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257025-2026-02-04-531498_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -462,7 +458,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0262",
@@ -479,7 +476,8 @@
           "url": "https://howtheyvote.eu/votes/186522",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0540",
@@ -489,7 +487,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257025-2026-01-14-525093_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0132",
@@ -499,14 +498,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257025-2024-09-30-402187_da.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union code relating to medicinal products for human use",
-          "url": "https://howtheyvote.eu/votes/166975",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0132",
@@ -516,14 +509,34 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257025-2025-04-04-453937_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union code relating to medicinal products for human use",
-          "url": "https://howtheyvote.eu/votes/166975",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "KARL NYSOM BUNDGAARD",
+          "Larah Ann Bach JENSEN",
+          "OLIVER TOMMA RUDENOK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "LAURA GULDAGER THOMASEN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ADVOKATERNE NP 26 I/S"
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:31:50+00:00",
+    "source_url": "https://parltrack.eu/mep/257025"
+  }
 }

@@ -297,7 +297,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -314,7 +315,35 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALEXANDRA-IOANA TUVENE",
+          "Alexandrina ROBU-CEPOI",
+          "Constantin IACOB"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Husnien-Eva AL AKHRAS",
+          "Marius Iulian CONDUR"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ACCOUNTING OPPORTUNITIES"
+        ]
+      }
+    ],
+    "updated": "2026-04-09T00:24:10+00:00",
+    "source_url": "https://parltrack.eu/mep/197658"
+  }
 }

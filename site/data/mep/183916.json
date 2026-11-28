@@ -431,7 +431,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-183916-2026-02-23-537197_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -454,7 +455,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -471,7 +473,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -481,7 +484,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-183916-2026-01-20-526766_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -498,7 +502,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0013",
@@ -508,7 +513,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-183916-2026-05-21-559586_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0463",
@@ -525,7 +531,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2007",
@@ -542,7 +549,8 @@
           "url": "https://howtheyvote.eu/votes/183177",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0462",
@@ -559,7 +567,43 @@
           "url": "https://howtheyvote.eu/votes/181561",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ali SAKER",
+          "CARINA-REBECCA PANSCH",
+          "Florian Bernhard OCKENFUSS",
+          "Kirsten Ariane FIEDLER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Cataldo CARUSO",
+          "Stefanie Gabi SIFFT"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Cristina SÎRBU",
+          "Henrike KUHLMANN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "THEKLA BAUWENS"
+        ]
+      }
+    ],
+    "updated": "2026-05-22T00:27:27+00:00",
+    "source_url": "https://parltrack.eu/mep/183916"
+  }
 }

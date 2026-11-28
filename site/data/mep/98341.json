@@ -412,7 +412,56 @@
           "url": "https://howtheyvote.eu/votes/177666",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Nina BRKULJAN-CHIARELLO",
+          "ROBERTA GUEVSKA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dimitar STOYANOV",
+          "Ivan Kosta KOLOVOS",
+          "Lora KOSTADINOVA/KREKMANOVA",
+          "Mina NESHEVA",
+          "Violeta Plamenova PALATOVSKA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Nikolay ENEV"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Daniel STEFANOV",
+          "Ivaylo DOBREV"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AM ASPECT OOD"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "DASKALOVA Maria"
+        ]
+      }
+    ],
+    "updated": "2026-04-14T00:28:53+00:00",
+    "source_url": "https://parltrack.eu/mep/98341"
+  }
 }

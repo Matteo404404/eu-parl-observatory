@@ -213,7 +213,38 @@
           "url": "https://howtheyvote.eu/votes/186522",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Riccardo SCIUTO",
+          "Souzan FATAYER",
+          "Thomas ADDIS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andrea Giuseppe DAQUA",
+          "Antonio FEDE",
+          "Giuseppe PANARELLO",
+          "Luana COSENZA",
+          "Salvatore ALBANESE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Giuseppe AMMENDOLIA"
+        ]
+      }
+    ],
+    "updated": "2026-05-06T22:39:58+00:00",
+    "source_url": "https://parltrack.eu/mep/257129"
+  }
 }

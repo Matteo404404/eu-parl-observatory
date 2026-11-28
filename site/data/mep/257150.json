@@ -574,7 +574,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-05-05-555357_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -597,7 +598,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -607,7 +609,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-02-19-535915_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2132",
@@ -617,7 +620,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-23-552012_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0410",
@@ -627,7 +631,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-03-11-540761_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0410",
@@ -637,7 +642,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-23-551481_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0409",
@@ -647,7 +653,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-03-11-540760_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0409",
@@ -657,7 +664,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-21-551480_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0409",
@@ -667,7 +675,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-05-05-553444_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0131",
@@ -677,14 +686,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2024-12-03-420220_it.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
-          "url": "https://howtheyvote.eu/votes/166879",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0131",
@@ -694,14 +697,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2025-03-26-451037_it.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
-          "url": "https://howtheyvote.eu/votes/166879",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2206",
@@ -711,7 +708,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-23-552015_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANTONELLA BOVINO",
+          "Annagrazia DE CAGNA",
+          "ROBERTO IRTI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alessandro BELLINI",
+          "Antonella LELLA",
+          "Claudia CONFORTO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Luciana LAERA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "STUDIO PULIERI COMMERCIALISTI ASSOCIATI"
+        ]
+      }
+    ],
+    "updated": "2026-06-07T00:28:29+00:00",
+    "source_url": "https://parltrack.eu/mep/257150"
+  }
 }

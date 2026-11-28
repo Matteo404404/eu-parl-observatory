@@ -379,7 +379,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0012",
@@ -389,7 +390,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256803-2026-03-25-544551_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0011",
@@ -399,7 +401,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256803-2026-03-25-544550_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0290",
@@ -409,14 +412,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256803-2025-04-09-455205_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Safety of toys and repealing Directive 2009/48/EC",
-          "url": "https://howtheyvote.eu/votes/166171",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2081",
@@ -426,7 +423,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256803-2025-10-02-497046_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -436,7 +434,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256803-2025-10-23-501604_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0404",
@@ -446,7 +445,41 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256803-2026-03-10-540377_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "BIRTE KAJAMAA",
+          "Eva Maria LOIKKANEN",
+          "OLIVIA INES HELENE MOKKO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Emilio PUCCIO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Ronja LAINE",
+          "Vilma Sofia VAHAMAA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RVA K.A. KOSKISEN TILI"
+        ]
+      }
+    ],
+    "updated": "2026-05-01T00:27:15+00:00",
+    "source_url": "https://parltrack.eu/mep/256803"
+  }
 }

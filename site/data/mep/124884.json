@@ -819,7 +819,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2025-05-05-460472_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2013/0072",
@@ -829,7 +830,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2026-02-05-531710_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0265",
@@ -839,14 +841,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397910_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "Weights and dimensions of certain road vehicles",
-          "url": "https://howtheyvote.eu/votes/166073",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2021/0387",
@@ -856,7 +852,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2025-03-04-444750_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2157",
@@ -873,7 +870,8 @@
           "url": "https://howtheyvote.eu/votes/190369",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -890,7 +888,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -907,7 +906,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -924,7 +924,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0301",
@@ -934,7 +935,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2025-03-03-444272_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0301",
@@ -944,7 +946,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2025-03-11-446716_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -961,7 +964,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0670",
@@ -971,7 +975,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2025-02-17-441064_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -981,7 +986,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2025-11-05-504167_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2011/0102",
@@ -998,7 +1004,8 @@
           "url": "https://howtheyvote.eu/votes/189929",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0142",
@@ -1008,7 +1015,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2026-03-12-540919_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2015",
@@ -1025,7 +1033,8 @@
           "url": "https://howtheyvote.eu/votes/186902",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0358",
@@ -1035,7 +1044,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2026-02-03-531013_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0303",
@@ -1045,7 +1055,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-24-399652_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2058",
@@ -1062,7 +1073,8 @@
           "url": "https://howtheyvote.eu/votes/186169",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0437",
@@ -1072,7 +1084,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397889_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0437",
@@ -1082,7 +1095,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397914_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -1099,7 +1113,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0436",
@@ -1109,7 +1124,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397887_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0436",
@@ -1119,7 +1135,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397913_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0129",
@@ -1129,14 +1146,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397919_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Compulsory licensing for crisis management and amending Regulation (EC) 816/2006",
-          "url": "https://howtheyvote.eu/votes/166202",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2056",
@@ -1153,7 +1164,8 @@
           "url": "https://howtheyvote.eu/votes/171133",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0126",
@@ -1163,14 +1175,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397915_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Unitary supplementary protection certificate for plant protection products",
-          "url": "https://howtheyvote.eu/votes/164705",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0127",
@@ -1180,14 +1186,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397917_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Unitary supplementary certificate for medicinal products",
-          "url": "https://howtheyvote.eu/votes/164612",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0128",
@@ -1197,14 +1197,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397918_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Supplementary protection certificate for plant protection products (recast)",
-          "url": "https://howtheyvote.eu/votes/164605",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0130",
@@ -1214,14 +1208,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397920_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Supplementary protection certificate for medicinal products (recast)",
-          "url": "https://howtheyvote.eu/votes/164600",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0133",
@@ -1231,14 +1219,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2024-09-17-397923_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Standard essential patents",
-          "url": "https://howtheyvote.eu/votes/165167",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2016",
@@ -1255,7 +1237,8 @@
           "url": "https://howtheyvote.eu/votes/190594",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2060",
@@ -1272,7 +1255,8 @@
           "url": "https://howtheyvote.eu/votes/181520",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2003",
@@ -1282,7 +1266,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2026-03-12-540916_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0407",
@@ -1292,7 +1277,46 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124884-2026-03-12-540918_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the quaestorate",
+        "names": [
+          "Rafal KAMINSKI"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Agnieszka Magdalena POREBA",
+          "Tomasz BLACHOWICZ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Angelika IMIOLEK",
+          "Maciej BOKIEJ",
+          "Magdalena LEWANDOWSKA",
+          "Marcel SZPAK",
+          "Paulina WACHOWSKA (PASTWA)",
+          "Pawel BOKIEJ",
+          "Szczepan WARMIJAK",
+          "Tadeusz FIEDUREK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Marta RYBAK"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:30:21+00:00",
+    "source_url": "https://parltrack.eu/mep/124884"
+  }
 }

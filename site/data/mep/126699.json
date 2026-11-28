@@ -290,7 +290,8 @@
           "url": "https://howtheyvote.eu/votes/184120",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -313,7 +314,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -330,7 +332,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -353,7 +356,8 @@
           "url": "https://howtheyvote.eu/votes/189581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0027",
@@ -376,7 +380,8 @@
           "url": "https://howtheyvote.eu/votes/176688",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0064",
@@ -386,7 +391,40 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-126699-2026-01-08-522343_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Astrid Valerie Marie COEURDEROY",
+          "ENGUERRAND MARIE FRANÇOIS FERRAND",
+          "Grégoire DE FOURNAS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Elouan RACINEUX"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-05-31T00:44:02+00:00",
+    "source_url": "https://parltrack.eu/mep/126699"
+  }
 }

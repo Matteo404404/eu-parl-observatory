@@ -508,5 +508,39 @@
     ],
     "paid_events": 12
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jonathan Christoph Herbert SCHWESTKA",
+          "Kamila REPAŇOVÁ",
+          "Michaela BITTNEROVÁ",
+          "Petr BARTŮŠEK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Pavel MRSTIK",
+          "Vojtech KILIAN"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Nielsen Legal advokatni kancelar, s.r.o."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BORIS GNOTH BPO s.r.o"
+        ]
+      }
+    ],
+    "updated": "2026-05-01T00:26:00+00:00",
+    "source_url": "https://parltrack.eu/mep/256851"
+  }
 }

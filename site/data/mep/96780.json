@@ -1005,7 +1005,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-01-12-523833_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0804",
@@ -1015,7 +1016,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2024-10-28-410469_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -1032,7 +1034,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -1044,18 +1047,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2025-10-23-501716_de.pdf",
       "votes": [
         {
-          "date": "2025-10-22",
-          "title": "General budget of the European Union for the financial year 2026 – all sections",
-          "url": "https://howtheyvote.eu/votes/180153",
-          "position": "DID_NOT_VOTE"
-        },
-        {
           "date": "2025-11-26",
           "title": "2026 budgetary procedure: joint text",
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0543",
@@ -1065,7 +1063,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-01-15-525381_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -1082,7 +1081,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0001",
@@ -1099,7 +1099,8 @@
           "url": "https://howtheyvote.eu/votes/184106",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0097",
@@ -1109,7 +1110,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-05-12-557475_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0245",
@@ -1126,7 +1128,8 @@
           "url": "https://howtheyvote.eu/votes/179219",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2032",
@@ -1143,7 +1146,8 @@
           "url": "https://howtheyvote.eu/votes/190186",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -1153,7 +1157,60 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-01-15-525382_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Cecil MENNICKEN",
+          "Daniela Eloise Ingeborg WHITE",
+          "Franz Joseph IRGER",
+          "MALENA RINK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Ievgeniia RAZUMKOVA DUFOUR",
+          "Julie Katharina FELDER",
+          "Nikolas Christian GENÄHR",
+          "SIMON RICHARD LAMPE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Erik TREBES",
+          "Gisela SCHLENKER",
+          "Kathrin ROTH"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BERATA-GmbH Steuerberatungsgesellschaft"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:08:02+00:00",
+    "source_url": "https://parltrack.eu/mep/96780"
+  }
 }

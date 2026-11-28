@@ -428,7 +428,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257138-2026-02-13-533885_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0074",
@@ -445,7 +446,8 @@
           "url": "https://howtheyvote.eu/votes/178401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0155",
@@ -462,7 +464,8 @@
           "url": "https://howtheyvote.eu/votes/192445",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0321",
@@ -479,7 +482,8 @@
           "url": "https://howtheyvote.eu/votes/178336",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0542",
@@ -489,7 +493,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257138-2026-01-19-526515_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -499,7 +504,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257138-2026-02-06-531997_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0120",
@@ -516,7 +522,8 @@
           "url": "https://howtheyvote.eu/votes/186376",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0059",
@@ -526,7 +533,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257138-2026-05-13-557637_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0245",
@@ -536,7 +544,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257138-2024-09-16-397241_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0167",
@@ -553,7 +562,8 @@
           "url": "https://howtheyvote.eu/votes/173686",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0415",
@@ -563,7 +573,52 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257138-2024-09-18-398124_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "FRANCESCA DELL'ACQUA",
+          "GRETA BONANNO",
+          "Manuela MULAS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Caterina RISTORI",
+          "Dario SOLDI",
+          "Davide D'ANTONI",
+          "Diego DESTRO",
+          "Luca Biagio Raimondo PATANÈ",
+          "Sandro GORI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Milena FIGURA",
+          "Vincenzo CONSENTINO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "DIA COMMUNICATION s.r.l."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Francesco SANTORO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:35+00:00",
+    "source_url": "https://parltrack.eu/mep/257138"
+  }
 }

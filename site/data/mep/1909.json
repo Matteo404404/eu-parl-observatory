@@ -746,7 +746,8 @@
           "url": "https://howtheyvote.eu/votes/174055",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0056",
@@ -763,7 +764,8 @@
           "url": "https://howtheyvote.eu/votes/175398",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2103",
@@ -780,7 +782,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2017/0159",
@@ -797,7 +800,8 @@
           "url": "https://howtheyvote.eu/votes/179481",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -807,7 +811,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497653_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -817,7 +822,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497949_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0084",
@@ -827,7 +833,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497933_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0084",
@@ -837,7 +844,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497950_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0283",
@@ -854,7 +862,43 @@
           "url": "https://howtheyvote.eu/votes/190097",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "LEA POHL",
+          "Lore VAN DEN PUTTE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andreas STRAUCH",
+          "Marion LANGE",
+          "REBECCA SOFIA DEGE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Bunzel und Partner STB"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:01+00:00",
+    "source_url": "https://parltrack.eu/mep/1909"
+  }
 }

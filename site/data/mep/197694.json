@@ -305,7 +305,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0297",
@@ -328,7 +329,39 @@
           "url": "https://howtheyvote.eu/votes/190403",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Lola Ambre JACCOD"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Charles KERIVEL",
+          "Maxime Charles-Albert Francois HERRMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Chloe BERTHON"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SARL AS.C Accompagnement Service Point Conseil"
+        ]
+      }
+    ],
+    "updated": "2026-06-06T00:26:45+00:00",
+    "source_url": "https://parltrack.eu/mep/197694"
+  }
 }

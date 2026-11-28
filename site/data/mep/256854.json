@@ -306,5 +306,26 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandra MARCINKO",
+          "David Csaba MEZEI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Gabor VASARHELYI",
+          "Marton VAJNA",
+          "Petra PASZTOR-PAULIK"
+        ]
+      }
+    ],
+    "updated": "2024-09-13T00:23:04+00:00",
+    "source_url": "https://parltrack.eu/mep/256854"
+  }
 }

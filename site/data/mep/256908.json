@@ -474,7 +474,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256908-2026-02-16-533984_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2090",
@@ -491,7 +492,8 @@
           "url": "https://howtheyvote.eu/votes/182511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0847",
@@ -501,7 +503,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256908-2026-01-06-521822_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -524,7 +527,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -547,7 +551,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -557,7 +562,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256908-2025-09-30-496076_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -567,7 +573,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256908-2026-03-05-539643_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -577,7 +584,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256908-2025-09-30-496075_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0421",
@@ -587,7 +595,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256908-2026-03-05-539642_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0266",
@@ -597,20 +606,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256908-2024-11-12-414355_fr.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Accounting of greenhouse gas emissions of transport services",
-          "url": "https://howtheyvote.eu/votes/166959",
-          "position": null
-        },
-        {
-          "date": "2024-04-11",
-          "title": "2022 discharge: Agency for Support for BEREC (BEREC Office)",
-          "url": "https://howtheyvote.eu/votes/167164",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2024/0311",
@@ -627,7 +624,8 @@
           "url": "https://howtheyvote.eu/votes/184174",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0011",
@@ -644,7 +642,48 @@
           "url": "https://howtheyvote.eu/votes/179221",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANTOINE YVES BERNARD GUILLEMAN",
+          "CHIARA PANNUNZIO",
+          "LUCIE DELBOSC D'AUZON",
+          "Sacha Michel Ludwig LOIZEAU"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Charles KERIVEL",
+          "Maxime Charles-Albert Francois HERRMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "RAPHAEL PIERRE LOUIS FERRETTI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SAS LIMONGI CONSEIL"
+        ]
+      },
+      {
+        "type": "Trainees",
+        "names": [
+          "Raphaël CHARLET"
+        ]
+      }
+    ],
+    "updated": "2026-06-06T00:27:42+00:00",
+    "source_url": "https://parltrack.eu/mep/256908"
+  }
 }

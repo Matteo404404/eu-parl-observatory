@@ -520,7 +520,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2026-02-05-531745_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -530,7 +531,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2026-05-18-558106_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -540,7 +542,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2026-06-01-561047_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0055",
@@ -550,14 +553,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2024-09-12-396728_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-06",
-          "title": "Union-wide effect of certain driving disqualifications",
-          "url": "https://howtheyvote.eu/votes/163765",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2156",
@@ -574,7 +571,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -597,7 +595,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -614,7 +613,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2120",
@@ -631,7 +631,8 @@
           "url": "https://howtheyvote.eu/votes/190052",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -648,7 +649,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -658,7 +660,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2025-06-16-472379_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2011/0102",
@@ -675,7 +678,8 @@
           "url": "https://howtheyvote.eu/votes/189929",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0120",
@@ -685,7 +689,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2026-06-01-561049_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0053",
@@ -695,14 +700,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2024-09-12-396727_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Driving licences",
-          "url": "https://howtheyvote.eu/votes/165088",
-          "position": "ABSTENTION"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2121",
@@ -719,7 +718,8 @@
           "url": "https://howtheyvote.eu/votes/178389",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0097",
@@ -736,7 +736,8 @@
           "url": "https://howtheyvote.eu/votes/193315",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0407",
@@ -746,7 +747,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2026-03-11-540651_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0407",
@@ -756,7 +758,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2026-06-01-561053_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0126",
@@ -766,7 +769,36 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197699-2026-06-08-564738_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "AFRODITI NTAKOVANOU",
+          "Georgios THEODOTOU",
+          "Kyriaki MOUZAKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Makedonia KOUTSOUMPELI",
+          "NIKOLAOS GOUNELAS",
+          "Nikolaos DIMAKOS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "I. POLLATOS - TH. LALAKOU IKE"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:26:41+00:00",
+    "source_url": "https://parltrack.eu/mep/197699"
+  }
 }

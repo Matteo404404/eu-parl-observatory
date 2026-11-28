@@ -464,7 +464,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-03-03-538893_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -474,7 +475,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-02-18-533766_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0061",
@@ -497,7 +499,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -507,7 +510,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-02-24-537528_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0235",
@@ -517,7 +521,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-03-26-544740_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0349",
@@ -527,7 +532,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-02-11-533464_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0408",
@@ -544,7 +550,8 @@
           "url": "https://howtheyvote.eu/votes/190096",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -554,7 +561,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-02-11-533461_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2144",
@@ -571,7 +579,8 @@
           "url": "https://howtheyvote.eu/votes/186092",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0266",
@@ -581,20 +590,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-02-11-533463_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Accounting of greenhouse gas emissions of transport services",
-          "url": "https://howtheyvote.eu/votes/166959",
-          "position": null
-        },
-        {
-          "date": "2024-04-11",
-          "title": "2022 discharge: Agency for Support for BEREC (BEREC Office)",
-          "url": "https://howtheyvote.eu/votes/167164",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0177",
@@ -604,7 +601,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2025-09-10-491072_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -621,7 +619,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2248",
@@ -631,7 +630,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-02-11-533470_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2248",
@@ -641,7 +641,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-03-11-540562_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0085",
@@ -651,7 +652,50 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257727-2026-05-29-560663_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "EMMA GIACOMELLO",
+          "Edwin O'CONNELL",
+          "LAURA LIZZI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Niccoló BERTORELLE MAZZILLI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "JUMP SRL COMUNICAZIONE MEDIA",
+          "LIEVITO CONSULTING SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Fabio SANTORO"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:27:36+00:00",
+    "source_url": "https://parltrack.eu/mep/257727"
+  }
 }

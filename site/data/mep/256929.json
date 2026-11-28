@@ -200,5 +200,31 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anastasija FAESSLER",
+          "Henning BRUNCKHORST"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andreas KOCH",
+          "Gunther Werner LACHMANN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2026-02-28T00:23:59+00:00",
+    "source_url": "https://parltrack.eu/mep/256929"
+  }
 }

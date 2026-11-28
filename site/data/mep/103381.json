@@ -285,7 +285,8 @@
           "url": "https://howtheyvote.eu/votes/190369",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2157",
@@ -302,7 +303,8 @@
           "url": "https://howtheyvote.eu/votes/190369",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -312,7 +314,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-103381-2026-05-06-555711_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -322,7 +325,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-103381-2026-05-07-556118_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2034",
@@ -339,7 +343,42 @@
           "url": "https://howtheyvote.eu/votes/183057",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Julia DYLLA",
+          "Katrin Stefanie MATTHAEI",
+          "Sebastian FIETKAU"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Cataldo CARUSO",
+          "Stefanie Gabi SIFFT"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Felix LUTKE",
+          "Katrin LOEGERING"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-05-29T00:40:49+00:00",
+    "source_url": "https://parltrack.eu/mep/103381"
+  }
 }

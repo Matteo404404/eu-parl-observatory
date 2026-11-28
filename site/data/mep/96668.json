@@ -199,7 +199,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96668-2026-01-29-529156_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0235",
@@ -209,7 +210,34 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96668-2026-01-23-527495_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANNA YAGÜE",
+          "GREG MATTHEW ARROWSMITH",
+          "Niall GOODWIN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Honor HUGHES"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ALLMAN Corporate Services Limited"
+        ]
+      }
+    ],
+    "updated": "2026-04-13T00:27:21+00:00",
+    "source_url": "https://parltrack.eu/mep/96668"
+  }
 }

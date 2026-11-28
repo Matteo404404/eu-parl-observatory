@@ -514,7 +514,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2103",
@@ -531,7 +532,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0439",
@@ -541,7 +543,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256852-2024-09-24-399496_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -551,7 +554,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256852-2026-01-21-527148_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -586,7 +590,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0404",
@@ -615,7 +620,8 @@
           "url": "https://howtheyvote.eu/votes/186921",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2106",
@@ -632,7 +638,8 @@
           "url": "https://howtheyvote.eu/votes/178400",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0321",
@@ -649,7 +656,8 @@
           "url": "https://howtheyvote.eu/votes/178336",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2133",
@@ -666,7 +674,8 @@
           "url": "https://howtheyvote.eu/votes/184187",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2077",
@@ -683,7 +692,8 @@
           "url": "https://howtheyvote.eu/votes/172158",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0008",
@@ -693,14 +703,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256852-2024-11-15-415191_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Statistics on population and housing",
-          "url": "https://howtheyvote.eu/votes/168469",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2119",
@@ -717,7 +721,8 @@
           "url": "https://howtheyvote.eu/votes/184426",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0120",
@@ -734,7 +739,8 @@
           "url": "https://howtheyvote.eu/votes/186376",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -751,7 +757,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2023",
@@ -768,7 +775,8 @@
           "url": "https://howtheyvote.eu/votes/175396",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2135",
@@ -785,7 +793,8 @@
           "url": "https://howtheyvote.eu/votes/190917",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2062",
@@ -795,7 +804,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256852-2025-06-04-469783_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2125",
@@ -812,7 +822,8 @@
           "url": "https://howtheyvote.eu/votes/181339",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0156",
@@ -829,7 +840,33 @@
           "url": "https://howtheyvote.eu/votes/189930",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Martin ŠTĚPANOVSKÝ",
+          "Mateusz Jan KOCHANOWSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Zuzana PETRAS GEDEONOVA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Anna DUCHKOVA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:49+00:00",
+    "source_url": "https://parltrack.eu/mep/256852"
+  }
 }

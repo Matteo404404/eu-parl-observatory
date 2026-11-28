@@ -545,7 +545,8 @@
           "url": "https://howtheyvote.eu/votes/181563",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -555,7 +556,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40599-2026-04-23-528895_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -565,7 +567,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40599-2025-11-03-503423_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2095",
@@ -582,7 +585,8 @@
           "url": "https://howtheyvote.eu/votes/184393",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2074",
@@ -592,7 +596,23 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40599-2025-06-25-475467_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "IIDA HELVI ORVOKKI AHONEN",
+          "Kristian Tapio PEITSARA",
+          "Leona Olivia PÄLVIMÄKI",
+          "Saara MATTERO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:13+00:00",
+    "source_url": "https://parltrack.eu/mep/40599"
+  }
 }

@@ -327,7 +327,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2025-04-29-458892_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -344,7 +345,46 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Filippo GALEAZZI",
+          "Marco LEONARDI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andrea BRAGA",
+          "Andrea TORRIANI",
+          "Filippo Maria LAGUZZI",
+          "Massimiliano AMADORI",
+          "Teobaldo BIANCHINI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Bruno CALZIA"
+        ]
+      }
+    ],
+    "updated": "2026-05-07T22:34:10+00:00",
+    "source_url": "https://parltrack.eu/mep/257121"
+  }
 }

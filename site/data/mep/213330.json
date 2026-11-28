@@ -548,7 +548,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2025-11-06-503980_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -558,7 +559,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2025-11-11-506649_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2118",
@@ -568,7 +570,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2026-02-10-533222_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0463",
@@ -585,7 +588,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0290",
@@ -595,14 +599,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2024-10-02-403026_hu.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Safety of toys and repealing Directive 2009/48/EC",
-          "url": "https://howtheyvote.eu/votes/166171",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0462",
@@ -619,7 +617,8 @@
           "url": "https://howtheyvote.eu/votes/181561",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0314",
@@ -629,14 +628,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2025-04-01-452749_hu.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Use of the Internal Market Information System and the Single Digital Gateway for the purposes of certain requirements laid down by the Directive on European cross-border associations",
-          "url": "https://howtheyvote.eu/votes/166260",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CSENGE SOLTESZ",
+          "Nikoletta TRENKA-FARKAS",
+          "Zoltan LOVAS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AKOS BENCE GAT",
+          "Beatrix VAJNA-SALFAI",
+          "Imola VÁRHELYINÉ HORVÁTH"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "David REISER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EUROLIV KFT."
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:29:08+00:00",
+    "source_url": "https://parltrack.eu/mep/213330"
+  }
 }

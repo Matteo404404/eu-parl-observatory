@@ -168,5 +168,48 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Bruce John Louis-Marie MCKENNA",
+          "Philippe Louis Robert SCHLEITER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Marie-Clémence Gabrielle Thérèse DEJARDIN"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Damien LEFEVRE"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "INSTITUT FRANCAIS DE FORMATION"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EXPERTELIA OUEST CONSEIL"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "EXPERTELIA OUEST CONSEIL"
+        ]
+      }
+    ],
+    "updated": "2026-04-19T00:28:23+00:00",
+    "source_url": "https://parltrack.eu/mep/256922"
+  }
 }

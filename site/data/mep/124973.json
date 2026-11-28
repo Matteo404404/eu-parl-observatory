@@ -667,7 +667,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -684,7 +685,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2013",
@@ -701,7 +703,30 @@
           "url": "https://howtheyvote.eu/votes/181542",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dimitri HOEGAERTS",
+          "Jan Gabrielle D MORTELMANS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "BERNARD JOSEPH CAMIEL DEPOURCQ",
+          "GILLES WILLY SEGERS",
+          "Michiel VANTONGERLOO",
+          "Ralf Alexander VAN DEN HAUTE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:38+00:00",
+    "source_url": "https://parltrack.eu/mep/124973"
+  }
 }

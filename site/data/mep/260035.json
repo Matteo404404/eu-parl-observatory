@@ -445,7 +445,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2125",
@@ -462,7 +463,39 @@
           "url": "https://howtheyvote.eu/votes/181339",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "MARTA DAKIC",
+          "Mateja MEDLOBI-MOHENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Hrvoje KOVAC"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "MEDIA CONSULTING"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ASTRA REFIZ D.O.O."
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:23:12+00:00",
+    "source_url": "https://parltrack.eu/mep/260035"
+  }
 }

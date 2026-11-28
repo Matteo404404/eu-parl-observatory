@@ -309,7 +309,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2169",
@@ -319,7 +320,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130881-2026-02-09-532302_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2084",
@@ -329,7 +331,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130881-2025-12-01-512296_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2164",
@@ -346,7 +349,8 @@
           "url": "https://howtheyvote.eu/votes/183397",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2110",
@@ -363,7 +367,8 @@
           "url": "https://howtheyvote.eu/votes/186518",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2167",
@@ -380,7 +385,8 @@
           "url": "https://howtheyvote.eu/votes/192602",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2256",
@@ -390,7 +396,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130881-2026-02-09-532297_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2036",
@@ -400,7 +407,38 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130881-2026-05-18-558129_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ian GOETHALS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Paul Maria Johan Robert BELIEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Anna JANSEN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "TIMMERMANS ACCOUNTANCY"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:05+00:00",
+    "source_url": "https://parltrack.eu/mep/130881"
+  }
 }

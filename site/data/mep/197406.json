@@ -325,7 +325,8 @@
           "url": "https://howtheyvote.eu/votes/181551",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -335,7 +336,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197406-2026-03-24-544210_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -352,7 +354,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0008",
@@ -362,14 +365,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197406-2024-10-02-402966_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Statistics on population and housing",
-          "url": "https://howtheyvote.eu/votes/168469",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0085",
@@ -379,14 +376,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197406-2024-09-27-396464_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "Substantiation and communication of explicit environmental claims (Green Claims Directive)",
-          "url": "https://howtheyvote.eu/votes/166226",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2040",
@@ -403,7 +394,8 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0435",
@@ -426,7 +418,29 @@
           "url": "https://howtheyvote.eu/votes/186091",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andreas Birger VESKOUKIS",
+          "Josefin Elisabeth WICKLUND",
+          "Olivia Jeanna Beatrice STÅNGE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Anna Sofia Lovisa PALMGREN",
+          "Karl Dag ELFSTROM"
+        ]
+      }
+    ],
+    "updated": "2026-05-09T22:30:43+00:00",
+    "source_url": "https://parltrack.eu/mep/197406"
+  }
 }

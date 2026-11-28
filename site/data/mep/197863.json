@@ -299,7 +299,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2026-01-16-525689_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -309,7 +310,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2026-01-28-528702_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -319,7 +321,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2026-01-28-528700_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2074",
@@ -329,7 +332,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2025-06-23-474028_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2124",
@@ -346,7 +350,8 @@
           "url": "https://howtheyvote.eu/votes/190658",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2240",
@@ -363,7 +368,8 @@
           "url": "https://howtheyvote.eu/votes/184379",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2041",
@@ -373,7 +379,47 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2026-05-20-559164_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CIARA ELLEN O'FLYNN",
+          "Corina-Stefania MOISE",
+          "Mary HARTNETT",
+          "ORLAITH CURTIN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Petra KURTOVIC"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "James Patrick MCMAHON"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Digital Training Institute Limited"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Farren Roarty Limited"
+        ]
+      }
+    ],
+    "updated": "2026-06-08T00:30:55+00:00",
+    "source_url": "https://parltrack.eu/mep/197863"
+  }
 }

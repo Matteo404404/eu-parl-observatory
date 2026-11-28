@@ -59,5 +59,37 @@
     "parltrack": "https://parltrack.eu/meps/5565"
   },
   "interests": null,
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ciara Louise MURRAY"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Augustin Louis Marie-Joseph TERNYNCK",
+          "Krystyna POPOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Agnes SABY",
+          "Francois PEYRAT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EXCO - CENTRE DE REVISION D'ETUDES ET DE GESTION"
+        ]
+      }
+    ],
+    "updated": "2024-07-14T22:13:21",
+    "source_url": "https://parltrack.eu/mep/5565"
+  }
 }

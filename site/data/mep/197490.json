@@ -595,14 +595,44 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197490-2024-12-19-426008_en.pdf",
-      "votes": [
-        {
-          "date": "2020-09-16",
-          "title": "Carbon dioxide emissions from maritime transport: global data collection system for ship fuel oil consumption data",
-          "url": "https://howtheyvote.eu/votes/117085",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "DOMINIKA BUTRUK-DOOMS",
+          "Jan Stanisław RYMSZEWICZ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Aleksander SURMA",
+          "Filip KREFT",
+          "Jakub PUSZKARSKI",
+          "Maciej SWIDERSKI",
+          "Marcin NOWICKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ABACO BIURO RACHUNKOWE"
+        ]
+      }
+    ],
+    "updated": "2026-04-29T00:24:00+00:00",
+    "source_url": "https://parltrack.eu/mep/197490"
+  }
 }

@@ -158,5 +158,25 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andrea ZENISEK",
+          "Bjoern WARREN",
+          "Ádám KÖVES"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SZ&Partners Korlátolt Felelősségű Társaság"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:24:45+00:00",
+    "source_url": "https://parltrack.eu/mep/256862"
+  }
 }

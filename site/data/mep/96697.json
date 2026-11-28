@@ -347,7 +347,39 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96697-2026-02-23-536415_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Piotr SZYMANOWICZ",
+          "Raimund ZACHAREVIC"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Aneta BARANOVSKA",
+          "David SOSTAK",
+          "Katarzyna Anna SOT",
+          "Liulita SULCIENE",
+          "Renata Sobieska",
+          "Robert RACKIEWICZ",
+          "Tomas Stanislav RAZVADOVSKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "UAB AUDITO FORMULE"
+        ]
+      }
+    ],
+    "updated": "2026-04-29T00:34:56+00:00",
+    "source_url": "https://parltrack.eu/mep/96697"
+  }
 }

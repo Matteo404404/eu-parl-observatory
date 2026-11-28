@@ -395,7 +395,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257097-2026-05-28-560460_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2090",
@@ -412,7 +413,8 @@
           "url": "https://howtheyvote.eu/votes/182511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2035",
@@ -422,7 +424,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257097-2026-05-05-555122_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2035",
@@ -432,7 +435,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257097-2026-05-06-555899_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -442,7 +446,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257097-2026-01-22-527327_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0437",
@@ -452,7 +457,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257097-2026-05-28-560455_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0184",
@@ -475,7 +481,45 @@
           "url": "https://howtheyvote.eu/votes/178424",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Assuntina PETRAGLIA",
+          "Piero Antonio PEPE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Francesco CROCETTO",
+          "Maria Maddalena GIUNGI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alessandro SCHILLACI FRANZA",
+          "Domenico FORINO",
+          "Gianpiero ADINOLFI",
+          "Giuseppe NAPOLI",
+          "Italo Giuseppe CIRIELLI DE MOLA",
+          "Salvatore FARINA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Severina FORTUNATO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:33+00:00",
+    "source_url": "https://parltrack.eu/mep/257097"
+  }
 }

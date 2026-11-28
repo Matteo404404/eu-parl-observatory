@@ -294,5 +294,44 @@
     ],
     "paid_events": 6
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Nadja Sophie FASSER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Anna Sophie GROISS",
+          "Heimo LEPUSCHITZ",
+          "Konstantin DOBRILOVIC",
+          "Simone LANDBAUER"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Peter KROTKY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "WTG Dr. Reinold - Mag. Veith Steuerberatungs GmbH"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "WTG Dr. Reinold - Mag. Veith Steuerberatungs GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-05-02T00:33:46+00:00",
+    "source_url": "https://parltrack.eu/mep/125001"
+  }
 }

@@ -258,7 +258,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2184",
@@ -268,7 +269,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257238-2025-10-20-500158_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2184",
@@ -278,7 +280,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257238-2026-01-26-528205_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2095",
@@ -295,7 +298,8 @@
           "url": "https://howtheyvote.eu/votes/184393",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2115",
@@ -305,7 +309,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257238-2026-01-26-528206_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2070",
@@ -322,7 +327,41 @@
           "url": "https://howtheyvote.eu/votes/186515",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ciara MURRAY",
+          "FIONA MARIE ISDELL",
+          "Sam RYAN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Dafina Natasha SAVIC"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Brian MCDONAGH",
+          "Noreen KEHOE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ARMSTRONG ADMIN SERVICES LTD"
+        ]
+      }
+    ],
+    "updated": "2026-05-17T00:31:22+00:00",
+    "source_url": "https://parltrack.eu/mep/257238"
+  }
 }

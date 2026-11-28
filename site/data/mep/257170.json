@@ -362,7 +362,8 @@
           "url": "https://howtheyvote.eu/votes/177025",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0120",
@@ -379,7 +380,8 @@
           "url": "https://howtheyvote.eu/votes/186376",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0258",
@@ -389,7 +391,46 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257170-2025-12-05-514520_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALESSIO CORSATO",
+          "Carola BENNATO",
+          "Tommaso BRATTO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Mariangela BRINDISI",
+          "Maurizio ZACCONE",
+          "Naomi IODICE",
+          "Nicola CORRADO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Fabio SANTORO"
+        ]
+      }
+    ],
+    "updated": "2026-05-28T00:47:02+00:00",
+    "source_url": "https://parltrack.eu/mep/257170"
+  }
 }

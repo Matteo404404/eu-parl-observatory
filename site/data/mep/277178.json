@@ -256,5 +256,24 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Erik Bjørn MØLLER",
+          "Jesper Groth SOGAARD"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "FALK ADMINISTRATION ApS"
+        ]
+      }
+    ],
+    "updated": "2026-06-02T00:25:22+00:00",
+    "source_url": "https://parltrack.eu/mep/277178"
+  }
 }

@@ -413,7 +413,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256917-2026-03-24-542944_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -423,7 +424,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256917-2026-04-28-553224_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0124",
@@ -433,14 +435,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256917-2024-09-10-396306_fr.pdf",
-      "votes": [
-        {
-          "date": "2024-02-27",
-          "title": "Detergents and surfactants",
-          "url": "https://howtheyvote.eu/votes/164487",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0531",
@@ -463,7 +459,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2074",
@@ -473,7 +470,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256917-2026-02-26-537934_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0207",
@@ -490,7 +488,8 @@
           "url": "https://howtheyvote.eu/votes/190027",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0297",
@@ -513,7 +512,8 @@
           "url": "https://howtheyvote.eu/votes/190403",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2037",
@@ -530,7 +530,8 @@
           "url": "https://howtheyvote.eu/votes/177742",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -547,7 +548,8 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2086",
@@ -564,7 +566,43 @@
           "url": "https://howtheyvote.eu/votes/181564",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Carla Erinn Akouvi Modukpe DORKENOO",
+          "Julie Elise Adelphine RUAUD",
+          "Thys Charles Jean SIPMA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alex Marco DEVAL",
+          "Emmylou SIEBERTZ",
+          "Evence Marie-Anaïs GUINET-DANNONAY",
+          "Marie Ines B VANDERHEYDEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Ali RAHNI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SARL AS.C Accompagnement Service Point Conseil"
+        ]
+      }
+    ],
+    "updated": "2026-05-31T00:45:08+00:00",
+    "source_url": "https://parltrack.eu/mep/256917"
+  }
 }

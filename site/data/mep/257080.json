@@ -492,7 +492,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-03-16-541388_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2103",
@@ -509,7 +510,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -526,7 +528,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -543,7 +546,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -566,7 +570,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -583,7 +588,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -600,7 +606,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -610,7 +617,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-03-16-541387_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -620,7 +628,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-04-23-551549_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2127",
@@ -637,7 +646,8 @@
           "url": "https://howtheyvote.eu/votes/192528",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -647,7 +657,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-10-21-408084_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -664,7 +675,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0290",
@@ -674,14 +686,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-10-21-408080_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Safety of toys and repealing Directive 2009/48/EC",
-          "url": "https://howtheyvote.eu/votes/166171",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0314",
@@ -691,14 +697,37 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-10-21-408082_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Use of the Internal Market Information System and the Single Digital Gateway for the purposes of certain requirements laid down by the Directive on European cross-border associations",
-          "url": "https://howtheyvote.eu/votes/166260",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Karol Krzysztof RZĘSIEWICZ",
+          "Marta MICHALSKA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Piotr Pawel STOLARCZYK",
+          "Rafal GRABOWSKI",
+          "Samanta NOWINSKA",
+          "Sylwester OWŚNICKI",
+          "Tomasz KLONOWSKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Maria MAZUR-SZCZEPANSKA"
+        ]
+      }
+    ],
+    "updated": "2026-06-09T00:27:56+00:00",
+    "source_url": "https://parltrack.eu/mep/257080"
+  }
 }

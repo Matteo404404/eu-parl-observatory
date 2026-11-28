@@ -325,7 +325,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -335,7 +336,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257075-2025-10-10-498473_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2120",
@@ -352,7 +354,30 @@
           "url": "https://howtheyvote.eu/votes/178281",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ana Cristina AFONSO LEITAO",
+          "Henrique Manuel MARQUES ALMEIDA BALTAZAR",
+          "RODRIGO MIGUEL FORTUNATO DE CARVALHO",
+          "Sérgio Nicolae SENA MARTINS DOS SANTOS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "José Pedro OLIVEIRA DA SILVA PINTO",
+          "Pedro Daniel PALMA DOS SANTOS"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:45:25+00:00",
+    "source_url": "https://parltrack.eu/mep/257075"
+  }
 }

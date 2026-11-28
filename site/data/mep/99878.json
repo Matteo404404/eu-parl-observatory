@@ -312,7 +312,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99878-2026-01-14-525112_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -329,7 +330,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -346,7 +348,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0318",
@@ -363,7 +366,8 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2087",
@@ -373,7 +377,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99878-2025-05-12-461835_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0131",
@@ -383,14 +388,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99878-2025-11-25-457382_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
-          "url": "https://howtheyvote.eu/votes/166879",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Katarzyna Małgorzata KRUPA",
+          "Malgorzata JANASZ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dominika Weronika KALUZNA",
+          "Jan WOJCICKI",
+          "Kamil KUZIK",
+          "Marlena Agnieszka AMBROZIK"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Michal GAJEWSKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Maria POKORA"
+        ]
+      }
+    ],
+    "updated": "2026-04-23T00:24:53+00:00",
+    "source_url": "https://parltrack.eu/mep/99878"
+  }
 }

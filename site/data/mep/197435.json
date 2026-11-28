@@ -648,18 +648,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197435-2024-11-06-412837_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Statute and funding of European political parties and foundations",
-          "url": "https://howtheyvote.eu/votes/147411",
-          "position": "FOR"
-        },
-        {
           "date": "2025-10-21",
           "title": "Statute and funding of European political parties and European political foundations",
           "url": "https://howtheyvote.eu/votes/179824",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2026/2013",
@@ -669,7 +664,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197435-2026-03-18-542810_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0006",
@@ -692,7 +688,44 @@
           "url": "https://howtheyvote.eu/votes/179280",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandra BASCOU",
+          "Anouk FABER",
+          "Julian SCHELL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Julian STAEBLER",
+          "Lisa VON KIEDROWSKI",
+          "Lukas FREIHERR VON WANGENHEIM"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-05-27T00:29:18+00:00",
+    "source_url": "https://parltrack.eu/mep/197435"
+  }
 }

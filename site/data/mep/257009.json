@@ -478,7 +478,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -488,7 +489,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257009-2026-01-21-527145_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0035",
@@ -505,7 +507,8 @@
           "url": "https://howtheyvote.eu/votes/177025",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0035",
@@ -522,7 +525,8 @@
           "url": "https://howtheyvote.eu/votes/177025",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2004",
@@ -532,7 +536,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257009-2025-02-13-439725_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0429",
@@ -561,7 +566,8 @@
           "url": "https://howtheyvote.eu/votes/189270",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -571,7 +577,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257009-2026-03-10-540444_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2005",
@@ -581,7 +588,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257009-2026-06-04-564142_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2040",
@@ -598,7 +606,8 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0074",
@@ -615,7 +624,8 @@
           "url": "https://howtheyvote.eu/votes/171425",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2125",
@@ -632,7 +642,42 @@
           "url": "https://howtheyvote.eu/votes/181339",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alvaro SANCHEZ CARNERERO GIL ORTEGA",
+          "Beatriz Maria GARCIA SORIANO",
+          "Belen DIEGO LAGAR",
+          "Francisco GRACIA VILLAMAYOR",
+          "Miriam OJEDA ORIOLA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Esther MIRANDA ZAPATA",
+          "Guido OHLENSCHLAEGER GOMEZ",
+          "Juan Antonio LOPEZ DE URALDE GARMENDIA",
+          "Maria Laura MARTIN CHIAPPE",
+          "Maria Teresa AREVALO CARABALLO",
+          "Nora Isabel ESPINA LOPEZ",
+          "Pablo QUESADA MARTIN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "KINEMA, Sdad.Coop.Madrilena"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:55+00:00",
+    "source_url": "https://parltrack.eu/mep/257009"
+  }
 }

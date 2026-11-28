@@ -351,7 +351,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256898-2026-04-29-553408_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -361,7 +362,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256898-2026-01-19-526518_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0437",
@@ -371,7 +373,41 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256898-2024-10-02-403034_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anaïs MENOIRE",
+          "Laure Georgette Fernande DELCROIX",
+          "Nathanaël Adrien SUAUD"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Charles KERIVEL",
+          "Maxime Charles-Albert Francois HERRMANN"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "MOTS-CLES"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SAS LIMONGI CONSEIL"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:26:24+00:00",
+    "source_url": "https://parltrack.eu/mep/256898"
+  }
 }

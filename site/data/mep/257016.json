@@ -565,7 +565,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257016-2025-04-23-458454_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2013/0072",
@@ -575,7 +576,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257016-2026-02-05-531825_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -585,7 +587,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257016-2026-04-14-549697_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -595,7 +598,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257016-2026-04-14-549698_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -605,7 +609,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257016-2025-10-07-497695_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0086",
@@ -622,7 +627,8 @@
           "url": "https://howtheyvote.eu/votes/173690",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -639,7 +645,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -656,7 +663,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0071",
@@ -679,7 +687,8 @@
           "url": "https://howtheyvote.eu/votes/177337",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -689,7 +698,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257016-2026-01-22-527433_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0052",
@@ -706,7 +716,8 @@
           "url": "https://howtheyvote.eu/votes/173688",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0341",
@@ -723,7 +734,8 @@
           "url": "https://howtheyvote.eu/votes/172115",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2120",
@@ -740,7 +752,8 @@
           "url": "https://howtheyvote.eu/votes/190052",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0193",
@@ -757,7 +770,8 @@
           "url": "https://howtheyvote.eu/votes/192444",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0251",
@@ -774,7 +788,8 @@
           "url": "https://howtheyvote.eu/votes/182479",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2003",
@@ -784,7 +799,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257016-2026-02-17-535570_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0435",
@@ -807,7 +823,8 @@
           "url": "https://howtheyvote.eu/votes/186091",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0009",
@@ -830,7 +847,39 @@
           "url": "https://howtheyvote.eu/votes/180622",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Adrian SISTERNES DOMENE",
+          "Andere NIEVA RAMIREZ",
+          "Enric JUAN ALCOCER",
+          "Gonzalo GARCIA SANCHEZ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jose Miguel MARTINEZ TOMEY",
+          "Judit DOMENECH VARGAS",
+          "Lorena Del Mar LOPEZ SANCHEZ",
+          "Pere Miquel GAGO PITARCH",
+          "Raquel SUAY MUEDRA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Alejandro TRAVER JIMENEZ"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:29:11+00:00",
+    "source_url": "https://parltrack.eu/mep/257016"
+  }
 }

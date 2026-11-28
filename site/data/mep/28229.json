@@ -580,5 +580,61 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ARTHUR-EDOUARD HESS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Julie Katharina FELDER",
+          "Nikolas Christian GENÄHR",
+          "SIMON RICHARD LAMPE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Josef SCHACHTNER",
+          "Sophia GREINDL-PRIMBS",
+          "Stephanie WALDBURG-ZEIL",
+          "Viktoriya MAIER"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Armin WEIGEL",
+          "BILDSCHNITT TV"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Georg Huber Steuerberatungsgesellschaft mbH"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-05-05T22:38:08+00:00",
+    "source_url": "https://parltrack.eu/mep/28229"
+  }
 }

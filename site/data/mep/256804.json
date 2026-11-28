@@ -497,7 +497,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256804-2026-02-13-533799_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0177",
@@ -507,7 +508,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256804-2025-07-14-481216_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2137",
@@ -524,7 +526,8 @@
           "url": "https://howtheyvote.eu/votes/186375",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0410",
@@ -541,7 +544,28 @@
           "url": "https://howtheyvote.eu/votes/179801",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Juho Samuel HAAPALA",
+          "Neea Elina PURO",
+          "SALLA JUULIA ROSENBERG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RVA K.A. KOSKISEN TILI"
+        ]
+      }
+    ],
+    "updated": "2026-04-30T00:32:37+00:00",
+    "source_url": "https://parltrack.eu/mep/256804"
+  }
 }

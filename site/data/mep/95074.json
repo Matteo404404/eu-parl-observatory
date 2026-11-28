@@ -279,7 +279,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0035",
@@ -296,7 +297,8 @@
           "url": "https://howtheyvote.eu/votes/177025",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0438",
@@ -313,7 +315,8 @@
           "url": "https://howtheyvote.eu/votes/181995",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2016/0397",
@@ -323,7 +326,30 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-95074-2024-10-01-402635_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "DOORTJE BATEMA",
+          "Jurian Jozef VAN DEN CAMP",
+          "Stijn Petrus Franciscus Marie TEEUWEN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jelkie VAN DEN BORREN",
+          "Lisanne Annemarie Henrica Johanna VRIENS",
+          "QUITE ANNE OTTENS"
+        ]
+      }
+    ],
+    "updated": "2026-04-14T00:28:24+00:00",
+    "source_url": "https://parltrack.eu/mep/95074"
+  }
 }

@@ -238,7 +238,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256846-2026-01-14-524936_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2004",
@@ -248,7 +249,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256846-2026-04-09-548168_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Eva MAREČKOVÁ",
+          "TAISIIA KRYVOSHEI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jan TLAMYCHA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jakub HNAT",
+          "Martina BATOVA",
+          "Michaela MIKYSKOVA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "DEWA"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:26:57+00:00",
+    "source_url": "https://parltrack.eu/mep/256846"
+  }
 }

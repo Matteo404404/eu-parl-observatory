@@ -492,7 +492,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2025-10-23-501621_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2118",
@@ -502,7 +503,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2025-07-14-476806_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0133",
@@ -512,7 +514,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2025-10-23-501619_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0134",
@@ -522,7 +525,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2025-10-23-501620_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0074",
@@ -539,7 +543,8 @@
           "url": "https://howtheyvote.eu/votes/178401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0013",
@@ -549,7 +554,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2026-02-25-537659_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -566,7 +572,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -576,7 +583,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2025-09-23-494047_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0399",
@@ -586,7 +594,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2026-03-26-544821_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0266",
@@ -596,20 +605,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2024-10-16-407320_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Accounting of greenhouse gas emissions of transport services",
-          "url": "https://howtheyvote.eu/votes/166959",
-          "position": null
-        },
-        {
-          "date": "2024-04-11",
-          "title": "2022 discharge: Agency for Support for BEREC (BEREC Office)",
-          "url": "https://howtheyvote.eu/votes/167164",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2023/0284",
@@ -626,7 +623,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -643,7 +641,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2003",
@@ -653,7 +652,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2026-02-25-537791_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0396",
@@ -663,7 +663,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2026-03-26-544819_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0395",
@@ -673,7 +674,35 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257061-2026-03-26-544818_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Gonçalo LEVY CORDEIRO",
+          "LUDOVICA SERAFINI",
+          "Luzia Laura PRATA CORDEIRO",
+          "Pedro PETIZ DE CASTRO VIANA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Joao Manuel CAETANO DIAS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RODIA LDA."
+        ]
+      }
+    ],
+    "updated": "2026-04-30T00:32:55+00:00",
+    "source_url": "https://parltrack.eu/mep/257061"
+  }
 }

@@ -543,7 +543,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-02-05-531849_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -553,7 +554,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-02-05-531847_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0055",
@@ -563,14 +565,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2024-12-05-421376_de.pdf",
-      "votes": [
-        {
-          "date": "2024-02-06",
-          "title": "Union-wide effect of certain driving disqualifications",
-          "url": "https://howtheyvote.eu/votes/163765",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2021/0387",
@@ -580,7 +576,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2025-03-04-444798_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0290",
@@ -597,7 +594,8 @@
           "url": "https://howtheyvote.eu/votes/177335",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0348",
@@ -607,7 +605,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-03-19-543102_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2261",
@@ -617,7 +616,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-03-19-543104_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0235",
@@ -627,7 +627,35 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-06-04-564119_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Julian Michail WÄLDER",
+          "Natalie Jane VON HOFFMEISTER",
+          "Ralph WINKELMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Kai GUENTHER",
+          "Roland KUEHNEL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:59+00:00",
+    "source_url": "https://parltrack.eu/mep/256949"
+  }
 }

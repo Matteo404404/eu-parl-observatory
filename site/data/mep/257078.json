@@ -481,7 +481,8 @@
           "url": "https://howtheyvote.eu/votes/192484",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -491,7 +492,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257078-2026-03-03-539025_pt.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -508,7 +510,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2016",
@@ -525,7 +528,8 @@
           "url": "https://howtheyvote.eu/votes/190594",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0372",
@@ -537,18 +541,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257078-2024-09-10-396164_pt.pdf",
       "votes": [
         {
-          "date": "2023-02-14",
-          "title": "Electoral rights of mobile Union citizens in European Parliament elections",
-          "url": "https://howtheyvote.eu/votes/152552",
-          "position": null
-        },
-        {
           "date": "2025-06-17",
           "title": "Electoral rights of mobile Union citizens in European Parliament elections",
           "url": "https://howtheyvote.eu/votes/177034",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0128",
@@ -565,7 +564,49 @@
           "url": "https://howtheyvote.eu/votes/170671",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "José Miguel DA COSTA CASEIRO RABAÇA MENDES SARAIVA",
+          "Maria MENDES DE VASCONCELOS",
+          "NELSON DUARTE FERNANDES BRAGA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Goncalo VILLAS-BÔAS",
+          "Nelson Augusto DE SOUSA PINTO",
+          "Teresa Mafalda GONÇALVES JARDIM DE FREITAS ARAÚJO",
+          "Tiago Joao BORBINHA RAMALHO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Diana MENESES FRAGA DIAS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "H2COM. UNIPESSOAL LDA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ORGANIZACAO CONTABILISTICA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:45+00:00",
+    "source_url": "https://parltrack.eu/mep/257078"
+  }
 }

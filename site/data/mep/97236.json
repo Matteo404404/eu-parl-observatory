@@ -490,7 +490,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97236-2026-03-30-545406_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0826",
@@ -507,7 +508,8 @@
           "url": "https://howtheyvote.eu/votes/193314",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0826",
@@ -524,7 +526,8 @@
           "url": "https://howtheyvote.eu/votes/193314",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0825",
@@ -541,7 +544,8 @@
           "url": "https://howtheyvote.eu/votes/193313",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0329",
@@ -552,18 +556,6 @@
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97236-2025-12-01-512367_fr.pdf",
       "votes": [
-        {
-          "date": "2025-11-26",
-          "title": "Deforestation Regulation: certain obligations of operators and traders",
-          "url": "https://howtheyvote.eu/votes/181813",
-          "position": "AGAINST"
-        },
-        {
-          "date": "2025-11-26",
-          "title": "Deforestation Regulation: certain obligations of operators and traders",
-          "url": "https://howtheyvote.eu/votes/181885",
-          "position": "FOR"
-        },
         {
           "date": "2025-12-17",
           "title": "Deforestation Regulation: certain obligations of operators and traders",
@@ -576,7 +568,8 @@
           "url": "https://howtheyvote.eu/votes/182886",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0045",
@@ -611,7 +604,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0051",
@@ -634,7 +628,8 @@
           "url": "https://howtheyvote.eu/votes/177670",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0349",
@@ -644,7 +639,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97236-2026-02-02-529809_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0399",
@@ -654,7 +650,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-97236-2026-03-25-544540_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2209",
@@ -671,7 +668,8 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0380",
@@ -688,7 +686,8 @@
           "url": "https://howtheyvote.eu/votes/190938",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0380",
@@ -705,7 +704,43 @@
           "url": "https://howtheyvote.eu/votes/190938",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Charlotte Julie Isabelle IZARD",
+          "MAINO MARVIN P VAN ALFEN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alex Marco DEVAL",
+          "Dafina Natasha SAVIC",
+          "Emmylou SIEBERTZ",
+          "Marie Ines B VANDERHEYDEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Benjamin ROUDET",
+          "Massalé TOURÉ"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SARL AS.C Accompagnement Service Point Conseil"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:34+00:00",
+    "source_url": "https://parltrack.eu/mep/97236"
+  }
 }

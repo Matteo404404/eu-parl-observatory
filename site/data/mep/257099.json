@@ -369,7 +369,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -379,7 +380,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257099-2026-01-15-525597_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -389,7 +391,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257099-2026-03-24-544468_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -406,7 +409,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0580",
@@ -416,7 +420,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257099-2025-11-10-505792_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0581",
@@ -426,7 +431,45 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257099-2025-11-10-505795_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Angelo FERRO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "FABRIZIO STEFANELLI",
+          "Paolo SANTANGELO",
+          "Piero ITALIANO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Annabella RASO",
+          "Elisa BOLOGNESE",
+          "Fedele LOVINO",
+          "Francesco PISTILLI",
+          "Gabriele CATALANO",
+          "Salvatore Antonio TREGLIA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Francesco Saverio D'AMBRA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:47+00:00",
+    "source_url": "https://parltrack.eu/mep/257099"
+  }
 }

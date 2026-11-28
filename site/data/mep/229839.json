@@ -971,7 +971,8 @@
           "url": "https://howtheyvote.eu/votes/172136",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0022",
@@ -988,7 +989,8 @@
           "url": "https://howtheyvote.eu/votes/178405",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0408",
@@ -1005,7 +1007,8 @@
           "url": "https://howtheyvote.eu/votes/186380",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0408",
@@ -1022,7 +1025,8 @@
           "url": "https://howtheyvote.eu/votes/186380",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0544",
@@ -1032,7 +1036,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-229839-2025-11-06-504421_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2079",
@@ -1049,7 +1054,8 @@
           "url": "https://howtheyvote.eu/votes/183160",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0074",
@@ -1059,7 +1065,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-229839-2026-04-23-552122_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0209",
@@ -1069,14 +1076,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-229839-2024-10-21-408896_de.pdf",
-      "votes": [
-        {
-          "date": "2024-04-23",
-          "title": "Payment services and electronic money services in the Internal Market",
-          "url": "https://howtheyvote.eu/votes/168337",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0210",
@@ -1086,14 +1087,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-229839-2024-10-17-407853_de.pdf",
-      "votes": [
-        {
-          "date": "2024-04-23",
-          "title": "Payment services in the internal market and amending Regulation (EU) No 1093/2010",
-          "url": "https://howtheyvote.eu/votes/168470",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0023",
@@ -1110,7 +1105,8 @@
           "url": "https://howtheyvote.eu/votes/178406",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2016/0400",
@@ -1120,7 +1116,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-229839-2024-11-11-413891_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2017/0035",
@@ -1130,14 +1127,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-229839-2024-11-11-413889_de.pdf",
-      "votes": [
-        {
-          "date": "2020-12-17",
-          "title": "Mechanisms for control by Member States of the Commission’s exercise of implementing powers: implementing acts at appeal committee level",
-          "url": "https://howtheyvote.eu/votes/126241",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2018/0044",
@@ -1147,7 +1138,45 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-229839-2024-11-11-413893_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALISSA NANAMI OSTENDORF",
+          "Daria Leah SCHMITZ",
+          "Gina POMPILIUS",
+          "Nils Uwe HESS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Huynh Trong An TANG",
+          "Paola Sofia SORCE",
+          "Samet MUTLU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EISENMENGER UND KOLLEGEN GMBH"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:28:28+00:00",
+    "source_url": "https://parltrack.eu/mep/229839"
+  }
 }

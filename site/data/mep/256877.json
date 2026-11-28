@@ -356,7 +356,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-11-14-507430_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -379,7 +380,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -414,7 +416,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0463",
@@ -431,7 +434,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2079",
@@ -448,7 +452,8 @@
           "url": "https://howtheyvote.eu/votes/183160",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0074",
@@ -458,7 +463,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2026-04-24-552242_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -468,7 +474,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-11-26-510996_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0371",
@@ -485,7 +492,8 @@
           "url": "https://howtheyvote.eu/votes/179213",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2078",
@@ -502,7 +510,8 @@
           "url": "https://howtheyvote.eu/votes/177229",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2016",
@@ -519,7 +528,8 @@
           "url": "https://howtheyvote.eu/votes/190594",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2061",
@@ -529,7 +539,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2026-06-01-561068_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2040",
@@ -546,7 +557,8 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2017/0035",
@@ -556,14 +568,34 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2024-11-06-412779_fr.pdf",
-      "votes": [
-        {
-          "date": "2020-12-17",
-          "title": "Mechanisms for control by Member States of the Commission’s exercise of implementing powers: implementing acts at appeal committee level",
-          "url": "https://howtheyvote.eu/votes/126241",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jean-Come JAMHOURI",
+          "Marie Louise Claude Daniela CALIO",
+          "Marine BILLIERES"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:28:15+00:00",
+    "source_url": "https://parltrack.eu/mep/256877"
+  }
 }

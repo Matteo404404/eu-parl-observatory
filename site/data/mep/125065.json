@@ -265,7 +265,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125065-2026-02-06-531977_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0407",
@@ -275,7 +276,35 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125065-2026-03-10-540358_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "AIKATERINI CHOMPITI",
+          "EFSTATHIOS DIMITRIOS PLESSAS",
+          "Konstantinos MISAILIDIS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "CHRISTINA DIMOU",
+          "Despoina VOUROU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ALPHA ACCOUNTING AND CONSULTING SA"
+        ]
+      }
+    ],
+    "updated": "2026-04-19T00:32:00+00:00",
+    "source_url": "https://parltrack.eu/mep/125065"
+  }
 }

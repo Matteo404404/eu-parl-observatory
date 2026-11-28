@@ -465,7 +465,8 @@
           "url": "https://howtheyvote.eu/votes/172136",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0398",
@@ -482,7 +483,8 @@
           "url": "https://howtheyvote.eu/votes/192484",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0351",
@@ -492,7 +494,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257095-2026-06-01-561065_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0352",
@@ -502,7 +505,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257095-2026-06-01-561066_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -519,7 +523,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -536,7 +541,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0061",
@@ -559,7 +565,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -569,7 +576,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257095-2025-07-29-485850_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2133",
@@ -586,7 +594,8 @@
           "url": "https://howtheyvote.eu/votes/184187",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0074",
@@ -596,7 +605,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257095-2026-06-08-564656_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2119",
@@ -613,7 +623,8 @@
           "url": "https://howtheyvote.eu/votes/184426",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0078",
@@ -623,7 +634,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257095-2026-05-05-555363_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2144",
@@ -640,7 +652,8 @@
           "url": "https://howtheyvote.eu/votes/186092",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0006",
@@ -663,7 +676,8 @@
           "url": "https://howtheyvote.eu/votes/179280",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0006",
@@ -686,7 +700,42 @@
           "url": "https://howtheyvote.eu/votes/179280",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Chiara PELLANDA",
+          "Giovanni BAGGIO",
+          "Tommaso RAZZOLINI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Francesca LECHIARA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alessandro BENIGNO",
+          "Melissa SANTIN",
+          "Nicolo' Stefano ALDIGHIERI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Stefano MASARIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:25:04+00:00",
+    "source_url": "https://parltrack.eu/mep/257095"
+  }
 }

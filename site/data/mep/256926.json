@@ -818,7 +818,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -835,7 +836,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -858,7 +860,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -875,7 +878,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -892,7 +896,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2026",
@@ -909,7 +914,8 @@
           "url": "https://howtheyvote.eu/votes/178334",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2119",
@@ -926,7 +932,8 @@
           "url": "https://howtheyvote.eu/votes/184426",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0413",
@@ -943,7 +950,35 @@
           "url": "https://howtheyvote.eu/votes/192529",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anna-Elisabeth Maria SCHMITZ",
+          "Cord Christian SCHULZ",
+          "Marten Alexander NEUENHAUS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Julia THIEL",
+          "Simone SCHROER-THEWALT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "MEERKAMP Steuerberatungsgesellschaft mbH"
+        ]
+      }
+    ],
+    "updated": "2026-04-20T00:31:38+00:00",
+    "source_url": "https://parltrack.eu/mep/256926"
+  }
 }

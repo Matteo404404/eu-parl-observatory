@@ -124,5 +124,44 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Eva KEREKGYARTO",
+          "Ján ORDA ORAVEC"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Michal MOJTO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Martina GALISOVA",
+          "Roland WEISZ",
+          "Zuzana TOMANKOVA MIKOVA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Ermic s.r.o."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AUDITAX AD s.r.o"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:29:24+00:00",
+    "source_url": "https://parltrack.eu/mep/198373"
+  }
 }

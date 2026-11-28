@@ -560,7 +560,8 @@
           "url": "https://howtheyvote.eu/votes/179441",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2056",
@@ -577,7 +578,8 @@
           "url": "https://howtheyvote.eu/votes/181551",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2143",
@@ -594,7 +596,8 @@
           "url": "https://howtheyvote.eu/votes/186401",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2079",
@@ -611,7 +614,8 @@
           "url": "https://howtheyvote.eu/votes/175594",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2142",
@@ -628,7 +632,8 @@
           "url": "https://howtheyvote.eu/votes/182510",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2211",
@@ -638,7 +643,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256893-2025-11-20-509428_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2261",
@@ -648,7 +654,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256893-2025-12-15-517851_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2210",
@@ -658,7 +665,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256893-2026-05-19-559110_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2209",
@@ -675,7 +683,8 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2051",
@@ -692,7 +701,8 @@
           "url": "https://howtheyvote.eu/votes/183022",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2051",
@@ -709,7 +719,8 @@
           "url": "https://howtheyvote.eu/votes/183022",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2134",
@@ -719,7 +730,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256893-2025-11-12-506841_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2249",
@@ -729,7 +741,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256893-2026-03-11-540732_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0108",
@@ -746,7 +759,40 @@
           "url": "https://howtheyvote.eu/votes/180979",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Antoine Bernard Charles MALARD",
+          "LILOU SCHEPERS",
+          "Simon Patrick DELVAL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Mickaël SAHIN LAURENT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-05-29T00:40:21+00:00",
+    "source_url": "https://parltrack.eu/mep/256893"
+  }
 }

@@ -484,7 +484,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -494,7 +495,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2026-01-28-528984_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -511,7 +513,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0103",
@@ -528,7 +531,8 @@
           "url": "https://howtheyvote.eu/votes/182483",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -538,7 +542,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-10-21-501226_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0163",
@@ -548,14 +553,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2024-09-17-398061_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "European Maritime Safety Agency and repealing Regulation (EC) No 1406/2002",
-          "url": "https://howtheyvote.eu/votes/166146",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0097",
@@ -572,7 +571,48 @@
           "url": "https://howtheyvote.eu/votes/193315",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "JOSÉ EDUARDO SILVA ABREU LOPES FEIO",
+          "Luís André CAMACHO DE SOUSA ANDRADE",
+          "Márcia Catarina SOUSA SILVA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "José Pedro OLIVEIRA DA SILVA PINTO",
+          "Pedro Daniel PALMA DOS SANTOS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gonçalo GOMES DE SOUSA AGUIAR",
+          "Marlene Josefina RAMOS DE ANDRADE"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "EMPRESA DIÁRIO DE NOTÍCIAS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Paula CAMARA"
+        ]
+      }
+    ],
+    "updated": "2026-04-14T00:26:28+00:00",
+    "source_url": "https://parltrack.eu/mep/257079"
+  }
 }

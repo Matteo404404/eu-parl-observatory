@@ -625,7 +625,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0463",
@@ -642,7 +643,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2263",
@@ -652,7 +654,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257045-2026-06-11-565753_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -662,7 +665,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257045-2026-02-09-533022_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0902",
@@ -674,18 +678,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257045-2025-09-10-490893_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
-          "url": "https://howtheyvote.eu/votes/147456",
-          "position": null
-        },
-        {
           "date": "2025-11-25",
           "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
           "url": "https://howtheyvote.eu/votes/181511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2018/0902",
@@ -697,18 +696,49 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257045-2025-09-18-492810_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
-          "url": "https://howtheyvote.eu/votes/147456",
-          "position": null
-        },
-        {
           "date": "2025-11-25",
           "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
           "url": "https://howtheyvote.eu/votes/181511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dominika Julia OLASZEK",
+          "KATARZYNA IZABELA NIEDŹWIECKA",
+          "Kamil KLOPOCKI",
+          "Piotr Aleksander PŁACHTA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Filip Rafał SURMACZ",
+          "MICHALINA LYSIAK",
+          "Wojciech CHUDY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Pawel JAROMIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:29:56+00:00",
+    "source_url": "https://parltrack.eu/mep/257045"
+  }
 }

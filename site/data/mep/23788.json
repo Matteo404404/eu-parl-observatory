@@ -364,7 +364,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-23788-2026-01-13-524239_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0061",
@@ -387,7 +388,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2080",
@@ -404,7 +406,8 @@
           "url": "https://howtheyvote.eu/votes/174220",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2082",
@@ -421,7 +424,8 @@
           "url": "https://howtheyvote.eu/votes/182645",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2084",
@@ -431,7 +435,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-23788-2025-07-15-481728_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0103",
@@ -448,7 +453,8 @@
           "url": "https://howtheyvote.eu/votes/182483",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2164",
@@ -465,7 +471,38 @@
           "url": "https://howtheyvote.eu/votes/183397",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "DARIA NATALIA MALEC",
+          "Wojciech Marcin KASPROWSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Artur CZAPLINSKI",
+          "Magdalena WACHOWICZ",
+          "Michal Pawel KALISIAK",
+          "Patrycja WILK",
+          "Sebastian DABSKI",
+          "Szymon Kacper STACHOWIAK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Joanna CHWASTEK"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:07+00:00",
+    "source_url": "https://parltrack.eu/mep/23788"
+  }
 }

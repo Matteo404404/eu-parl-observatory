@@ -407,7 +407,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257107-2026-03-10-540501_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0399",
@@ -417,7 +418,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257107-2026-02-16-533487_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Cristina-Mihaela SEMANARU",
+          "Elena-Diana BANDA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alexandru MARCOCI",
+          "Cosmin Adrian PRETORIAN",
+          "Dumitru MODOACA",
+          "Gheorghe Valentin SĂLCEANU",
+          "Ioana-Alexandra FIRU",
+          "Ionuț Cristian BALAURE",
+          "Irina-Mirela URSU",
+          "Mihaela Parmena TIBREA",
+          "Mihaela SAFTA",
+          "Robert Iulian Florin BALINT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Iulian Cristian BOSOANCĂ"
+        ]
+      }
+    ],
+    "updated": "2026-04-30T00:31:01+00:00",
+    "source_url": "https://parltrack.eu/mep/257107"
+  }
 }

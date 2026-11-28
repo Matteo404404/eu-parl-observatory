@@ -407,7 +407,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-202073-2025-02-24-443264_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0358",
@@ -417,7 +418,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-202073-2026-02-26-538018_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2080",
@@ -434,7 +436,8 @@
           "url": "https://howtheyvote.eu/votes/182797",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0372",
@@ -446,18 +449,40 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-202073-2024-11-06-412895_en.pdf",
       "votes": [
         {
-          "date": "2023-02-14",
-          "title": "Electoral rights of mobile Union citizens in European Parliament elections",
-          "url": "https://howtheyvote.eu/votes/152552",
-          "position": "FOR"
-        },
-        {
           "date": "2025-06-17",
           "title": "Electoral rights of mobile Union citizens in European Parliament elections",
           "url": "https://howtheyvote.eu/votes/177034",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the quaestorate",
+        "names": [
+          "Roland GÚR"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Angelica DA PORTO",
+          "Anikó VÉCSI",
+          "Daniel Georges R CONSTANTINIDES",
+          "Eric HARSCH"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Petra KURTOVIC"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:36+00:00",
+    "source_url": "https://parltrack.eu/mep/202073"
+  }
 }

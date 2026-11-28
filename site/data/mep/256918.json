@@ -354,7 +354,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256918-2026-01-21-527271_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0264",
@@ -364,7 +365,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256918-2026-01-21-527272_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0268",
@@ -374,7 +376,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256918-2026-01-21-527270_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0004",
@@ -391,7 +394,8 @@
           "url": "https://howtheyvote.eu/votes/186520",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0251",
@@ -408,7 +412,8 @@
           "url": "https://howtheyvote.eu/votes/182479",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0319",
@@ -425,7 +430,8 @@
           "url": "https://howtheyvote.eu/votes/179275",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0107",
@@ -435,7 +441,29 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256918-2026-06-02-563503_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andréa Laure Marie MOULIN",
+          "Claude-Edouard CROCHET",
+          "JÉRÉMIE ALEZRA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Augustin Louis Marie-Joseph TERNYNCK",
+          "Sixtine Marie Louise DUFAY"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:26:09+00:00",
+    "source_url": "https://parltrack.eu/mep/256918"
+  }
 }

@@ -899,7 +899,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130100-2026-04-17-550402_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2019",
@@ -922,7 +923,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -939,7 +941,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -956,7 +959,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0061",
@@ -979,7 +983,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2150",
@@ -996,7 +1001,8 @@
           "url": "https://howtheyvote.eu/votes/190396",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2084",
@@ -1006,7 +1012,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130100-2025-06-12-471686_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2164",
@@ -1023,7 +1030,8 @@
           "url": "https://howtheyvote.eu/votes/183397",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0385",
@@ -1033,7 +1041,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130100-2026-04-17-550403_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0222",
@@ -1043,7 +1052,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130100-2026-04-17-550401_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0035",
@@ -1060,7 +1070,8 @@
           "url": "https://howtheyvote.eu/votes/177025",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0176",
@@ -1083,7 +1094,8 @@
           "url": "https://howtheyvote.eu/votes/170621",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2167",
@@ -1100,7 +1112,8 @@
           "url": "https://howtheyvote.eu/votes/192602",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2167",
@@ -1117,7 +1130,8 @@
           "url": "https://howtheyvote.eu/votes/192602",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2088",
@@ -1134,7 +1148,8 @@
           "url": "https://howtheyvote.eu/votes/183021",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2024",
@@ -1157,7 +1172,8 @@
           "url": "https://howtheyvote.eu/votes/175687",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -1167,7 +1183,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130100-2026-03-11-540610_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2039",
@@ -1177,7 +1194,29 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-130100-2026-05-18-558125_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anne Victor S SOMERS",
+          "Charlotte Marie Thérèse VERHOFSTADT",
+          "DIETER MARIA G BOCHAR",
+          "TRISTAN ETIENNE B GONDÀR"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Emilio PUCCIO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:51+00:00",
+    "source_url": "https://parltrack.eu/mep/130100"
+  }
 }

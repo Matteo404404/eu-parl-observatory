@@ -725,7 +725,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256993-2025-10-24-501864_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0044",
@@ -735,7 +736,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256993-2026-05-18-558151_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2083",
@@ -752,7 +754,8 @@
           "url": "https://howtheyvote.eu/votes/179423",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0244",
@@ -762,7 +765,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256993-2026-04-27-552465_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2085",
@@ -779,7 +783,66 @@
           "url": "https://howtheyvote.eu/votes/183124",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALISSON SOFIA NICOLALDE CELORIO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AINA ARROM MAYOL",
+          "ANA LÓPEZ GONZÁLEZ",
+          "ANGEL LAZARO BUSTAMANTE",
+          "ASTRID TVEVAD POLO",
+          "Alejandro PEINADO GARCIA",
+          "Almudena MOLINA DELGADO",
+          "Annika Carina LOTSON LOPEZ",
+          "Aranzazu TARAZONA HUERTA",
+          "Aynara NAVARRO JUAN",
+          "CLAUDIA MARTÍNEZ MUÑOZ",
+          "Carina Patricia GAETE LLANOS",
+          "Cristian VILLAR PRIETO",
+          "David Xavier LANE MARTÍN",
+          "Diego CAMPO GANSO",
+          "Eva Pilar SANJUAN GUERRERO",
+          "Francisco Javier GALLEGO AMADOR",
+          "Ignacio Santiago DEL OLMO TEJERINA",
+          "Ivan ZALINKEVICIUS MORETTI",
+          "JOAN SERRA MINGOT",
+          "Jose Antonio ESPEJO GUTIERREZ",
+          "Juan Jose LOPEZ GOMEZ",
+          "Lucia RIVAS GARCIA",
+          "MARIA DEL CARMEN MARTINEZ BELMONTE",
+          "MARIA MERCEDES GARCIA MUÑOZ",
+          "MARIA RECIO SANCHEZ",
+          "Maria Cristina GARCIA CARRERA",
+          "Maria Eugenia ROMANO MARTINEZ",
+          "Maria Isabel MEIRELES DE ANDRADE",
+          "Maria Jesus GALLEGO ESTREMERA",
+          "Maria Luisa SEVILLA ANDRADA",
+          "Maria Magdalena GONZALEZ GOZALBO",
+          "Marina SOLA GARCIA",
+          "Mario David LOPEZ OLIVA",
+          "Matteo REBESANI",
+          "Olatz FINEZ MARAÑON",
+          "Pablo PINTOS TOURINO",
+          "Paula SENDÍN RODRIGUEZ",
+          "Sabrin YERMAK MOUMEN",
+          "Sonia Maria SANCHEZ GOMEZ",
+          "Xose Anton DIOS MARINO",
+          "Álvaro SÁEZ JIMÉNEZ"
+        ]
+      }
+    ],
+    "updated": "2026-06-09T00:28:18+00:00",
+    "source_url": "https://parltrack.eu/mep/256993"
+  }
 }

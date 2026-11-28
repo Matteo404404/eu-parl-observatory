@@ -329,7 +329,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256921-2026-02-03-531294_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0404",
@@ -339,7 +340,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256921-2026-04-30-552063_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ADÈLE JEANNE GARANCE PUJADAS",
+          "Anne Madeleine AURIACOMBE",
+          "Enzo Adam MUS",
+          "Lucas Jean Daniel GRANDJEAN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Florent LOMBARDO",
+          "Lea COURTIAL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Christophe RIBES"
+        ]
+      }
+    ],
+    "updated": "2026-06-02T00:35:07+00:00",
+    "source_url": "https://parltrack.eu/mep/256921"
+  }
 }

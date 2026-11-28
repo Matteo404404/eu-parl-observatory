@@ -369,7 +369,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197786-2024-11-21-416823_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0439",
@@ -379,7 +380,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197786-2026-02-13-533867_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0101",
@@ -402,7 +404,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -412,7 +415,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197786-2026-02-09-532389_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -422,7 +426,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197786-2024-09-27-401351_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0074",
@@ -439,7 +444,8 @@
           "url": "https://howtheyvote.eu/votes/171425",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2250",
@@ -449,7 +455,37 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197786-2026-02-24-537529_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "FRANCESCO MASTRANTONI",
+          "MARCO LANCINI",
+          "Massimo MUGNAINI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "DAMIANO BALDINI",
+          "Enrico Maria CASINI",
+          "Fabiola BORTOLETTO",
+          "Francesco TABACCHINO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "CARELLI Giampietro"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:35+00:00",
+    "source_url": "https://parltrack.eu/mep/197786"
+  }
 }

@@ -198,5 +198,39 @@
     ],
     "paid_events": 2
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "DAVIDE VERRONE",
+          "Davide ZOGGIA",
+          "Matilde BUONANNO",
+          "Silvia RIGHI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Luca CARNIO",
+          "Stefano RIMINI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "JUMP SRL COMUNICAZIONE MEDIA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Bruno CALZIA"
+        ]
+      }
+    ],
+    "updated": "2026-05-08T22:28:53+00:00",
+    "source_url": "https://parltrack.eu/mep/197618"
+  }
 }

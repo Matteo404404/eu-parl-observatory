@@ -274,7 +274,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -284,7 +285,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257015-2026-01-13-524001_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2239",
@@ -301,7 +303,8 @@
           "url": "https://howtheyvote.eu/votes/190564",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2078",
@@ -318,7 +321,8 @@
           "url": "https://howtheyvote.eu/votes/177229",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0145",
@@ -335,7 +339,41 @@
           "url": "https://howtheyvote.eu/votes/190098",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Gloria Pilar SANTIAGO CAMACHO",
+          "Gonzalo DONAIRE SALIDO",
+          "Martin Jaime GAK",
+          "Ángel ESTEBAN VILLABONA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Adriana PARTAL FERNANDEZ"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Hibai ARBIDE AZA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "A QUO S. COOP. MAD."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:39+00:00",
+    "source_url": "https://parltrack.eu/mep/257015"
+  }
 }

@@ -498,7 +498,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2026-03-18-542685_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0040",
@@ -515,7 +516,8 @@
           "url": "https://howtheyvote.eu/votes/181522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2157",
@@ -532,7 +534,8 @@
           "url": "https://howtheyvote.eu/votes/190369",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -549,7 +552,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -561,18 +565,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-10-23-501681_en.pdf",
       "votes": [
         {
-          "date": "2025-10-22",
-          "title": "General budget of the European Union for the financial year 2026 – all sections",
-          "url": "https://howtheyvote.eu/votes/180153",
-          "position": "FOR"
-        },
-        {
           "date": "2025-11-26",
           "title": "2026 budgetary procedure: joint text",
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2145",
@@ -589,7 +588,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -599,7 +599,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2026-04-20-550667_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0542",
@@ -609,7 +610,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2026-03-18-542687_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2110",
@@ -626,7 +628,43 @@
           "url": "https://howtheyvote.eu/votes/173801",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Artemis Tsomidou",
+          "Iveta SERS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Anna VLADOVA",
+          "Dainis STRADINS",
+          "Diana SVANE",
+          "Gunta SAGBAZJANA",
+          "Maksims TOLSTOJS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Stanislavs KOKSAROVS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Astra OZOLA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:39+00:00",
+    "source_url": "https://parltrack.eu/mep/197810"
+  }
 }

@@ -211,7 +211,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2023",
@@ -221,7 +222,45 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-36392-2026-04-01-546347_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ivan FORTE",
+          "Lionel VERRECCHIA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Antonello CATELLI",
+          "Dante COLETTA",
+          "Lidia VECCHIONE",
+          "Maria Pia FELICE",
+          "Maria Rosaria RICCIO",
+          "Maurizio ALBANI",
+          "Paolo PANACCIONE"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "COMUNICAZIONI E RELAZIONI ISTITUZIONALI PASSARELLI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Vincenzo D'AGOSTINO"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:28:10+00:00",
+    "source_url": "https://parltrack.eu/mep/36392"
+  }
 }

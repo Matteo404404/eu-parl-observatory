@@ -238,5 +238,42 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Denise SALVI",
+          "Stefania Marianna CHINELLO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Beatrice BENEDETTI",
+          "Chiara BARILLARI",
+          "David GIROTTO",
+          "Francesco BARANA",
+          "Lorenzo DOMENIS",
+          "Matteo BRAGANTINI",
+          "Silvio CALOI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "ASSOIMPRESE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Cristiano MACCAGNANI"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:25:03+00:00",
+    "source_url": "https://parltrack.eu/mep/124795"
+  }
 }

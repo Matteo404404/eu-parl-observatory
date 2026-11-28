@@ -982,7 +982,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0384",
@@ -992,7 +993,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124867-2026-04-13-548744_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0234",
@@ -1009,7 +1011,8 @@
           "url": "https://howtheyvote.eu/votes/169889",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -1026,7 +1029,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -1043,7 +1047,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -1053,7 +1058,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124867-2026-03-02-538745_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2112",
@@ -1070,7 +1076,8 @@
           "url": "https://howtheyvote.eu/votes/192450",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0303",
@@ -1080,7 +1087,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124867-2024-11-07-413062_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2013",
@@ -1097,7 +1105,8 @@
           "url": "https://howtheyvote.eu/votes/181542",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0290",
@@ -1107,14 +1116,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124867-2024-10-21-408889_it.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Safety of toys and repealing Directive 2009/48/EC",
-          "url": "https://howtheyvote.eu/votes/166171",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2037",
@@ -1131,7 +1134,8 @@
           "url": "https://howtheyvote.eu/votes/177742",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -1148,7 +1152,55 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANDREA BALDI",
+          "ENZO VITTORIO GRISONI",
+          "Gianmarco FRANCHI",
+          "Matteo ADDUCI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Emilio PUCCIO",
+          "Marco MONGIELLO",
+          "SAMUELE OPPEDISANO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Costanza-Iole ROLLANDI",
+          "Davide RAGONE",
+          "Raffael CARACOI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "COMMA 22 SAS",
+          "JUMP SRL COMUNICAZIONE MEDIA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Fabio SANTORO"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:24:02+00:00",
+    "source_url": "https://parltrack.eu/mep/124867"
+  }
 }

@@ -289,7 +289,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0400",
@@ -299,7 +300,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256857-2026-03-16-541406_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -322,7 +324,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -345,7 +348,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2132",
@@ -355,7 +359,42 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256857-2026-03-25-544692_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandra BODNAR",
+          "Diana MOLNAR D.",
+          "Ádám SIMON"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AKOS BENCE GAT",
+          "Beatrix VAJNA-SALFAI",
+          "Imola VÁRHELYINÉ HORVÁTH"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Richárd ÖRDÖG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EUROLIV KFT."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:10+00:00",
+    "source_url": "https://parltrack.eu/mep/256857"
+  }
 }

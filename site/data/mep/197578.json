@@ -490,7 +490,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197578-2026-03-16-541337_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0101",
@@ -513,7 +514,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -523,7 +525,48 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197578-2026-03-16-541335_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Christian Ernesto DE MATTIA",
+          "Eleonora BONFADINI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Barbara MANCARI",
+          "Filippo Daniele JARACH",
+          "Severino DAMIOLINI",
+          "Stefano PAVESI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Paolo CERNUSCHI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Roberto GIANNELLA"
+        ]
+      },
+      {
+        "type": "Trainees",
+        "names": [
+          "Matteo MIKHAEL"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:45+00:00",
+    "source_url": "https://parltrack.eu/mep/197578"
+  }
 }

@@ -341,7 +341,8 @@
           "url": "https://howtheyvote.eu/votes/175252",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -358,7 +359,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2090",
@@ -375,7 +377,8 @@
           "url": "https://howtheyvote.eu/votes/182511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0847",
@@ -385,7 +388,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1294-2026-02-23-536352_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -395,7 +399,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1294-2026-02-23-536414_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2037",
@@ -405,7 +410,23 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1294-2026-05-19-558934_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anne-Sophie JURA",
+          "Gauthier André V WERY",
+          "Mathias Benoît B PLEY",
+          "Stephanie DI GIAMBATTISTA"
+        ]
+      }
+    ],
+    "updated": "2026-05-31T00:37:32+00:00",
+    "source_url": "https://parltrack.eu/mep/1294"
+  }
 }

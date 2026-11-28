@@ -415,7 +415,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270261-2026-01-27-527978_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0381",
@@ -425,7 +426,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270261-2026-01-26-528124_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0382",
@@ -435,7 +437,50 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270261-2026-03-16-541533_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Hana STULAJTEROVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Petr KADAH"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Jan MENSIK"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Holubova advokati. s.r.o."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "HUNKOVA Ivona"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "DAISIES s.r.o"
+        ]
+      }
+    ],
+    "updated": "2026-05-10T22:24:10+00:00",
+    "source_url": "https://parltrack.eu/mep/270261"
+  }
 }

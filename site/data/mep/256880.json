@@ -464,7 +464,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256880-2026-01-21-527078_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0362",
@@ -474,7 +475,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256880-2026-01-21-527080_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -509,7 +511,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0073",
@@ -526,7 +529,8 @@
           "url": "https://howtheyvote.eu/votes/189916",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2654",
@@ -543,7 +547,8 @@
           "url": "https://howtheyvote.eu/votes/179617",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2062",
@@ -553,7 +558,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256880-2025-06-10-471110_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2829",
@@ -563,7 +569,23 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256880-2024-11-12-414215_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ariane Ghislaine FONTENELLE",
+          "Audry Marie-France L LHOEST",
+          "Stephanie BOON",
+          "Yousra AGHLALOU"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:24:32+00:00",
+    "source_url": "https://parltrack.eu/mep/256880"
+  }
 }

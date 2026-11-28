@@ -503,7 +503,8 @@
           "url": "https://howtheyvote.eu/votes/173690",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0258",
@@ -520,7 +521,8 @@
           "url": "https://howtheyvote.eu/votes/172102",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0071",
@@ -543,7 +545,8 @@
           "url": "https://howtheyvote.eu/votes/177337",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -560,7 +563,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -577,7 +581,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -594,7 +599,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0251",
@@ -611,7 +617,8 @@
           "url": "https://howtheyvote.eu/votes/182479",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -628,7 +635,8 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -638,7 +646,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197623-2026-01-29-529313_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0009",
@@ -661,7 +670,28 @@
           "url": "https://howtheyvote.eu/votes/180622",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANASTASIIA PETROVA",
+          "Olivier Felix FISHER",
+          "Sophie Anne Geraldine Marie Genevieve GUIL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      }
+    ],
+    "updated": "2026-05-28T00:43:52+00:00",
+    "source_url": "https://parltrack.eu/mep/197623"
+  }
 }

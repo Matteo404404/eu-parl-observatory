@@ -585,7 +585,8 @@
           "url": "https://howtheyvote.eu/votes/171702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0408",
@@ -602,7 +603,8 @@
           "url": "https://howtheyvote.eu/votes/186380",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0101",
@@ -619,7 +621,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0101",
@@ -636,7 +639,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0362",
@@ -646,7 +650,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257438-2026-01-28-528942_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0362",
@@ -656,7 +661,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257438-2026-03-16-536442_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -666,7 +672,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257438-2026-03-17-542578_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -676,7 +683,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257438-2026-04-08-547908_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0103",
@@ -693,7 +701,8 @@
           "url": "https://howtheyvote.eu/votes/182483",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -710,7 +719,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0540",
@@ -720,7 +730,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257438-2026-01-29-529226_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0541",
@@ -730,7 +741,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257438-2026-01-29-529228_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2072",
@@ -747,7 +759,8 @@
           "url": "https://howtheyvote.eu/votes/181544",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2116",
@@ -764,7 +777,8 @@
           "url": "https://howtheyvote.eu/votes/178731",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2214",
@@ -781,7 +795,8 @@
           "url": "https://howtheyvote.eu/votes/186118",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2214",
@@ -798,7 +813,22 @@
           "url": "https://howtheyvote.eu/votes/186118",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Charlotte Emma VAN DE POL",
+          "DAVID PIETER PLOMP",
+          "Jesper Menno NEDERHOED"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:40+00:00",
+    "source_url": "https://parltrack.eu/mep/257438"
+  }
 }

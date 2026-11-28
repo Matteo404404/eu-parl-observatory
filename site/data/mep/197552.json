@@ -493,7 +493,8 @@
           "url": "https://howtheyvote.eu/votes/184120",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -510,7 +511,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -533,7 +535,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0274",
@@ -550,7 +553,8 @@
           "url": "https://howtheyvote.eu/votes/171125",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -573,7 +577,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0417",
@@ -583,7 +588,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197552-2026-03-03-539186_cs.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0447",
@@ -606,7 +612,8 @@
           "url": "https://howtheyvote.eu/votes/189922",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2086",
@@ -623,7 +630,8 @@
           "url": "https://howtheyvote.eu/votes/181564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2041",
@@ -633,7 +641,50 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197552-2026-04-30-553587_cs.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Hedvika VURBALOVA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Anar KUCERA",
+          "KRYŠTOF SKALKA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jakub KAJZLER",
+          "Kristýna VALINOVA",
+          "Simon EHRLICH",
+          "Tereza CIMORADSKA",
+          "Veronika CERHOVA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "ICT POINT s.r.o.",
+          "Jan HROUDNY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Iva BRHELOVA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:58+00:00",
+    "source_url": "https://parltrack.eu/mep/197552"
+  }
 }

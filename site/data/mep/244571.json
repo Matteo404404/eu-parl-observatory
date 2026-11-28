@@ -353,7 +353,8 @@
           "url": "https://howtheyvote.eu/votes/186401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2209",
@@ -370,7 +371,8 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2209",
@@ -387,7 +389,8 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2209",
@@ -404,7 +407,8 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0212",
@@ -414,7 +418,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-244571-2024-11-14-414947_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0211",
@@ -424,7 +429,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-244571-2024-11-14-414938_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0208",
@@ -434,7 +440,35 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-244571-2024-11-14-414939_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Athanasios ARGYROPOULOS",
+          "Evelina Arkadiy SANDALOVA",
+          "Ioannis DALMAS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andrea APPLEBEE",
+          "Spyridon DRAKOS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Synergazomenoi Orkoti Elegtes AE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:13+00:00",
+    "source_url": "https://parltrack.eu/mep/244571"
+  }
 }

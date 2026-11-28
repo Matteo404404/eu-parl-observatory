@@ -605,7 +605,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220801-2025-12-22-520070_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0398",
@@ -622,7 +623,8 @@
           "url": "https://howtheyvote.eu/votes/192484",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0398",
@@ -639,7 +641,8 @@
           "url": "https://howtheyvote.eu/votes/192484",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -649,7 +652,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220801-2026-01-21-527215_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0384",
@@ -659,7 +663,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220801-2026-04-10-548456_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0594",
@@ -669,7 +674,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220801-2026-01-06-521667_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -686,7 +692,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2239",
@@ -703,7 +710,8 @@
           "url": "https://howtheyvote.eu/votes/190564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -720,7 +728,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -737,7 +746,8 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0902",
@@ -749,18 +759,34 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220801-2025-09-12-491427_fr.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
-          "url": "https://howtheyvote.eu/votes/147456",
-          "position": null
-        },
-        {
           "date": "2025-11-25",
           "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
           "url": "https://howtheyvote.eu/votes/181511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the vice-presidency",
+        "names": [
+          "Steve DETRY"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Louise Kim RINGUET",
+          "Loïc Fabien M DE TOUZALIN",
+          "Nicolas Aurélien Jean DENOISEUX",
+          "Remy ESQUILICHE ESQUINAS"
+        ]
+      }
+    ],
+    "updated": "2026-05-30T00:48:31+00:00",
+    "source_url": "https://parltrack.eu/mep/220801"
+  }
 }

@@ -163,7 +163,39 @@
           "url": "https://howtheyvote.eu/votes/181995",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Hakan AMASYALI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Myugey Sunay SALIEVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Elena STARIDOLSKA",
+          "Maria RAYNOVA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AZUKEN LTD"
+        ]
+      }
+    ],
+    "updated": "2026-04-14T00:32:35+00:00",
+    "source_url": "https://parltrack.eu/mep/197842"
+  }
 }

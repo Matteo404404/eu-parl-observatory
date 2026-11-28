@@ -484,7 +484,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96787-2026-04-08-547805_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0187",
@@ -496,18 +497,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96787-2024-10-07-404686_en.pdf",
       "votes": [
         {
-          "date": "2024-02-28",
-          "title": "Faster and Safer Relief of Excess Withholding Taxes",
-          "url": "https://howtheyvote.eu/votes/164530",
-          "position": "FOR"
-        },
-        {
           "date": "2024-11-14",
           "title": "Faster and Safer Relief of Excess Withholding Taxes",
           "url": "https://howtheyvote.eu/votes/170381",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2261",
@@ -517,7 +513,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96787-2026-02-05-531771_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0227",
@@ -527,14 +524,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96787-2025-11-18-508880_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of plant reproductive material",
-          "url": "https://howtheyvote.eu/votes/168558",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0410",
@@ -544,7 +535,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96787-2026-04-14-549727_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2072",
@@ -561,7 +553,8 @@
           "url": "https://howtheyvote.eu/votes/181544",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0228",
@@ -571,14 +564,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96787-2025-06-27-475963_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of forest reproductive material",
-          "url": "https://howtheyvote.eu/votes/168422",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0409",
@@ -588,7 +575,44 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96787-2026-04-14-549729_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "FRANCESCO GABRIELLI",
+          "Johanna THOENI",
+          "Mauro AGOSTI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Daniele DALVIT",
+          "Ercole ZUCCARO",
+          "Jorg Christian RAINER",
+          "Ute SCHWEIGKOFLER"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Ossiann ROUX"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "CABINET GROSS-HUGEL",
+          "Contor KG"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:03+00:00",
+    "source_url": "https://parltrack.eu/mep/96787"
+  }
 }

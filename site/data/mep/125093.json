@@ -133,5 +133,32 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Charalampia RETELA",
+          "Florentia VELONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Konstantina VAKOU",
+          "Nikolaos XIRAKIS",
+          "Petros IOAKEIM"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Evangelia DIMOULIA"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:30:58+00:00",
+    "source_url": "https://parltrack.eu/mep/125093"
+  }
 }

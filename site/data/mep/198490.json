@@ -360,7 +360,8 @@
           "url": "https://howtheyvote.eu/votes/177334",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -377,7 +378,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2130",
@@ -387,7 +389,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198490-2026-04-10-548478_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0810",
@@ -397,7 +400,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198490-2026-05-26-560124_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0810",
@@ -407,7 +411,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198490-2026-05-26-560127_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0810",
@@ -417,7 +422,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198490-2026-05-26-560128_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0448",
@@ -427,7 +433,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198490-2024-12-11-423192_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0213",
@@ -437,7 +444,36 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198490-2025-04-07-454392_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandros KYRIAKAKIS",
+          "Dimitra VLACHOGIANNI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Christina DOUPA",
+          "Georgios VITAS",
+          "Glykeria LIANGA",
+          "Theodora GRIGORIADOU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "VASSILOPOULOS-CHARISSIADIS, COM.EC.CONSUTING"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:04:07+00:00",
+    "source_url": "https://parltrack.eu/mep/198490"
+  }
 }

@@ -439,7 +439,8 @@
           "url": "https://howtheyvote.eu/votes/177169",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0103",
@@ -456,7 +457,8 @@
           "url": "https://howtheyvote.eu/votes/182483",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2142",
@@ -473,7 +475,8 @@
           "url": "https://howtheyvote.eu/votes/182510",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0172",
@@ -483,7 +486,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-200345-2025-10-08-498130_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -493,7 +497,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-200345-2025-09-17-492800_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0078",
@@ -503,7 +508,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-200345-2026-06-01-560832_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2165",
@@ -520,7 +526,27 @@
           "url": "https://howtheyvote.eu/votes/183225",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jean Bertrand Marie METZINGER",
+          "Stanislas Daniel Nicolas DUREUX"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      }
+    ],
+    "updated": "2026-06-02T00:58:31+00:00",
+    "source_url": "https://parltrack.eu/mep/200345"
+  }
 }

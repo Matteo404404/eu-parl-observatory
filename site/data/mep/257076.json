@@ -492,7 +492,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0061",
@@ -515,7 +516,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2026",
@@ -532,7 +534,8 @@
           "url": "https://howtheyvote.eu/votes/178334",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0180",
@@ -555,7 +558,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2142",
@@ -572,7 +576,8 @@
           "url": "https://howtheyvote.eu/votes/182510",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0172",
@@ -582,7 +587,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257076-2025-07-16-482452_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0172",
@@ -592,7 +598,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257076-2025-09-29-496002_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0012",
@@ -602,7 +609,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257076-2026-05-07-556211_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0078",
@@ -612,7 +620,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257076-2026-05-07-556215_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2144",
@@ -629,7 +638,8 @@
           "url": "https://howtheyvote.eu/votes/186092",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2009",
@@ -646,7 +656,8 @@
           "url": "https://howtheyvote.eu/votes/178397",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2259",
@@ -656,7 +667,45 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257076-2026-03-06-539959_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Elzbieta MOCKUN",
+          "Karol Mikołaj ZIELIŃSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Aneta PRZYBYLA",
+          "Joanna STEPKOWSKA",
+          "Maciej Antoni STAŃCZYK",
+          "Piotr WOYKE",
+          "Łukasz KOLTOWSKI",
+          "Łukasz PACZESNY"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Mieczysław Jan MAJ",
+          "Przemyslaw Jan BATOR"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ZBIGNIEW WYSOCKI BIURO RACHUNKOWE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:01+00:00",
+    "source_url": "https://parltrack.eu/mep/257076"
+  }
 }

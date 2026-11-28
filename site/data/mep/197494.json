@@ -588,7 +588,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2165",
@@ -605,7 +606,31 @@
           "url": "https://howtheyvote.eu/votes/183225",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Charles Henri Jean-Paul CREPEAU",
+          "Dauphinelle Laure Aurelia CLEMENT",
+          "Marie Ximena COTTE",
+          "VIRGILE PIERRE PAUL SARDA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Maguy GENTA",
+          "Jennifer Emilie RICHARD",
+          "Valentin Rene Armand FABRE"
+        ]
+      }
+    ],
+    "updated": "2026-05-11T22:32:08+00:00",
+    "source_url": "https://parltrack.eu/mep/197494"
+  }
 }

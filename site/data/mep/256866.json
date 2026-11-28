@@ -274,7 +274,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -284,7 +285,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256866-2026-03-09-540218_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2110",
@@ -301,7 +303,28 @@
           "url": "https://howtheyvote.eu/votes/173801",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "AGNES JOUTEUX-KADA",
+          "MATE BAJTAY",
+          "RENÁTA KATA NAGY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SZ&Partners Korlátolt Felelősségű Társaság"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:25:33+00:00",
+    "source_url": "https://parltrack.eu/mep/256866"
+  }
 }

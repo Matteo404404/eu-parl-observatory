@@ -221,7 +221,34 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256820-2026-01-14-524979_el.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CHRISTOS KATSARAKIS",
+          "KONSTANTINOS PERDIKIS",
+          "Pinelopi GAVRA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Styliani THEODOROU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Abeliotis & Associates"
+        ]
+      }
+    ],
+    "updated": "2026-04-17T00:23:42+00:00",
+    "source_url": "https://parltrack.eu/mep/256820"
+  }
 }

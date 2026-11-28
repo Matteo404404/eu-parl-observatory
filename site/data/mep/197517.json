@@ -385,7 +385,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0039",
@@ -408,7 +409,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -425,7 +427,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -435,7 +438,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197517-2026-03-24-543552_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -445,7 +449,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197517-2026-04-16-550153_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0405",
@@ -455,7 +460,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197517-2026-04-16-540428_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0299",
@@ -465,7 +471,44 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197517-2025-03-03-444456_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Borys Maria BRZEZINSKI",
+          "Lukasz WILKOSZ",
+          "Sylwia Joanna BETKOWSKA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Adam OCHWANOWSKI",
+          "Agnieszka MUSIAL-PILAT",
+          "Angelika TYRALA",
+          "Jan BAGIENSKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "PACTUM KANCELARIA FINANSOWA"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:46:41+00:00",
+    "source_url": "https://parltrack.eu/mep/197517"
+  }
 }

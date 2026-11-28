@@ -501,7 +501,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98582-2026-05-05-554298_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2044",
@@ -511,7 +512,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98582-2025-02-21-442276_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2067",
@@ -528,7 +530,8 @@
           "url": "https://howtheyvote.eu/votes/177027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2262",
@@ -545,7 +548,8 @@
           "url": "https://howtheyvote.eu/votes/189909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2075",
@@ -555,7 +559,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98582-2026-01-28-528834_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2075",
@@ -565,7 +570,46 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98582-2026-02-25-537695_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANDOR BARABÁS",
+          "Aniko MESZAROS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "MARÍA CARPINTERO LANCHO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Fanni GYORFI (KATAI)",
+          "Zsolt BANDI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "VISUART MEDIAWORKS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GLINT FINANCIAL"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:55+00:00",
+    "source_url": "https://parltrack.eu/mep/98582"
+  }
 }

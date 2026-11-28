@@ -609,7 +609,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2146",
@@ -626,7 +627,8 @@
           "url": "https://howtheyvote.eu/votes/190656",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -643,7 +645,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -653,7 +656,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-14-525170_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -663,7 +667,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-26-528046_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -673,7 +678,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-30-529407_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -690,7 +696,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -707,7 +714,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2033",
@@ -724,7 +732,8 @@
           "url": "https://howtheyvote.eu/votes/181617",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -734,7 +743,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-26-528041_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2020",
@@ -751,7 +761,8 @@
           "url": "https://howtheyvote.eu/votes/175116",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2237",
@@ -768,7 +779,8 @@
           "url": "https://howtheyvote.eu/votes/190051",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2006",
@@ -778,7 +790,30 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-26-528084_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aleksander Lowe PRUITT",
+          "Gustaf Erik SAMUELSSON",
+          "Hans Donald Jesper WALLBERG",
+          "ISABELL LINN HÄGG",
+          "Jack Dimitris Sean DIMAKIS FRIBERG",
+          "Jens Licht VORNØE",
+          "Jesper Nielsen KATZ",
+          "Karl Filip Wilhelm LINNERT",
+          "Kristina Sofia Ingrid SKOGBERG",
+          "NIMA ASHRAF",
+          "Richard Matts Bruno BYFAELT"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:04+00:00",
+    "source_url": "https://parltrack.eu/mep/257091"
+  }
 }

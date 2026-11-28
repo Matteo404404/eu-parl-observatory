@@ -420,7 +420,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257003-2026-02-05-531767_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0400",
@@ -430,7 +431,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257003-2026-02-26-537969_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -440,7 +442,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257003-2026-05-11-557007_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0163",
@@ -450,14 +453,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257003-2025-02-26-443532_nl.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "European Maritime Safety Agency and repealing Regulation (EC) No 1406/2002",
-          "url": "https://howtheyvote.eu/votes/166146",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2086",
@@ -474,7 +471,23 @@
           "url": "https://howtheyvote.eu/votes/181564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Deyvid Ivaylov STEFANOV",
+          "Krijn Pieter Johannes VAN DEN NIEUWENHOF",
+          "TOBIAS CORNELIS VAN BRANDWIJK",
+          "Tom Hans DRAAIJER"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:45+00:00",
+    "source_url": "https://parltrack.eu/mep/257003"
+  }
 }

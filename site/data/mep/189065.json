@@ -229,7 +229,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-189065-2025-03-12-447093_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2126",
@@ -246,7 +247,8 @@
           "url": "https://howtheyvote.eu/votes/192483",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2011",
@@ -263,7 +265,40 @@
           "url": "https://howtheyvote.eu/votes/186407",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Celine Josette Nouhad SAYAH",
+          "Gwenael Yvan BLANCHO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gilles PARMENTIER",
+          "Laurent LATRUWE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:46:43+00:00",
+    "source_url": "https://parltrack.eu/mep/189065"
+  }
 }

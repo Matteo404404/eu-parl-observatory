@@ -442,7 +442,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257301-2026-02-16-534198_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -452,7 +453,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257301-2025-09-25-495124_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -462,7 +464,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257301-2025-09-25-495125_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2011/0102",
@@ -479,7 +482,8 @@
           "url": "https://howtheyvote.eu/votes/189929",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0437",
@@ -489,7 +493,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257301-2024-10-02-403158_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0436",
@@ -499,7 +504,46 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257301-2024-10-02-403155_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "EMILY KEANE",
+          "LINDA LEE SCANNELL",
+          "Michael FORDE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Ciaran BOLGER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Martin O'BRIEN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Frances HEGARTY"
+        ]
+      },
+      {
+        "type": "Trainees",
+        "names": [
+          "Jack JONES"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:16:46+00:00",
+    "source_url": "https://parltrack.eu/mep/257301"
+  }
 }

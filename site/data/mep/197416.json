@@ -527,7 +527,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2035",
@@ -537,7 +538,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2026-04-24-552133_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2130",
@@ -547,7 +549,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2026-03-05-539666_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -557,7 +560,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2026-01-30-529356_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0131",
@@ -567,14 +571,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2025-03-27-451235_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
-          "url": "https://howtheyvote.eu/votes/166879",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2022/0184",
@@ -597,7 +595,8 @@
           "url": "https://howtheyvote.eu/votes/178424",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0184",
@@ -620,7 +619,8 @@
           "url": "https://howtheyvote.eu/votes/178424",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2023",
@@ -637,7 +637,8 @@
           "url": "https://howtheyvote.eu/votes/175396",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2251",
@@ -647,7 +648,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2026-01-13-524107_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0132",
@@ -657,14 +659,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2025-03-27-451225_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union code relating to medicinal products for human use",
-          "url": "https://howtheyvote.eu/votes/166975",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2062",
@@ -674,7 +670,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2025-03-27-451227_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2206",
@@ -684,7 +681,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2026-04-24-552132_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2017",
@@ -701,7 +699,8 @@
           "url": "https://howtheyvote.eu/votes/177723",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2021",
@@ -718,7 +717,8 @@
           "url": "https://howtheyvote.eu/votes/177814",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2253",
@@ -728,7 +728,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197416-2026-01-13-524106_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0260",
@@ -751,7 +752,43 @@
           "url": "https://howtheyvote.eu/votes/192473",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Georgios TZIAPOURAS",
+          "Paraskevi MICHAIL"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Charis PASIAS",
+          "Christoforos PITTARAS",
+          "Ermioni GEORGIOU POGIATZI",
+          "Ermioni MICHAIL",
+          "Nuri SILAY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "K&P KYPRIANIDES AND ASSOCIATES LTD"
+        ]
+      },
+      {
+        "type": "Trainees",
+        "names": [
+          "Antrea DAVID"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:41+00:00",
+    "source_url": "https://parltrack.eu/mep/197416"
+  }
 }

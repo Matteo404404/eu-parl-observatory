@@ -317,7 +317,55 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125027-2026-02-10-533213_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the vice-presidency",
+        "names": [
+          "Claudia LASTELLA ORTEGA"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Esperanza SANCHEZ GONZALEZ",
+          "MIGUEL URIZ TIRAPU",
+          "Marta BROSETA CASTELOS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ALEJANDRO TRUJILLO SUÁREZ",
+          "ANA LETICIA ARENAS CONDE BANDRES",
+          "ANTONIO ALBALADEJO ROMAN",
+          "Adrian LOPEZ LIJO",
+          "Alejandro LOPEZ HERNANDEZ",
+          "Annibale FERRINI",
+          "CRISTINA DE RAMON ORTIZ",
+          "Carolina PEREZ SAN GREGORIO",
+          "Diego VIUDEZ PÉREZ",
+          "IGNACIO DE LOYOLA GONZÁLEZ CONTRERAS",
+          "Javier FERNÁNDEZ-MORIS FERNÁNDEZ",
+          "Jorge-Luis DE SICART LARROTCHA",
+          "Jose Luis CONCEJERO LASSO DE LA VEGA",
+          "Juan DEL RIO-HORTEGA PEREZ",
+          "MARIO SANZ GALACHO",
+          "Maria De Los Reyes ARANDA GARCIA - ALBI",
+          "Maria HERNANDEZ JIMENEZ",
+          "Maria VOLAIT JORDI",
+          "Marta FERNANDEZ DE CORDOBA BOTIA",
+          "Mauricio Enrique MAGAZ VAN NES",
+          "NATALIA SOFÍA ARÁN NEWELL",
+          "Rodrigo BARREIRO REGUEIRO"
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:26:48+00:00",
+    "source_url": "https://parltrack.eu/mep/125027"
+  }
 }

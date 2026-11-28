@@ -586,7 +586,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2026-03-10-540448_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0158",
@@ -603,7 +604,8 @@
           "url": "https://howtheyvote.eu/votes/177666",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2136",
@@ -620,7 +622,8 @@
           "url": "https://howtheyvote.eu/votes/190185",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0362",
@@ -630,7 +633,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2026-02-03-530951_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0362",
@@ -640,7 +644,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2026-03-10-540453_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0363",
@@ -650,7 +655,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2026-02-03-530950_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0363",
@@ -660,7 +666,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2026-03-10-540454_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2030",
@@ -683,7 +690,8 @@
           "url": "https://howtheyvote.eu/votes/179841",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2019",
@@ -706,7 +714,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -723,7 +732,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -740,7 +750,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -763,7 +774,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -780,7 +792,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -797,7 +810,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0574",
@@ -807,7 +821,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2025-10-07-497708_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0574",
@@ -817,7 +832,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2025-11-18-508939_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2133",
@@ -834,7 +850,8 @@
           "url": "https://howtheyvote.eu/votes/184187",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0209",
@@ -844,14 +861,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2024-09-25-400624_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-04-23",
-          "title": "Payment services and electronic money services in the Internal Market",
-          "url": "https://howtheyvote.eu/votes/168337",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0210",
@@ -861,14 +872,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2024-09-25-400627_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-04-23",
-          "title": "Payment services in the internal market and amending Regulation (EU) No 1093/2010",
-          "url": "https://howtheyvote.eu/votes/168470",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2072",
@@ -885,7 +890,8 @@
           "url": "https://howtheyvote.eu/votes/181544",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0158",
@@ -897,18 +903,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2025-06-24-474493_pl.pdf",
       "votes": [
         {
-          "date": "2023-11-22",
-          "title": "VAT rules relating to taxable persons who facilitate distance sales of imported goods and the application of the special scheme for distance sales of goods imported from third territories or third countries and special arrangements for declaration and payment of import VAT",
-          "url": "https://howtheyvote.eu/votes/160061",
-          "position": null
-        },
-        {
           "date": "2025-07-08",
           "title": "VAT: taxable persons, special scheme and special arrangements for declaration and payment, relating to distance sales of imported goods",
           "url": "https://howtheyvote.eu/votes/177665",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0288",
@@ -918,14 +919,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2024-09-25-400662_pl.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "European Union labour market statistics on businesses",
-          "url": "https://howtheyvote.eu/votes/168320",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2055",
@@ -942,7 +937,8 @@
           "url": "https://howtheyvote.eu/votes/175579",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0404",
@@ -952,7 +948,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257077-2026-06-11-565838_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2183",
@@ -969,7 +966,36 @@
           "url": "https://howtheyvote.eu/votes/186089",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Aneta NAHAJOWSKA",
+          "KINGA KOWALCZYK",
+          "Piotr TRYBEK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dawid KORZENIOWSKI",
+          "Mateusz DOMAGALA",
+          "Tomasz LAWNICZAK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Magdalena TRYBEK"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:27:34+00:00",
+    "source_url": "https://parltrack.eu/mep/257077"
+  }
 }

@@ -392,7 +392,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -402,7 +403,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256902-2025-10-27-502107_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -419,7 +421,41 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "FANNY PÉCHEUX",
+          "Joachim TAÏEB"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Charles KERIVEL",
+          "Maxime Charles-Albert Francois HERRMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Louis DAUMAL",
+          "Maylis QUIVY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SAS LIMONGI CONSEIL"
+        ]
+      }
+    ],
+    "updated": "2026-06-06T00:30:34+00:00",
+    "source_url": "https://parltrack.eu/mep/256902"
+  }
 }

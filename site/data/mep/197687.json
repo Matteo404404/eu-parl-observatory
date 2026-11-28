@@ -276,5 +276,37 @@
     ],
     "paid_events": 2
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Christophe COMBAUT",
+          "Thierry Camille COMBLE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Aude BRASTENHOFER",
+          "Eleonore Frederique Solange FARIZON"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Patricia Chagnon"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIGNAT'S"
+        ]
+      }
+    ],
+    "updated": "2026-05-05T22:33:50+00:00",
+    "source_url": "https://parltrack.eu/mep/197687"
+  }
 }

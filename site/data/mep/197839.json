@@ -380,7 +380,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-06-12-566147_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -397,7 +398,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -407,7 +409,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-01-22-527459_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -417,7 +420,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2025-10-20-501048_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -427,7 +431,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-02-10-515633_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0391",
@@ -437,7 +442,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-03-16-541514_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0393",
@@ -447,7 +453,39 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-03-16-541515_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Abrial Marc-Antoine Osiris GILBERT",
+          "BOYAN NIKOLOV",
+          "Boris Milouchev GUROV",
+          "Zaritsa DINKOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Iliya ILIEV",
+          "Katina SIEGEL",
+          "Maria NIKOLOVA",
+          "Mario MILUSHEV",
+          "Violeta BEDROVA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EXISTRA OOD"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:26:22+00:00",
+    "source_url": "https://parltrack.eu/mep/197839"
+  }
 }

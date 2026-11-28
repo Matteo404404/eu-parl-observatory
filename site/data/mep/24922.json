@@ -291,7 +291,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24922-2025-11-13-507261_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0301",
@@ -301,7 +302,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24922-2025-04-02-452807_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0289",
@@ -318,7 +320,8 @@
           "url": "https://howtheyvote.eu/votes/182463",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0238",
@@ -328,7 +331,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24922-2026-01-16-525759_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0222",
@@ -338,7 +342,23 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-24922-2026-01-21-527123_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Cliff WIRAJENDI",
+          "Frederik WIESEN",
+          "MAX KIRCHENS",
+          "Patrick POLLOK"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:23:43+00:00",
+    "source_url": "https://parltrack.eu/mep/24922"
+  }
 }

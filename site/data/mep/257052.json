@@ -204,7 +204,42 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Arkadiusz Konrad STANKOWSKI",
+          "Mariusz BOGUSZEWSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andrzej BITTEL",
+          "Kacper Jakub KAMINSKI",
+          "Pawel WAROT",
+          "Wojciech MROCZKOWSKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Ewa LANGE"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Ewa LANGE"
+        ]
+      }
+    ],
+    "updated": "2026-04-16T00:33:39+00:00",
+    "source_url": "https://parltrack.eu/mep/257052"
+  }
 }

@@ -152,5 +152,38 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANDREAS WROBEL",
+          "BIANCA BUDUGAN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andreea Daniela Alexandra MOLOCIA",
+          "Andrei-Catalin BACIU",
+          "Cristina-Alina PETRE-BOTEZ"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "SC ITV Media Production SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "DIPLOS CONT SRL"
+        ]
+      }
+    ],
+    "updated": "2026-05-21T00:28:30+00:00",
+    "source_url": "https://parltrack.eu/mep/257118"
+  }
 }

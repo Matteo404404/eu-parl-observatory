@@ -385,7 +385,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -402,7 +403,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -419,7 +421,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -436,7 +439,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0250",
@@ -453,7 +457,8 @@
           "url": "https://howtheyvote.eu/votes/192434",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2014",
@@ -470,7 +475,8 @@
           "url": "https://howtheyvote.eu/votes/177739",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2014",
@@ -487,7 +493,61 @@
           "url": "https://howtheyvote.eu/votes/177739",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Laura Guadalupe DE LUCAS ABRIL",
+          "Maria Cristina RAMOS MENENDEZ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ALEJANDRO TRUJILLO SUÁREZ",
+          "ANA LETICIA ARENAS CONDE BANDRES",
+          "ANTONIO ALBALADEJO ROMAN",
+          "Adrian LOPEZ LIJO",
+          "Alejandro LOPEZ HERNANDEZ",
+          "Annibale FERRINI",
+          "CRISTINA DE RAMON ORTIZ",
+          "Carolina PEREZ SAN GREGORIO",
+          "Diego VIUDEZ PÉREZ",
+          "IGNACIO DE LOYOLA GONZÁLEZ CONTRERAS",
+          "Javier FERNÁNDEZ-MORIS FERNÁNDEZ",
+          "Jorge-Luis DE SICART LARROTCHA",
+          "Jose Luis CONCEJERO LASSO DE LA VEGA",
+          "Juan DEL RIO-HORTEGA PEREZ",
+          "MARIO SANZ GALACHO",
+          "Maria De Los Reyes ARANDA GARCIA - ALBI",
+          "Maria HERNANDEZ JIMENEZ",
+          "Maria VOLAIT JORDI",
+          "Marta FERNANDEZ DE CORDOBA BOTIA",
+          "Mauricio Enrique MAGAZ VAN NES",
+          "NATALIA SOFÍA ARÁN NEWELL",
+          "Rocío MORENO MERINO",
+          "Rodrigo BARREIRO REGUEIRO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Juan Carlos SABRAFIN ROIG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GERBONSA Y ESCANDELL, S.L."
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:26:01+00:00",
+    "source_url": "https://parltrack.eu/mep/96811"
+  }
 }

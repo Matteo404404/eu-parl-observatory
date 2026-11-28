@@ -279,7 +279,8 @@
           "url": "https://howtheyvote.eu/votes/181522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -289,7 +290,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257021-2026-03-11-540612_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0011",
@@ -299,7 +301,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257021-2026-03-10-540407_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0011",
@@ -309,7 +312,39 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257021-2026-03-11-540614_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Emilia DE LA RIVA MONTIJANO",
+          "Vicente De Paul DOMECQ DELAGE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Joaquin LIZANA ESCARTIN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jorge RUIZ ORTIZ"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "OFICINA LEGAL GESTIO AMINISTRACIO EMPRESARIAL"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:29:02+00:00",
+    "source_url": "https://parltrack.eu/mep/257021"
+  }
 }

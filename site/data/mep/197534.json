@@ -361,7 +361,8 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -371,7 +372,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197534-2025-12-10-516159_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0059",
@@ -388,7 +390,44 @@
           "url": "https://howtheyvote.eu/votes/189597",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Arnaud Olivier François POULAIN",
+          "Eric François Stéphane Marie-Joseph BONNEFOUS",
+          "Krystyna POPOVA",
+          "Laetitia SION"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Augustin Louis Marie-Joseph TERNYNCK",
+          "MARÍA CARPINTERO LANCHO",
+          "Sixtine Marie Louise DUFAY"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "CARBONNIER LAMAZE RASLE",
+          "MONTBRIAL & ASSOCIÉS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SOLAES"
+        ]
+      }
+    ],
+    "updated": "2026-05-20T00:24:28+00:00",
+    "source_url": "https://parltrack.eu/mep/197534"
+  }
 }

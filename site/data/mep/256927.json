@@ -158,5 +158,33 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Adrian NAUGHTON",
+          "João CAMARGO RIBEIRO MARQUES DOS SANTOS",
+          "Juan Pablo GUTIERREZ GONZALEZ",
+          "Sarah Theresia HÜTHER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Cindy PETER",
+          "Florian Stefan BERNDT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "THEKLA BAUWENS"
+        ]
+      }
+    ],
+    "updated": "2025-12-02T00:23:15+00:00",
+    "source_url": "https://parltrack.eu/mep/256927"
+  }
 }

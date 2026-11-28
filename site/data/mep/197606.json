@@ -539,7 +539,8 @@
           "url": "https://howtheyvote.eu/votes/189232",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0074",
@@ -556,7 +557,8 @@
           "url": "https://howtheyvote.eu/votes/178401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0202",
@@ -568,18 +570,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2024-10-29-410615_en.pdf",
       "votes": [
         {
-          "date": "2024-04-10",
-          "title": "Laying down additional procedural rules relating to the enforcement of Regulation (EU) 2016/679",
-          "url": "https://howtheyvote.eu/votes/167003",
-          "position": "AGAINST"
-        },
-        {
           "date": "2025-10-21",
           "title": "General Data Protection Regulation: additional procedural rules relating to the enforcement of the Regulation",
           "url": "https://howtheyvote.eu/votes/179820",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0250",
@@ -596,7 +593,8 @@
           "url": "https://howtheyvote.eu/votes/192434",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0248",
@@ -606,7 +604,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2026-02-02-529958_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0429",
@@ -635,7 +634,8 @@
           "url": "https://howtheyvote.eu/votes/189270",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -645,7 +645,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2024-09-12-396787_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0126",
@@ -655,14 +656,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2024-11-07-412916_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Unitary supplementary protection certificate for plant protection products",
-          "url": "https://howtheyvote.eu/votes/164705",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0126",
@@ -672,14 +667,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2026-06-03-563806_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Unitary supplementary protection certificate for plant protection products",
-          "url": "https://howtheyvote.eu/votes/164705",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0127",
@@ -689,14 +678,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2024-11-07-412934_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Unitary supplementary certificate for medicinal products",
-          "url": "https://howtheyvote.eu/votes/164612",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0127",
@@ -706,14 +689,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2026-06-03-563807_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Unitary supplementary certificate for medicinal products",
-          "url": "https://howtheyvote.eu/votes/164612",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0128",
@@ -723,14 +700,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2024-11-07-412935_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Supplementary protection certificate for plant protection products (recast)",
-          "url": "https://howtheyvote.eu/votes/164605",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0128",
@@ -740,14 +711,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2026-06-03-563808_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Supplementary protection certificate for plant protection products (recast)",
-          "url": "https://howtheyvote.eu/votes/164605",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0130",
@@ -757,14 +722,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2024-11-07-412936_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Supplementary protection certificate for medicinal products (recast)",
-          "url": "https://howtheyvote.eu/votes/164600",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0130",
@@ -774,14 +733,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2026-06-03-563809_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-28",
-          "title": "Supplementary protection certificate for medicinal products (recast)",
-          "url": "https://howtheyvote.eu/votes/164600",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0802",
@@ -791,7 +744,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2024-12-13-423816_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0905",
@@ -801,7 +755,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2025-12-10-516250_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0803",
@@ -811,7 +766,62 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197606-2026-02-13-533892_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CRISTINA ZIMMERMANN DE SANTA ANA",
+          "JAIME VELASCO SANCHEZ",
+          "Zoe Iratxe NUBLA DURANGO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ALEJANDRO TRUJILLO SUÁREZ",
+          "ANA LETICIA ARENAS CONDE BANDRES",
+          "ANTONIO ALBALADEJO ROMAN",
+          "Adrian LOPEZ LIJO",
+          "Alejandro LOPEZ HERNANDEZ",
+          "Annibale FERRINI",
+          "CRISTINA DE RAMON ORTIZ",
+          "Carolina PEREZ SAN GREGORIO",
+          "Diego VIUDEZ PÉREZ",
+          "IGNACIO DE LOYOLA GONZÁLEZ CONTRERAS",
+          "Javier FERNÁNDEZ-MORIS FERNÁNDEZ",
+          "Jorge-Luis DE SICART LARROTCHA",
+          "Jose Luis CONCEJERO LASSO DE LA VEGA",
+          "Juan DEL RIO-HORTEGA PEREZ",
+          "MARIO SANZ GALACHO",
+          "Maria De Los Reyes ARANDA GARCIA - ALBI",
+          "Maria HERNANDEZ JIMENEZ",
+          "Maria VOLAIT JORDI",
+          "Marta FERNANDEZ DE CORDOBA BOTIA",
+          "Mauricio Enrique MAGAZ VAN NES",
+          "NATALIA SOFÍA ARÁN NEWELL",
+          "Rodrigo BARREIRO REGUEIRO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jorge MARTINEZ HERNANDEZ",
+          "Rocio CAREAGA ABAITUA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GERBONSA Y ESCANDELL, S.L."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:30:20+00:00",
+    "source_url": "https://parltrack.eu/mep/197606"
+  }
 }

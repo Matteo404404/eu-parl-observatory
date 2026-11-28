@@ -410,7 +410,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197607-2025-10-30-502712_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -433,7 +434,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0207",
@@ -450,7 +452,8 @@
           "url": "https://howtheyvote.eu/votes/190027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0226",
@@ -460,20 +463,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197607-2025-06-30-476964_it.pdf",
-      "votes": [
-        {
-          "date": "2024-02-07",
-          "title": "Plants obtained by certain new genomic techniques and their food and feed",
-          "url": "https://howtheyvote.eu/votes/164047",
-          "position": "FOR"
-        },
-        {
-          "date": "2024-04-24",
-          "title": "Plants obtained by certain new genomic techniques and their food and feed",
-          "url": "https://howtheyvote.eu/votes/168478",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/2139",
@@ -483,7 +474,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197607-2026-04-13-548793_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0396",
@@ -493,7 +485,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197607-2026-03-13-541134_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0395",
@@ -503,7 +496,43 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197607-2026-03-16-541380_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Enrico SALAMON",
+          "Enrique ZAMBELLI BERGFORS",
+          "Rossana INTERLANDI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Luca PEJRONA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Adriano FILIPPA",
+          "Dario PESENTI",
+          "Giorgia NEGRI",
+          "Joseph COFFA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Stefano MASARIN"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:44:13+00:00",
+    "source_url": "https://parltrack.eu/mep/197607"
+  }
 }

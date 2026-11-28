@@ -419,7 +419,8 @@
           "url": "https://howtheyvote.eu/votes/186401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0061",
@@ -442,7 +443,46 @@
           "url": "https://howtheyvote.eu/votes/181879",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CAITLIN CHRISTA REED",
+          "Gabriel RICHARD-MOLARD",
+          "Michael René BRUSKE",
+          "Shannon Michelene HUGGARD"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Christian KALISCH",
+          "Christof BALD",
+          "Nela Sofia DAEMPFER",
+          "Sebastian TRAMPENAU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:43:19+00:00",
+    "source_url": "https://parltrack.eu/mep/256938"
+  }
 }

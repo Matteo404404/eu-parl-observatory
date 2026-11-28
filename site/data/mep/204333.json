@@ -286,7 +286,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204333-2025-10-08-498214_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -309,7 +310,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0447",
@@ -332,7 +334,8 @@
           "url": "https://howtheyvote.eu/votes/189922",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2089",
@@ -342,7 +345,38 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204333-2025-05-06-460571_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Francesco DE SIENA",
+          "MIRIANA DE PASCALI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "ANGELO FORTE",
+          "Beatrice BRANCADORO",
+          "Benedetta PEZZELLA",
+          "Bernardo DELLE CHIAIE",
+          "Enzo MANCINI",
+          "Lorenza ALESSANDRINI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Alessandro PARISELLA"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:24:50+00:00",
+    "source_url": "https://parltrack.eu/mep/204333"
+  }
 }

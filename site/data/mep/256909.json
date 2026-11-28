@@ -334,7 +334,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2025-06-05-470138_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0163",
@@ -344,14 +345,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2024-10-07-404629_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "European Maritime Safety Agency and repealing Regulation (EC) No 1406/2002",
-          "url": "https://howtheyvote.eu/votes/166146",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0163",
@@ -361,14 +356,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2025-04-29-459530_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "European Maritime Safety Agency and repealing Regulation (EC) No 1406/2002",
-          "url": "https://howtheyvote.eu/votes/166146",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0437",
@@ -378,7 +367,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2025-04-29-459527_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0447",
@@ -401,7 +391,8 @@
           "url": "https://howtheyvote.eu/votes/189922",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0447",
@@ -424,7 +415,34 @@
           "url": "https://howtheyvote.eu/votes/189922",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Mareks GAILITIS",
+          "Natalja SISOJEVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Maris MEZALS",
+          "Roberts ZEMAITIS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SIA AKTIVS GS"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:49+00:00",
+    "source_url": "https://parltrack.eu/mep/256909"
+  }
 }

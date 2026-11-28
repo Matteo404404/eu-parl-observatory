@@ -358,7 +358,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-272024-2026-01-22-527339_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -368,7 +369,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-272024-2026-05-25-559876_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -378,7 +380,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-272024-2026-01-13-524176_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2184",
@@ -388,7 +391,34 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-272024-2026-01-28-528784_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Antonino ARLACCHI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Eva NAVRATILOVA",
+          "Pavla DOUBRAVOVA",
+          "Vilia KOUTNA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Irena KEMENY"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:07+00:00",
+    "source_url": "https://parltrack.eu/mep/272024"
+  }
 }

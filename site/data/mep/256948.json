@@ -371,7 +371,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2026-01-15-525417_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -381,7 +382,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2026-01-21-527241_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -398,7 +400,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0156",
@@ -408,14 +411,37 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2026-02-11-531613_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Establishing the Union Customs Code and the European Union Customs Authority, and repealing Regulation (EU) No 952/2013",
-          "url": "https://howtheyvote.eu/votes/166049",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Magdalena Martina BEHN",
+          "Matthias KLEISER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Carmen AMFT",
+          "Dietrich GEHLHAR",
+          "Marcel KUMMERT",
+          "Sebastian KOCH",
+          "Steffen GIEBLER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:49+00:00",
+    "source_url": "https://parltrack.eu/mep/256948"
+  }
 }

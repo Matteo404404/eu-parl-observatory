@@ -155,7 +155,37 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256956-2026-01-23-527401_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Georgios TSONGIDIS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dimitrios PAPADOPOULOS",
+          "Efsevia KIAGIA",
+          "Georgios KALTSIDIS",
+          "Konstantina PAPAZAFEIRIOU",
+          "Spyridon PETRIDIS",
+          "Stefanos DAMIANIDIS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "VASSILOPOULOS-CHARISSIADIS, COM.EC.CONSUTING"
+        ]
+      }
+    ],
+    "updated": "2026-04-16T00:23:49+00:00",
+    "source_url": "https://parltrack.eu/mep/256956"
+  }
 }

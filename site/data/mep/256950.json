@@ -336,7 +336,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0011",
@@ -346,7 +347,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256950-2026-05-12-557140_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -363,7 +365,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -373,7 +376,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256950-2025-10-10-498592_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -383,7 +387,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256950-2025-10-22-501330_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0454",
@@ -406,7 +411,35 @@
           "url": "https://howtheyvote.eu/votes/179788",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Antonios KOULIANOS",
+          "Christos VASILAKOS",
+          "LOUKAS PAPAVASILEIOU",
+          "Panagiota BALOPOULOU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Kyli DIMA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Antonios MOUZAKIS"
+        ]
+      }
+    ],
+    "updated": "2026-05-12T22:36:06+00:00",
+    "source_url": "https://parltrack.eu/mep/256950"
+  }
 }

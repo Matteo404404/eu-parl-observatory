@@ -560,7 +560,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197679-2025-07-08-479489_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -570,7 +571,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197679-2025-12-01-512441_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0574",
@@ -580,7 +582,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197679-2025-10-03-497390_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0574",
@@ -590,7 +593,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197679-2025-12-01-512439_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -600,7 +604,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197679-2026-01-13-524172_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -617,7 +622,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -634,7 +640,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0318",
@@ -651,7 +658,8 @@
           "url": "https://howtheyvote.eu/votes/180633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0318",
@@ -668,7 +676,8 @@
           "url": "https://howtheyvote.eu/votes/180633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -678,7 +687,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197679-2025-10-03-497389_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0198",
@@ -695,7 +705,8 @@
           "url": "https://howtheyvote.eu/votes/179211",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2239",
@@ -712,7 +723,8 @@
           "url": "https://howtheyvote.eu/votes/190564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2214",
@@ -729,7 +741,8 @@
           "url": "https://howtheyvote.eu/votes/186118",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0046",
@@ -746,7 +759,50 @@
           "url": "https://howtheyvote.eu/votes/179281",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANTONIO DELGADO MUÑOZ",
+          "David GONZALEZ MEDINA",
+          "MARGARITA BARAZA PADIAL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ALEJANDRO TRUJILLO SUÁREZ",
+          "ANA LETICIA ARENAS CONDE BANDRES",
+          "ANTONIO ALBALADEJO ROMAN",
+          "Adrian LOPEZ LIJO",
+          "Alejandro LOPEZ HERNANDEZ",
+          "Annibale FERRINI",
+          "CRISTINA DE RAMON ORTIZ",
+          "Carolina PEREZ SAN GREGORIO",
+          "Diego VIUDEZ PÉREZ",
+          "IGNACIO DE LOYOLA GONZÁLEZ CONTRERAS",
+          "Javier FERNÁNDEZ-MORIS FERNÁNDEZ",
+          "Jorge-Luis DE SICART LARROTCHA",
+          "Jose Luis CONCEJERO LASSO DE LA VEGA",
+          "Juan DEL RIO-HORTEGA PEREZ",
+          "MARIO SANZ GALACHO",
+          "MARÍA CARPINTERO LANCHO",
+          "Maria De Los Reyes ARANDA GARCIA - ALBI",
+          "Maria HERNANDEZ JIMENEZ",
+          "Maria VOLAIT JORDI",
+          "Marta FERNANDEZ DE CORDOBA BOTIA",
+          "Mauricio Enrique MAGAZ VAN NES",
+          "NATALIA SOFÍA ARÁN NEWELL",
+          "Rodrigo BARREIRO REGUEIRO"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:24:00+00:00",
+    "source_url": "https://parltrack.eu/mep/197679"
+  }
 }

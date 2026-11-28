@@ -266,7 +266,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0810",
@@ -276,7 +277,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257057-2026-03-26-544910_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0810",
@@ -286,7 +288,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257057-2026-03-26-544911_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0148",
@@ -303,7 +306,8 @@
           "url": "https://howtheyvote.eu/votes/177061",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0271",
@@ -313,7 +317,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257057-2026-03-26-544912_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2015/0012",
@@ -330,7 +335,28 @@
           "url": "https://howtheyvote.eu/votes/171159",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Francesco CAPPELLETTI",
+          "Maria Leonor CANO CRESPO DARGENT",
+          "Matteo Francesco BANNERMAN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RODIA LDA."
+        ]
+      }
+    ],
+    "updated": "2026-05-24T00:27:32+00:00",
+    "source_url": "https://parltrack.eu/mep/257057"
+  }
 }

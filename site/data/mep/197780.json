@@ -340,7 +340,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197780-2026-05-20-559332_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -363,7 +364,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -375,18 +377,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197780-2025-10-16-499779_en.pdf",
       "votes": [
         {
-          "date": "2025-05-08",
-          "title": "Screening of foreign investments in the Union",
-          "url": "https://howtheyvote.eu/votes/175667",
-          "position": "FOR"
-        },
-        {
           "date": "2026-05-19",
           "title": "Screening of foreign investments in the Union",
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2113",
@@ -396,7 +393,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197780-2026-05-07-556378_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0011",
@@ -406,7 +404,23 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197780-2026-02-25-537764_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANNE ELISABETH WILHELMINA VAN HEIJST",
+          "Annelot Sophie DEIBEL",
+          "Johanna Alida STALENHOEF",
+          "Louk Louis Catharina FAESEN"
+        ]
+      }
+    ],
+    "updated": "2026-05-21T00:27:00+00:00",
+    "source_url": "https://parltrack.eu/mep/197780"
+  }
 }

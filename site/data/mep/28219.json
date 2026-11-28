@@ -248,5 +248,63 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "NOËLLE DRTIL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Felix Karl REIFENBERG",
+          "Julie Katharina FELDER",
+          "KAJA THERESA FLIEDER",
+          "Nikolas Christian GENÄHR"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Achim BAUR",
+          "Ayana VOSS",
+          "Sven MAIER",
+          "VICTORIA URSULA WENNINGER",
+          "Werner KIEFER"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Alina Tabea KOSMOWSKI",
+          "Andrea Helga FABRY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-02-28T00:25:20+00:00",
+    "source_url": "https://parltrack.eu/mep/28219"
+  }
 }

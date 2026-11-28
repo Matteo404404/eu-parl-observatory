@@ -642,7 +642,8 @@
           "url": "https://howtheyvote.eu/votes/171702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2136",
@@ -659,7 +660,8 @@
           "url": "https://howtheyvote.eu/votes/190185",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0321",
@@ -676,7 +678,8 @@
           "url": "https://howtheyvote.eu/votes/180663",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2210",
@@ -686,7 +689,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96998-2025-11-10-505825_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2038",
@@ -703,7 +707,8 @@
           "url": "https://howtheyvote.eu/votes/186909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0008",
@@ -713,14 +718,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96998-2024-10-02-403219_de.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Statistics on population and housing",
-          "url": "https://howtheyvote.eu/votes/168469",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0288",
@@ -730,14 +729,37 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96998-2024-10-02-403226_de.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "European Union labour market statistics on businesses",
-          "url": "https://howtheyvote.eu/votes/168320",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "LENA KATHARINA MOIDL",
+          "MAXIMILIAN NIEDERMAYR",
+          "Raffaela TSCHERNITZ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "BIANCA BICHLER",
+          "JASMIN WAGNER",
+          "Lena Franziska EASTHILL",
+          "Susanna KNAB"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AGL WIRTSCHAFTSTREUHAND UND STEUERBERATUNG"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:28:32+00:00",
+    "source_url": "https://parltrack.eu/mep/96998"
+  }
 }

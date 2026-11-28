@@ -932,7 +932,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -949,7 +950,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -966,7 +968,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -976,7 +979,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-88882-2026-03-18-542772_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -988,18 +992,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-88882-2025-10-30-502829_en.pdf",
       "votes": [
         {
-          "date": "2025-10-22",
-          "title": "General budget of the European Union for the financial year 2026 – all sections",
-          "url": "https://howtheyvote.eu/votes/180153",
-          "position": "FOR"
-        },
-        {
           "date": "2025-11-26",
           "title": "2026 budgetary procedure: joint text",
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2108",
@@ -1016,7 +1015,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0103",
@@ -1033,7 +1033,8 @@
           "url": "https://howtheyvote.eu/votes/182483",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0222",
@@ -1043,7 +1044,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-88882-2026-01-13-524192_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0268",
@@ -1053,7 +1055,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-88882-2026-03-18-542765_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2106",
@@ -1070,7 +1073,8 @@
           "url": "https://howtheyvote.eu/votes/178400",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -1080,7 +1084,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-88882-2026-01-13-524191_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0274",
@@ -1097,7 +1102,44 @@
           "url": "https://howtheyvote.eu/votes/171125",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Nicolae-Codrin CRĂCUȚ",
+          "Roxana-Maria CHIRIȚOIU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Bianca Elena MATES-POP",
+          "Daniela-Gabriela NICULAE",
+          "Emanuel-Alin COMAN",
+          "Ioana GHITA",
+          "Steliana MARCU"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "EUROPEAN MEDIA CONNECTIONS",
+          "WIZART COMMUNICATION"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "MCM LIST CONT"
+        ]
+      }
+    ],
+    "updated": "2026-04-22T00:31:48+00:00",
+    "source_url": "https://parltrack.eu/mep/88882"
+  }
 }

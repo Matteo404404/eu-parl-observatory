@@ -404,7 +404,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2026-01-16-525786_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -427,7 +428,8 @@
           "url": "https://howtheyvote.eu/votes/189581",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -437,7 +439,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2026-01-16-525787_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2077",
@@ -454,7 +457,8 @@
           "url": "https://howtheyvote.eu/votes/172158",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0417",
@@ -464,7 +468,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2026-02-11-533324_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2089",
@@ -474,7 +479,34 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2025-07-10-480170_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Daniel Joseph MCATEER",
+          "John HARKIN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Brid Mary GORDON",
+          "Patrick O'ROURKE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Landmark Accounting Ltd."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:44+00:00",
+    "source_url": "https://parltrack.eu/mep/257298"
+  }
 }

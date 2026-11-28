@@ -456,7 +456,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -466,7 +467,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-202036-2025-06-11-470634_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2181",
@@ -476,7 +478,34 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-202036-2026-01-13-524214_hr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "MISLAV GRBEŠA",
+          "Vesna RAVLIĆ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "vl.Marijan Crnjak EUROS",
+          "vl.Vlatka Selimber DIGI ART"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ZENIM PROMET D.O.O."
+        ]
+      }
+    ],
+    "updated": "2026-05-30T00:41:04+00:00",
+    "source_url": "https://parltrack.eu/mep/202036"
+  }
 }

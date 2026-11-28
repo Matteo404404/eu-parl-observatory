@@ -422,7 +422,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0258",
@@ -439,7 +440,8 @@
           "url": "https://howtheyvote.eu/votes/172102",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -462,7 +464,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -485,7 +488,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -502,7 +506,36 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andreea BUNACHE",
+          "IRINA CSENDER",
+          "YVONNE-NATALIA PREDA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Catalina Daniela BATALA",
+          "Cristian Andrei JUJAN",
+          "Sara-Iuliana BAROI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Roxana Maria COSTEA (CIOARA)"
+        ]
+      }
+    ],
+    "updated": "2026-04-19T00:29:02+00:00",
+    "source_url": "https://parltrack.eu/mep/124802"
+  }
 }

@@ -712,7 +712,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197670-2026-01-25-527740_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0227",
@@ -722,7 +723,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197670-2026-01-27-528270_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0436",
@@ -732,7 +734,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197670-2024-09-23-398957_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0407",
@@ -742,7 +745,30 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197670-2026-03-10-540459_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANTONIA JAMILA MARIA ORTNER",
+          "MARIA HOFER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "BIANCA BICHLER",
+          "JASMIN WAGNER",
+          "Lena Franziska EASTHILL",
+          "Susanna KNAB"
+        ]
+      }
+    ],
+    "updated": "2026-04-27T00:32:37+00:00",
+    "source_url": "https://parltrack.eu/mep/197670"
+  }
 }

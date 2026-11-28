@@ -590,7 +590,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0670",
@@ -600,7 +601,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-11-12-414285_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2110",
@@ -617,7 +619,8 @@
           "url": "https://howtheyvote.eu/votes/173801",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2021",
@@ -646,7 +649,8 @@
           "url": "https://howtheyvote.eu/votes/179934",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2020",
@@ -663,7 +667,8 @@
           "url": "https://howtheyvote.eu/votes/175116",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0248",
@@ -673,7 +678,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-12-03-420462_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2044",
@@ -683,7 +689,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-02-21-442285_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2044",
@@ -693,7 +700,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-03-13-447406_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2067",
@@ -710,7 +718,8 @@
           "url": "https://howtheyvote.eu/votes/177027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0900",
@@ -727,7 +736,8 @@
           "url": "https://howtheyvote.eu/votes/191581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0900",
@@ -744,7 +754,8 @@
           "url": "https://howtheyvote.eu/votes/191581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2262",
@@ -761,7 +772,8 @@
           "url": "https://howtheyvote.eu/votes/189909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2243",
@@ -778,7 +790,66 @@
           "url": "https://howtheyvote.eu/votes/186645",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CARMEN CELAYA MARTIN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AINA ARROM MAYOL",
+          "ANA LÓPEZ GONZÁLEZ",
+          "ANGEL LAZARO BUSTAMANTE",
+          "ASTRID TVEVAD POLO",
+          "Alejandro PEINADO GARCIA",
+          "Almudena MOLINA DELGADO",
+          "Annika Carina LOTSON LOPEZ",
+          "Aranzazu TARAZONA HUERTA",
+          "Aynara NAVARRO JUAN",
+          "CLAUDIA MARTÍNEZ MUÑOZ",
+          "Carina Patricia GAETE LLANOS",
+          "Cristian VILLAR PRIETO",
+          "David Xavier LANE MARTÍN",
+          "Diego CAMPO GANSO",
+          "Eva Pilar SANJUAN GUERRERO",
+          "Francisco Javier GALLEGO AMADOR",
+          "Ignacio Santiago DEL OLMO TEJERINA",
+          "Ivan ZALINKEVICIUS MORETTI",
+          "JOAN SERRA MINGOT",
+          "Jose Antonio ESPEJO GUTIERREZ",
+          "Juan Jose LOPEZ GOMEZ",
+          "Lucia RIVAS GARCIA",
+          "MARIA DEL CARMEN MARTINEZ BELMONTE",
+          "MARIA MERCEDES GARCIA MUÑOZ",
+          "MARIA RECIO SANCHEZ",
+          "Maria Cristina GARCIA CARRERA",
+          "Maria Eugenia ROMANO MARTINEZ",
+          "Maria Isabel MEIRELES DE ANDRADE",
+          "Maria Jesus GALLEGO ESTREMERA",
+          "Maria Luisa SEVILLA ANDRADA",
+          "Maria Magdalena GONZALEZ GOZALBO",
+          "Marina SOLA GARCIA",
+          "Mario David LOPEZ OLIVA",
+          "Matteo REBESANI",
+          "Olatz FINEZ MARAÑON",
+          "Pablo PINTOS TOURINO",
+          "Paula SENDÍN RODRIGUEZ",
+          "Sabrin YERMAK MOUMEN",
+          "Sonia Maria SANCHEZ GOMEZ",
+          "Xose Anton DIOS MARINO",
+          "Álvaro SÁEZ JIMÉNEZ"
+        ]
+      }
+    ],
+    "updated": "2026-06-09T00:27:25+00:00",
+    "source_url": "https://parltrack.eu/mep/96812"
+  }
 }

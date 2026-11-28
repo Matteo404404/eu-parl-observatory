@@ -677,7 +677,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2143",
@@ -694,7 +695,8 @@
           "url": "https://howtheyvote.eu/votes/186401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -711,7 +713,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -728,7 +731,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -738,7 +742,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197461-2025-12-02-512574_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0376",
@@ -748,14 +753,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197461-2024-10-28-410387_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Amending the Directive on alternative dispute resolution for consumer disputes",
-          "url": "https://howtheyvote.eu/votes/166083",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0375",
@@ -765,14 +764,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197461-2024-10-28-410386_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Discontinuation of the European ODR Platform",
-          "url": "https://howtheyvote.eu/votes/166086",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0531",
@@ -795,7 +788,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -812,7 +806,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0288",
@@ -822,14 +817,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197461-2024-10-14-406609_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "European Union labour market statistics on businesses",
-          "url": "https://howtheyvote.eu/votes/168320",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2654",
@@ -846,7 +835,8 @@
           "url": "https://howtheyvote.eu/votes/179617",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2654",
@@ -863,7 +853,42 @@
           "url": "https://howtheyvote.eu/votes/179617",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anja GOTTSCHALK",
+          "Cindy GUTIÉRREZ SILVA",
+          "Dirk-Claas ULRICH",
+          "Joana BOSSE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Cataldo CARUSO",
+          "Stefanie Gabi SIFFT"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Katrin REUTER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:58+00:00",
+    "source_url": "https://parltrack.eu/mep/197461"
+  }
 }

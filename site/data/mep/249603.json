@@ -383,7 +383,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2026-02-05-531718_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -393,7 +394,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-10-16-499971_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0283",
@@ -410,7 +412,8 @@
           "url": "https://howtheyvote.eu/votes/190097",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0349",
@@ -420,7 +423,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2026-02-04-531594_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2037",
@@ -437,7 +441,8 @@
           "url": "https://howtheyvote.eu/votes/177742",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -454,7 +459,8 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0009",
@@ -477,7 +483,8 @@
           "url": "https://howtheyvote.eu/votes/180622",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0009",
@@ -500,7 +507,8 @@
           "url": "https://howtheyvote.eu/votes/180622",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0267",
@@ -510,7 +518,23 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-10-16-499978_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Emanuela POLITI",
+          "Jeff Gérard SCHLINK",
+          "Laura Inken BEURER",
+          "Sara Omeïma Juliette CHABBA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:10+00:00",
+    "source_url": "https://parltrack.eu/mep/249603"
+  }
 }

@@ -229,5 +229,32 @@
     ],
     "paid_events": 1
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandra-Nicoleta BELDIMAN",
+          "BOGDANA BIANCA ELENA IUGA",
+          "Carmen DINU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alexandru-Cristian RADA",
+          "Demis RUSU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ENICOLA ACCOUNTING SRL"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:28:43+00:00",
+    "source_url": "https://parltrack.eu/mep/257120"
+  }
 }

@@ -342,5 +342,39 @@
     ],
     "paid_events": 2
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Emilia-Elena ROATIS",
+          "ISTVÁN-LÁSZLÓ PÁZSINT",
+          "Zsuzsanna PATAKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andreea Timea NASZODI",
+          "Andrei CHIRMICIU",
+          "Melinda KERTESZ"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "SEPTEM CASTRA MEDIA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BAICU VIRGIL BIROU EXPERT CONTABIL"
+        ]
+      }
+    ],
+    "updated": "2026-06-05T00:34:01+00:00",
+    "source_url": "https://parltrack.eu/mep/39725"
+  }
 }

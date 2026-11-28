@@ -317,7 +317,8 @@
           "url": "https://howtheyvote.eu/votes/171702",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0101",
@@ -334,7 +335,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0101",
@@ -351,7 +353,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2134",
@@ -361,7 +364,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257137-2025-09-30-496391_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0580",
@@ -371,7 +375,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257137-2025-09-30-496388_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0581",
@@ -381,7 +386,49 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257137-2025-11-18-508969_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Francesco VASTA",
+          "LUCA MAICON VINICIUS BELLAVIA",
+          "Paolo CAMPISI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Angelo COLLURA",
+          "Catalina Elena PRALIA",
+          "Dario VELLINI",
+          "Francesco RININA",
+          "Giorgio TODDE",
+          "Giuseppe BARBUSCIA",
+          "Ippolito RUSSO",
+          "Lucia FARO",
+          "Marika LAX",
+          "Sebastiano Antonio CUTULI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "STUDIO ASSOCIATO PUGLISI PAPPALARDO ROMEO"
+        ]
+      },
+      {
+        "type": "Trainees",
+        "names": [
+          "Gabriele Salvatore CAVALLARO"
+        ]
+      }
+    ],
+    "updated": "2026-05-31T00:37:56+00:00",
+    "source_url": "https://parltrack.eu/mep/257137"
+  }
 }

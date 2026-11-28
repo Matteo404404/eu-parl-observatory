@@ -475,7 +475,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -485,7 +486,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257139-2026-03-23-543344_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0222",
@@ -495,7 +497,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257139-2025-11-28-511586_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -505,7 +508,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257139-2025-12-04-514227_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2184",
@@ -515,7 +519,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257139-2026-01-20-526940_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2133",
@@ -532,7 +537,8 @@
           "url": "https://howtheyvote.eu/votes/184187",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -549,7 +555,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2014",
@@ -566,7 +573,8 @@
           "url": "https://howtheyvote.eu/votes/177739",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2115",
@@ -576,7 +584,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257139-2025-06-16-472197_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2115",
@@ -586,7 +595,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257139-2026-01-16-525698_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -603,7 +613,8 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2125",
@@ -620,7 +631,41 @@
           "url": "https://howtheyvote.eu/votes/181339",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Beatrice ROSICA",
+          "Fausto ZACCARO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Davide POSSENTE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Federico FUMAGALLI",
+          "Giacinto PIRA",
+          "Maria Chiara CICOLANI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "STUDIO LAVOLTA DI ENZO LAVOLTA"
+        ]
+      }
+    ],
+    "updated": "2026-06-11T00:28:51+00:00",
+    "source_url": "https://parltrack.eu/mep/257139"
+  }
 }

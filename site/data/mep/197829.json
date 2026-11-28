@@ -353,7 +353,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197829-2026-03-16-541509_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0540",
@@ -363,7 +364,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197829-2026-02-06-532001_es.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0344",
@@ -373,14 +375,59 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197829-2024-11-29-419398_es.pdf",
-      "votes": [
-        {
-          "date": "2023-09-12",
-          "title": "Protection of groundwater against pollution  and environmental quality standards in the field of water policy",
-          "url": "https://howtheyvote.eu/votes/157824",
-          "position": "ABSTENTION"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alicia SORLI YUSTE",
+          "Alvaro PAVON ROMERO",
+          "Arturo VILLARROYA GONZÁLEZ",
+          "BIBIANA CARRETO PÉREZ BARBADILLO",
+          "CARLOS CAMPILLO PEREZ",
+          "CECILIA MARIA NIETO EGIDO",
+          "Carla Alejandra SARABIA VILLAR",
+          "Carlos CASTILLO MARTIN",
+          "Fernando Jose NUNEZ-ROBRES PATINO",
+          "IGNACIO CAMPILLO PEREZ",
+          "Ivan DE VARGAS PAPADOPULOS",
+          "Ivan PIÑA BLANCO",
+          "JAVIER RAFAEL SANCHEZ VILLALBA",
+          "Javier POZA LLORENTE",
+          "Jorge MARTINEZ GALVAN",
+          "Jose Manuel DIEZ YSASI",
+          "MARIA CHECA SESMERO",
+          "Maria del Rocio OYA NAVARRO",
+          "Miguel GARCIA PICAZO",
+          "PAULA PEREZ RUBIO",
+          "Pablo ZUAZO PRADEL",
+          "RAFAEL NAVAS ESLAVA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Alfonso IRIARTE MUNOZ-SECA",
+          "Fernando PAZ CRISTOBAL",
+          "Jimena BAÑUELOS SANTAMARIA",
+          "Jose Maria SANCHEZ GARCIA",
+          "Juan FONTAN LUCIO-VILLEGAS",
+          "Paula Bernardina HIDALGO DE LA CRUZ",
+          "Yolanda ALMAGRO ALCANTARA"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "MAJER CONSULTING SL"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:28+00:00",
+    "source_url": "https://parltrack.eu/mep/197829"
+  }
 }

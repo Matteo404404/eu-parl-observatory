@@ -338,7 +338,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -348,7 +349,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124895-2026-01-27-528263_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -358,7 +360,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124895-2026-01-08-522378_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -375,7 +378,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0213",
@@ -385,7 +389,50 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124895-2025-07-09-479924_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Aleksandra CISZEWSKA",
+          "Edyta WOZNIAK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jakub Marek MARCINIAK",
+          "Katarzyna PIKULA (DUBICKA)",
+          "Piotr STEC",
+          "Tomasz Jaromir MAKOWSKI",
+          "Wojciech Stanisław WOJCIESZAK"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Jakub JAGIELLO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Ewa SLIWINSKA"
+        ]
+      }
+    ],
+    "updated": "2026-04-14T00:27:16+00:00",
+    "source_url": "https://parltrack.eu/mep/124895"
+  }
 }

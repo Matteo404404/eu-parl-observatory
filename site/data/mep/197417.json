@@ -585,7 +585,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197417-2026-04-30-553448_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2263",
@@ -595,7 +596,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197417-2026-05-10-556495_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -618,7 +620,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0318",
@@ -635,7 +638,8 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0131",
@@ -645,14 +649,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197417-2024-12-06-419326_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-10",
-          "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
-          "url": "https://howtheyvote.eu/votes/166879",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ante SKUGOR",
+          "NEVEN JURJEVIĆ"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dante ZANETTI",
+          "Frano DRAMAC"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Luka VUCIC",
+          "MATE MIJIC, MIJIC SAVJETOVANJE,Vl. Mate Mijic"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ZENIM PROMET D.O.O."
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:51:18+00:00",
+    "source_url": "https://parltrack.eu/mep/197417"
+  }
 }

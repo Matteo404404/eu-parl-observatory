@@ -281,7 +281,8 @@
           "url": "https://howtheyvote.eu/votes/179441",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0039",
@@ -304,7 +305,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0524",
@@ -339,7 +341,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0400",
@@ -349,7 +352,44 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-101585-2026-02-13-533911_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Ann Braarup CUYKENS",
+          "Jakob Schroeder CHRISTENSEN",
+          "Jenny Maria JØRGENSEN",
+          "Jens Gustav Aagerup JENSEN",
+          "Jens LADEKARL",
+          "Karin Hedegaard LUNDE",
+          "LINE ELKJÆR-LARSEN",
+          "MIKKEL HOLM TVED",
+          "Mathias Bach SØNDERGAARD",
+          "SOFIE HØLMKJÆR JACOBSEN",
+          "Sofie Amalie STAGE"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Alma QUIST NIELSEN",
+          "Clara BERTRAM HANSEN",
+          "Mads Soendergaard THOMSEN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "REVISIONSPARTNERSELSKAB"
+        ]
+      }
+    ],
+    "updated": "2026-05-08T22:27:51+00:00",
+    "source_url": "https://parltrack.eu/mep/101585"
+  }
 }

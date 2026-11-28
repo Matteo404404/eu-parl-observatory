@@ -578,7 +578,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2026-01-16-525832_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -595,7 +596,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -605,7 +607,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2025-11-11-506524_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -615,7 +618,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2026-01-16-525829_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0238",
@@ -625,7 +629,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2025-12-15-517810_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -635,7 +640,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2026-01-16-525830_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2110",
@@ -652,7 +658,8 @@
           "url": "https://howtheyvote.eu/votes/173801",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2077",
@@ -669,7 +676,8 @@
           "url": "https://howtheyvote.eu/votes/172158",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -692,7 +700,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2120",
@@ -709,7 +718,48 @@
           "url": "https://howtheyvote.eu/votes/178281",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the vice-presidency",
+        "names": [
+          "Andrea LEONARDELLI"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alberica AQUILI",
+          "Alessandro SPINELLI",
+          "Domenico ROSITANO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Chiara DANNA",
+          "Chiara TROTTA",
+          "Domenico Maria SALVATI CELESTINO",
+          "Emanuele BRODO",
+          "Federica ANGELILLI",
+          "Gianluca GRANCINI",
+          "Renato CALISI",
+          "Sonia COSTANTINI",
+          "Vincenzo LA PEGNA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Mariarita GERMANI"
+        ]
+      }
+    ],
+    "updated": "2026-04-17T00:32:36+00:00",
+    "source_url": "https://parltrack.eu/mep/257113"
+  }
 }

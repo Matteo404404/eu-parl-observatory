@@ -252,7 +252,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2044",
@@ -262,7 +263,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257062-2025-03-24-449959_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2067",
@@ -279,7 +281,8 @@
           "url": "https://howtheyvote.eu/votes/177027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2262",
@@ -296,7 +299,34 @@
           "url": "https://howtheyvote.eu/votes/189909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ewelina Magdalena KALBARCZYK",
+          "Marcin KALBARCZYK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Michal Jerzy RUDOWSKI",
+          "Szczepan CZARNIK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BIURO RACHUNKOWE KONKRET S.C."
+        ]
+      }
+    ],
+    "updated": "2026-04-28T00:30:57+00:00",
+    "source_url": "https://parltrack.eu/mep/257062"
+  }
 }

@@ -388,7 +388,8 @@
           "url": "https://howtheyvote.eu/votes/177666",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0806",
@@ -405,7 +406,8 @@
           "url": "https://howtheyvote.eu/votes/181563",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2182",
@@ -422,7 +424,8 @@
           "url": "https://howtheyvote.eu/votes/184164",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2182",
@@ -439,7 +442,8 @@
           "url": "https://howtheyvote.eu/votes/184164",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0111",
@@ -449,14 +453,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257262-2024-10-17-407867_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Early intervention measures, conditions for resolution and funding of resolution action (SRMR3)",
-          "url": "https://howtheyvote.eu/votes/168463",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0112",
@@ -466,14 +464,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257262-2024-10-17-407865_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Early intervention measures, conditions for resolution and financing of resolution action (BRRD3)",
-          "url": "https://howtheyvote.eu/votes/168493",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0115",
@@ -483,14 +475,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257262-2024-10-17-407869_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Scope of deposit protection, use of deposit guarantee schemes funds, cross-border cooperation, and transparency (DGSD2)",
-          "url": "https://howtheyvote.eu/votes/168569",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2085",
@@ -507,7 +493,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0212",
@@ -517,7 +504,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257262-2025-07-02-477821_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2015/0270",
@@ -527,7 +515,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257262-2024-11-14-414915_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0208",
@@ -537,7 +526,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257262-2025-07-02-477823_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0580",
@@ -547,7 +537,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257262-2025-11-07-504667_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0581",
@@ -557,7 +548,35 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257262-2025-11-19-509198_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Donald Greiner",
+          "Melina DIMITROVA",
+          "Stanislav STOYANOV"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Radoslav DIMITROV",
+          "Violina DINEVA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ARAX INVEST LTD."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:00+00:00",
+    "source_url": "https://parltrack.eu/mep/257262"
+  }
 }

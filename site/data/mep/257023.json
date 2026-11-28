@@ -462,7 +462,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -472,7 +473,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257023-2025-09-25-495202_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0385",
@@ -482,7 +484,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257023-2026-03-10-540299_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0301",
@@ -492,7 +495,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257023-2025-04-11-455723_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -515,7 +519,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0207",
@@ -532,7 +537,8 @@
           "url": "https://howtheyvote.eu/votes/190027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2656",
@@ -549,7 +555,8 @@
           "url": "https://howtheyvote.eu/votes/177454",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0232",
@@ -559,7 +566,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257023-2025-10-20-500923_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0070",
@@ -569,7 +577,35 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257023-2025-04-11-455729_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CLARA TURMS",
+          "Cathrine Hernández FESTERSEN",
+          "Morten Fischer CLAUSEN",
+          "Pelle Christy GEERTSEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Allan AHMAD"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "REVISIONSPARTNERSELSKAB"
+        ]
+      }
+    ],
+    "updated": "2026-05-28T00:38:31+00:00",
+    "source_url": "https://parltrack.eu/mep/257023"
+  }
 }

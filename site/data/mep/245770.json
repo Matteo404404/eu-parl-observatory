@@ -474,7 +474,8 @@
           "url": "https://howtheyvote.eu/votes/179841",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2019",
@@ -497,7 +498,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2146",
@@ -514,7 +516,8 @@
           "url": "https://howtheyvote.eu/votes/190656",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -531,7 +534,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -554,7 +558,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -571,7 +576,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -588,7 +594,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -605,7 +612,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2083",
@@ -622,7 +630,8 @@
           "url": "https://howtheyvote.eu/votes/179423",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2167",
@@ -639,7 +648,8 @@
           "url": "https://howtheyvote.eu/votes/192602",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2040",
@@ -656,7 +666,8 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2040",
@@ -673,7 +684,42 @@
           "url": "https://howtheyvote.eu/votes/189914",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Alvaro SANCHEZ CARNERERO GIL ORTEGA",
+          "Beatriz Maria GARCIA SORIANO",
+          "Belen DIEGO LAGAR",
+          "Francisco GRACIA VILLAMAYOR",
+          "Miriam OJEDA ORIOLA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Esther MIRANDA ZAPATA",
+          "Guido OHLENSCHLAEGER GOMEZ",
+          "Juan Antonio LOPEZ DE URALDE GARMENDIA",
+          "Maria Laura MARTIN CHIAPPE",
+          "Maria Teresa AREVALO CARABALLO",
+          "Nora Isabel ESPINA LOPEZ",
+          "Pablo QUESADA MARTIN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "KINEMA, Sdad.Coop.Madrilena"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:27:55+00:00",
+    "source_url": "https://parltrack.eu/mep/245770"
+  }
 }

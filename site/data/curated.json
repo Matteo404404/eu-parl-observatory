@@ -29,14 +29,14 @@
       "term": "Topic exposure in the register (auto-tagged)",
       "summary": "We tag register organisations by declared goals and sector keywords. These counts show where Brussels lobbying mass is concentrated — not individual guilt.",
       "bullets": [
-        "Agriculture: 5,322 organisations",
-        "Defence: 3,645 organisations",
-        "Finance: 3,313 organisations",
-        "Big tech: 1,825 organisations",
-        "Pharma: 1,115 organisations",
-        "Fossil fuels: 802 organisations",
-        "Russia / energy: 441 organisations",
-        "Tobacco: 193 organisations"
+        "Agriculture: 1,389 organisations",
+        "Finance: 1,261 organisations",
+        "Big tech: 1,024 organisations",
+        "Pharma: 727 organisations",
+        "Defence: 569 organisations",
+        "Fossil fuels: 274 organisations",
+        "Tobacco: 145 organisations",
+        "Russia / energy: 130 organisations"
       ],
       "sources": [
         {
@@ -652,24 +652,24 @@
     "groups": [
       "PPE",
       "S&D",
+      "Verts/ALE",
       "Renew",
       "ECR",
-      "Verts/ALE",
       "PfE",
       "The Left",
       "ESN",
       "NI"
     ],
     "tags": [
-      "finance",
-      "agriculture",
-      "defense",
-      "fossil_fuels",
-      "big_tech",
       "other",
+      "fossil_fuels",
+      "finance",
+      "big_tech",
+      "defense",
+      "agriculture",
       "russia_energy",
-      "pharma",
-      "israel_palestine"
+      "israel_palestine",
+      "pharma"
     ],
     "tag_labels": {
       "israel_palestine": "Israel / Palestine",
@@ -685,75 +685,62 @@
     },
     "cells": {
       "PPE": {
-        "agriculture": 25,
-        "defense": 21,
-        "finance": 30,
-        "other": 9,
+        "other": 24,
+        "finance": 9,
+        "defense": 10,
+        "agriculture": 5,
         "russia_energy": 3,
         "fossil_fuels": 10,
-        "big_tech": 7,
+        "big_tech": 6,
         "pharma": 1
       },
       "S&D": {
-        "finance": 10,
-        "agriculture": 12,
-        "big_tech": 4,
-        "defense": 8,
-        "fossil_fuels": 9,
-        "other": 5,
+        "finance": 2,
+        "big_tech": 3,
+        "other": 14,
+        "fossil_fuels": 6,
+        "agriculture": 4,
         "israel_palestine": 2,
         "russia_energy": 2,
-        "pharma": 2
-      },
-      "Renew": {
-        "agriculture": 5,
-        "finance": 11,
-        "big_tech": 6,
         "pharma": 1,
-        "defense": 1,
-        "russia_energy": 1,
-        "other": 1
-      },
-      "ECR": {
-        "agriculture": 6,
-        "finance": 5,
-        "defense": 5,
-        "big_tech": 3,
-        "pharma": 4,
-        "fossil_fuels": 1,
-        "other": 1
+        "defense": 1
       },
       "Verts/ALE": {
-        "agriculture": 4,
-        "finance": 6,
-        "other": 3,
-        "big_tech": 2,
-        "defense": 5,
+        "other": 8,
+        "fossil_fuels": 2,
+        "finance": 3,
         "israel_palestine": 2,
         "russia_energy": 2,
-        "fossil_fuels": 1
+        "big_tech": 1
+      },
+      "Renew": {
+        "other": 6,
+        "finance": 3,
+        "big_tech": 6,
+        "agriculture": 1,
+        "russia_energy": 1
+      },
+      "ECR": {
+        "other": 14,
+        "fossil_fuels": 1,
+        "finance": 1
       },
       "PfE": {
-        "agriculture": 3,
-        "finance": 3,
+        "other": 4,
         "fossil_fuels": 3,
-        "defense": 2,
         "big_tech": 1
       },
       "The Left": {
-        "defense": 1,
         "israel_palestine": 1,
-        "finance": 3,
-        "agriculture": 2,
+        "other": 2,
         "big_tech": 1
       },
       "ESN": {
-        "agriculture": 3,
-        "finance": 2
+        "finance": 2,
+        "other": 1
       },
       "NI": {
-        "agriculture": 1,
-        "other": 1
+        "other": 2
       }
     },
     "note": "Counts MEP declaration links that fuzzy-match a Transparency Register organisation (Where's My MEP / EP financial declarations). Not all outside roles are lobbying."

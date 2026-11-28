@@ -396,7 +396,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -419,7 +420,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2110",
@@ -436,7 +438,8 @@
           "url": "https://howtheyvote.eu/votes/173801",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -446,7 +449,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197825-2026-01-14-525155_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0303",
@@ -456,7 +460,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197825-2024-11-06-412941_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2089",
@@ -466,7 +471,50 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197825-2025-12-11-516650_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALISEA GIORDANO",
+          "Giorgio SCIACCA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "FRANCESCA FILOMENO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gabriela Giacoma VITALE",
+          "Gianfranco Salvatore VITALE",
+          "Giuseppe PAGANO",
+          "Marcello ARMENIA",
+          "Marcello PULVIRENTI",
+          "Maria PAPPALARDO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "REPUTATIONLAB SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Dario Salvatore Giovanni BIONDI"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:29:07+00:00",
+    "source_url": "https://parltrack.eu/mep/197825"
+  }
 }

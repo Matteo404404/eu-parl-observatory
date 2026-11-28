@@ -523,7 +523,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0180",
@@ -546,7 +547,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2168",
@@ -556,7 +558,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28617-2025-12-01-512160_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0376",
@@ -566,14 +569,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28617-2024-12-05-421267_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Amending the Directive on alternative dispute resolution for consumer disputes",
-          "url": "https://howtheyvote.eu/votes/166083",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0375",
@@ -583,14 +580,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28617-2024-12-05-421280_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Discontinuation of the European ODR Platform",
-          "url": "https://howtheyvote.eu/votes/166086",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0124",
@@ -600,14 +591,37 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28617-2025-01-08-428489_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-27",
-          "title": "Detergents and surfactants",
-          "url": "https://howtheyvote.eu/votes/164487",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ILUTA BĀDERE",
+          "Inta VISKERE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alfreds ULMANIS",
+          "Amanda Paula KNOPKINA",
+          "Eriks SEGLINS",
+          "Inga JERUMA",
+          "Karlina ARTEMENKOVA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Ruta SNEIDERE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:45+00:00",
+    "source_url": "https://parltrack.eu/mep/28617"
+  }
 }

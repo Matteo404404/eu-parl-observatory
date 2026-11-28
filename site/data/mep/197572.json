@@ -486,7 +486,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -503,7 +504,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0524",
@@ -538,7 +540,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -548,7 +551,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2025-11-05-504018_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0329",
@@ -559,18 +563,6 @@
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2025-12-03-512878_pl.pdf",
       "votes": [
-        {
-          "date": "2025-11-26",
-          "title": "Deforestation Regulation: certain obligations of operators and traders",
-          "url": "https://howtheyvote.eu/votes/181813",
-          "position": "FOR"
-        },
-        {
-          "date": "2025-11-26",
-          "title": "Deforestation Regulation: certain obligations of operators and traders",
-          "url": "https://howtheyvote.eu/votes/181885",
-          "position": "AGAINST"
-        },
         {
           "date": "2025-12-17",
           "title": "Deforestation Regulation: certain obligations of operators and traders",
@@ -583,7 +575,8 @@
           "url": "https://howtheyvote.eu/votes/182886",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0543",
@@ -593,7 +586,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2025-12-03-512795_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -603,7 +597,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2025-12-05-514267_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0544",
@@ -613,7 +608,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2025-12-16-518162_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0544",
@@ -623,7 +619,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2025-12-22-517993_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -640,7 +637,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0380",
@@ -657,7 +655,8 @@
           "url": "https://howtheyvote.eu/votes/190938",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0380",
@@ -674,7 +673,8 @@
           "url": "https://howtheyvote.eu/votes/190938",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -684,7 +684,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2025-11-05-504008_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0394",
@@ -694,7 +695,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2026-03-20-542543_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0394",
@@ -704,7 +706,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2026-04-16-549931_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0232",
@@ -716,18 +719,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2024-10-17-407629_pl.pdf",
       "votes": [
         {
-          "date": "2024-04-10",
-          "title": "Soil Monitoring and Resilience (Soil Monitoring Directive)",
-          "url": "https://howtheyvote.eu/votes/167486",
-          "position": "AGAINST"
-        },
-        {
           "date": "2025-10-23",
           "title": "Soil Monitoring and Resilience (Soil Monitoring Law)",
           "url": "https://howtheyvote.eu/votes/180520",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0192",
@@ -737,7 +735,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2025-11-05-504005_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0413",
@@ -754,7 +753,8 @@
           "url": "https://howtheyvote.eu/votes/179804",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0397",
@@ -764,7 +764,34 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197572-2026-04-16-549933_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Wojciech Stefan GNAT"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Marek TRELA",
+          "Slawomir SMIGIELSKI",
+          "WIKTORIA KINGA MIELNICZEK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Krystyna KRAWCZYK PIT"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:30:37+00:00",
+    "source_url": "https://parltrack.eu/mep/197572"
+  }
 }

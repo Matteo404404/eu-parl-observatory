@@ -593,7 +593,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-02-12-533456_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2035",
@@ -603,7 +604,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-04-27-552255_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2169",
@@ -613,7 +615,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-02-05-531785_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2179",
@@ -623,7 +626,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2025-12-16-518102_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2075",
@@ -633,7 +637,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2025-10-06-497527_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2069",
@@ -643,7 +648,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-01-15-525582_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2069",
@@ -653,7 +659,40 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-01-26-528133_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Akim VAN DER VOORT",
+          "Chiara Victoria GERNGROSS",
+          "Elisabeth MINKOW",
+          "Lars RITTER",
+          "Nikoloz TOKHVADZE",
+          "Peter John BERRY",
+          "SANDRA GRAF",
+          "SOPHIE NIMMERVOLL"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "IRYNA VASKAN",
+          "Simon BECKE"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "AGL WIRTSCHAFTSTREUHAND UND STEUERBERATUNG"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:15+00:00",
+    "source_url": "https://parltrack.eu/mep/256841"
+  }
 }

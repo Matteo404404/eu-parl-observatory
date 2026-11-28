@@ -629,7 +629,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256970-2026-01-09-522506_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2030",
@@ -652,7 +653,8 @@
           "url": "https://howtheyvote.eu/votes/179841",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2019",
@@ -675,7 +677,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2146",
@@ -692,7 +695,8 @@
           "url": "https://howtheyvote.eu/votes/190656",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2156",
@@ -709,7 +713,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2145",
@@ -726,7 +731,8 @@
           "url": "https://howtheyvote.eu/votes/190729",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -743,7 +749,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -760,7 +767,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0441",
@@ -770,14 +778,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256970-2026-06-03-563760_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Measures to facilitate consular protection for unrepresented citizens of the Union in third countries",
-          "url": "https://howtheyvote.eu/votes/168631",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0238",
@@ -787,7 +789,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256970-2026-01-16-525728_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2166",
@@ -804,7 +807,8 @@
           "url": "https://howtheyvote.eu/votes/183107",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0155",
@@ -821,7 +825,8 @@
           "url": "https://howtheyvote.eu/votes/192445",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0321",
@@ -838,7 +843,8 @@
           "url": "https://howtheyvote.eu/votes/178336",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0542",
@@ -848,7 +854,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256970-2026-01-15-525317_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -865,7 +872,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -882,7 +890,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2014",
@@ -899,7 +908,8 @@
           "url": "https://howtheyvote.eu/votes/177739",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0120",
@@ -916,7 +926,8 @@
           "url": "https://howtheyvote.eu/votes/186376",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2085",
@@ -933,7 +944,8 @@
           "url": "https://howtheyvote.eu/votes/183124",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0372",
@@ -945,18 +957,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256970-2024-09-17-397119_en.pdf",
       "votes": [
         {
-          "date": "2023-02-14",
-          "title": "Electoral rights of mobile Union citizens in European Parliament elections",
-          "url": "https://howtheyvote.eu/votes/152552",
-          "position": null
-        },
-        {
           "date": "2025-06-17",
           "title": "Electoral rights of mobile Union citizens in European Parliament elections",
           "url": "https://howtheyvote.eu/votes/177034",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0167",
@@ -973,7 +980,31 @@
           "url": "https://howtheyvote.eu/votes/173686",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Damajanti Prisca Andini VAN DEN HEUVEL",
+          "Diyar Ali Abdelaziz SALIH",
+          "Hessel ROOIJAKKERS",
+          "Joep Willem BRESSER",
+          "MARGOT VRIJHOEVEN",
+          "Puck Anne WAGEMAKER",
+          "Siri DE VRIJER",
+          "Sjirk Eildert BRUINSMA",
+          "Stefan DE KONING",
+          "Stijn Willem Jan TER HEERDT",
+          "Sylvia Jacoba Johanna HEERBAART",
+          "Thomas HERDER"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:25:24+00:00",
+    "source_url": "https://parltrack.eu/mep/256970"
+  }
 }

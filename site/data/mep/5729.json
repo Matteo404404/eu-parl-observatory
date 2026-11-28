@@ -394,7 +394,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2026-05-20-553608_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2169",
@@ -404,7 +405,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2026-01-23-527537_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0183",
@@ -421,7 +423,8 @@
           "url": "https://howtheyvote.eu/votes/189251",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2113",
@@ -431,7 +434,29 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2026-04-15-549979_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ben Laurent J VANDOREN",
+          "Nathalie Dorien VANVELTHOVEN",
+          "Siebe JONCKHEERE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Bram DHOOGHE",
+          "Ine Hilde GORIS"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:44+00:00",
+    "source_url": "https://parltrack.eu/mep/5729"
+  }
 }

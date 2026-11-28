@@ -412,7 +412,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257127-2026-05-11-556814_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -422,7 +423,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257127-2026-03-03-538857_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0101",
@@ -445,7 +447,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0132",
@@ -474,7 +477,8 @@
           "url": "https://howtheyvote.eu/votes/184418",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0441",
@@ -484,14 +488,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257127-2026-05-11-556811_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Measures to facilitate consular protection for unrepresented citizens of the Union in third countries",
-          "url": "https://howtheyvote.eu/votes/168631",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0071",
@@ -514,7 +512,8 @@
           "url": "https://howtheyvote.eu/votes/177337",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0541",
@@ -524,7 +523,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257127-2026-01-16-525296_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0541",
@@ -534,7 +534,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257127-2026-01-16-525300_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2008/0140",
@@ -544,7 +545,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257127-2024-09-30-402160_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2017",
@@ -561,7 +563,8 @@
           "url": "https://howtheyvote.eu/votes/177723",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2017",
@@ -578,7 +581,8 @@
           "url": "https://howtheyvote.eu/votes/177723",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2250",
@@ -588,7 +592,36 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257127-2026-03-03-538858_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ivan BONNIN",
+          "Julien Jacques ALLAVENA",
+          "Katharina Sophie ZIMMER",
+          "Ranya KHAY"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Angelo BOGLIONE",
+          "Davide SALVADORI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "PROMOGEST 3000"
+        ]
+      }
+    ],
+    "updated": "2026-06-11T00:28:42+00:00",
+    "source_url": "https://parltrack.eu/mep/257127"
+  }
 }

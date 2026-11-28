@@ -701,7 +701,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2026-02-06-528200_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0545",
@@ -711,7 +712,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2026-03-17-541547_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2013/0072",
@@ -721,7 +723,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2026-02-06-532092_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0524",
@@ -756,7 +759,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0040",
@@ -773,7 +777,8 @@
           "url": "https://howtheyvote.eu/votes/181522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -790,7 +795,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0037",
@@ -807,7 +813,8 @@
           "url": "https://howtheyvote.eu/votes/189252",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0301",
@@ -817,7 +824,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2025-03-19-449308_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2015/0188",
@@ -834,7 +842,8 @@
           "url": "https://howtheyvote.eu/votes/171703",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0271",
@@ -844,14 +853,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2024-09-10-396315_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "Use of railway infrastructure capacity in the single European railway area, amending Directive 2012/34/EU and repealing Regulation (EU) No 913/2010",
-          "url": "https://howtheyvote.eu/votes/166227",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2013/0186",
@@ -861,7 +864,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2024-09-23-399094_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0226",
@@ -878,7 +882,8 @@
           "url": "https://howtheyvote.eu/votes/169885",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0670",
@@ -888,7 +893,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2025-01-21-432187_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2133",
@@ -905,7 +911,8 @@
           "url": "https://howtheyvote.eu/votes/184187",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -915,7 +922,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2025-07-03-478592_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0188",
@@ -925,7 +933,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2025-07-15-481567_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0326",
@@ -942,7 +951,8 @@
           "url": "https://howtheyvote.eu/votes/182470",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2011/0102",
@@ -959,7 +969,8 @@
           "url": "https://howtheyvote.eu/votes/189929",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0001",
@@ -976,7 +987,8 @@
           "url": "https://howtheyvote.eu/votes/184106",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0004",
@@ -993,7 +1005,8 @@
           "url": "https://howtheyvote.eu/votes/186520",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0004",
@@ -1010,7 +1023,8 @@
           "url": "https://howtheyvote.eu/votes/186520",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0038",
@@ -1027,7 +1041,8 @@
           "url": "https://howtheyvote.eu/votes/189257",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0142",
@@ -1037,7 +1052,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2026-03-27-545152_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0097",
@@ -1047,7 +1063,39 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-38542-2026-06-02-563080_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Eva Cecilia Johanna EMILSSON",
+          "Hedda Matilda FREDMARK",
+          "IDA MARIA LIMBÄCK",
+          "Joel Mattias GÖTHBERG",
+          "LARS TOBIAS ÖHGREN JOHANSSON",
+          "Lina Linnea HAMMARSTRÖM",
+          "Linnea Eva Sofia ENGLUND DAVIDSSON",
+          "Lisen Anna Maria BOSTRÖM",
+          "Matilda Gry SJÖLIN SKOG",
+          "Miguel Eduardo LARGO VERGARA",
+          "Mimmi Åsa Charlotta ODIN EKMAN",
+          "Moa Elin Ellinor JOHANSSON",
+          "Muna MOHAMUD AHMED",
+          "Per Johan HILMERSSON",
+          "Sam Damian FAKHRAIE ARDEKANI",
+          "Sara Margareta ÅBERG",
+          "Shaho Pishko SHAMSI",
+          "Shiva SAMADI",
+          "Tamar KHATCHADOURIAN",
+          "Zeynep Dilek KARASIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:47+00:00",
+    "source_url": "https://parltrack.eu/mep/38542"
+  }
 }

@@ -360,7 +360,8 @@
           "url": "https://howtheyvote.eu/votes/177670",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0399",
@@ -370,7 +371,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124813-2026-02-27-538185_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0421",
@@ -380,7 +382,53 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124813-2026-04-14-548415_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Federica FUMAGALLI",
+          "Jaume LOFFREDO",
+          "SALVATORE FAMILIARI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Caterina RISTORI",
+          "Dario SOLDI",
+          "Davide D'ANTONI",
+          "Diego DESTRO",
+          "Luca Biagio Raimondo PATANÈ",
+          "Sandro GORI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alberto MAGARELLI",
+          "Maria Ferdinanda PIVA",
+          "Roberto MONALDI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Andrea POLLANO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Simone Masi"
+        ]
+      }
+    ],
+    "updated": "2026-04-27T00:33:26+00:00",
+    "source_url": "https://parltrack.eu/mep/124813"
+  }
 }

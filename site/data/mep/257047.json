@@ -576,7 +576,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0398",
@@ -593,7 +594,8 @@
           "url": "https://howtheyvote.eu/votes/192484",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0084",
@@ -603,7 +605,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257047-2025-02-04-435891_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -626,7 +629,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -643,7 +647,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0046",
@@ -660,7 +665,8 @@
           "url": "https://howtheyvote.eu/votes/169401",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0051",
@@ -683,7 +689,8 @@
           "url": "https://howtheyvote.eu/votes/177670",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0229",
@@ -700,7 +707,8 @@
           "url": "https://howtheyvote.eu/votes/182462",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0213",
@@ -710,7 +718,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257047-2025-02-04-435892_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0148",
@@ -727,7 +736,8 @@
           "url": "https://howtheyvote.eu/votes/177061",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2012/0231",
@@ -744,7 +754,8 @@
           "url": "https://howtheyvote.eu/votes/178386",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0066",
@@ -761,7 +772,8 @@
           "url": "https://howtheyvote.eu/votes/178385",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0413",
@@ -778,7 +790,8 @@
           "url": "https://howtheyvote.eu/votes/192529",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0035",
@@ -795,7 +808,8 @@
           "url": "https://howtheyvote.eu/votes/176681",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0324",
@@ -812,7 +826,42 @@
           "url": "https://howtheyvote.eu/votes/189249",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Przemysław Stefan MACHOLAK",
+          "Zuzanna Ewa TATARA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "MAKSYMILIAN JAN ZIĘBA",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Rafal ANTCZAK",
+          "Tomasz BACZA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Robert WAGEMANN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:22+00:00",
+    "source_url": "https://parltrack.eu/mep/257047"
+  }
 }

@@ -265,7 +265,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220897-2025-12-09-516151_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0176",
@@ -275,7 +276,45 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220897-2025-10-21-501243_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Joerg Matthias Marc SOBOLEWSKI",
+          "Lejla MIŠKIĆ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Florian Maximilian STIMPFLE"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Peter KROTKY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Kirstin STANZEL"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "WTG Dr. Reinold - Mag. Veith Steuerberatungs GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-05-02T00:32:32+00:00",
+    "source_url": "https://parltrack.eu/mep/220897"
+  }
 }

@@ -411,7 +411,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0101",
@@ -428,7 +429,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0383",
@@ -438,7 +440,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257126-2026-01-30-529460_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0381",
@@ -448,7 +451,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257126-2026-01-30-529464_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0382",
@@ -458,7 +462,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257126-2026-01-30-529459_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -481,7 +486,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2072",
@@ -498,7 +504,8 @@
           "url": "https://howtheyvote.eu/votes/181544",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2209",
@@ -515,7 +522,8 @@
           "url": "https://howtheyvote.eu/votes/189917",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2137",
@@ -532,7 +540,8 @@
           "url": "https://howtheyvote.eu/votes/186375",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2015/0270",
@@ -542,7 +551,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257126-2024-11-08-413591_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0580",
@@ -552,7 +562,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257126-2025-11-25-510747_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0581",
@@ -562,7 +573,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257126-2025-11-25-510750_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0199",
@@ -572,7 +584,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257126-2025-09-25-495081_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0063",
@@ -582,14 +595,47 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257126-2024-11-15-415220_it.pdf",
-      "votes": [
-        {
-          "date": "2021-10-19",
-          "title": "Credit servicers and credit purchasers",
-          "url": "https://howtheyvote.eu/votes/136183",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Maurizio BENEDETTO",
+          "Sabrina Pignedoli"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Caterina RISTORI",
+          "Dario SOLDI",
+          "Davide D'ANTONI",
+          "Diego DESTRO",
+          "Luca Biagio Raimondo PATANÈ",
+          "Sandro GORI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Moira PERRUSO",
+          "Monica PANZIRONI",
+          "Veronica IANNONE",
+          "Vincenzo LEPORI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Giovanni MELLINI SUSCA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:14+00:00",
+    "source_url": "https://parltrack.eu/mep/257126"
+  }
 }

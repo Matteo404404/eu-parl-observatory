@@ -404,7 +404,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2026-01-26-527143_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -427,7 +428,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -437,7 +439,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2025-06-03-468834_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0235",
@@ -447,7 +450,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2026-05-20-559165_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0448",
@@ -457,7 +461,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2024-10-08-404797_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0097",
@@ -474,7 +479,41 @@
           "url": "https://howtheyvote.eu/votes/193315",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Henrik Kiel Pörneki SØNDERGAARD",
+          "MARIE SØNDERHAVEN CHRISTOPHERSEN",
+          "MARKUS SVANTE ERIKSEN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jenny Maria JØRGENSEN",
+          "Rasmus Trillingsgaard NIELSEN"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Steffen Bargum LUNDAGER"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "ADVOKATERNE NP 26 I/S"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:43:12+00:00",
+    "source_url": "https://parltrack.eu/mep/197558"
+  }
 }

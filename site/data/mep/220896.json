@@ -646,7 +646,40 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ivan Petrov BOTOUCHAROV",
+          "Lara Hannah CONDELL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANDY WEBER",
+          "PATRICIA FALCH"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Martin POSTL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BDO AUSTRIA GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-05-01T00:28:49+00:00",
+    "source_url": "https://parltrack.eu/mep/220896"
+  }
 }

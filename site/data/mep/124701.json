@@ -369,14 +369,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124701-2024-10-22-408991_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Early intervention measures, conditions for resolution and funding of resolution action (SRMR3)",
-          "url": "https://howtheyvote.eu/votes/168463",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0112",
@@ -386,14 +380,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124701-2024-10-22-408990_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Early intervention measures, conditions for resolution and financing of resolution action (BRRD3)",
-          "url": "https://howtheyvote.eu/votes/168493",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2211",
@@ -403,7 +391,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124701-2025-11-14-507436_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0361",
@@ -413,7 +402,43 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124701-2026-02-11-533311_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANASTASIJA PIAZENKO",
+          "Zuzana LAHOUSSE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jan TLAMYCHA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jana NIEBAUEROVA (FROLCOVA)",
+          "Johana RYSAVA",
+          "Kamila ROKOSOVA",
+          "Natalia STANOVA",
+          "Tereza HAGER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "DEWA"
+        ]
+      }
+    ],
+    "updated": "2026-05-29T00:39:36+00:00",
+    "source_url": "https://parltrack.eu/mep/124701"
+  }
 }

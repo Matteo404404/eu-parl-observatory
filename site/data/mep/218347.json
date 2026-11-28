@@ -320,7 +320,8 @@
           "url": "https://howtheyvote.eu/votes/182483",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0438",
@@ -337,7 +338,8 @@
           "url": "https://howtheyvote.eu/votes/181995",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2165",
@@ -354,7 +356,8 @@
           "url": "https://howtheyvote.eu/votes/183225",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0167",
@@ -371,7 +374,51 @@
           "url": "https://howtheyvote.eu/votes/173686",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Barbara BOSMA",
+          "BÉLA BEN HULSMAN",
+          "Charlotte Margriet SMILDE",
+          "Durmus Ali YURTSEVEN",
+          "Fleur DIEPSTRATEN",
+          "Jef VAN CLEYNENBREUGEL",
+          "Jesse Willem VAN DER MEULEN",
+          "Joeri Petronel Josef MAAS",
+          "LILIAN GONÇALVES SIMÕES",
+          "Matthew William HOGARTH",
+          "Merel BLAAUW",
+          "Murielle Pernille POSTHUMA",
+          "Nadine Daphne VAN DER WOLK",
+          "OLEKSANDR LAZUKA",
+          "Piet Hajo RUIG",
+          "SOPHIE CATHERINE EVÉ VAN DE WEG",
+          "Susanne Camille STEVENHAGEN",
+          "Tim Cornelis MATTHIJSEN"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Kenville Sergio KLEINMOEDIG",
+          "Razia GAZIETA",
+          "Tom DE BRUIJN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "TIMMERMANS ACCOUNTANCY"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:28:36+00:00",
+    "source_url": "https://parltrack.eu/mep/218347"
+  }
 }

@@ -502,7 +502,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-30482-2026-03-10-540450_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -519,7 +520,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -536,7 +538,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2013/0072",
@@ -546,7 +549,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-30482-2026-02-05-531748_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -556,7 +560,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-30482-2026-01-26-528092_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2157",
@@ -573,7 +578,8 @@
           "url": "https://howtheyvote.eu/votes/190369",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0264",
@@ -583,7 +589,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-30482-2026-04-01-546458_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -600,7 +607,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0162",
@@ -610,14 +618,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-30482-2024-09-03-394876_fr.pdf",
-      "votes": [
-        {
-          "date": "2024-03-14",
-          "title": "Financial rules applicable to the general budget of the Union (recast)",
-          "url": "https://howtheyvote.eu/votes/166023",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2022/0162",
@@ -627,14 +629,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-30482-2024-09-03-394878_fr.pdf",
-      "votes": [
-        {
-          "date": "2024-03-14",
-          "title": "Financial rules applicable to the general budget of the Union (recast)",
-          "url": "https://howtheyvote.eu/votes/166023",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0234",
@@ -651,7 +647,8 @@
           "url": "https://howtheyvote.eu/votes/169889",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2031",
@@ -668,7 +665,8 @@
           "url": "https://howtheyvote.eu/votes/175211",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0275",
@@ -685,7 +683,8 @@
           "url": "https://howtheyvote.eu/votes/171166",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0275",
@@ -702,7 +701,8 @@
           "url": "https://howtheyvote.eu/votes/171166",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2106",
@@ -719,7 +719,8 @@
           "url": "https://howtheyvote.eu/votes/178400",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -736,7 +737,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0318",
@@ -753,7 +755,34 @@
           "url": "https://howtheyvote.eu/votes/180633",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the vice-presidency",
+        "names": [
+          "Olivier PLUMANDON"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Loan James Robert EGO",
+          "Lorrain Jean Victor TRIERWEILER",
+          "Radoslav SOTH"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SARL AS.C Accompagnement Service Point Conseil"
+        ]
+      }
+    ],
+    "updated": "2026-05-29T00:39:56+00:00",
+    "source_url": "https://parltrack.eu/mep/30482"
+  }
 }

@@ -220,7 +220,51 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Charles Marie Francis Gilles DE MEYER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Marie-Clémence Gabrielle Thérèse DEJARDIN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Ambrine MARCHISET",
+          "Pierre BERTRAND"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Damien LEFEVRE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EXPERT ARA"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "EXPERTELIA OUEST CONSEIL"
+        ]
+      }
+    ],
+    "updated": "2026-03-27T00:31:36+00:00",
+    "source_url": "https://parltrack.eu/mep/30123"
+  }
 }

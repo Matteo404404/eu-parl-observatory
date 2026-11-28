@@ -206,5 +206,43 @@
     ],
     "paid_events": 2
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Lucia MAJERIKOVA",
+          "Nikola PAULOVICOVA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Michal MOJTO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jarmila ONDRISOVA",
+          "Michal OLSA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "MC PublicRelations s.r.o."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ES PRODUCTION s.r.o"
+        ]
+      }
+    ],
+    "updated": "2026-05-05T22:35:07+00:00",
+    "source_url": "https://parltrack.eu/mep/96653"
+  }
 }

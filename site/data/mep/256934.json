@@ -512,7 +512,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256934-2025-12-05-514584_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -535,7 +536,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0420",
@@ -545,7 +547,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256934-2026-06-03-563591_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0198",
@@ -555,7 +558,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256934-2024-10-24-409425_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2120",
@@ -572,7 +576,44 @@
           "url": "https://howtheyvote.eu/votes/190052",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Attila BENEDEK",
+          "Therese O'DONOGHUE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Daniel CIAPPARA",
+          "Jessica BUGEJA",
+          "Karl SCHEMBRI",
+          "Natalie GUAZZO",
+          "Nicholas BORG"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "ANTILIA LTD",
+          "Joseph BORG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SWK AUDIT LIMITED"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:42+00:00",
+    "source_url": "https://parltrack.eu/mep/256934"
+  }
 }

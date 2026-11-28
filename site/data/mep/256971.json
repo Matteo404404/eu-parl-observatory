@@ -334,7 +334,41 @@
           "url": "https://howtheyvote.eu/votes/171159",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Artemij KIEL",
+          "Csilla BUGAROVA",
+          "OLEKSANDRA KOBERNIK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Petra KURTOVIC"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Ilya MOHINI",
+          "Moritz HANDSCHUH"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "KANZLEI SATTLER KG Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2026-05-29T00:41:39+00:00",
+    "source_url": "https://parltrack.eu/mep/256971"
+  }
 }

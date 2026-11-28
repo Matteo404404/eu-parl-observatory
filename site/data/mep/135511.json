@@ -375,7 +375,42 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALEXIS LEGUILLÉ",
+          "Marie-Julie FAYARD",
+          "Pierre Julien LE TEXIER"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Maguy GENTA",
+          "Jennifer Emilie RICHARD",
+          "Valentin Rene Armand FABRE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Quentin LANVIERGE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ALTONEO Conseil"
+        ]
+      }
+    ],
+    "updated": "2026-04-13T00:26:50+00:00",
+    "source_url": "https://parltrack.eu/mep/135511"
+  }
 }

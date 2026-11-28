@@ -414,14 +414,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256936-2024-09-26-401025_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "Amending certain financial services and investment support regulations as regards certain reporting requirements",
-          "url": "https://howtheyvote.eu/votes/166082",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0130",
@@ -431,7 +425,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256936-2025-07-04-478988_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -441,7 +436,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256936-2025-12-05-514542_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0131",
@@ -451,7 +447,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256936-2025-07-04-478990_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0224",
@@ -468,7 +465,8 @@
           "url": "https://howtheyvote.eu/votes/177737",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0098",
@@ -478,7 +476,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256936-2024-09-26-401014_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0106",
@@ -488,7 +487,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256936-2025-06-27-475966_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0394",
@@ -498,7 +498,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256936-2026-04-13-548716_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0090",
@@ -515,7 +516,8 @@
           "url": "https://howtheyvote.eu/votes/180954",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0397",
@@ -525,7 +527,46 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256936-2026-04-13-548717_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Daniel BUHAGIAR",
+          "MARCO MULAS",
+          "Matea JURETIC"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Anthony CARABOTT",
+          "Luca PIROTTA",
+          "Mark AZZOPARDI",
+          "Mary Grace BUGEJA",
+          "Matthew CAMILLERI",
+          "Nicholas Adam BUGEJA",
+          "Ruslana BARBARA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "CDEIU Ltd (Corporate Connections Limited)"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "MRC Audit Ltd"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:44+00:00",
+    "source_url": "https://parltrack.eu/mep/256936"
+  }
 }

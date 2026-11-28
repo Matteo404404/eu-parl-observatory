@@ -305,7 +305,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2025-10-08-497976_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -322,7 +323,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -332,7 +334,23 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2026-02-25-537614_nl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "BERNARD JOSEPH CAMIEL DEPOURCQ",
+          "GILLES WILLY SEGERS",
+          "Michiel VANTONGERLOO",
+          "Ralf Alexander VAN DEN HAUTE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:10+00:00",
+    "source_url": "https://parltrack.eu/mep/256881"
+  }
 }

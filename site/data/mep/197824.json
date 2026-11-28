@@ -347,7 +347,8 @@
           "url": "https://howtheyvote.eu/votes/192448",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -357,7 +358,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2026-01-23-527553_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -374,7 +376,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0237",
@@ -384,7 +387,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2026-01-23-527555_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0237",
@@ -394,7 +398,50 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2026-01-27-528556_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Raffaele PADOVANO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Francesco CROCETTO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alessandro LUCIDO",
+          "Alessandro TRINCA",
+          "Daniele ARMETTA",
+          "Maria LA MATTINA",
+          "Paolo CECCHETTI",
+          "Renato Fabrizio PINO",
+          "Rosario Francesco LICCIARDELLO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Giovanni PALMERI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Giuseppe GENCO"
+        ]
+      }
+    ],
+    "updated": "2026-05-30T00:44:06+00:00",
+    "source_url": "https://parltrack.eu/mep/197824"
+  }
 }

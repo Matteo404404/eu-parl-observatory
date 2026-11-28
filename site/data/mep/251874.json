@@ -405,7 +405,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251874-2026-03-17-542557_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0571",
@@ -422,7 +423,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2184",
@@ -432,7 +434,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251874-2025-10-28-502234_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2004",
@@ -442,7 +445,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251874-2025-02-26-443512_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0262",
@@ -459,7 +463,8 @@
           "url": "https://howtheyvote.eu/votes/186522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0262",
@@ -476,7 +481,39 @@
           "url": "https://howtheyvote.eu/votes/186522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anne LENDERMANN",
+          "ESTHER SOPHIA RUTH BRUNNEN",
+          "Johannes Bernhard Karlheinz DENZLINGER",
+          "Rebecca GERDES"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andrea VOLLBRACHT",
+          "Andrea WIEMELER",
+          "Daryl Wendell RODULFO",
+          "Frank MORAWE",
+          "Marcel STRATMANN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "THEKLA BAUWENS"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:45:18+00:00",
+    "source_url": "https://parltrack.eu/mep/251874"
+  }
 }

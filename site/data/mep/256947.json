@@ -313,7 +313,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0167",
@@ -330,7 +331,8 @@
           "url": "https://howtheyvote.eu/votes/173686",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2027",
@@ -340,7 +342,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2026-04-22-551794_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Eleni ODYSSEA",
+          "GEORGIOS MALACHIAS",
+          "Georgios ANTONAKAKIS",
+          "Stavros Errikos DIAMANTOPOULOS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Eftymia SELLIOU"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "CHRISTINA J. TSILIGKIRIS SPORTS MANAGEMENT IKE_CJT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Velissarakos Efstathios IKE"
+        ]
+      }
+    ],
+    "updated": "2026-05-01T00:24:18+00:00",
+    "source_url": "https://parltrack.eu/mep/256947"
+  }
 }

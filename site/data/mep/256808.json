@@ -181,5 +181,37 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Naglis PUTEIKIS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Algimantas BIRBILAS",
+          "Dalia STRAUPAITE",
+          "Dobilas SINKEVIČIUS",
+          "Jolita VILUCKIENE",
+          "Kristupas Augustas KRIVICKAS",
+          "Ricardas LEKAVICIUS",
+          "Romas GUDZIAUSKAS",
+          "Snezana IVLEVA-VASILIAUSKIENE",
+          "Valentina ULICKIENE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "UAB AUDITO FORMULE"
+        ]
+      }
+    ],
+    "updated": "2026-05-13T22:28:29+00:00",
+    "source_url": "https://parltrack.eu/mep/256808"
+  }
 }

@@ -342,7 +342,8 @@
           "url": "https://howtheyvote.eu/votes/169401",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0335",
@@ -352,7 +353,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257102-2025-09-24-494561_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -362,7 +364,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257102-2026-06-01-561022_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0078",
@@ -372,7 +375,50 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257102-2026-05-05-555351_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Bianca Maria PETTERUTI",
+          "Cristiana BARCA",
+          "Francesco ALLEVA",
+          "GIANLUCA REMUZZI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Michele BONDONI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "CUNTURA srls"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Bruno CALZIA"
+        ]
+      }
+    ],
+    "updated": "2026-06-02T00:41:09+00:00",
+    "source_url": "https://parltrack.eu/mep/257102"
+  }
 }

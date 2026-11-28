@@ -338,7 +338,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2026-01-14-524912_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0448",
@@ -348,7 +349,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2024-09-18-398264_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0226",
@@ -358,20 +360,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2025-07-08-479600_en.pdf",
-      "votes": [
-        {
-          "date": "2024-02-07",
-          "title": "Plants obtained by certain new genomic techniques and their food and feed",
-          "url": "https://howtheyvote.eu/votes/164047",
-          "position": "FOR"
-        },
-        {
-          "date": "2024-04-24",
-          "title": "Plants obtained by certain new genomic techniques and their food and feed",
-          "url": "https://howtheyvote.eu/votes/168478",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2023/0227",
@@ -381,14 +371,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2024-09-18-398272_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of plant reproductive material",
-          "url": "https://howtheyvote.eu/votes/168558",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0227",
@@ -398,14 +382,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2025-11-25-510694_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of plant reproductive material",
-          "url": "https://howtheyvote.eu/votes/168558",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0227",
@@ -415,14 +393,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2025-11-25-510699_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of plant reproductive material",
-          "url": "https://howtheyvote.eu/votes/168558",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0410",
@@ -432,7 +404,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2026-03-12-540846_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0228",
@@ -442,14 +415,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2024-09-18-398270_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of forest reproductive material",
-          "url": "https://howtheyvote.eu/votes/168422",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2023/0228",
@@ -459,14 +426,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2025-11-25-510695_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Production and marketing of forest reproductive material",
-          "url": "https://howtheyvote.eu/votes/168422",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0409",
@@ -476,7 +437,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197556-2026-03-12-540848_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0408",
@@ -493,7 +455,8 @@
           "url": "https://howtheyvote.eu/votes/190096",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0027",
@@ -516,7 +479,36 @@
           "url": "https://howtheyvote.eu/votes/176688",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "NATALIA GRECOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Blanka LANGEROVA",
+          "DALIBOR KLIKA",
+          "Jana KUNSTEKOVA MARIKOVA",
+          "Lenka PROCHAZKOVA",
+          "Martin KUNSTEK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Lucie BESTOVA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:49+00:00",
+    "source_url": "https://parltrack.eu/mep/197556"
+  }
 }

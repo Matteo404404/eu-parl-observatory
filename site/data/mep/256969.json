@@ -132,5 +132,19 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anne LABINSKI",
+          "Elma ORUCEVIC",
+          "MAURICIO JOSE ESTRABOCHA MIGUEL"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:31:15+00:00",
+    "source_url": "https://parltrack.eu/mep/256969"
+  }
 }

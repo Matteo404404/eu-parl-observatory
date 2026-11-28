@@ -404,5 +404,41 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Cilem EREZ",
+          "Melanie Michaela ZVONIK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "BIANCA BICHLER",
+          "JASMIN WAGNER",
+          "Lena Franziska EASTHILL",
+          "Susanna KNAB"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Klara WANGLER",
+          "Martin PETERL",
+          "Stefan GATTERNIG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AGL WIRTSCHAFTSTREUHAND UND STEUERBERATUNG"
+        ]
+      }
+    ],
+    "updated": "2026-03-12T00:31:19+00:00",
+    "source_url": "https://parltrack.eu/mep/197677"
+  }
 }

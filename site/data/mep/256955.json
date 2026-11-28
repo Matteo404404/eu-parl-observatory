@@ -258,5 +258,33 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ATHINA MARIA GKRITZALI",
+          "Dimitrios TRIANTAFYLLOU",
+          "Dionysios Dennis KYRIACOU",
+          "Paris ANDROUSOS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dionisia PETRAKOU",
+          "Georgios BENEKOS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "DELPHI ACCOUNTING"
+        ]
+      }
+    ],
+    "updated": "2026-05-05T22:38:25+00:00",
+    "source_url": "https://parltrack.eu/mep/256955"
+  }
 }

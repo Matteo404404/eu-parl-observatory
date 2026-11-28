@@ -59,5 +59,56 @@
     "parltrack": "https://parltrack.eu/meps/202352"
   },
   "interests": null,
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Daniel ROLDAN JIMENEZ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Daniel MUNDET CERDAN",
+          "Margarida PAYOLA LAHOZ",
+          "Victor SOLE FERIOLI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Aina MILA MARTIN",
+          "Eulalia COMAS LAMARCA"
+        ]
+      },
+      {
+        "type": "Service providers",
+        "names": [
+          "Aleix CLARIO HERRANZ"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RIBA VIDAL ABOGADOS SLP"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "RIBA VIDAL ABOGADOS SLP"
+        ]
+      },
+      {
+        "type": "Trainees",
+        "names": [
+          "Iasmina BALU"
+        ]
+      }
+    ],
+    "updated": "2024-07-14T22:11:03",
+    "source_url": "https://parltrack.eu/mep/202352"
+  }
 }

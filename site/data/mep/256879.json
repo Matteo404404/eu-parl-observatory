@@ -305,7 +305,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256879-2025-11-20-509229_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0421",
@@ -315,7 +316,23 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256879-2026-03-26-544822_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Constance Marie C DE WALQUE",
+          "Eléna Isabelle D DEBRANDT",
+          "Emmanuel FOULON",
+          "Sandra BOLDRINI"
+        ]
+      }
+    ],
+    "updated": "2026-04-12T00:35:32+00:00",
+    "source_url": "https://parltrack.eu/mep/256879"
+  }
 }

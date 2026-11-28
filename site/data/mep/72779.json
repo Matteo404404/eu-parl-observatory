@@ -224,7 +224,46 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-72779-2024-10-08-404958_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "MATHIEU MOIROUD",
+          "Olivier GADAN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Augustin Louis Marie-Joseph TERNYNCK",
+          "Sixtine Marie Louise DUFAY"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gloria PUGELLE"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Gilles-William GOLDNADEL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "YZICO"
+        ]
+      }
+    ],
+    "updated": "2026-04-08T00:31:12+00:00",
+    "source_url": "https://parltrack.eu/mep/72779"
+  }
 }

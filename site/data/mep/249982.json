@@ -249,5 +249,42 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ján PASTUSZEK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Ján KECSKÉS",
+          "Michaela RIAPOSOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dasa KRNACOVA",
+          "David PAVLIK",
+          "Erik NEVOLNY",
+          "Ivana SLIVKOVA",
+          "Juraj BOLCAR",
+          "Robert RUSSEL",
+          "Teo LAUBERT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Zuzana UHRÍKOVÁ"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:30:02+00:00",
+    "source_url": "https://parltrack.eu/mep/249982"
+  }
 }

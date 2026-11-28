@@ -353,7 +353,8 @@
           "url": "https://howtheyvote.eu/votes/182511",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2022",
@@ -370,7 +371,8 @@
           "url": "https://howtheyvote.eu/votes/175563",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2088",
@@ -387,7 +389,8 @@
           "url": "https://howtheyvote.eu/votes/183021",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2088",
@@ -404,7 +407,8 @@
           "url": "https://howtheyvote.eu/votes/183021",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2119",
@@ -421,7 +425,8 @@
           "url": "https://howtheyvote.eu/votes/184426",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2144",
@@ -438,7 +443,8 @@
           "url": "https://howtheyvote.eu/votes/186092",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2024",
@@ -455,7 +461,8 @@
           "url": "https://howtheyvote.eu/votes/177786",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2060",
@@ -465,7 +472,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2026-05-19-558932_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2257",
@@ -475,7 +483,37 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2026-02-06-532108_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Sergej ERLER",
+          "Susanne GUENTHER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Heinrich THEISEN",
+          "Sven-Michael KORTE",
+          "Tino PERLICK",
+          "Tobias Fabian MONTAG",
+          "Werner ZOERNER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:49:07+00:00",
+    "source_url": "https://parltrack.eu/mep/256944"
+  }
 }

@@ -286,7 +286,8 @@
           "url": "https://howtheyvote.eu/votes/173690",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0086",
@@ -303,7 +304,8 @@
           "url": "https://howtheyvote.eu/votes/173690",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -313,7 +315,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124691-2026-01-26-528147_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0071",
@@ -336,7 +339,8 @@
           "url": "https://howtheyvote.eu/votes/177337",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0071",
@@ -359,7 +363,8 @@
           "url": "https://howtheyvote.eu/votes/177337",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0251",
@@ -376,7 +381,21 @@
           "url": "https://howtheyvote.eu/votes/182479",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Elena DIMOSTHENOUS",
+          "Virginia GERMANOU"
+        ]
+      }
+    ],
+    "updated": "2026-04-28T00:28:15+00:00",
+    "source_url": "https://parltrack.eu/mep/124691"
+  }
 }

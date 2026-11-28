@@ -293,5 +293,30 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alvaro CASTILLO VALVERDE",
+          "Pedro David ALEMANY NAVARRO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Elisabet NAVARRO GARCIA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "OFICINA LEGAL GESTIO AMINISTRACIO EMPRESARIAL"
+        ]
+      }
+    ],
+    "updated": "2026-05-16T00:30:34+00:00",
+    "source_url": "https://parltrack.eu/mep/257019"
+  }
 }

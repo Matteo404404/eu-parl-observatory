@@ -361,7 +361,8 @@
           "url": "https://howtheyvote.eu/votes/193314",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0825",
@@ -378,7 +379,8 @@
           "url": "https://howtheyvote.eu/votes/193313",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0112",
@@ -388,14 +390,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2024-10-21-408843_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Early intervention measures, conditions for resolution and financing of resolution action (BRRD3)",
-          "url": "https://howtheyvote.eu/votes/168493",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0362",
@@ -405,7 +401,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2026-03-10-540384_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0363",
@@ -415,7 +412,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2026-02-23-536497_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -438,7 +436,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -448,7 +447,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2026-04-30-553569_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2079",
@@ -465,7 +465,8 @@
           "url": "https://howtheyvote.eu/votes/175594",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -488,7 +489,8 @@
           "url": "https://howtheyvote.eu/votes/189581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0260",
@@ -511,7 +513,8 @@
           "url": "https://howtheyvote.eu/votes/189596",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -528,7 +531,35 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Nora Lil Charlotte FRIESE WENDENBURG",
+          "Timo KUEHN",
+          "WIEBKE LEENA HARMUTH"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Patrick ENGFER",
+          "Susanne SCHAFT"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GRUBER Birgit"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:54+00:00",
+    "source_url": "https://parltrack.eu/mep/190517"
+  }
 }

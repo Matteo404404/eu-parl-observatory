@@ -142,5 +142,37 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Agnieszka BAK",
+          "Joanna Agnieszka GAJDA"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Agnieszka KŁĄB"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Buchalter sp z o.o Majewska-Ptasznik Ewa"
+        ]
+      }
+    ],
+    "updated": "2026-04-23T00:23:10+00:00",
+    "source_url": "https://parltrack.eu/mep/262021"
+  }
 }

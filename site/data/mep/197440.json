@@ -560,18 +560,6 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197440-2025-12-01-512261_de.pdf",
       "votes": [
         {
-          "date": "2025-11-26",
-          "title": "Deforestation Regulation: certain obligations of operators and traders",
-          "url": "https://howtheyvote.eu/votes/181813",
-          "position": "AGAINST"
-        },
-        {
-          "date": "2025-11-26",
-          "title": "Deforestation Regulation: certain obligations of operators and traders",
-          "url": "https://howtheyvote.eu/votes/181885",
-          "position": "AGAINST"
-        },
-        {
           "date": "2025-12-17",
           "title": "Deforestation Regulation: certain obligations of operators and traders",
           "url": "https://howtheyvote.eu/votes/182885",
@@ -583,7 +571,8 @@
           "url": "https://howtheyvote.eu/votes/182886",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0396",
@@ -593,7 +582,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197440-2026-03-20-543189_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0395",
@@ -603,7 +593,43 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197440-2026-03-20-543191_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Gerrit Bertold KRAUSE",
+          "Maximilian Fridtjof Oscar HERZOG",
+          "Zoe Hannah BUNJE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Hanna Lina RAUSCH",
+          "Meike Marie GRAS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:24:25+00:00",
+    "source_url": "https://parltrack.eu/mep/197440"
+  }
 }

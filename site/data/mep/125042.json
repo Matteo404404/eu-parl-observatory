@@ -556,7 +556,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0810",
@@ -566,7 +567,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125042-2026-04-09-548229_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0810",
@@ -576,7 +578,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125042-2026-04-09-548230_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2083",
@@ -593,7 +596,56 @@
           "url": "https://howtheyvote.eu/votes/179423",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the vice-presidency",
+        "names": [
+          "Enric LOPEZ JURADO"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ELENA GISBERT VIÑUELA",
+          "Rafael LÓPEZ FANJUL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AINA ARROM MAYOL",
+          "Francisco Javier GALLEGO AMADOR",
+          "Ignacio Santiago DEL OLMO TEJERINA",
+          "JOAN SERRA MINGOT",
+          "Maria Jesus GALLEGO ESTREMERA",
+          "Paula SENDÍN RODRIGUEZ"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Aida BUSQUET ESTANY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RIBA VIDAL ABOGADOS SLP"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "RIBA VIDAL ABOGADOS SLP"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:28:54+00:00",
+    "source_url": "https://parltrack.eu/mep/125042"
+  }
 }

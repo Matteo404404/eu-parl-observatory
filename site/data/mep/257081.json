@@ -405,7 +405,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-04-13-548621_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2168",
@@ -415,7 +416,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-02-11-533389_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0358",
@@ -425,7 +427,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-02-16-534097_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2041",
@@ -442,7 +445,8 @@
           "url": "https://howtheyvote.eu/votes/180195",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0038",
@@ -452,7 +456,30 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-02-11-533329_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "MARIA INÊS MARQUES DA COSTA PIRRÉ",
+          "Pedro PAULOS E CRUZ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Goncalo VILLAS-BÔAS",
+          "Nelson Augusto DE SOUSA PINTO",
+          "Teresa Mafalda GONÇALVES JARDIM DE FREITAS ARAÚJO",
+          "Tiago Joao BORBINHA RAMALHO"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:24:28+00:00",
+    "source_url": "https://parltrack.eu/mep/257081"
+  }
 }

@@ -334,7 +334,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0574",
@@ -344,7 +345,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2025-11-11-506558_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2079",
@@ -361,7 +363,8 @@
           "url": "https://howtheyvote.eu/votes/175594",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0315",
@@ -371,14 +374,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2024-11-07-412993_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "European cross-border associations",
-          "url": "https://howtheyvote.eu/votes/166262",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2015",
@@ -395,7 +392,8 @@
           "url": "https://howtheyvote.eu/votes/186902",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0361",
@@ -405,7 +403,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2026-01-27-528294_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0358",
@@ -415,7 +414,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2026-02-17-535545_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2052",
@@ -425,7 +425,50 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2026-06-05-564335_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Barbara BOSMA",
+          "BÉLA BEN HULSMAN",
+          "Charlotte Margriet SMILDE",
+          "Durmus Ali YURTSEVEN",
+          "Fleur DIEPSTRATEN",
+          "Jef VAN CLEYNENBREUGEL",
+          "Jesse Willem VAN DER MEULEN",
+          "Joeri Petronel Josef MAAS",
+          "LILIAN GONÇALVES SIMÕES",
+          "Matthew William HOGARTH",
+          "Merel BLAAUW",
+          "Murielle Pernille POSTHUMA",
+          "Nadine Daphne VAN DER WOLK",
+          "Piet Hajo RUIG",
+          "SOPHIE CATHERINE EVÉ VAN DE WEG",
+          "Susanne Camille STEVENHAGEN",
+          "Tim Cornelis MATTHIJSEN"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Kenville Sergio KLEINMOEDIG",
+          "Razia GAZIETA",
+          "Tom DE BRUIJN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "TIMMERMANS ACCOUNTANCY"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:30:12+00:00",
+    "source_url": "https://parltrack.eu/mep/5392"
+  }
 }

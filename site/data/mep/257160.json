@@ -531,7 +531,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2111",
@@ -541,7 +542,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257160-2025-09-25-490768_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2036",
@@ -551,7 +553,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257160-2026-04-23-552098_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -561,7 +564,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257160-2025-04-07-454469_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2135",
@@ -578,7 +582,44 @@
           "url": "https://howtheyvote.eu/votes/190917",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "EMMA BROOKS GENOVESI",
+          "FRANCESCO LUCARELLI",
+          "Veronica DI MARCO",
+          "Veronica ORRU"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Simonetta DOMINICI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Andrea VANNINI"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:23:53+00:00",
+    "source_url": "https://parltrack.eu/mep/257160"
+  }
 }

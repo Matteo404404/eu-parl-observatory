@@ -216,7 +216,38 @@
           "url": "https://howtheyvote.eu/votes/180979",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Antoaneta KRASTANOVA",
+          "Evgenia Marinova BLASKOVA",
+          "YANA YASHEVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Denitsa STOYANDZHIKOVA",
+          "Filip ASENOV",
+          "Julian SITARSKI",
+          "Maria-Antoaneta NIKOLOVA",
+          "YOANA MILANOVA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "FINORS OOD"
+        ]
+      }
+    ],
+    "updated": "2026-05-19T00:28:36+00:00",
+    "source_url": "https://parltrack.eu/mep/257261"
+  }
 }

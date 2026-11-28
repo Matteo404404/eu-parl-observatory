@@ -407,7 +407,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124893-2025-10-02-496866_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0258",
@@ -424,7 +425,8 @@
           "url": "https://howtheyvote.eu/votes/172102",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0222",
@@ -434,7 +436,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124893-2025-11-04-503628_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0042",
@@ -444,7 +447,49 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124893-2026-04-14-549631_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "DARIA ROGALA",
+          "Katarzyna BINIASZCZYK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Agata MAZANOWICZ",
+          "Marta BARTOS",
+          "Marta MULLER"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Janusz DZIKOWSKI",
+          "PAKU CREATIVE Sp. z o.o."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "KANCELARIA FINANSOWO-KSIEGOWA KILJANCZYK"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:30:19+00:00",
+    "source_url": "https://parltrack.eu/mep/124893"
+  }
 }

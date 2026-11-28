@@ -304,7 +304,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-107212-2024-12-05-421315_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -314,7 +315,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-107212-2026-01-14-525120_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0437",
@@ -324,7 +326,48 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-107212-2024-09-09-395831_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Kalin ZAHARIEV",
+          "STILIAN STEFANOV",
+          "Tsveta Rumenova RYAHOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Eliza ZETOVA",
+          "Iva EKIMOVA",
+          "Mariya DONCHEVA- PETKOVA"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Nikolay ENEV"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "KRISTA PA OOD"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "DASKALOVA Maria"
+        ]
+      }
+    ],
+    "updated": "2026-04-10T00:29:36+00:00",
+    "source_url": "https://parltrack.eu/mep/107212"
+  }
 }

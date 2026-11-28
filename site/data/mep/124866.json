@@ -581,7 +581,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124866-2026-01-12-523328_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2239",
@@ -598,7 +599,8 @@
           "url": "https://howtheyvote.eu/votes/190564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0023",
@@ -615,7 +617,8 @@
           "url": "https://howtheyvote.eu/votes/178406",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0041",
@@ -625,7 +628,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124866-2026-03-04-539544_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0129",
@@ -635,14 +639,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124866-2024-11-20-416621_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Compulsory licensing for crisis management and amending Regulation (EC) 816/2006",
-          "url": "https://howtheyvote.eu/votes/166202",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2078",
@@ -659,7 +657,8 @@
           "url": "https://howtheyvote.eu/votes/177229",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0244",
@@ -669,7 +668,36 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124866-2026-03-27-545206_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Antoaneta ASENOVA",
+          "Nora KARTELOVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Birol EMIN",
+          "Halil Alilov IMAMOV",
+          "Sabie OSMANOVA",
+          "Valentin TONCHEV"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AZUKEN LTD"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:55+00:00",
+    "source_url": "https://parltrack.eu/mep/124866"
+  }
 }

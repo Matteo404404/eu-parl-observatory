@@ -222,7 +222,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -239,7 +240,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0417",
@@ -249,7 +251,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257046-2026-03-11-540703_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2105",
@@ -266,7 +269,49 @@
           "url": "https://howtheyvote.eu/votes/176981",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "EMILIA CIARA PLOWIECKI",
+          "Tetiana MELNYK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Justyna RDEST",
+          "Monika MAZUREK",
+          "Piotr GORSKI",
+          "Wojciech TYLUS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Rafal DUBIEL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Towarzystwo Handlowo-Uslugowe ASTOR Sp. z o.o."
+        ]
+      }
+    ],
+    "updated": "2026-04-23T00:33:38+00:00",
+    "source_url": "https://parltrack.eu/mep/257046"
+  }
 }

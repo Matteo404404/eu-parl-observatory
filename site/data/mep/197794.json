@@ -526,7 +526,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197794-2026-01-21-527120_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0362",
@@ -536,7 +537,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197794-2026-02-19-535961_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2103",
@@ -553,7 +555,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -570,7 +573,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -587,7 +591,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -604,7 +609,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -621,7 +627,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -631,7 +638,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197794-2025-12-09-515940_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -648,7 +656,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -665,7 +674,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2039",
@@ -682,7 +692,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2654",
@@ -699,7 +710,8 @@
           "url": "https://howtheyvote.eu/votes/179617",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2059",
@@ -709,7 +721,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197794-2025-03-19-449160_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0068",
@@ -719,7 +732,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197794-2025-03-04-435780_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0068",
@@ -729,7 +743,47 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197794-2025-03-19-449161_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Beatrice SCARDI BARDUCCI",
+          "Luigi ELICIO",
+          "Rocco SARLI",
+          "Vincenzo MAIO"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "FRANCESCA FILOMENO",
+          "Francesco CROCETTO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Antonio BARELLA",
+          "Antonio GATTO",
+          "Daniela ROSATO",
+          "Fabrizio TATARELLA",
+          "Francesco MASTROIANNI",
+          "Raffaella CASAMASSIMA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Grazia Maria Rosaria LONGO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:40+00:00",
+    "source_url": "https://parltrack.eu/mep/197794"
+  }
 }

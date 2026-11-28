@@ -303,7 +303,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256860-2025-12-10-516385_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2137",
@@ -320,7 +321,8 @@
           "url": "https://howtheyvote.eu/votes/186375",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0902",
@@ -332,18 +334,50 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256860-2025-09-08-490351_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
-          "url": "https://howtheyvote.eu/votes/147456",
-          "position": null
-        },
-        {
           "date": "2025-11-25",
           "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
           "url": "https://howtheyvote.eu/votes/181511",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CSABA HEGEDŰS",
+          "Peter TOTH",
+          "Péter ORSIK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AKOS BENCE GAT",
+          "Beatrix VAJNA-SALFAI",
+          "Imola VÁRHELYINÉ HORVÁTH",
+          "Sebestyén Máté TÉR"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "AD VICTORIAM INTERNATIONAL SRLS",
+          "PV Kommunikáció Kft"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EUROLIV KFT.",
+          "STUDIO ADVICE ASSOCIATI SRL SOCIETA' TRA PROFESSIO"
+        ]
+      }
+    ],
+    "updated": "2026-05-13T22:30:42+00:00",
+    "source_url": "https://parltrack.eu/mep/256860"
+  }
 }

@@ -173,7 +173,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28122-2026-01-19-526629_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0135",
@@ -190,7 +191,42 @@
           "url": "https://howtheyvote.eu/votes/189232",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andrew FORMOSA",
+          "BENJAMIN DALLI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Beppe GALEA",
+          "Etienne ZAMMIT GUGLIELMI",
+          "Fredrick MAGRO",
+          "Michael FENECH ADAMI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Christian MICALLEF"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "PRO CORPORATE SERVICES"
+        ]
+      }
+    ],
+    "updated": "2026-04-23T00:25:13+00:00",
+    "source_url": "https://parltrack.eu/mep/28122"
+  }
 }

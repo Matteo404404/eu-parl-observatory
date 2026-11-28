@@ -575,7 +575,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257116-2025-12-09-515877_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -585,7 +586,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257116-2025-12-12-516947_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -595,7 +597,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257116-2024-09-06-395658_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0275",
@@ -612,7 +615,8 @@
           "url": "https://howtheyvote.eu/votes/171166",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2095",
@@ -629,7 +633,8 @@
           "url": "https://howtheyvote.eu/votes/184393",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0438",
@@ -646,7 +651,8 @@
           "url": "https://howtheyvote.eu/votes/181995",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0541",
@@ -656,7 +662,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257116-2026-01-07-522116_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0008",
@@ -666,14 +673,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257116-2024-09-06-395657_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Statistics on population and housing",
-          "url": "https://howtheyvote.eu/votes/168469",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2120",
@@ -690,7 +691,8 @@
           "url": "https://howtheyvote.eu/votes/178281",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2131",
@@ -707,7 +709,8 @@
           "url": "https://howtheyvote.eu/votes/183122",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2062",
@@ -717,7 +720,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257116-2025-04-09-454929_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2070",
@@ -734,7 +738,8 @@
           "url": "https://howtheyvote.eu/votes/186515",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0902",
@@ -746,18 +751,38 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257116-2025-10-15-499526_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
-          "url": "https://howtheyvote.eu/votes/147456",
-          "position": null
-        },
-        {
           "date": "2025-11-25",
           "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
           "url": "https://howtheyvote.eu/votes/181511",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Adrian-Petru CODREANU",
+          "Sabin CIORNEA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "FOLLOW DIGITAL SOLUTIONS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SC EXPERT SOLUTIONS COMPANY"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:29:24+00:00",
+    "source_url": "https://parltrack.eu/mep/257116"
+  }
 }

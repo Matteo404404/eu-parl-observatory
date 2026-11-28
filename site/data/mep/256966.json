@@ -166,5 +166,37 @@
     ],
     "paid_events": 2
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Eadaoin Brid O'SULLIVAN",
+          "Florian HORN",
+          "Harald Rainer SCHINDEL"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Judith Ildiko BENDA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Heiko GOTTSCHALL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GRUBER Birgit"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:33:00+00:00",
+    "source_url": "https://parltrack.eu/mep/256966"
+  }
 }

@@ -296,7 +296,8 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0135",
@@ -313,7 +314,8 @@
           "url": "https://howtheyvote.eu/votes/189232",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2048",
@@ -330,7 +332,8 @@
           "url": "https://howtheyvote.eu/votes/180953",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -347,7 +350,42 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Frideriki TSARNOS",
+          "Julie Anna Élisa DAVID",
+          "Marianne Renée Micheline DOYEN",
+          "Tom Valentin Sylvain MERY"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Charles KERIVEL",
+          "Maxime Charles-Albert Francois HERRMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Aurélien LAPARRO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SARL AS.C Accompagnement Service Point Conseil"
+        ]
+      }
+    ],
+    "updated": "2026-06-06T00:30:44+00:00",
+    "source_url": "https://parltrack.eu/mep/256904"
+  }
 }

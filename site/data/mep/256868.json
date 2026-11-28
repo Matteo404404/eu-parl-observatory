@@ -217,5 +217,43 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Klaudia SÁROSI",
+          "Mátyás SZABÓ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "DÓRA GREFF",
+          "Márton Ádám HAJDU"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "BARNA VAJK MÉSZÁROS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SZ&Partners Korlátolt Felelősségű Társaság"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "SZ&Partners Korlátolt Felelősségű Társaság"
+        ]
+      }
+    ],
+    "updated": "2026-05-08T22:23:25+00:00",
+    "source_url": "https://parltrack.eu/mep/256868"
+  }
 }

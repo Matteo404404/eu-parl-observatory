@@ -640,7 +640,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-03-05-539703_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2013/0072",
@@ -650,7 +651,8 @@
       "role": "member delegation official",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-02-05-531779_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -660,7 +662,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2025-11-11-506659_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -670,7 +673,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-04-14-549726_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -687,7 +691,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0052",
@@ -704,7 +709,8 @@
           "url": "https://howtheyvote.eu/votes/173688",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0341",
@@ -721,7 +727,8 @@
           "url": "https://howtheyvote.eu/votes/172115",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -731,20 +738,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-04-14-549644_en.pdf",
-      "votes": [
-        {
-          "date": "2026-03-26",
-          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
-          "url": "https://howtheyvote.eu/votes/189333",
-          "position": "FOR"
-        },
-        {
-          "date": "2026-03-26",
-          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
-          "url": "https://howtheyvote.eu/votes/189581",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0260",
@@ -754,20 +749,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-04-14-549641_en.pdf",
-      "votes": [
-        {
-          "date": "2026-03-26",
-          "title": "Non-application of customs duties on imports of certain goods",
-          "url": "https://howtheyvote.eu/votes/189313",
-          "position": "FOR"
-        },
-        {
-          "date": "2026-03-26",
-          "title": "Non-application of customs duties on imports of certain goods",
-          "url": "https://howtheyvote.eu/votes/189596",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0726",
@@ -784,7 +767,8 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0108",
@@ -801,7 +785,8 @@
           "url": "https://howtheyvote.eu/votes/180979",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0011",
@@ -818,7 +803,21 @@
           "url": "https://howtheyvote.eu/votes/179221",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Evert Maria Geert BETTENS",
+          "Matthias PRIEM"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:26:03+00:00",
+    "source_url": "https://parltrack.eu/mep/256884"
+  }
 }

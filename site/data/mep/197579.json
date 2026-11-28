@@ -394,7 +394,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2012",
@@ -411,7 +412,8 @@
           "url": "https://howtheyvote.eu/votes/178399",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2012",
@@ -428,7 +430,8 @@
           "url": "https://howtheyvote.eu/votes/178399",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2121",
@@ -445,7 +448,8 @@
           "url": "https://howtheyvote.eu/votes/178389",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2131",
@@ -462,7 +466,38 @@
           "url": "https://howtheyvote.eu/votes/183122",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Agnes KANDER-POPOVICS",
+          "Alpar LIMP",
+          "Andras Istvan VARGA",
+          "Claudia ZSOFI",
+          "EVA SCHIMEK",
+          "Gergely SAMU",
+          "Peter Balint HEIL"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Respublica Kft."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "LEGAL AND FINANCE KFT"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:57+00:00",
+    "source_url": "https://parltrack.eu/mep/197579"
+  }
 }

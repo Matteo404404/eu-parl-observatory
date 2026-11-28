@@ -546,7 +546,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0071",
@@ -563,7 +564,8 @@
           "url": "https://howtheyvote.eu/votes/184120",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2019",
@@ -586,7 +588,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -609,7 +612,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -626,7 +630,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -643,7 +648,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2212",
@@ -653,7 +659,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-840-2026-03-16-541290_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0375",
@@ -665,18 +672,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-840-2024-10-17-407633_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Statute and funding of European political parties and foundations",
-          "url": "https://howtheyvote.eu/votes/147411",
-          "position": "AGAINST"
-        },
-        {
           "date": "2025-10-21",
           "title": "Statute and funding of European political parties and European political foundations",
           "url": "https://howtheyvote.eu/votes/179824",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2110",
@@ -693,7 +695,8 @@
           "url": "https://howtheyvote.eu/votes/173801",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0159",
@@ -716,7 +719,8 @@
           "url": "https://howtheyvote.eu/votes/173903",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2004",
@@ -726,7 +730,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-840-2025-01-29-434171_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0262",
@@ -743,7 +748,8 @@
           "url": "https://howtheyvote.eu/votes/186522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0287",
@@ -760,7 +766,8 @@
           "url": "https://howtheyvote.eu/votes/192448",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2013",
@@ -770,7 +777,22 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-840-2026-03-16-541289_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "BENJAMIN FRANÇOIS JEAN JULIEN MAZÉ",
+          "Jessica SIMOES",
+          "Patricia Cristina VILELA MEIRA"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:26:03+00:00",
+    "source_url": "https://parltrack.eu/mep/840"
+  }
 }

@@ -395,7 +395,8 @@
           "url": "https://howtheyvote.eu/votes/173708",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0329",
@@ -405,7 +406,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197781-2024-09-30-402391_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0371",
@@ -422,7 +424,8 @@
           "url": "https://howtheyvote.eu/votes/179213",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0059",
@@ -439,7 +442,8 @@
           "url": "https://howtheyvote.eu/votes/189597",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0059",
@@ -449,7 +453,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197781-2026-05-06-555752_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0000",
@@ -459,7 +464,22 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197781-2024-11-12-414385_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Bowi OCKERSE",
+          "JOHANNA ELISABETH MARIA VAN ALST",
+          "Job WARNERS"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:47+00:00",
+    "source_url": "https://parltrack.eu/mep/197781"
+  }
 }

@@ -355,7 +355,52 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257123-2026-06-08-564710_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "NICCOLO' GRASSANO",
+          "Roberto CUILLO",
+          "SARA GISON"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Giovanni CRISANTI",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Lidia MASTROLORENZO",
+          "Ornella D'AMORE",
+          "Sara BIANCHI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "LIEVITO CONSULTING SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Fabio SANTORO"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:35+00:00",
+    "source_url": "https://parltrack.eu/mep/257123"
+  }
 }

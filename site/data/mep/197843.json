@@ -165,5 +165,38 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "KATERYNA MUSIIENKO",
+          "Vaida JAUNISKIENE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Ieva TVARIJONAVIČIŪTĖ",
+          "Mante Margarita MESKELEVICIUTE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jonas URBANAVICIUS",
+          "Rasa DUOBAITE-BUMBULIENE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "UAB Gaudera"
+        ]
+      }
+    ],
+    "updated": "2024-12-01T00:23:11+00:00",
+    "source_url": "https://parltrack.eu/mep/197843"
+  }
 }

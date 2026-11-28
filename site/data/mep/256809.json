@@ -300,14 +300,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256809-2024-10-01-402569_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-12",
-          "title": "Amending certain financial services and investment support regulations as regards certain reporting requirements",
-          "url": "https://howtheyvote.eu/votes/166082",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0180",
@@ -330,7 +324,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0268",
@@ -340,7 +335,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256809-2025-12-23-520299_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -357,7 +353,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -374,7 +371,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -391,7 +389,46 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Laura GRADECKIENĖ",
+          "Martyna AZLAUSKAITĖ",
+          "Vaida JANKELIŪNIENĖ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "MARÍA CARPINTERO LANCHO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Antanas CEPONONIS",
+          "Dalia MATULIENE",
+          "Ema UOSYTĖ",
+          "Jonas GUDAUSKAS",
+          "Jurga URBANAVICIENE",
+          "Laurynas VILKAS",
+          "Vitalijus SATKEVICIUS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "UAB Gaudera"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:45+00:00",
+    "source_url": "https://parltrack.eu/mep/256809"
+  }
 }

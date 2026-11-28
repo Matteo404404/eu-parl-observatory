@@ -617,7 +617,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256834-2025-10-27-501976_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -627,7 +628,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256834-2026-05-11-556816_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0180",
@@ -650,7 +652,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0124",
@@ -660,14 +663,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256834-2024-09-24-399733_de.pdf",
-      "votes": [
-        {
-          "date": "2024-02-27",
-          "title": "Detergents and surfactants",
-          "url": "https://howtheyvote.eu/votes/164487",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0318",
@@ -684,7 +681,8 @@
           "url": "https://howtheyvote.eu/votes/184110",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -694,7 +692,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256834-2024-10-01-402780_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -711,7 +710,8 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -721,7 +721,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256834-2025-07-02-477907_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2060",
@@ -738,7 +739,59 @@
           "url": "https://howtheyvote.eu/votes/181520",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "MATHIAS WOSYKA",
+          "Teresa Christiana PACHERNEGG"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Gerald BERTL"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Patrick William BECLIN",
+          "Ulrich NOVAK"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Georg EUSTACCHIO",
+          "Peter KROTKY"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "SYNTAGMA Strategies GmbH"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Pippan & Partner Wirtschaftsprüfungs- und Steuerbe"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "WTG Dr. Reinold - Mag. Veith Steuerberatungs GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:52+00:00",
+    "source_url": "https://parltrack.eu/mep/256834"
+  }
 }

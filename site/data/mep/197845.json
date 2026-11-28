@@ -536,7 +536,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-01-12-523544_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0158",
@@ -553,7 +554,8 @@
           "url": "https://howtheyvote.eu/votes/177666",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -563,7 +565,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-01-27-528363_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0543",
@@ -573,7 +576,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-01-27-528360_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0594",
@@ -583,7 +587,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-01-12-523548_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2072",
@@ -600,7 +605,8 @@
           "url": "https://howtheyvote.eu/votes/181544",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0399",
@@ -610,7 +616,37 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-02-10-533200_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Kristian Juliyanov GRIGOROV",
+          "LYUBOV BOURILKOVA",
+          "Tereza Plamenova STANCHEVA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Brayan PAVLOV",
+          "Gabriela NIKOLOVA",
+          "Georgi GORANOV SIMEONOV",
+          "Nikola MITOV"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Elena BALABINA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:17+00:00",
+    "source_url": "https://parltrack.eu/mep/197845"
+  }
 }

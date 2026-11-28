@@ -284,7 +284,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257131-2026-05-22-559714_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0098",
@@ -294,7 +295,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257131-2024-10-15-406826_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0396",
@@ -304,7 +306,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257131-2024-10-03-403579_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0250",
@@ -321,7 +324,40 @@
           "url": "https://howtheyvote.eu/votes/192434",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dario BUSCEMA",
+          "Davide D'ORAZIO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gabriele BERGANTINI",
+          "Matteo DI BENEDETTO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "P&B Comunicazione SLRS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Stefano MASARIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:40+00:00",
+    "source_url": "https://parltrack.eu/mep/257131"
+  }
 }

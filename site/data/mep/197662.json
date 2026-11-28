@@ -181,7 +181,33 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197662-2025-10-29-502494_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "AFRODITI GRIVA",
+          "DIMITRIOS EMMANOUIL KREMLIS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Ioannis CHATZIS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Antonis LIAPAKIS"
+        ]
+      }
+    ],
+    "updated": "2026-04-23T00:29:46+00:00",
+    "source_url": "https://parltrack.eu/mep/197662"
+  }
 }

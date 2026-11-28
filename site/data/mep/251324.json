@@ -360,7 +360,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251324-2026-02-10-533139_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0248",
@@ -370,7 +371,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251324-2024-12-13-423845_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2080",
@@ -387,7 +389,50 @@
           "url": "https://howtheyvote.eu/votes/182797",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandre Laurent Angelo DEPARTOUT",
+          "Elene METREVELI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Elzbieta Magdalena WISNIEWSKA",
+          "Julia RATAJCZAK",
+          "Kaja Magdalena BEIFUS",
+          "Patryk Piotr KAŹMIERCZAK",
+          "Wiktoria RADULSKA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Hanna WEBER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Pawel JAROMIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:19+00:00",
+    "source_url": "https://parltrack.eu/mep/251324"
+  }
 }

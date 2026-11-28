@@ -453,7 +453,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197701-2025-06-17-472637_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -470,7 +471,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -487,7 +489,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0222",
@@ -497,7 +500,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197701-2025-12-16-517985_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -507,7 +511,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197701-2024-10-14-406577_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0134",
@@ -517,7 +522,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197701-2024-10-14-406583_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0404",
@@ -546,7 +552,8 @@
           "url": "https://howtheyvote.eu/votes/186921",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -563,7 +570,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0250",
@@ -580,7 +588,8 @@
           "url": "https://howtheyvote.eu/votes/192434",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2121",
@@ -597,7 +606,8 @@
           "url": "https://howtheyvote.eu/votes/178389",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0372",
@@ -609,18 +619,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197701-2024-09-17-397936_en.pdf",
       "votes": [
         {
-          "date": "2023-02-14",
-          "title": "Electoral rights of mobile Union citizens in European Parliament elections",
-          "url": "https://howtheyvote.eu/votes/152552",
-          "position": "FOR"
-        },
-        {
           "date": "2025-06-17",
           "title": "Electoral rights of mobile Union citizens in European Parliament elections",
           "url": "https://howtheyvote.eu/votes/177034",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/2183",
@@ -637,7 +642,8 @@
           "url": "https://howtheyvote.eu/votes/186089",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0902",
@@ -649,18 +655,47 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197701-2025-09-12-491495_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
-          "url": "https://howtheyvote.eu/votes/147456",
-          "position": "FOR"
-        },
-        {
           "date": "2025-11-25",
           "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
           "url": "https://howtheyvote.eu/votes/181511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Antonios KERAMYDAS",
+          "Dionysia-Alexia ANAGNOSTELLI",
+          "Ioannis VLACHOS",
+          "Oufouk MOUSTAFA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Konstantinos CHALIOTIS",
+          "Theodora ZAVALARI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Stavros ARACHOVITIS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Synergazomenoi Orkoti Elegtes AE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:41+00:00",
+    "source_url": "https://parltrack.eu/mep/197701"
+  }
 }

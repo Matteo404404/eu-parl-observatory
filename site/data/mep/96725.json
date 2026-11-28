@@ -326,7 +326,8 @@
           "url": "https://howtheyvote.eu/votes/171702",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2182",
@@ -343,7 +344,8 @@
           "url": "https://howtheyvote.eu/votes/184164",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -353,7 +355,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96725-2025-10-06-497534_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -388,7 +391,45 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Elsemieke Lotte DIRKS",
+          "Iftin ABOKOR",
+          "Iris BOS",
+          "JOB MOLENAAR",
+          "Karlijn Saar BOS",
+          "MARJOKE WERBROUCK",
+          "Marieke VREEKEN",
+          "Noor Elisabeth Marjan VAN DEN BERG",
+          "Petra KURTOVIC",
+          "Ruben Vincent ROBBESOM",
+          "Simona Wilhelmina Ida DE HEER",
+          "Wander Jeroen Joost WAALS",
+          "Wout VAN CAIMERE"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "LISA FARAI DE SMET",
+          "Wilhelmina Maria Tafadzwa VAN LEEUWEN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "ZWEERS WIJBENGA"
+        ]
+      }
+    ],
+    "updated": "2026-05-15T00:27:03+00:00",
+    "source_url": "https://parltrack.eu/mep/96725"
+  }
 }

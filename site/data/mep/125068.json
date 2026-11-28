@@ -194,7 +194,35 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125068-2026-02-11-533253_el.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Maria DELAKI",
+          "Sotiria KONSTANTOPOULOU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Chrysoula BOUSOULA",
+          "Fotini PAPADIMITRIOU",
+          "Petros MATHIOUDAKIS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "KOSMAS ILIAS"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:47:00+00:00",
+    "source_url": "https://parltrack.eu/mep/125068"
+  }
 }

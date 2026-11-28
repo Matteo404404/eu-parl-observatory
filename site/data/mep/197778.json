@@ -194,7 +194,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2656",
@@ -211,7 +212,8 @@
           "url": "https://howtheyvote.eu/votes/177454",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0011",
@@ -228,7 +230,28 @@
           "url": "https://howtheyvote.eu/votes/179221",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anna Ernestine SCHROEDER",
+          "DOORTJE BATEMA",
+          "Lorenzo Samir ESSOUSSI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "TIMMERMANS ACCOUNTANCY"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:18+00:00",
+    "source_url": "https://parltrack.eu/mep/197778"
+  }
 }

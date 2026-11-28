@@ -144,5 +144,52 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Frank HERRMANN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Chris SCHILLER",
+          "Dustin HOFFMANN",
+          "Heta Pauliina MULTANEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Benjamin KNIGHT"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "CHARLOTTE BROCK",
+          "Cornelius W.M. OETTLE",
+          "Georg BABING",
+          "Nele LINDEMANN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "THEKLA BAUWENS"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "THEKLA BAUWENS"
+        ]
+      }
+    ],
+    "updated": "2026-05-02T00:24:24+00:00",
+    "source_url": "https://parltrack.eu/mep/256960"
+  }
 }

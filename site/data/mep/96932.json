@@ -305,7 +305,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96932-2024-09-10-396271_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0135",
@@ -322,7 +323,8 @@
           "url": "https://howtheyvote.eu/votes/189232",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0176",
@@ -345,7 +347,8 @@
           "url": "https://howtheyvote.eu/votes/170621",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0051",
@@ -362,7 +365,8 @@
           "url": "https://howtheyvote.eu/votes/172114",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2017/0003",
@@ -372,7 +376,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96932-2024-09-26-400817_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0429",
@@ -401,7 +406,43 @@
           "url": "https://howtheyvote.eu/votes/189270",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anja Nicole WYROBEK",
+          "LENA TOMALIK",
+          "Misachi Josef OGAWA",
+          "Sarah-Maria HARTMANN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Galina THIESSEN"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BRUNSTEIN Bernd"
+        ]
+      }
+    ],
+    "updated": "2026-04-16T00:32:15+00:00",
+    "source_url": "https://parltrack.eu/mep/96932"
+  }
 }

@@ -370,7 +370,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257013-2026-01-13-524090_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -387,7 +388,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2018/0198",
@@ -397,7 +399,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257013-2024-11-12-414266_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -414,7 +417,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0180",
@@ -437,7 +441,8 @@
           "url": "https://howtheyvote.eu/votes/182887",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0275",
@@ -454,7 +459,8 @@
           "url": "https://howtheyvote.eu/votes/171166",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2012",
@@ -471,7 +477,8 @@
           "url": "https://howtheyvote.eu/votes/178399",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0108",
@@ -488,7 +495,42 @@
           "url": "https://howtheyvote.eu/votes/180979",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "LUCIA LALIKOVA",
+          "Laura HEYMANS TRIMAJ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Tomas ADAMEC",
+          "Viktor FUDALA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Katarina JAKUBCEKOVA",
+          "Marian STANKOVIC",
+          "Martin STRIZINEC"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "CONVERSE ACCOUNT s.r.o"
+        ]
+      }
+    ],
+    "updated": "2026-05-07T22:29:58+00:00",
+    "source_url": "https://parltrack.eu/mep/257013"
+  }
 }

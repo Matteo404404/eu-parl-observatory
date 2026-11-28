@@ -483,7 +483,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -500,7 +501,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2106",
@@ -517,7 +519,8 @@
           "url": "https://howtheyvote.eu/votes/178400",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0074",
@@ -527,7 +530,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197672-2026-06-11-565834_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2016",
@@ -544,7 +548,8 @@
           "url": "https://howtheyvote.eu/votes/190594",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2060",
@@ -561,7 +566,8 @@
           "url": "https://howtheyvote.eu/votes/181520",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2181",
@@ -571,7 +577,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197672-2025-12-19-519699_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2138",
@@ -588,7 +595,8 @@
           "url": "https://howtheyvote.eu/votes/186166",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2138",
@@ -605,7 +613,41 @@
           "url": "https://howtheyvote.eu/votes/186166",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Adrian Aurel FLOREA",
+          "CORNELIU BICHINEŢ",
+          "Tatiana ISTRATE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Anton-Marin TRUICA",
+          "Liviu LITA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "RIANDRA BISTRA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Camelia DIAB"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:29:23+00:00",
+    "source_url": "https://parltrack.eu/mep/197672"
+  }
 }

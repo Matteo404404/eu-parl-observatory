@@ -416,7 +416,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2057",
@@ -433,7 +434,8 @@
           "url": "https://howtheyvote.eu/votes/181550",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0013",
@@ -443,7 +445,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197403-2026-05-07-556195_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0463",
@@ -460,7 +463,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0360",
@@ -470,7 +474,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197403-2026-03-02-538517_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -480,7 +485,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197403-2024-09-30-402165_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0155",
@@ -490,7 +496,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197403-2026-03-17-542524_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2080",
@@ -507,7 +514,8 @@
           "url": "https://howtheyvote.eu/votes/182797",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0435",
@@ -530,7 +538,8 @@
           "url": "https://howtheyvote.eu/votes/186091",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0314",
@@ -540,14 +549,47 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197403-2025-02-24-443173_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Use of the Internal Market Information System and the Single Digital Gateway for the purposes of certain requirements laid down by the Directive on European cross-border associations",
-          "url": "https://howtheyvote.eu/votes/166260",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Elena THEVISSEN",
+          "Gerard Rinse OOSTERWIJK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Albert PACE",
+          "Antoine CURMI",
+          "Christine-Marie CATANIA BONELLO",
+          "Darren GRECH",
+          "Giovanni MERCIECA",
+          "Jean-Paul FIOTT",
+          "Lara AZZOPARDI",
+          "Nathan MCKAY",
+          "Ronald VASSALLO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "ANTILIA LTD"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SWK AUDIT LIMITED"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:31+00:00",
+    "source_url": "https://parltrack.eu/mep/197403"
+  }
 }

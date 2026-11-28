@@ -658,7 +658,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0162",
@@ -668,7 +669,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-11-12-506661_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0056",
@@ -685,7 +687,8 @@
           "url": "https://howtheyvote.eu/votes/175398",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -695,7 +698,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-06-18-472739_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0130",
@@ -705,7 +709,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-10-07-497644_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -715,7 +720,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2026-02-27-538190_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0245",
@@ -738,7 +744,8 @@
           "url": "https://howtheyvote.eu/votes/177334",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0259",
@@ -748,7 +755,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-12-19-519851_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0259",
@@ -758,7 +766,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2026-02-27-538241_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0134",
@@ -768,7 +777,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-06-18-472740_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0052",
@@ -785,7 +795,8 @@
           "url": "https://howtheyvote.eu/votes/173688",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -808,7 +819,8 @@
           "url": "https://howtheyvote.eu/votes/189581",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0260",
@@ -818,20 +830,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2026-04-15-549655_en.pdf",
-      "votes": [
-        {
-          "date": "2026-03-26",
-          "title": "Non-application of customs duties on imports of certain goods",
-          "url": "https://howtheyvote.eu/votes/189313",
-          "position": "FOR"
-        },
-        {
-          "date": "2026-03-26",
-          "title": "Non-application of customs duties on imports of certain goods",
-          "url": "https://howtheyvote.eu/votes/189596",
-          "position": "AGAINST"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2021/0297",
@@ -854,7 +854,8 @@
           "url": "https://howtheyvote.eu/votes/190403",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -871,7 +872,8 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2054",
@@ -888,7 +890,8 @@
           "url": "https://howtheyvote.eu/votes/189928",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0263",
@@ -911,7 +914,8 @@
           "url": "https://howtheyvote.eu/votes/177691",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0129",
@@ -928,7 +932,8 @@
           "url": "https://howtheyvote.eu/votes/178147",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2766",
@@ -938,7 +943,24 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-06-18-472742_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANNA VICTORIA CAROLINA BRORSSON",
+          "Bengt Olle JONSSON",
+          "Johannes Rune Immanuel LITH",
+          "Karin Maria KOTILAINEN",
+          "Linnea Anna Madeleine BJAERUM"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:26:32+00:00",
+    "source_url": "https://parltrack.eu/mep/197401"
+  }
 }

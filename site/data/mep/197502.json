@@ -388,7 +388,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0017",
@@ -411,7 +412,8 @@
           "url": "https://howtheyvote.eu/votes/192436",
           "position": null
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2085",
@@ -428,7 +430,8 @@
           "url": "https://howtheyvote.eu/votes/177332",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0226",
@@ -445,7 +448,8 @@
           "url": "https://howtheyvote.eu/votes/169885",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0061",
@@ -462,7 +466,8 @@
           "url": "https://howtheyvote.eu/votes/175031",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0073",
@@ -479,7 +484,8 @@
           "url": "https://howtheyvote.eu/votes/189916",
           "position": null
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0245",
@@ -496,7 +502,8 @@
           "url": "https://howtheyvote.eu/votes/179219",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0198",
@@ -513,7 +520,8 @@
           "url": "https://howtheyvote.eu/votes/179211",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0286",
@@ -530,7 +538,30 @@
           "url": "https://howtheyvote.eu/votes/171124",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Adam John William BEUNARDEAU-PAMMEN",
+          "Badr SLASSI",
+          "THIERNO-BABACAR CYPILLON NDOUCOUMANE NDIAYE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Maguy GENTA",
+          "Jennifer Emilie RICHARD",
+          "Valentin Rene Armand FABRE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:20+00:00",
+    "source_url": "https://parltrack.eu/mep/197502"
+  }
 }

@@ -493,7 +493,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2051",
@@ -510,7 +511,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0301",
@@ -520,7 +522,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197870-2025-04-24-458739_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -537,7 +540,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -547,7 +551,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197870-2025-11-10-505652_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0074",
@@ -557,7 +562,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197870-2026-06-08-565211_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2080",
@@ -574,7 +580,8 @@
           "url": "https://howtheyvote.eu/votes/182797",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2069",
@@ -584,7 +591,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197870-2026-01-27-528254_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0311",
@@ -601,7 +609,8 @@
           "url": "https://howtheyvote.eu/votes/184174",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0156",
@@ -611,14 +620,45 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197870-2025-07-08-479675_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Establishing the Union Customs Code and the European Union Customs Authority, and repealing Regulation (EU) No 952/2013",
-          "url": "https://howtheyvote.eu/votes/166049",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Elsemieke Lotte DIRKS",
+          "Iftin ABOKOR",
+          "Iris BOS",
+          "JOB MOLENAAR",
+          "Karlijn Saar BOS",
+          "MARJOKE WERBROUCK",
+          "Marieke VREEKEN",
+          "Noor Elisabeth Marjan VAN DEN BERG",
+          "Petra KURTOVIC",
+          "Ruben Vincent ROBBESOM",
+          "Simona Wilhelmina Ida DE HEER",
+          "Wander Jeroen Joost WAALS",
+          "Wout VAN CAIMERE"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "LISA FARAI DE SMET",
+          "Wilhelmina Maria Tafadzwa VAN LEEUWEN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "ZWEERS WIJBENGA"
+        ]
+      }
+    ],
+    "updated": "2026-06-09T00:30:04+00:00",
+    "source_url": "https://parltrack.eu/mep/197870"
+  }
 }

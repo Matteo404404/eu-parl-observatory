@@ -341,5 +341,46 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Aleksandra Alicja ZUKOWSKA",
+          "Jakub Mikolaj KLICH"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Przemyslaw KORACH",
+          "Rafal ANTCZAK",
+          "Szymon FORAJTER",
+          "Zuzanna ODRZYWOLEK"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "SOCIALIUM Spółka z ograniczoną odpowiedzialnością"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "KANCELARIA PODATKOWA PIOTR SOBOTA Sp. Z.o.o"
+        ]
+      }
+    ],
+    "updated": "2026-05-19T00:28:14+00:00",
+    "source_url": "https://parltrack.eu/mep/197523"
+  }
 }

@@ -483,7 +483,8 @@
           "url": "https://howtheyvote.eu/votes/172158",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2112",
@@ -500,7 +501,42 @@
           "url": "https://howtheyvote.eu/votes/192450",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Monika PISOVA",
+          "ŠIMON PETRISKA",
+          "Žiga FAKTOR"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "MARÍA CARPINTERO LANCHO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andrej KMETO",
+          "Ludmila SEPPOVA",
+          "Marcel MIKOLASIK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Martin DUBJEL"
+        ]
+      }
+    ],
+    "updated": "2026-05-01T00:28:47+00:00",
+    "source_url": "https://parltrack.eu/mep/204336"
+  }
 }

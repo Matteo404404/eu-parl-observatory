@@ -319,7 +319,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0463",
@@ -336,7 +337,8 @@
           "url": "https://howtheyvote.eu/votes/181559",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2159",
@@ -346,7 +348,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-33998-2026-03-18-542768_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2212",
@@ -356,7 +359,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-33998-2026-03-25-542766_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2263",
@@ -366,7 +370,37 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-33998-2026-06-11-565906_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALEXANDRU-GEORGE MOȘ",
+          "ANISOARA MATEI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Bogdan Romică PAVELESCU",
+          "Cornel MOLDOVAN",
+          "Cristiana Luiza NEAGU",
+          "Elian Marian MOMEA",
+          "Lucian Eduard SIMION"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SLABACU"
+        ]
+      }
+    ],
+    "updated": "2026-06-14T00:25:01+00:00",
+    "source_url": "https://parltrack.eu/mep/33998"
+  }
 }

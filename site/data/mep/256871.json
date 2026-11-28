@@ -280,7 +280,20 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Paul Henri VAN DER WERFF"
+        ]
+      }
+    ],
+    "updated": "2026-04-29T00:33:58+00:00",
+    "source_url": "https://parltrack.eu/mep/256871"
+  }
 }

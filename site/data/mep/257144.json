@@ -376,7 +376,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257144-2026-02-03-529976_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0384",
@@ -386,7 +387,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257144-2026-03-13-540426_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2075",
@@ -396,7 +398,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257144-2025-11-04-503606_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2111",
@@ -406,7 +409,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257144-2025-09-29-496039_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -416,7 +420,46 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257144-2025-05-22-465208_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Francesco CARBONI",
+          "Mario FORTUNATO",
+          "Riccardo Francesco GUZZETTI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Carlo ANDREOLI",
+          "Lorenzo DI LORENZO",
+          "Lorenzo MACCARI",
+          "Marco FRANZONI",
+          "Nicoló BRESCIANI"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Francesco GUSMERI",
+          "Niccolo COLLELUORI",
+          "WTG srl"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "STUDIO BIANCHI SOCIETA' TRA PROFESSIONISTI A R.L."
+        ]
+      }
+    ],
+    "updated": "2026-04-25T00:27:25+00:00",
+    "source_url": "https://parltrack.eu/mep/257144"
+  }
 }

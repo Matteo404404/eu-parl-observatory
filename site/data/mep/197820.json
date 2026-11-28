@@ -211,5 +211,43 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Giorgio LA PORTA",
+          "LUCA TORREGIANI",
+          "Martina AVELLI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Federica SAVIANI",
+          "Filomena FALDUTO",
+          "Lauro DI FABIO",
+          "Martina CHECCHI",
+          "Massimiliano BRUNI",
+          "Pierpaolo MARCUZZI",
+          "Vincenzo FEDELE"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Claudio ROTUNNO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Marco PAPPALARDO"
+        ]
+      }
+    ],
+    "updated": "2026-06-11T00:28:24+00:00",
+    "source_url": "https://parltrack.eu/mep/197820"
+  }
 }

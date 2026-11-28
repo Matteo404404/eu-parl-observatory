@@ -975,7 +975,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0039",
@@ -998,7 +999,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2042",
@@ -1015,7 +1017,8 @@
           "url": "https://howtheyvote.eu/votes/181566",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2118",
@@ -1025,7 +1028,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256823-2026-02-11-533410_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0223",
@@ -1035,7 +1039,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256823-2025-10-02-497050_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -1052,7 +1057,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/2220",
@@ -1062,14 +1068,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256823-2024-07-23-388063_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Guidelines for the 2025 Budget – Section III",
-          "url": "https://howtheyvote.eu/votes/166131",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/2051",
@@ -1086,7 +1086,8 @@
           "url": "https://howtheyvote.eu/votes/175231",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0037",
@@ -1103,7 +1104,8 @@
           "url": "https://howtheyvote.eu/votes/189252",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0321",
@@ -1120,7 +1122,8 @@
           "url": "https://howtheyvote.eu/votes/180663",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2212",
@@ -1130,7 +1133,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256823-2026-01-28-528771_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0326",
@@ -1147,7 +1151,8 @@
           "url": "https://howtheyvote.eu/votes/182470",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0001",
@@ -1164,7 +1169,8 @@
           "url": "https://howtheyvote.eu/votes/184106",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0004",
@@ -1181,7 +1187,8 @@
           "url": "https://howtheyvote.eu/votes/186520",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0038",
@@ -1198,7 +1205,8 @@
           "url": "https://howtheyvote.eu/votes/189257",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0375",
@@ -1210,18 +1218,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256823-2024-10-09-405107_en.pdf",
       "votes": [
         {
-          "date": "2022-09-15",
-          "title": "Statute and funding of European political parties and foundations",
-          "url": "https://howtheyvote.eu/votes/147411",
-          "position": null
-        },
-        {
           "date": "2025-10-21",
           "title": "Statute and funding of European political parties and European political foundations",
           "url": "https://howtheyvote.eu/votes/179824",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0284",
@@ -1238,7 +1241,8 @@
           "url": "https://howtheyvote.eu/votes/170670",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0066",
@@ -1255,7 +1259,8 @@
           "url": "https://howtheyvote.eu/votes/189919",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2013",
@@ -1265,7 +1270,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256823-2026-03-05-539779_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2044",
@@ -1275,7 +1281,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256823-2025-02-21-442288_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2067",
@@ -1292,7 +1299,8 @@
           "url": "https://howtheyvote.eu/votes/177027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0900",
@@ -1309,7 +1317,8 @@
           "url": "https://howtheyvote.eu/votes/191581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0900",
@@ -1326,7 +1335,8 @@
           "url": "https://howtheyvote.eu/votes/191581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2262",
@@ -1343,7 +1353,8 @@
           "url": "https://howtheyvote.eu/votes/189909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2243",
@@ -1360,7 +1371,8 @@
           "url": "https://howtheyvote.eu/votes/186645",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2013",
@@ -1377,7 +1389,8 @@
           "url": "https://howtheyvote.eu/votes/181542",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2195",
@@ -1394,7 +1407,8 @@
           "url": "https://howtheyvote.eu/votes/181343",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2248",
@@ -1404,7 +1418,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256823-2026-03-04-539375_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0212",
@@ -1421,7 +1436,8 @@
           "url": "https://howtheyvote.eu/votes/169701",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2028",
@@ -1438,7 +1454,44 @@
           "url": "https://howtheyvote.eu/votes/183166",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anestis PATKAS-TSAPEKOS",
+          "Emmanouil SPATHIS",
+          "Theodoros VARVARESSOS DROSOS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Aikaterina PAPAGIANNI",
+          "Fotis KOLLATOS",
+          "Konstantinos CHATZICHRYSOS",
+          "Maria MITROPOULOU"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "MINDSUPPORT IKE",
+          "Nikoleta PATERAKI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Synergazomenoi Orkoti Elegtes AE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:08+00:00",
+    "source_url": "https://parltrack.eu/mep/256823"
+  }
 }

@@ -542,7 +542,8 @@
           "url": "https://howtheyvote.eu/votes/181522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -552,7 +553,50 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197591-2026-01-20-526945_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Federico BAIO",
+          "Francesca SCALPELLI",
+          "Giancarlo ALTIERI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Luca ZAMBON"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "JUMP SRL COMUNICAZIONE MEDIA",
+          "M.R. & ASSOCIATI COMUNICAZIONE S.R.L."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Fabio SANTORO"
+        ]
+      }
+    ],
+    "updated": "2026-05-21T00:32:20+00:00",
+    "source_url": "https://parltrack.eu/mep/197591"
+  }
 }

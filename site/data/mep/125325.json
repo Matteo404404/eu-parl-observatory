@@ -282,7 +282,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125325-2025-09-22-494157_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0235",
@@ -292,7 +293,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125325-2026-01-07-520078_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0224",
@@ -309,7 +311,31 @@
           "url": "https://howtheyvote.eu/votes/177737",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Daniël Gerard EIJKELENKAMP"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "David Francois NEYSKENS",
+          "EUNICE KAPINGA VITA BONITA",
+          "EVI NOORTJE MUSCUS",
+          "Gerlof BIERMA",
+          "Hauke HOFFMANN",
+          "Marjolein BREYSENS"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:31:41+00:00",
+    "source_url": "https://parltrack.eu/mep/125325"
+  }
 }

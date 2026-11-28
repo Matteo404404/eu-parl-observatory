@@ -311,7 +311,45 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197497-2025-10-16-499858_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Luca SAARLEN",
+          "Silver MEIKAR"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Liina SINIVEER"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Maris SILD"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "J.T. Consulting"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "J.T. Consulting"
+        ]
+      }
+    ],
+    "updated": "2026-04-12T00:31:48+00:00",
+    "source_url": "https://parltrack.eu/mep/197497"
+  }
 }

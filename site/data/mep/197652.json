@@ -474,7 +474,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197652-2025-12-02-512793_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0351",
@@ -484,7 +485,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197652-2026-06-02-563290_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0352",
@@ -494,7 +496,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197652-2026-06-02-563293_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0590",
@@ -504,7 +507,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197652-2026-03-23-543412_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2051",
@@ -521,7 +525,8 @@
           "url": "https://howtheyvote.eu/votes/183022",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2183",
@@ -538,7 +543,40 @@
           "url": "https://howtheyvote.eu/votes/186089",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ALEXANDRA MARGARETE MENCIGAR",
+          "Philipp OBENAUS",
+          "SIMON FINK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANDY WEBER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Manfred ETTINGER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BDO AUSTRIA GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:30:10+00:00",
+    "source_url": "https://parltrack.eu/mep/197652"
+  }
 }

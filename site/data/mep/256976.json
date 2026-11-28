@@ -445,7 +445,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -462,7 +463,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -472,7 +474,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256976-2026-01-14-523789_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0385",
@@ -482,7 +485,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256976-2026-03-02-538774_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0301",
@@ -492,7 +496,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256976-2025-04-22-457411_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2180",
@@ -502,7 +507,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256976-2026-04-08-526905_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -512,7 +518,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256976-2026-01-20-526893_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2070",
@@ -529,7 +536,31 @@
           "url": "https://howtheyvote.eu/votes/186515",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Damajanti Prisca Andini VAN DEN HEUVEL",
+          "Diyar Ali Abdelaziz SALIH",
+          "Hessel ROOIJAKKERS",
+          "Joep Willem BRESSER",
+          "MARGOT VRIJHOEVEN",
+          "Puck Anne WAGEMAKER",
+          "Siri DE VRIJER",
+          "Sjirk Eildert BRUINSMA",
+          "Stefan DE KONING",
+          "Stijn Willem Jan TER HEERDT",
+          "Sylvia Jacoba Johanna HEERBAART",
+          "Thomas HERDER"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:41+00:00",
+    "source_url": "https://parltrack.eu/mep/256976"
+  }
 }

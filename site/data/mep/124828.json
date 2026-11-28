@@ -216,7 +216,8 @@
           "url": "https://howtheyvote.eu/votes/178405",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0213",
@@ -226,7 +227,50 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124828-2026-02-24-537486_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Antonio CULIERS",
+          "CORINNE SOPHIE STOELCKER",
+          "ELENA MUSSINI",
+          "Valerio BALZAMO"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alessia Mariapia INNEO",
+          "Anna PETRELLA",
+          "Carlotta DE BIASIO",
+          "Fabio BROCCARDO",
+          "Nicoletta NATALE",
+          "Paola SPIEZIA",
+          "Raffaele RUSSO",
+          "Virginia BELLO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Angelina SERINO",
+          "Francesco PINTO",
+          "Vincenzo CATAPANO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Fabio MIGLIARDI"
+        ]
+      }
+    ],
+    "updated": "2026-06-05T00:29:25+00:00",
+    "source_url": "https://parltrack.eu/mep/124828"
+  }
 }

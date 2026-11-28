@@ -586,7 +586,44 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANNIKA NEID",
+          "Damaris Nneka Sofia UZOMA",
+          "Franziska WELLENZOHN"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Laura Helena WOLF",
+          "Paul LUEBER",
+          "Petra KANDILARI-NOLTE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Prof. Dr. Ludewig + Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:24:30+00:00",
+    "source_url": "https://parltrack.eu/mep/4267"
+  }
 }

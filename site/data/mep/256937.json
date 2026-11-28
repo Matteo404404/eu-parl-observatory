@@ -322,7 +322,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-02-13-533899_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0420",
@@ -332,7 +333,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-04-10-548338_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -342,7 +344,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-03-18-542827_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0290",
@@ -359,7 +362,8 @@
           "url": "https://howtheyvote.eu/votes/177335",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0359",
@@ -376,7 +380,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0424",
@@ -386,7 +391,47 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-03-18-527173_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Elija Leander LEIB",
+          "Marlene Ulrike HERMFISSE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Claire Catherine ROUFFINEAU",
+          "Hannah CORNELSEN",
+          "Jan Ludwig ROESSMANN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Giulia Anna POMPA",
+          "Jette WAGLER",
+          "KATRIN SCHAEFER",
+          "Lara Marie ANSELM",
+          "Marian M. MISCH",
+          "Philip WOLF",
+          "Yaron Yekta HOLWEG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EISENMENGER UND KOLLEGEN GMBH"
+        ]
+      }
+    ],
+    "updated": "2026-06-05T00:25:33+00:00",
+    "source_url": "https://parltrack.eu/mep/256937"
+  }
 }

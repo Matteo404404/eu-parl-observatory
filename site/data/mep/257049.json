@@ -200,7 +200,51 @@
           "url": "https://howtheyvote.eu/votes/186909",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "DAGNA ALEKSANDRA JACH",
+          "Krystyna DANIKOWSKA",
+          "Mateusz Franciszek SMYRSKI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "MAKSYMILIAN JAN ZIĘBA",
+          "Maciej Pawel JELENSKI",
+          "OLEKSANDR LAZUKA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Dominika ANTOSZ",
+          "Jakub KAMINSKI",
+          "Joanna ORŁOŚ"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "COMMLAB SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Biuro Rachunkowe KONSENS Sp. z o.o."
+        ]
+      }
+    ],
+    "updated": "2026-05-13T22:32:53+00:00",
+    "source_url": "https://parltrack.eu/mep/257049"
+  }
 }

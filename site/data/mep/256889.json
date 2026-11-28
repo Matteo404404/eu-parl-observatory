@@ -567,7 +567,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256889-2026-02-04-531242_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0363",
@@ -577,7 +578,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256889-2026-02-04-530977_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0037",
@@ -594,7 +596,8 @@
           "url": "https://howtheyvote.eu/votes/189252",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0001",
@@ -611,7 +614,8 @@
           "url": "https://howtheyvote.eu/votes/184106",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0004",
@@ -628,7 +632,8 @@
           "url": "https://howtheyvote.eu/votes/186520",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0038",
@@ -645,7 +650,8 @@
           "url": "https://howtheyvote.eu/votes/189257",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0097",
@@ -655,7 +661,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256889-2026-05-19-557935_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0073",
@@ -672,7 +679,8 @@
           "url": "https://howtheyvote.eu/votes/189916",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0245",
@@ -689,7 +697,8 @@
           "url": "https://howtheyvote.eu/votes/179219",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0198",
@@ -706,7 +715,8 @@
           "url": "https://howtheyvote.eu/votes/179211",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0066",
@@ -723,7 +733,8 @@
           "url": "https://howtheyvote.eu/votes/189919",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2206",
@@ -733,7 +744,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256889-2025-12-18-513245_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0286",
@@ -750,7 +762,8 @@
           "url": "https://howtheyvote.eu/votes/171124",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0232",
@@ -760,7 +773,23 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256889-2025-10-13-497960_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Annelies VANDEVELDE",
+          "Kim Victor S VAN AKEN",
+          "Senne Leon M KONINGS",
+          "Seppe GALLON"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:03+00:00",
+    "source_url": "https://parltrack.eu/mep/256889"
+  }
 }

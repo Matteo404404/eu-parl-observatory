@@ -1376,18 +1376,13 @@
       "source_url": "https://www.europarl.europa.eu/distribution/doc/DCI-96761-2024-09-16-396831_de.pdf",
       "votes": [
         {
-          "date": "2024-04-10",
-          "title": "Laying down additional procedural rules relating to the enforcement of Regulation (EU) 2016/679",
-          "url": "https://howtheyvote.eu/votes/167003",
-          "position": "AGAINST"
-        },
-        {
           "date": "2025-10-21",
           "title": "General Data Protection Regulation: additional procedural rules relating to the enforcement of the Regulation",
           "url": "https://howtheyvote.eu/votes/179820",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0359",
@@ -1404,7 +1399,8 @@
           "url": "https://howtheyvote.eu/votes/189384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2079",
@@ -1421,7 +1417,8 @@
           "url": "https://howtheyvote.eu/votes/183160",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0074",
@@ -1431,7 +1428,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-04-27-552488_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0358",
@@ -1441,7 +1439,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-01-12-523753_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0303",
@@ -1451,7 +1450,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-09-16-397210_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0303",
@@ -1461,7 +1461,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-11-07-413261_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0051",
@@ -1478,7 +1479,8 @@
           "url": "https://howtheyvote.eu/votes/172114",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2058",
@@ -1495,7 +1497,58 @@
           "url": "https://howtheyvote.eu/votes/186169",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "GRETA ANTONIA MARIA KOCH",
+          "Kai Hergen ZENNER",
+          "Leonie DUFOURNET"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ANNIKA MARIE BREITER",
+          "Clémence Marie Rita HAAS",
+          "Julie Katharina FELDER",
+          "Nikolas Christian GENÄHR",
+          "SIMON RICHARD LAMPE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Nicole BONNIE",
+          "Yana-Louise EICH"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Michael LAND",
+          "Stephan BRASS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Gerd Hillen"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "Dr. Broll, Schmitt, Kaufmann & Partner"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:27:15+00:00",
+    "source_url": "https://parltrack.eu/mep/96761"
+  }
 }

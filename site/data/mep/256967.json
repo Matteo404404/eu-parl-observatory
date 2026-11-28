@@ -256,5 +256,39 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Birgit BRANDT",
+          "Isidoros SAKKAS"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Judith Ildiko BENDA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alfredo Marian MOSCINSKI",
+          "Bernd SCHULTZ",
+          "Kathrin EBERSBACH",
+          "Marion BENDER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GRUBER Birgit"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:33:08+00:00",
+    "source_url": "https://parltrack.eu/mep/256967"
+  }
 }

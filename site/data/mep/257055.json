@@ -348,7 +348,38 @@
           "url": "https://howtheyvote.eu/votes/192447",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anna Katarzyna MAKUCH",
+          "Jaroslaw MUSKO",
+          "Marek Wojciech MAKUCH"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Anna KUHN",
+          "Iryna DANYLCZENKO",
+          "Marzena CICHORZEWSKA",
+          "Mateusz TADLA",
+          "Olga LINEK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "TRESOR Biuro Rachunkowe Sp. z o.o."
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:45:31+00:00",
+    "source_url": "https://parltrack.eu/mep/257055"
+  }
 }

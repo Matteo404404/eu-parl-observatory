@@ -364,7 +364,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2030",
@@ -387,7 +388,8 @@
           "url": "https://howtheyvote.eu/votes/179841",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2019",
@@ -410,7 +412,8 @@
           "url": "https://howtheyvote.eu/votes/175761",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0804",
@@ -420,7 +423,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197501-2024-11-14-414855_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2157",
@@ -437,7 +441,8 @@
           "url": "https://howtheyvote.eu/votes/190369",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2031",
@@ -454,7 +459,8 @@
           "url": "https://howtheyvote.eu/votes/175211",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2021",
@@ -483,7 +489,8 @@
           "url": "https://howtheyvote.eu/votes/179934",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2021",
@@ -495,24 +502,13 @@
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197501-2025-09-24-494821_pl.pdf",
       "votes": [
         {
-          "date": "2025-05-07",
-          "title": "Discharge 2023: EU general budget – European Council and Council",
-          "url": "https://howtheyvote.eu/votes/175160",
-          "position": "FOR"
-        },
-        {
-          "date": "2025-05-07",
-          "title": "Discharge 2023: EU general budget – European Council and Council",
-          "url": "https://howtheyvote.eu/votes/175931",
-          "position": "FOR"
-        },
-        {
           "date": "2025-10-22",
           "title": "Discharge 2023: EU general budget – European Council and Council",
           "url": "https://howtheyvote.eu/votes/179934",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/2121",
@@ -522,7 +518,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197501-2025-07-03-478836_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2024",
@@ -545,7 +542,8 @@
           "url": "https://howtheyvote.eu/votes/175687",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2025",
@@ -568,7 +566,8 @@
           "url": "https://howtheyvote.eu/votes/175683",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2026",
@@ -591,7 +590,8 @@
           "url": "https://howtheyvote.eu/votes/175709",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2027",
@@ -614,7 +614,8 @@
           "url": "https://howtheyvote.eu/votes/175707",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2028",
@@ -637,7 +638,39 @@
           "url": "https://howtheyvote.eu/votes/175736",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Wojciech KMIECIK"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Alan BROL",
+          "Edward ZAREMBA",
+          "Malgorzata KOSZTYLA",
+          "Marcin JANIKOWSKI",
+          "Piotr BUDA",
+          "Piotr SUCHORSKI",
+          "Tomasz RAFALSKI",
+          "Wojciech WOZNIAK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Ewa LANGE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:21+00:00",
+    "source_url": "https://parltrack.eu/mep/197501"
+  }
 }

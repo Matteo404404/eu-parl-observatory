@@ -243,7 +243,8 @@
           "url": "https://howtheyvote.eu/votes/178384",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2113",
@@ -253,7 +254,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197493-2026-04-15-549922_et.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0042",
@@ -263,7 +265,22 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197493-2026-04-15-549918_et.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Holger BERG",
+          "Kristi KAEVAND",
+          "TAIRO JÜRISSON"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:16+00:00",
+    "source_url": "https://parltrack.eu/mep/197493"
+  }
 }

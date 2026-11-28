@@ -573,7 +573,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -583,7 +584,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124785-2026-01-28-528732_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -600,7 +602,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0531",
@@ -623,7 +626,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0136",
@@ -640,7 +644,40 @@
           "url": "https://howtheyvote.eu/votes/186516",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ioana FARCAŞ-LOHAN",
+          "RÎŞNOVEANU RISNOVEANU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Mihai-Florin DONEA",
+          "Radu ANTONENCO"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "APOSTROF MEDIA SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "QUANTUM EXPERT SRL"
+        ]
+      }
+    ],
+    "updated": "2026-06-09T00:26:06+00:00",
+    "source_url": "https://parltrack.eu/mep/124785"
+  }
 }

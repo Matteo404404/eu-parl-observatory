@@ -507,7 +507,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0241",
@@ -517,7 +518,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2026-02-04-531508_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0448",
@@ -527,7 +529,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2024-10-14-405663_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2052",
@@ -544,7 +547,8 @@
           "url": "https://howtheyvote.eu/votes/178500",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -567,7 +571,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2021/0213",
@@ -577,7 +582,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-07-04-478997_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2110",
@@ -594,7 +600,8 @@
           "url": "https://howtheyvote.eu/votes/186518",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0027",
@@ -617,7 +624,36 @@
           "url": "https://howtheyvote.eu/votes/176688",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "JULIA ČAS",
+          "Mona SEFEN",
+          "Ricarda Agnes PFINGSTL",
+          "Simon Philipp BAUER",
+          "Yih-Chuen Ingeborg CHEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Clara SCHWEIGHOFER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AGL WIRTSCHAFTSTREUHAND UND STEUERBERATUNG"
+        ]
+      }
+    ],
+    "updated": "2026-05-30T00:48:21+00:00",
+    "source_url": "https://parltrack.eu/mep/190464"
+  }
 }

@@ -333,7 +333,8 @@
           "url": "https://howtheyvote.eu/votes/172102",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2108",
@@ -350,7 +351,8 @@
           "url": "https://howtheyvote.eu/votes/181486",
           "position": null
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2026",
@@ -367,7 +369,8 @@
           "url": "https://howtheyvote.eu/votes/178334",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2084",
@@ -377,7 +380,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256991-2025-06-04-469778_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0103",
@@ -394,7 +398,27 @@
           "url": "https://howtheyvote.eu/votes/182483",
           "position": null
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Clariana Veronica TORRES MATHEOLI",
+          "Mieke ANDRIESE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Paul Maria Johan Robert BELIEN"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:23:15+00:00",
+    "source_url": "https://parltrack.eu/mep/256991"
+  }
 }

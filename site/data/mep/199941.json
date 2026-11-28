@@ -219,7 +219,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-199941-2026-03-02-538644_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0404",
@@ -248,7 +249,44 @@
           "url": "https://howtheyvote.eu/votes/186921",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Ann Braarup CUYKENS",
+          "Jakob Schroeder CHRISTENSEN",
+          "Jenny Maria JØRGENSEN",
+          "Jens Gustav Aagerup JENSEN",
+          "Jens LADEKARL",
+          "Karin Hedegaard LUNDE",
+          "LINE ELKJÆR-LARSEN",
+          "MIKKEL HOLM TVED",
+          "Mathias Bach SØNDERGAARD",
+          "SOFIE HØLMKJÆR JACOBSEN",
+          "Sofie Amalie STAGE"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Alma QUIST NIELSEN",
+          "Clara BERTRAM HANSEN",
+          "Mads Soendergaard THOMSEN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "REVISIONSPARTNERSELSKAB"
+        ]
+      }
+    ],
+    "updated": "2026-05-08T22:37:02+00:00",
+    "source_url": "https://parltrack.eu/mep/199941"
+  }
 }

@@ -385,7 +385,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-37312-2025-09-23-494215_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0134",
@@ -395,7 +396,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-37312-2025-09-23-494214_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0422",
@@ -405,7 +407,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-37312-2026-06-02-563299_da.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -428,7 +431,50 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the vice-presidency",
+        "names": [
+          "Anne HAUGE"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Ann Braarup CUYKENS",
+          "Jakob Schroeder CHRISTENSEN",
+          "Jenny Maria JØRGENSEN",
+          "Jens Gustav Aagerup JENSEN",
+          "Jens LADEKARL",
+          "Karin Hedegaard LUNDE",
+          "LINE ELKJÆR-LARSEN",
+          "MIKKEL HOLM TVED",
+          "Mathias Bach SØNDERGAARD",
+          "SOFIE HØLMKJÆR JACOBSEN",
+          "Sofie Amalie STAGE"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Alma QUIST NIELSEN",
+          "Clara BERTRAM HANSEN",
+          "Mads Soendergaard THOMSEN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "REVISIONSPARTNERSELSKAB"
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:31:35+00:00",
+    "source_url": "https://parltrack.eu/mep/37312"
+  }
 }

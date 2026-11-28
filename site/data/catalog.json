@@ -1,0 +1,201 @@
+{
+ "generated_at": "2026-11-28T15:29:42.862328+00:00",
+ "entries": [
+  {
+   "path": "data/analytics.json",
+   "bytes": 13134,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/appf_funding.json",
+   "bytes": 58978,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/changes.json",
+   "bytes": 62,
+   "title": "Differences between successive builds",
+   "source": "This site"
+  },
+  {
+   "path": "data/commission_meetings.json",
+   "bytes": 2005758,
+   "title": "All Commission meetings (compact)",
+   "source": "European Commission transparency log"
+  },
+  {
+   "path": "data/conflicts_summary.json",
+   "bytes": 57739,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/csv/commission_meetings.csv",
+   "bytes": 2342042,
+   "title": "Commission meetings with interest representatives",
+   "source": "European Commission transparency log"
+  },
+  {
+   "path": "data/csv/conflict_declarations.csv",
+   "bytes": 3605602,
+   "title": "Conflict-of-interest declarations per legislative file",
+   "source": "European Parliament (MEP declarations, Open Data)"
+  },
+  {
+   "path": "data/csv/declared_interest_items.csv",
+   "bytes": 1868514,
+   "title": "Every item read from the declarations of private interests, with its source line",
+   "source": "European Parliament (MEP declarations, Open Data)"
+  },
+  {
+   "path": "data/csv/declared_interests.csv",
+   "bytes": 126517,
+   "title": "Summary of each MEP's latest declaration of private interests",
+   "source": "European Parliament (MEP declarations, Open Data)"
+  },
+  {
+   "path": "data/csv/legislative_files.csv",
+   "bytes": 51630,
+   "title": "Legislative files named in declarations, with vote and meeting counts",
+   "source": "European Parliament (MEP declarations, Open Data); HowTheyVote.eu, ODbL 1.0"
+  },
+  {
+   "path": "data/csv/meps.csv",
+   "bytes": 84434,
+   "title": "MEPs of the 10th term with turnout, group loyalty and declaration counts",
+   "source": "European Parliament (MEP declarations, Open Data); HowTheyVote.eu, ODbL 1.0"
+  },
+  {
+   "path": "data/csv/organisations.csv",
+   "bytes": 4241105,
+   "title": "Registered organisations with declared money, staff and topic tags",
+   "source": "EU Transparency Register (self-declared, reuse with attribution)"
+  },
+  {
+   "path": "data/curated.json",
+   "bytes": 26177,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/dossier_index.json",
+   "bytes": 4762658,
+   "title": "Conflict-of-interest declarations (search index)",
+   "source": "European Parliament (MEP declarations, Open Data)"
+  },
+  {
+   "path": "data/ec_meetings_summary.json",
+   "bytes": 4407,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/external_sources.json",
+   "bytes": 861,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/files/index.json",
+   "bytes": 108133,
+   "title": "Index of legislative files",
+   "source": "European Parliament (MEP declarations, Open Data); HowTheyVote.eu, ODbL 1.0"
+  },
+  {
+   "path": "data/interests.json",
+   "bytes": 281306,
+   "title": "Declared-interest summary per MEP",
+   "source": "European Parliament (MEP declarations, Open Data)"
+  },
+  {
+   "path": "data/mep_index.json",
+   "bytes": 670597,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/mep_network.json",
+   "bytes": 247992,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/mep_network_meta.json",
+   "bytes": 13933,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/meps.json",
+   "bytes": 222859,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/org_extras.json",
+   "bytes": 10375105,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/org_mep_index.json",
+   "bytes": 1988340,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/organizations_browse.json",
+   "bytes": 16281904,
+   "title": "Organisations list used by the register browser",
+   "source": "EU Transparency Register (self-declared, reuse with attribution)"
+  },
+  {
+   "path": "data/organizations_graph.json",
+   "bytes": 25430,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/stats.json",
+   "bytes": 1467,
+   "title": "",
+   "source": ""
+  },
+  {
+   "path": "data/voting_summary.json",
+   "bytes": 6933,
+   "title": "Current-term turnout and group loyalty summary",
+   "source": "HowTheyVote.eu, ODbL 1.0"
+  },
+  {
+   "path": "data/files/",
+   "bytes": 2202647,
+   "files": 17,
+   "title": "Per-file declarations, main votes by group and Commission meetings, one file per year",
+   "source": "European Parliament (MEP declarations, Open Data); HowTheyVote.eu, ODbL 1.0; European Commission transparency log"
+  },
+  {
+   "path": "data/trackers/",
+   "bytes": 3402774,
+   "files": 11,
+   "title": "Topic trackers: organisations, money, meetings, member ties",
+   "source": "EU Transparency Register (self-declared, reuse with attribution); European Commission transparency log; European Parliament (MEP declarations, Open Data)"
+  },
+  {
+   "path": "data/mep/",
+   "bytes": 23483402,
+   "files": 747,
+   "title": "One profile per MEP",
+   "source": "European Parliament (MEP declarations, Open Data); HowTheyVote.eu, ODbL 1.0; Parltrack, ODbL 1.0"
+  },
+  {
+   "path": "data/org_finance/",
+   "bytes": 10567321,
+   "files": 97,
+   "title": "Register money fields per organisation, sharded by register id",
+   "source": "EU Transparency Register (self-declared, reuse with attribution)"
+  }
+ ]
+}

@@ -325,7 +325,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257064-2025-06-25-475372_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0259",
@@ -335,7 +336,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257064-2026-04-16-550335_pl.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0261",
@@ -345,20 +347,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257064-2026-04-14-549719_pl.pdf",
-      "votes": [
-        {
-          "date": "2026-03-26",
-          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
-          "url": "https://howtheyvote.eu/votes/189333",
-          "position": "AGAINST"
-        },
-        {
-          "date": "2026-03-26",
-          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
-          "url": "https://howtheyvote.eu/votes/189581",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     },
     {
       "procedure": "2025/0260",
@@ -368,20 +358,41 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257064-2026-04-14-549718_pl.pdf",
-      "votes": [
-        {
-          "date": "2026-03-26",
-          "title": "Non-application of customs duties on imports of certain goods",
-          "url": "https://howtheyvote.eu/votes/189313",
-          "position": "AGAINST"
-        },
-        {
-          "date": "2026-03-26",
-          "title": "Non-application of customs duties on imports of certain goods",
-          "url": "https://howtheyvote.eu/votes/189596",
-          "position": "FOR"
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 2
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Daniel PAWLOWIEC",
+          "Joanna PIATEK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub Tomasz KALUS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jakub Michał TALENT-DOMINIAK",
+          "Patryk GORSKI",
+          "Pawel USIADEK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "FIN TIME sp. z o.o."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:20+00:00",
+    "source_url": "https://parltrack.eu/mep/257064"
+  }
 }

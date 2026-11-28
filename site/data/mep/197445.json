@@ -365,7 +365,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2061",
@@ -382,7 +383,8 @@
           "url": "https://howtheyvote.eu/votes/182506",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0255",
@@ -392,7 +394,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2026-01-21-527052_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2239",
@@ -409,7 +412,29 @@
           "url": "https://howtheyvote.eu/votes/190564",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Julia WAGNER",
+          "Marton KOVACS",
+          "Michael TUKHSHER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "AGL WIRTSCHAFTSTREUHAND UND STEUERBERATUNG",
+          "THEKLA BAUWENS"
+        ]
+      }
+    ],
+    "updated": "2026-06-13T00:26:39+00:00",
+    "source_url": "https://parltrack.eu/mep/197445"
+  }
 }

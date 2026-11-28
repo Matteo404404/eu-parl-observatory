@@ -188,7 +188,37 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-118859-2026-02-18-535744_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Elise PEELER",
+          "Neil Saviour SMART COSTANTINO",
+          "Samuel BUTTIGIEG"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Christian FALZON",
+          "Francesca VELLA",
+          "Gordon PISANI",
+          "Norvin SPITERI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "NM Group Ltd."
+        ]
+      }
+    ],
+    "updated": "2026-04-29T00:31:19+00:00",
+    "source_url": "https://parltrack.eu/mep/118859"
+  }
 }

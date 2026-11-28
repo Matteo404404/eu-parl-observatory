@@ -371,7 +371,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0101",
@@ -388,7 +389,8 @@
           "url": "https://howtheyvote.eu/votes/184117",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2081",
@@ -398,7 +400,51 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-247735-2025-07-01-476096_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "LAURA CORRAL CORRAL",
+          "Miriam PARRALEJO GRACIA",
+          "Victor Patricio DONATE PAVON"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "AINA ARROM MAYOL",
+          "Francisco Javier GALLEGO AMADOR",
+          "Ignacio Santiago DEL OLMO TEJERINA",
+          "JOAN SERRA MINGOT",
+          "Maria Jesus GALLEGO ESTREMERA",
+          "Paula SENDÍN RODRIGUEZ"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Aida BUSQUET ESTANY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "RIBA VIDAL ABOGADOS SLP"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "RIBA VIDAL ABOGADOS SLP"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:24:05+00:00",
+    "source_url": "https://parltrack.eu/mep/247735"
+  }
 }

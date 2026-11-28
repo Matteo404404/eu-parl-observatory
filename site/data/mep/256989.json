@@ -277,5 +277,45 @@
     ],
     "paid_events": 1
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CHRISTINA ALEVYZAKI",
+          "Jesus MINCHON RODICIO",
+          "Maria TAHIR"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andreas CHARALAMPOUS",
+          "Anna PANTELI",
+          "Georgios MAZERIS",
+          "Georgios MOUZOURA",
+          "Giorgos PANAYI",
+          "Marios VRYONI",
+          "Savvas Sebastian DIAKOS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "AMPHIA SYSTEMS LTD",
+          "Angelos CHARALAMPOUS",
+          "Lellos P Dimitriadis Law Firm"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Leviosa Services Ltd"
+        ]
+      }
+    ],
+    "updated": "2026-05-21T00:30:09+00:00",
+    "source_url": "https://parltrack.eu/mep/256989"
+  }
 }

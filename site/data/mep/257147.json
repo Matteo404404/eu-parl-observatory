@@ -288,7 +288,8 @@
           "url": "https://howtheyvote.eu/votes/184172",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0419",
@@ -298,7 +299,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257147-2026-04-08-547854_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0550",
@@ -308,7 +310,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257147-2026-01-12-519260_it.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0074",
@@ -325,7 +328,8 @@
           "url": "https://howtheyvote.eu/votes/171425",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0167",
@@ -342,7 +346,49 @@
           "url": "https://howtheyvote.eu/votes/173686",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Giulio SALVATORE",
+          "Laura BOSIO",
+          "Manuela MORASSUT"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Luca PEJRONA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Erika BAGATIN",
+          "Francesco VALERI",
+          "Luigi PITTON",
+          "Mario BORANGA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Rossano CATTIVELLO"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Isabella Antonia SANTINI"
+        ]
+      }
+    ],
+    "updated": "2026-06-03T00:25:14+00:00",
+    "source_url": "https://parltrack.eu/mep/257147"
+  }
 }

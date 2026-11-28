@@ -207,5 +207,47 @@
     ],
     "paid_events": 2
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Nadja Sophie FASSER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Christian MEERAUS",
+          "Herwig KAHLER",
+          "Jurgen ANGERER",
+          "Kerstin Elisabeth KÖNIG",
+          "Rosemarie BRANDL",
+          "Verena Maria KOECK"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "Georg EUSTACCHIO",
+          "Peter KROTKY"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Birgit MAG EICHBERGER"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "WTG Dr. Reinold - Mag. Veith Steuerberatungs GmbH"
+        ]
+      }
+    ],
+    "updated": "2026-05-02T00:29:48+00:00",
+    "source_url": "https://parltrack.eu/mep/38511"
+  }
 }

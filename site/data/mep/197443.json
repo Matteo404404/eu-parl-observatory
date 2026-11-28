@@ -253,7 +253,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197443-2026-05-27-560224_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0102",
@@ -276,7 +277,8 @@
           "url": "https://howtheyvote.eu/votes/183244",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0404",
@@ -286,7 +288,36 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197443-2026-04-23-549507_de.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CHRISTIAN ZÖRNER",
+          "DINA LEVINSON",
+          "Jakub SNOP",
+          "MATTHIAS MICHAEL HITZLER"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Kristina MAECHTLE",
+          "VIVIANE SOPHIA KNABE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ARMIN FISCHER"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:46+00:00",
+    "source_url": "https://parltrack.eu/mep/197443"
+  }
 }

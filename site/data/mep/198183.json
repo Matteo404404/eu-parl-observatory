@@ -194,5 +194,32 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andreea-Dorina TANASESCU",
+          "Horia BLIDAR"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Daniel-Mihai CONSTANTINESCU",
+          "Florin PETRE",
+          "Ramona Madalina ENE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "EXFIN 2000"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:25:23+00:00",
+    "source_url": "https://parltrack.eu/mep/198183"
+  }
 }

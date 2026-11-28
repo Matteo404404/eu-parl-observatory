@@ -390,7 +390,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0039",
@@ -413,7 +414,8 @@
           "url": "https://howtheyvote.eu/votes/178285",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0376",
@@ -423,14 +425,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256850-2025-03-12-447051_en.pdf",
-      "votes": [
-        {
-          "date": "2024-03-13",
-          "title": "Amending the Directive on alternative dispute resolution for consumer disputes",
-          "url": "https://howtheyvote.eu/votes/166083",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2025/0096",
@@ -440,7 +436,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256850-2025-08-27-487964_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0284",
@@ -457,7 +454,8 @@
           "url": "https://howtheyvote.eu/votes/178472",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0129",
@@ -474,7 +472,8 @@
           "url": "https://howtheyvote.eu/votes/178147",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2119",
@@ -491,7 +490,8 @@
           "url": "https://howtheyvote.eu/votes/179816",
           "position": null
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0311",
@@ -508,7 +508,40 @@
           "url": "https://howtheyvote.eu/votes/184174",
           "position": null
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Antonino ARLACCHI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gabriela SEDLACKOVA",
+          "Lynn TOURKI",
+          "Matyas FUCIK"
+        ]
+      },
+      {
+        "type": "Service providers",
+        "names": [
+          "Lukas VAVERKA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Irena KEMENY"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:18+00:00",
+    "source_url": "https://parltrack.eu/mep/256850"
+  }
 }

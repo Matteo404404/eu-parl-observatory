@@ -362,7 +362,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2013/0072",
@@ -372,7 +373,8 @@
       "role": "member negotiation interinstitutional",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2026-02-05-531823_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0420",
@@ -382,7 +384,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2026-04-09-548066_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0096",
@@ -392,7 +395,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2025-11-04-503812_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0448",
@@ -402,7 +406,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2024-09-17-398001_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0399",
@@ -412,7 +417,36 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2026-03-17-542508_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andreea-Narcisa BUDUCA",
+          "Iolanda Marlena BADILITA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Cornel-Luis BOTEA",
+          "Cristina POPA",
+          "George Cristian CALUGARU",
+          "Ramona Oana COLTUNEAC"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SC EXPERT SOLUTIONS COMPANY"
+        ]
+      }
+    ],
+    "updated": "2026-04-30T00:24:02+00:00",
+    "source_url": "https://parltrack.eu/mep/257117"
+  }
 }

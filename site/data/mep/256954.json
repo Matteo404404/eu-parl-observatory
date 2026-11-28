@@ -193,5 +193,37 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andreas PANAGOPOULOS",
+          "Dimitrios GERASOUDIS"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Ilias TRIANTAFYLLOS",
+          "Vasileios KYRITSIS"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "WIZY AGENCY SINGLE MEMBER P.C."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "D. & K. ACCOUNTANTS O.E."
+        ]
+      }
+    ],
+    "updated": "2026-04-02T00:28:27+00:00",
+    "source_url": "https://parltrack.eu/mep/256954"
+  }
 }

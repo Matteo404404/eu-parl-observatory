@@ -502,7 +502,8 @@
           "url": "https://howtheyvote.eu/votes/186401",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -512,7 +513,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256919-2026-03-13-540904_fr.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2142",
@@ -529,7 +531,8 @@
           "url": "https://howtheyvote.eu/votes/182510",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2142",
@@ -546,7 +549,29 @@
           "url": "https://howtheyvote.eu/votes/182510",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Lorraine Marie Christine Anh-Lan-Huong DANG-VU",
+          "Noëlle Marie Edmée BENOIST"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Augustin Louis Marie-Joseph TERNYNCK",
+          "MARÍA CARPINTERO LANCHO",
+          "Sixtine Marie Louise DUFAY"
+        ]
+      }
+    ],
+    "updated": "2026-05-18T00:26:37+00:00",
+    "source_url": "https://parltrack.eu/mep/256919"
+  }
 }

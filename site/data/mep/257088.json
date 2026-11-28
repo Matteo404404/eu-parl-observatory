@@ -445,7 +445,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257088-2026-01-28-528966_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -455,7 +456,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257088-2026-03-26-528964_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0555",
@@ -465,7 +467,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257088-2026-01-06-521645_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2077",
@@ -482,7 +485,8 @@
           "url": "https://howtheyvote.eu/votes/172158",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2127",
@@ -499,7 +503,8 @@
           "url": "https://howtheyvote.eu/votes/192528",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0726",
@@ -516,7 +521,8 @@
           "url": "https://howtheyvote.eu/votes/192430",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0090",
@@ -533,7 +539,8 @@
           "url": "https://howtheyvote.eu/votes/180954",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2012/0231",
@@ -550,7 +557,8 @@
           "url": "https://howtheyvote.eu/votes/178386",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0066",
@@ -567,7 +575,8 @@
           "url": "https://howtheyvote.eu/votes/178385",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0449",
@@ -577,7 +586,39 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257088-2025-07-23-484489_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Eva Cecilia Johanna EMILSSON",
+          "Hedda Matilda FREDMARK",
+          "IDA MARIA LIMBÄCK",
+          "Joel Mattias GÖTHBERG",
+          "LARS TOBIAS ÖHGREN JOHANSSON",
+          "Lina Linnea HAMMARSTRÖM",
+          "Linnea Eva Sofia ENGLUND DAVIDSSON",
+          "Lisen Anna Maria BOSTRÖM",
+          "Matilda Gry SJÖLIN SKOG",
+          "Miguel Eduardo LARGO VERGARA",
+          "Mimmi Åsa Charlotta ODIN EKMAN",
+          "Moa Elin Ellinor JOHANSSON",
+          "Muna MOHAMUD AHMED",
+          "Per Johan HILMERSSON",
+          "Sam Damian FAKHRAIE ARDEKANI",
+          "Sara Margareta ÅBERG",
+          "Shaho Pishko SHAMSI",
+          "Shiva SAMADI",
+          "Tamar KHATCHADOURIAN",
+          "Zeynep Dilek KARASIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:25:02+00:00",
+    "source_url": "https://parltrack.eu/mep/257088"
+  }
 }

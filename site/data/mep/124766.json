@@ -492,7 +492,8 @@
           "url": "https://howtheyvote.eu/votes/182511",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0847",
@@ -502,7 +503,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124766-2026-03-16-541355_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -512,7 +514,8 @@
       "role": "rapporteur opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124766-2026-02-26-538017_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2216",
@@ -522,7 +525,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124766-2026-02-23-536439_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0258",
@@ -539,7 +543,8 @@
           "url": "https://howtheyvote.eu/votes/172102",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -556,7 +561,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2073",
@@ -573,7 +579,8 @@
           "url": "https://howtheyvote.eu/votes/189210",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2212",
@@ -583,7 +590,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124766-2026-03-16-541359_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2110",
@@ -600,7 +608,8 @@
           "url": "https://howtheyvote.eu/votes/186518",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2022/0184",
@@ -623,7 +632,37 @@
           "url": "https://howtheyvote.eu/votes/178424",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Dovile SUKYTE",
+          "Ieva SINKEVICIUTE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Arturas EINIKIS",
+          "Jurate LEVICKIENE",
+          "Raimondas SAVICKAS",
+          "Rytis MASILIONIS",
+          "Vilius KASATKINAS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "UAB Easyway.LT"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:23:46+00:00",
+    "source_url": "https://parltrack.eu/mep/124766"
+  }
 }

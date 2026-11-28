@@ -129,5 +129,31 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Andreea-Snejana NAIDAN",
+          "Daniela MICU",
+          "Nicolaie MOLDOVAN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Mihai Dan COSER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ICO GLIGA EXPERT"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:28:29+00:00",
+    "source_url": "https://parltrack.eu/mep/197646"
+  }
 }

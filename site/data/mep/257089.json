@@ -371,7 +371,8 @@
           "url": "https://howtheyvote.eu/votes/190026",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0187",
@@ -388,7 +389,8 @@
           "url": "https://howtheyvote.eu/votes/173708",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0315",
@@ -405,7 +407,8 @@
           "url": "https://howtheyvote.eu/votes/177650",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0008",
@@ -415,14 +418,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257089-2024-12-10-423117_en.pdf",
-      "votes": [
-        {
-          "date": "2024-04-24",
-          "title": "Statistics on population and housing",
-          "url": "https://howtheyvote.eu/votes/168469",
-          "position": null
-        }
-      ]
+      "votes": [],
+      "earlier_votes": 1
     },
     {
       "procedure": "2024/0305",
@@ -439,7 +436,8 @@
           "url": "https://howtheyvote.eu/votes/183058",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2050",
@@ -449,7 +447,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257089-2025-06-04-469734_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0145",
@@ -466,7 +465,8 @@
           "url": "https://howtheyvote.eu/votes/190098",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0156",
@@ -483,7 +483,23 @@
           "url": "https://howtheyvote.eu/votes/189930",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Anna Magdalena RUUTH",
+          "Natalie Terese TEGELBERG",
+          "Robert Karl Edgar VICKSTROEM",
+          "Wictor Nils Wilhelm WALLENIUS"
+        ]
+      }
+    ],
+    "updated": "2026-06-04T00:32:13+00:00",
+    "source_url": "https://parltrack.eu/mep/257089"
+  }
 }

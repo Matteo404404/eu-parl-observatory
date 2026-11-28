@@ -413,7 +413,8 @@
           "url": "https://howtheyvote.eu/votes/190847",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0260",
@@ -436,7 +437,8 @@
           "url": "https://howtheyvote.eu/votes/192473",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0260",
@@ -459,7 +461,34 @@
           "url": "https://howtheyvote.eu/votes/192473",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Catalina PAUNE",
+          "Nelson TANTI",
+          "Raluca-Elena DUVAL"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Mirela ANGHEL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "CAB IN POPESCU MIOARA LUMINITA"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:21+00:00",
+    "source_url": "https://parltrack.eu/mep/197653"
+  }
 }

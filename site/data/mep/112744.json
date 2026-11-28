@@ -506,7 +506,8 @@
           "url": "https://howtheyvote.eu/votes/183397",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2110",
@@ -523,7 +524,8 @@
           "url": "https://howtheyvote.eu/votes/186518",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2119",
@@ -540,7 +542,8 @@
           "url": "https://howtheyvote.eu/votes/184426",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/0078",
@@ -550,7 +553,39 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-112744-2026-05-19-559076_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "EDO KATANIC"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Gloria MAGE GOSPIC",
+          "Srdan SUBOTIC"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "KLIK INFORMACIJSKE TEHNOLOGIJE D.O.O"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GENIA d.o.o."
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:28:26+00:00",
+    "source_url": "https://parltrack.eu/mep/112744"
+  }
 }

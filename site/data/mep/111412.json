@@ -494,7 +494,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0085",
@@ -511,7 +512,8 @@
           "url": "https://howtheyvote.eu/votes/178702",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0221",
@@ -521,7 +523,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-111412-2026-02-23-536288_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0084",
@@ -538,7 +541,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0264",
@@ -548,7 +552,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-111412-2026-03-11-540695_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0239",
@@ -558,7 +563,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-111412-2025-12-09-516153_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0301",
@@ -568,7 +574,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-111412-2025-03-17-448334_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2095",
@@ -585,7 +592,8 @@
           "url": "https://howtheyvote.eu/votes/184393",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0073",
@@ -602,7 +610,8 @@
           "url": "https://howtheyvote.eu/votes/189916",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2077",
@@ -619,7 +628,8 @@
           "url": "https://howtheyvote.eu/votes/172158",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2088",
@@ -636,7 +646,8 @@
           "url": "https://howtheyvote.eu/votes/183021",
           "position": "DID_NOT_VOTE"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2258",
@@ -646,7 +657,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-111412-2026-02-03-483629_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2024",
@@ -656,7 +668,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-111412-2026-03-17-542509_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2026/2024",
@@ -666,7 +679,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-111412-2026-04-23-552043_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0394",
@@ -676,7 +690,44 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-111412-2026-05-22-559812_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "ASTA CHRISTENSEN OTTO",
+          "CHRISTINE SIDENIUS",
+          "ELLEN TANDERUP PETERSEN",
+          "Hedvig Elisabeth SVEISTRUP",
+          "Jenny Maria JØRGENSEN",
+          "Juliane Bonnemose POULSEN",
+          "LUKAS OLIVER RASTOVIC",
+          "Malte Frøslee IBSEN",
+          "Marjolaine BLONDEAU",
+          "Ornella Kiuvu-Miezi BRESCHEL",
+          "Rikke LAURITSEN",
+          "Simon Fjordvang BRENØE-JENSEN"
+        ]
+      },
+      {
+        "type": "Local assistants (shared)",
+        "names": [
+          "IDA Haubart LUND-LARSEN",
+          "Sanni ALLENTOFT-LARSEN"
+        ]
+      },
+      {
+        "type": "Paying agents (shared)",
+        "names": [
+          "ADVOKATERNE NP 26 I/S"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:29:05+00:00",
+    "source_url": "https://parltrack.eu/mep/111412"
+  }
 }

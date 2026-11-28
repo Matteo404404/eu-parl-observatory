@@ -442,7 +442,36 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197840-2026-05-06-555729_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Ieva TVARIJONAVIČIŪTĖ",
+          "Julija RAVAITYTE",
+          "Jurate MOCKUVIENE",
+          "Justina SAVICKAITE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jurga GIRDZIJAUSKIENE",
+          "Virginija SAVINCE"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "UAB Gaudera"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:26:27+00:00",
+    "source_url": "https://parltrack.eu/mep/197840"
+  }
 }

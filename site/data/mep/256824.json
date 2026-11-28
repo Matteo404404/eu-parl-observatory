@@ -358,7 +358,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256824-2025-11-07-504641_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2088",
@@ -375,7 +376,8 @@
           "url": "https://howtheyvote.eu/votes/183021",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0177",
@@ -385,7 +387,23 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256824-2025-07-19-483643_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Alexandra PETALOTI",
+          "ELENI VALNARI",
+          "Nikolaos PAPAZOGLOU",
+          "Themistoklis CHOLERIDIS"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:27:19+00:00",
+    "source_url": "https://parltrack.eu/mep/256824"
+  }
 }

@@ -181,5 +181,59 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Assistants to the vice-presidency",
+        "names": [
+          "Federico MORI"
+        ]
+      },
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "CATERINA COGNINI",
+          "CLAUDIA CONTE",
+          "Lucia PARRUCCI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Carla MARCHIONNA",
+          "Emiliano CIPOLLA",
+          "Marco MONGIELLO",
+          "OLEKSANDR LAZUKA",
+          "SILVIA DRAGONI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Andrea PONTECORVO",
+          "Antonio CHIAPPETTA",
+          "Ciro IACOVELLI",
+          "Emilio COLANGELO",
+          "Fabio CAPUTO",
+          "Gianni CORDISCO",
+          "Marco CAZZORLA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "QUORUM S.R.L."
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Bruno CALZIA"
+        ]
+      }
+    ],
+    "updated": "2026-02-04T00:31:08+00:00",
+    "source_url": "https://parltrack.eu/mep/124846"
+  }
 }

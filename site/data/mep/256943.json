@@ -303,7 +303,8 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0176",
@@ -326,7 +327,8 @@
           "url": "https://howtheyvote.eu/votes/170621",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2060",
@@ -343,7 +345,8 @@
           "url": "https://howtheyvote.eu/votes/181520",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2085",
@@ -360,7 +363,8 @@
           "url": "https://howtheyvote.eu/votes/183124",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2057",
@@ -377,7 +381,34 @@
           "url": "https://howtheyvote.eu/votes/171157",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "ANGELIKI PSYCHOGYIOU",
+          "DIONYSIOS RIGANAS",
+          "VASILIKI MITROPOULOU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Fay KYRIAKOPOULOU"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "GEORGIOS MPOUKIS KAI SYNERGATES IKE"
+        ]
+      }
+    ],
+    "updated": "2026-05-28T00:44:13+00:00",
+    "source_url": "https://parltrack.eu/mep/256943"
+  }
 }

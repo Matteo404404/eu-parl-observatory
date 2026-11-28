@@ -136,5 +136,24 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Arno Wilhelm Daniel MEUSER",
+          "Jonathan Noël RUDOLPH"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2025-03-27T00:23:13+00:00",
+    "source_url": "https://parltrack.eu/mep/197481"
+  }
 }

@@ -473,7 +473,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124784-2025-11-12-506889_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0148",
@@ -490,7 +491,37 @@
           "url": "https://howtheyvote.eu/votes/177061",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Cornel Daniel NEDELCU",
+          "Răzvan LUPULESCU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Adriana HALICI",
+          "Alexandru Gabriel MITREA",
+          "Andreea CUCU",
+          "Iulian-Marian SERBAN",
+          "Jan MISIR"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "S.C.NICOL M SRL"
+        ]
+      }
+    ],
+    "updated": "2026-04-29T00:31:45+00:00",
+    "source_url": "https://parltrack.eu/mep/124784"
+  }
 }

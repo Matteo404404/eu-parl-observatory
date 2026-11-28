@@ -240,5 +240,46 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Beata KRAWIEC",
+          "EWA JULIA MALAGA",
+          "Pawel RYGALSKI"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Jakub KARWANSKI",
+          "Maciej Pawel JELENSKI"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Jan Paweł RYSINSKI",
+          "Patrycja TOCKA",
+          "Piotr WARDZALA"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Lukasz STANIEK"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Pawel JAROMIN"
+        ]
+      }
+    ],
+    "updated": "2026-06-12T00:27:17+00:00",
+    "source_url": "https://parltrack.eu/mep/257082"
+  }
 }

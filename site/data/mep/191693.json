@@ -424,7 +424,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2026-01-21-526942_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0240",
@@ -434,7 +435,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2025-12-17-518059_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0021",
@@ -451,7 +453,8 @@
           "url": "https://howtheyvote.eu/votes/176844",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0214",
@@ -468,7 +471,8 @@
           "url": "https://howtheyvote.eu/votes/171138",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/0027",
@@ -491,7 +495,8 @@
           "url": "https://howtheyvote.eu/votes/176688",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0237",
@@ -501,7 +506,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2026-01-21-527122_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0413",
@@ -518,7 +524,34 @@
           "url": "https://howtheyvote.eu/votes/179804",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jere Henrik Mikael NUUTINEN",
+          "Panu Veikko LITMANEN",
+          "Taru Liisa Johanna JOKINEN"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Toni VILJAMAA"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "TILIPYORA OY"
+        ]
+      }
+    ],
+    "updated": "2026-04-25T00:27:52+00:00",
+    "source_url": "https://parltrack.eu/mep/191693"
+  }
 }

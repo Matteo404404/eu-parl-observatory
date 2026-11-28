@@ -492,7 +492,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2026-03-17-542471_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0524",
@@ -527,7 +528,8 @@
           "url": "https://howtheyvote.eu/votes/184394",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0040",
@@ -544,7 +546,8 @@
           "url": "https://howtheyvote.eu/votes/181522",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2146",
@@ -561,7 +564,8 @@
           "url": "https://howtheyvote.eu/votes/190656",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0210",
@@ -584,7 +588,8 @@
           "url": "https://howtheyvote.eu/votes/181633",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2246",
@@ -601,7 +606,8 @@
           "url": "https://howtheyvote.eu/votes/191239",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0361",
@@ -611,7 +617,8 @@
       "role": "rapporteur",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2026-01-29-529260_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2110",
@@ -628,7 +635,8 @@
           "url": "https://howtheyvote.eu/votes/173801",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0236",
@@ -651,7 +659,8 @@
           "url": "https://howtheyvote.eu/votes/182509",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0405",
@@ -661,7 +670,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2026-03-11-540583_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2021",
@@ -690,7 +700,8 @@
           "url": "https://howtheyvote.eu/votes/179934",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2024/2020",
@@ -707,7 +718,8 @@
           "url": "https://howtheyvote.eu/votes/175116",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2147",
@@ -724,7 +736,8 @@
           "url": "https://howtheyvote.eu/votes/190183",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0408",
@@ -741,7 +754,31 @@
           "url": "https://howtheyvote.eu/votes/190096",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Damajanti Prisca Andini VAN DEN HEUVEL",
+          "Diyar Ali Abdelaziz SALIH",
+          "Hessel ROOIJAKKERS",
+          "Joep Willem BRESSER",
+          "MARGOT VRIJHOEVEN",
+          "Puck Anne WAGEMAKER",
+          "Siri DE VRIJER",
+          "Sjirk Eildert BRUINSMA",
+          "Stefan DE KONING",
+          "Stijn Willem Jan TER HEERDT",
+          "Sylvia Jacoba Johanna HEERBAART",
+          "Thomas HERDER"
+        ]
+      }
+    ],
+    "updated": "2026-05-24T00:29:15+00:00",
+    "source_url": "https://parltrack.eu/mep/96940"
+  }
 }

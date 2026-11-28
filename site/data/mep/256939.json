@@ -234,5 +234,45 @@
     ],
     "paid_events": 7
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Elmar Richard WIDDER",
+          "Milos MILOSEVIC",
+          "Victoria Leokardia KAMP"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Judith Ildiko BENDA"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Fuat AKER",
+          "Mark KRIPPNER",
+          "Thomas WEBER"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "People Like Us GmbH"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BKS partners. GmbH (former BHSK GmbH)"
+        ]
+      }
+    ],
+    "updated": "2026-05-23T00:45:06+00:00",
+    "source_url": "https://parltrack.eu/mep/256939"
+  }
 }

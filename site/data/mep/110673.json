@@ -332,7 +332,8 @@
           "url": "https://howtheyvote.eu/votes/178336",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0810",
@@ -342,7 +343,8 @@
       "role": "rapporteur shadow report",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-110673-2026-04-16-550157_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0900",
@@ -359,7 +361,8 @@
           "url": "https://howtheyvote.eu/votes/191581",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2195",
@@ -376,7 +379,8 @@
           "url": "https://howtheyvote.eu/votes/181343",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2023/0371",
@@ -393,7 +397,22 @@
           "url": "https://howtheyvote.eu/votes/179213",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Jose Eduardo BAPTISTA VIEIRA",
+          "JÚLIO AFONSO SAMPAIO E VENTURA",
+          "Luis MESQUITA"
+        ]
+      }
+    ],
+    "updated": "2026-05-20T00:31:56+00:00",
+    "source_url": "https://parltrack.eu/mep/110673"
+  }
 }

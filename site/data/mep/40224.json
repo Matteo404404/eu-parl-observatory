@@ -247,7 +247,8 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40224-2026-01-21-527055_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0045",
@@ -282,7 +283,50 @@
           "url": "https://howtheyvote.eu/votes/182614",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Maria OLARU"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Adriana-Bianca RAIU"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Corina Petruta STANILA",
+          "Daniel Aurelian UNGUREANU",
+          "Gabriel BARTIC",
+          "Ionela LUNGU",
+          "Lucian-Aurel PURCAREANU"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "CREATORII DE CONTINUT SRL",
+          "EUROPEAN BUSINESS ENVIRONMENT",
+          "SEROXY 23 SRL"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "SC EXPERT SOLUTIONS COMPANY"
+        ]
+      }
+    ],
+    "updated": "2026-06-11T00:23:09+00:00",
+    "source_url": "https://parltrack.eu/mep/40224"
+  }
 }

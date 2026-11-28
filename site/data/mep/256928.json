@@ -187,5 +187,39 @@
     ],
     "paid_events": 4
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Bernadette Therese CONRADS",
+          "Mark SCHULTE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Carsten Fernandez GUELBENZU",
+          "Dagmar STANGLMAIER",
+          "Daniel Dominic FALTER"
+        ]
+      },
+      {
+        "type": "Specialised service providers",
+        "names": [
+          "Oliver Edgar FLESCH",
+          "TANNWALD MEDIA UG"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "BSL Muldental Steuerberatungsgesellschaft"
+        ]
+      }
+    ],
+    "updated": "2026-06-01T01:00:02+00:00",
+    "source_url": "https://parltrack.eu/mep/256928"
+  }
 }

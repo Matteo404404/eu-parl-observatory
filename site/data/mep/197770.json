@@ -404,7 +404,8 @@
           "url": "https://howtheyvote.eu/votes/191240",
           "position": "AGAINST"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0207",
@@ -421,7 +422,8 @@
           "url": "https://howtheyvote.eu/votes/190027",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/0394",
@@ -431,7 +433,41 @@
       "role": "rapporteur shadow opinion",
       "aware": false,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197770-2026-03-17-542461_en.pdf",
-      "votes": []
+      "votes": [],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Marketa KREJCI",
+          "Sára PETRECHOVÁ"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Tomas ADAMEC"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Albert VRZGULA",
+          "Andreas RUSNAK",
+          "Ladislav HEGYI"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ADP audit tax accounting s.r.o."
+        ]
+      }
+    ],
+    "updated": "2026-06-11T00:26:15+00:00",
+    "source_url": "https://parltrack.eu/mep/197770"
+  }
 }

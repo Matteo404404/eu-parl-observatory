@@ -426,7 +426,8 @@
           "url": "https://howtheyvote.eu/votes/178767",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     },
     {
       "procedure": "2025/2144",
@@ -443,7 +444,34 @@
           "url": "https://howtheyvote.eu/votes/186092",
           "position": "FOR"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Karl Robert LAUSMA",
+          "Ott KEERBERG",
+          "Sirle ROSENFELDT - KOOP"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Lennart KÄÄMER"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "Arvestak OU"
+        ]
+      }
+    ],
+    "updated": "2026-05-22T00:34:29+00:00",
+    "source_url": "https://parltrack.eu/mep/204449"
+  }
 }

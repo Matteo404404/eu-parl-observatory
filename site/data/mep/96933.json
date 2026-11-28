@@ -129,5 +129,38 @@
     "attendance": [],
     "paid_events": 0
   },
-  "declared_file_votes": []
+  "declared_file_votes": [],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Nejc BRENCE",
+          "Peter SUHEL",
+          "Petra SKRINJAR",
+          "Polona KEK"
+        ]
+      },
+      {
+        "type": "Accredited assistants (shared)",
+        "names": [
+          "Dominik STRAKL"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Nina Margarete MENART"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "ZDENKO VELE SP"
+        ]
+      }
+    ],
+    "updated": "2026-06-02T01:03:34+00:00",
+    "source_url": "https://parltrack.eu/mep/96933"
+  }
 }

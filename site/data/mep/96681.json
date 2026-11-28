@@ -212,7 +212,36 @@
           "url": "https://howtheyvote.eu/votes/192536",
           "position": "ABSTENTION"
         }
-      ]
+      ],
+      "earlier_votes": 0
     }
-  ]
+  ],
+  "assistants": {
+    "groups": [
+      {
+        "type": "Accredited assistants",
+        "names": [
+          "Lukas LIKAS",
+          "Vilma GABALYTE"
+        ]
+      },
+      {
+        "type": "Local assistants",
+        "names": [
+          "Arunas LIMANTAS",
+          "Lina SALTIENE",
+          "Rimantas KAIRELIS",
+          "Sarunas VASKYS"
+        ]
+      },
+      {
+        "type": "Paying agents",
+        "names": [
+          "UAB FINANSININKU GRUPE"
+        ]
+      }
+    ],
+    "updated": "2026-06-15T00:24:08+00:00",
+    "source_url": "https://parltrack.eu/mep/96681"
+  }
 }
