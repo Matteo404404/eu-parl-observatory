@@ -1,0 +1,76 @@
+Access requests for sources that refuse scripted requests
+=========================================================
+
+Two drafts the project owner can send. Nothing has been sent. Fill in the
+bracketed parts before sending. Checked on 2026-11-28: both sites answer
+HTTP 403 to non-browser clients, including one that names itself and links
+to its public source code.
+
+Before sending, check whether a contact form or open-data address is listed
+on each site; the addresses below are placeholders, not verified contacts.
+
+
+1. European Parliament (MEP meetings with interest representatives)
+-------------------------------------------------------------------
+
+To: [European Parliament Open Data / web team contact]
+Subject: Machine access to MEPs' declared meetings with interest representatives
+
+Dear Open Data team,
+
+I maintain the EU Parliament Observatory, an independent, non-commercial
+civic project that republishes official transparency data with links back to
+the Parliament's own pages:
+https://matteo404404.github.io/eu-parl-observatory/
+The code is public: https://github.com/Matteo404404/transparent-scrape
+
+I would like to show, on each MEP's profile, the meetings with interest
+representatives that MEPs publish on their Parliament pages under Rule 11.
+Requests from our tool to the "past meetings" pages, including the paged view
+at /meps/standalone-views/en/loadmore-meetings, receive HTTP 403.
+
+Could you tell me whether one of these is possible?
+1. These meetings published as a dataset or an endpoint of the Open Data API
+   (data.europarl.europa.eu), which would be our preferred route.
+2. Access for our client, which identifies itself as
+   "transparent-scrape/0.3 (+https://github.com/Matteo404404/transparent-scrape)",
+   at no more than one request per second, outside peak hours if you prefer.
+
+We cache every page and only fetch new pages once a week. We follow robots.txt
+and will stop at once if asked.
+
+Thank you for your time.
+Kind regards,
+[Name]
+[Role, project]
+[Contact address]
+
+
+2. Authority for European Political Parties and European Political Foundations (APPF)
+-------------------------------------------------------------------------------------
+
+To: [APPF contact]
+Subject: Scripted download of the published contributions and donations tables
+
+Dear APPF team,
+
+I maintain the EU Parliament Observatory, an independent, non-commercial
+civic project that republishes official data on European political parties'
+funding, with links to your page
+https://www.appf.europa.eu/en/donations-and-contributions
+The code is public: https://github.com/Matteo404404/transparent-scrape
+
+Our tool downloads the yearly XLSX tables (for example
+/telastatic/cmsdata/311350/2026_PARTIES_Donations-table_2026-10-19.xlsx), but
+since 2026 requests from it receive HTTP 403.
+
+Could you allow our client, which identifies itself as
+"transparent-scrape/0.3 (+https://github.com/Matteo404404/transparent-scrape)",
+to download these files? It fetches a handful of files a few times a year, one
+at a time. Alternatively, a stable link to the latest tables would also help.
+
+Thank you for publishing this data.
+Kind regards,
+[Name]
+[Role, project]
+[Contact address]

@@ -115,6 +115,12 @@ Current-term roll-call turnout and votes with or against the political group maj
 
 Status 2026-11-28: not collected. The EP CDN answers HTTP 403 to non-browser clients on these pages, and the batch stops instead of disguising its client. Profiles say "not collected yet".
 
+Official alternative checked 2026-11-28: the EP Open Data API (data.europarl.europa.eu/api/v2) has an /events endpoint for parliamentary activities but no endpoint or vocabulary for meetings with interest representatives was found, and the EU open data portal lists no such EP dataset. Until access is granted, pages saved by hand in a browser can be imported:
+
+    tscrape ep-meetings import path/to/saved-pages --out data
+
+Each saved file must contain the MEP id (any EP page does) or start with it in the file name. A saved full page holds only the meetings shown on screen, so press "load more" until all are listed before saving. The same route exists for APPF spreadsheets: `tscrape appf import FILE --year YYYY --out data`. Draft access requests: docs/access-requests.txt.
+
 ---
 
 ## Parltrack
