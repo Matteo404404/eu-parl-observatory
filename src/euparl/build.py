@@ -56,7 +56,8 @@ from euparl.triangulate import (
 def _write_json(path: Path, obj: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=2)
+        # compact: GitHub Pages serves these files to readers' browsers
+        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def write_org_finance_shards(payload: dict) -> None:
@@ -73,18 +74,48 @@ def write_org_finance_shards(payload: dict) -> None:
             json.dump({"source": payload.get("source"), "by_register_id": rows}, f, ensure_ascii=False, separators=(",", ":"))
 
 
+def write_org_shards(browse: list[dict], extras: dict[str, dict], org_mep_index: dict) -> None:
+    """Organisation page data, one file per last two digits of the register id."""
+    out_dir = SITE_DATA / "org"
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    out_dir.mkdir(parents=True)
+    linked = org_mep_index.get("by_register_id") or {}
+    shards: dict[str, dict] = {}
+    for row in browse:
+        rid = row["register_id"]
+        extra = extras.get(rid) or {}
+        shards.setdefault(rid[-2:], {})[rid] = {
+            **row,
+            "interests": extra.get("interests") or row.get("interests") or [],
+            "accredited": extra.get("accredited") or [],
+            "ec_meetings": extra.get("ec_meetings") or [],
+            "meps": (linked.get(rid) or {}).get("meps") or [],
+        }
+    for key, rows in shards.items():
+        _write_json(out_dir / f"{key}.json", {"by_register_id": rows})
+
+
+PAGES = (
+    "", "meps.html", "orgs.html", "files.html", "declarations.html", "interests.html", "trackers.html",
+    "meetings.html", "money.html", "votes.html", "groups.html", "network.html", "data.html",
+    "methodology.html", "changes.html",
+)
+
+
 def write_site_seo(conflicts_summary: dict) -> None:
-    """sitemap + robots for GitHub Pages (hash URLs for top dossiers)."""
+    """sitemap + robots for GitHub Pages: every page plus the most declared legislative files."""
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     urls = [
-        f"  <url><loc>{SITE_URL}/</loc><lastmod>{today}</lastmod>"
-        "<changefreq>weekly</changefreq><priority>1.0</priority></url>"
+        f"  <url><loc>{SITE_URL}/{page}</loc><lastmod>{today}</lastmod>"
+        f"<changefreq>weekly</changefreq><priority>{'1.0' if not page else '0.8'}</priority></url>"
+        for page in PAGES
     ]
     for row in (conflicts_summary.get("top_procedures") or [])[:80]:
         proc = (row.get("procedure") or "").strip()
         if not proc:
             continue
-        loc = f"{SITE_URL}/#procedure/{quote(proc, safe='')}"
+        loc = f"{SITE_URL}/files.html?f={quote(proc, safe='')}"
         urls.append(
             f"  <url><loc>{loc}</loc><lastmod>{today}</lastmod>"
             "<changefreq>monthly</changefreq><priority>0.6</priority></url>"
@@ -454,7 +485,7 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
         _write_json(SITE_DATA / "appf_funding.json", appf_payload)
     if ec_payload:
         _write_json(SITE_DATA / "ec_meetings_summary.json", ec_payload)
-    _write_json(SITE_DATA / "org_extras.json", org_extras)
+    (SITE_DATA / "org_extras.json").unlink(missing_ok=True)  # replaced by the org/ shards
     write_org_finance_shards(build_org_finance(lobby_payload.get("organizations") or []))
     if voting_summary:
         _write_json(
@@ -535,7 +566,20 @@ def build_site(*, enrich_meps: bool = False, mep_limit: int | None = None) -> No
         }
         for o in lobby_payload["organizations"]
     ]
-    _write_json(SITE_DATA / "organizations_browse.json", browse)
+    write_org_shards(browse, extras_lookup, org_mep_index)
+    links_by_org = org_mep_index.get("by_register_id") or {}
+    # the list page needs only what it filters and sorts on; the rest is in org/
+    _write_json(
+        SITE_DATA / "organizations_browse.json",
+        [
+            {
+                **{k: o[k] for k in ("register_id", "name", "acronym", "country", "category", "tags",
+                                     "budget_max_eur", "accredited_persons", "ec_meeting_count")},
+                "mep_links": (links_by_org.get(o["register_id"]) or {}).get("mep_count") or 0,
+            }
+            for o in browse
+        ],
+    )
 
     tagged_detail = [o for o in lobby_payload["organizations"] if o.get("tags")]
     _write_json(

@@ -29,6 +29,7 @@ DESCRIPTIONS: dict[str, tuple[str, str]] = {
     "commission_meetings.json": ("All Commission meetings (compact)", EC),
     "mep/": ("One profile per MEP", f"{EP}; {HTV}; {PARLTRACK}"),
     "org_finance/": ("Register money fields per organisation, sharded by register id", REGISTER),
+    "org/": ("Organisation page data: register entry, Commission meetings, accredited staff, linked MEPs, sharded by register id", REGISTER),
     "organizations_browse.json": ("Organisations list used by the register browser", REGISTER),
     "dossier_index.json": ("Conflict-of-interest declarations (search index)", EP),
     "voting_summary.json": ("Current-term turnout and group loyalty summary", HTV),

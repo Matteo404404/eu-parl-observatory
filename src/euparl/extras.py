@@ -72,7 +72,12 @@ def build_stage2(
     ec_path = parsed_dir / "ec_meetings" / "2429.json"
     if ec_path.exists():
         ec = json.loads(ec_path.read_text(encoding="utf-8"))
-    files, per_mep_votes = build_files(profiles, raw_dir, ec.get("meetings") or [])
+    # pages link an organisation only while it is in the register; the CSV keeps every id
+    linked_meetings = [
+        {**m, "entities": [{**e, "register_id": e.get("register_id") if e.get("register_id") in orgs_by_id else None} for e in m.get("entities") or []]}
+        for m in ec.get("meetings") or []
+    ]
+    files, per_mep_votes = build_files(profiles, raw_dir, linked_meetings)
     _reset_dir(site_data / "files")
     shards: dict[str, dict] = {}
     for key, f in files.items():
@@ -123,7 +128,7 @@ def build_stage2(
         {
             "generated_at": now,
             "fetched_at": ec.get("fetched_at"),
-            "source_url": "https://ec.europa.eu/transparency-initiative/meetings/",
+            "source_url": "https://ec.europa.eu/transparencyinitiative/meetings/",
             "cabinets": cabinets,
             "columns": ["date", "subject", "cabinet", "location", "organisations"],
             "rows": [
@@ -134,7 +139,7 @@ def build_stage2(
                     m.get("location"),
                     [[e.get("name"), e.get("register_id")] for e in m.get("entities") or []],
                 ]
-                for m in sorted(ec.get("meetings") or [], key=lambda m: m.get("date") or "", reverse=True)
+                for m in sorted(linked_meetings, key=lambda m: m.get("date") or "", reverse=True)
             ],
         },
     )

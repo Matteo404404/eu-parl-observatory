@@ -444,6 +444,7 @@ def build_appf_site_payload(parsed_dir: Path) -> dict[str, Any]:
         top_donors.sort(key=lambda x: -(x.get("amount_eur") or 0))
         by_year[str(year)] = {
             "layout": payload.get("layout", "modern"),
+            "fetched_at": payload.get("fetched_at"),
             "summary": summary,
             "top_donors": top_donors[:40],
         }
