@@ -21,6 +21,8 @@ The committed build (`site/data/stats.json`, `site/data/conflicts_summary.json`)
 - Ten topic trackers with curated lists in `content/trackers/` (`site/trackers.html`)
 - Assistants per MEP from Parltrack, CSV downloads and a catalogue (`site/data.html`), and a build-to-build change log (`site/changes.html`)
 
+The site has one page per topic with a shared navigation: home, MEPs (`meps.html`, one page per member at `mep.html?id=`), organisations (`orgs.html`, `org.html?id=`), legislative files, conflict declarations, declared interests, trackers, Commission meetings, money, votes, political groups, network map, data and sources, methodology and what changed. Old links such as `index.html#mep/<id>` redirect.
+
 The register, MEP roster and Commission meetings were fetched on 2026-11-28. The conflict declarations, Where's My MEP profiles, HowTheyVote and APPF data date from the last full local scrape in July 2026.
 
 Each aggregate traces to an EU register, EP open data or a cited URL in `content/`. The UI separates register data, declaration extracts and curated notes. See [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
@@ -74,6 +76,14 @@ python -m http.server 8765 --bind 127.0.0.1 --directory site
 
 Then open http://127.0.0.1:8765 and hard-refresh after each build.
 
+Check every link (needs the dev extras and `playwright install chromium` once):
+
+```bash
+python tools/check_links.py
+```
+
+It checks internal links and data files directly, opens a sample of each external link pattern in Chromium, prints a table and writes `site/data/link_status.json`; pages read that file to say when a source site was down. It exits non-zero when a link is broken.
+
 ## Layout
 
 ```text
@@ -85,9 +95,10 @@ docs/              Methodology, sources, legal, architecture
 site/              Static frontend (HTML/CSS/JS) and the built site/data/*.json
 src/euparl/        Triangulation and site export
 tests/             pytest suite
+tools/             check_links.py (link checker)
 ```
 
-`site/data/` is committed because GitHub Pages has no backend. It is about 50 MB in the working tree.
+`site/data/` is committed because GitHub Pages has no backend. It is about 80 MB of compact JSON in the working tree.
 
 ## Deploy
 

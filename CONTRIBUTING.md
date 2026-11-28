@@ -37,7 +37,7 @@ ruff check src tests
 python -m euparl.cli build
 ```
 
-Keep diffs focused. Match existing style in `src/euparl/` and `site/js/app.js`.
+Keep diffs focused. Match existing style in `src/euparl/` and `site/js/` (shared helpers in `page.js` and `charts.js`). Run `python tools/check_links.py` after changing links.
 
 ## What not to commit
 

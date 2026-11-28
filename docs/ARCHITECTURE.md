@@ -72,9 +72,11 @@ Scraper outputs **facts from sources**. Observatory outputs **the public archive
 
 - Full transparency register with auto topic tags
 - 747 MEP term-10 profiles (lazy-loaded JSON per MEP in `site/data/mep/`)
-- Interactive explorer: search, filters, compare, bookmarks, deep links `#mep/{id}`
+- Interactive explorer: search, filters, compare, bookmarks, one shareable page per MEP (`mep.html?id=`) and per organisation (`org.html?id=`)
 - Accredited persons → lobby EP access counts
-- Site: hero stats, analytics dashboard, lobby browse, MEP explorer, glossary, network graph, sources, legal
+- Site: separate pages with one navigation (home, MEPs, organisations, legislative files, conflict declarations, declared interests, trackers, Commission meetings, money, votes, political groups, network map, data and sources, methodology, what changed). Old `index.html#mep/…`, `#org/…`, `#procedure/…` and section anchors redirect to the new pages. Shared code in `site/js/page.js` (header, search, tables, CSV) and `site/js/charts.js`; one stylesheet `site/css/site.css`.
+- Organisation pages load one shard of `site/data/org/` (register row, Commission meetings, accredited staff, linked MEPs); the register list loads the slim `organizations_browse.json`
+- `tools/check_links.py`: checks internal links and data files directly and opens a sample of every external link pattern in Chromium (Playwright); writes `site/data/link_status.json`, which pages read to mark hosts that were down
 - Curated YAML profiles for documented ties (journalism + official sources)
 - Static GitHub Pages deploy (vanilla JS, no per-MEP HTML templates)
 - HowTheyVote current-term turnout and group loyalty + Parltrack external links (ODbL)
@@ -100,7 +102,7 @@ Weekly `update-data.yml` runs fetch+build on the runner and commits `site/data/`
 
 ### What stays out of git
 
-See root `.gitignore`: `data/raw/` (~2 GB PDFs/XML), `data/parsed/`, `data/processed/`. The public site is served from committed `site/data/` (~50 MB) plus static assets.
+See root `.gitignore`: `data/raw/` (~2 GB PDFs/XML), `data/parsed/`, `data/processed/`. The public site is served from committed `site/data/` (~80 MB, compact JSON) plus static assets.
 
 ### CI dependency
 

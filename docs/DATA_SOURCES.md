@@ -99,7 +99,7 @@ Files moved to `/telastatic/cmsdata/` in 2026; transparent-scrape now uses the n
 | Site | https://howtheyvote.eu |
 | License | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | Ingest | `tscrape howtheyvote fetch` or `tscrape postprocess` (transparent-scrape) |
-| Site use | Per-MEP turnout and group loyalty for the current term, analytics list of lowest loyalty (NI excluded) |
+| Site use | Per-MEP turnout and group loyalty for the current term, votes page listing every MEP (NI have no group figure) |
 
 Current-term roll-call turnout and votes with or against the political group majority. Descriptive statistics only; not a measure of integrity or wrongdoing. See METHODOLOGY.md.
 
@@ -130,7 +130,7 @@ Each saved file must contain the MEP id (any EP page does) or start with it in t
 | Site | https://parltrack.eu |
 | License | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | Ingest | `tscrape parltrack status` + `tscrape parltrack meps` |
-| Site use | External profile links, dump freshness metadata |
+| Site use | Assistants per MEP (copied from the EP pages), dump freshness metadata. The site was down (HTTP 502) on the 2026-11-28 link check, so profiles name Parltrack as the source without linking it while `site/data/link_status.json` lists it as down; the EP assistants page is linked first. |
 
 ---
 
@@ -140,7 +140,7 @@ Each saved file must contain the MEP id (any EP page does) or start with it in t
 |------|-------|
 | Site | https://www.epdb.eu |
 | API | `https://api.epdb.eu` (probed via `tscrape epdb status`) |
-| Site use | Source link + API reachability note in `external_sources.json` |
+| Site use | Not linked: www.epdb.eu failed with a TLS error on 2026-11-28. The data page states that no EPDB data is used. |
 
 Council and EP vote aggregates. **Probe only** (2026-06-19): `reachable: false`, SSL cert verify failed on all probed endpoints. Full integration when stable documented endpoints are available.
 
@@ -178,13 +178,12 @@ Acceptable source types:
 | APPF party_details | Funding section, europarty bars |
 | MEP committees / mandate | Profile overview |
 | WMM income | Profile income tab |
-| Register interests + accredited staff | Register drawer |
-| Curated ecosystem orgs | Networks section |
-| Conflict dossier rows + excerpts | Conflicts dashboard and profile tab |
+| Register interests + accredited staff | Organisation page (`org.html?id=`) |
+| Conflict dossier rows + excerpts | Conflict declarations page and MEP profile tab |
 | OpenSanctions | PEP link on profile when present |
-| HowTheyVote turnout and group loyalty | MEP profile, analytics dashboard (ODbL) |
-| Parltrack MEP index | External profile links (ODbL) |
-| EPDB probe | Sources section status note |
+| HowTheyVote turnout and group loyalty | MEP profile, votes page (ODbL); member links use `howtheyvote.eu/members/{id}` |
+| Parltrack MEP index | Assistants source (ODbL) |
+| EPDB probe | Data page status note |
 
 ---
 
