@@ -1,21 +1,12 @@
 id: glossary-chatham-house
-term: Chatham House Rules
-summary: Confidentiality protocol — use the information, never identify who said what.
+term: Chatham House Rule
+summary: Confidentiality protocol for meetings — participants may use what was said but not reveal who said it.
 body: |
-  Born in 1927 at Chatham House, London: participants may use information received in a meeting
-  but must not reveal the identity or affiliation of speakers or other participants.
+  Under the Chatham House Rule, participants are free to use the information received, but neither
+  the identity nor the affiliation of the speakers, nor that of any other participant, may be revealed.
 bullets:
-  - No public minutes of covered meetings.
-  - Participating parliamentarians are not required to disclose what was said.
-  - Discussion content can remain confidential indefinitely.
-  - Journalists cannot verify claims about closed sessions.
-footer: |
-  ELNET applies these rules at its events and "leadership forums". A tool designed for academic
-  exchange becomes, in parliamentary lobbying, a mechanism of institutional opacity.
+  - Meetings held under the rule publish no attributed minutes.
+  - Declared meetings in the EU registers record that a meeting took place, not what was said.
 sources:
-  - label: Chatham House
+  - label: Chatham House, the rule as published by its owner
     url: https://www.chathamhouse.org/about-us/chatham-house-rule
-  - label: EU Transparency Register
-    url: https://transparency-register.europa.eu
-  - label: openDemocracy
-    url: https://www.opendemocracy.net
