@@ -7,7 +7,6 @@ const DATA = {
   orgExtras: null,
   appfFunding: null,
   ecMeetings: null,
-  giftsSpotlight: null,
   externalSources: null,
   votingSummary: null,
   dossierIndex: null,
@@ -86,7 +85,6 @@ let savedMeps = new Set(JSON.parse(localStorage.getItem("euparl_saved") || "[]")
 let compareIds = [];
 let showSavedOnly = false;
 let showConflictsOnly = false;
-let showGiftsOnly = false;
 let activeCommittee = "";
 let activeProcedure = "";
 let appfYear = null;
@@ -810,23 +808,14 @@ function renderAnalytics(analytics) {
     </div>`;
   });
 
-  let giftsHtml = "";
-  if (DATA.giftsSpotlight?.top?.length) {
-    DATA.giftsSpotlight.top.slice(0, 10).forEach((m) => {
-      giftsHtml += `<button type="button" class="gifts-row" data-mep-id="${escapeHtml(m.id)}">
-        <span><strong>${escapeHtml(m.name)}</strong><span class="meta">${escapeHtml(m.group || "")}</span></span>
-        <strong>${m.count}</strong>
-      </button>`;
-    });
-  }
-
-  let rebelHtml = "";
+  let loyaltyHtml = "";
   const voting = analytics.voting;
-  if (voting?.top_rebels?.length) {
-    voting.top_rebels.slice(0, 10).forEach((r) => {
-      rebelHtml += `<button type="button" class="gifts-row" data-mep-id="${escapeHtml(r.mep_id)}">
-        <span><strong>${escapeHtml(r.name || r.mep_id)}</strong><span class="meta">${fmt(r.rebel_votes)} rebel · ${fmt(r.rcv_participated)} RCV</span></span>
-        <strong>${formatPct(r.rebel_rate)}</strong>
+  if (voting?.lowest_loyalty?.length) {
+    voting.lowest_loyalty.slice(0, 10).forEach((r) => {
+      const mep = DATA.mepIndex.find((x) => x.id === String(r.mep_id));
+      loyaltyHtml += `<button type="button" class="gifts-row" data-mep-id="${escapeHtml(r.mep_id)}">
+        <span><strong>${escapeHtml(mep?.name || r.name || r.mep_id)}</strong> <span class="meta">${escapeHtml(mep?.group || r.group_code || "")} · ${fmt(r.with_group)} of ${fmt(r.with_group + r.against_group)} votes with group</span></span>
+        <strong>${formatPct(r.group_loyalty)}</strong>
       </button>`;
     });
   }
@@ -847,7 +836,7 @@ function renderAnalytics(analytics) {
           <li><strong>${fmt(cov.mep_published)}</strong> MEPs with declaration data</li>
           <li><strong>${fmt(cov.mep_wmm)}</strong> with Where's My MEP profiles</li>
           <li><strong>${fmt(cov.with_paid_roles)}</strong> with paid outside roles</li>
-          <li><strong>${fmt(cov.with_meetings)}</strong> with declared lobby meetings</li>
+          <li>${cov.mep_meetings_collected ? `<strong>${fmt(cov.with_meetings)}</strong> of ${fmt(cov.mep_meetings_collected)} collected MEPs with declared meetings` : "Declared MEP meetings: not collected yet"}</li>
           <li><strong>${fmt(cov.with_conflicts)}</strong> with dossier conflict rows</li>
           <li><strong>${fmt(analytics.network?.edge_count || 0)}</strong> declaration network ties</li>
         </ul>
@@ -870,12 +859,6 @@ function renderAnalytics(analytics) {
         <p class="meta card-note">EU transparency log (dataset 2429) — where lobbyists meet</p>
         <div class="cabinet-bars">${cabinetHtml || '<p class="meta">No EC meeting data in this build.</p>'}</div>
       </article>
-      <article class="analytics-card">
-        <h3>Gifts & hospitality</h3>
-        <p class="meta card-note">${fmt(DATA.giftsSpotlight?.mep_count || 0)} MEPs with declared gifts — click to open profile</p>
-        <div class="gifts-list">${giftsHtml || '<p class="meta">—</p>'}</div>
-        ${giftsHtml ? `<button type="button" class="btn btn-ghost btn-sm gifts-filter-btn">Filter explorer</button>` : ""}
-      </article>
       <article class="analytics-card analytics-card-wide">
         <h3>Outside income bands (declared max €/yr)</h3>
         <div class="income-grid">
@@ -886,11 +869,11 @@ function renderAnalytics(analytics) {
         </div>
         ${analytics.ec_meetings_total ? `<p class="meta" style="margin-top:0.75rem">Commission transparency log: <strong>${fmt(analytics.ec_meetings_total)}</strong> lobby meetings on record.</p>` : ""}
       </article>
-      ${rebelHtml ? `<article class="analytics-card">
-        <h3>Group rebellion rate</h3>
-        <p class="meta card-note">Roll-call votes vs political group majority (HowTheyVote, ODbL) — descriptive only</p>
-        <div class="gifts-list">${rebelHtml}</div>
-        ${voting?.attribution ? `<p class="meta odbl-note">${escapeHtml(voting.attribution)} · ${escapeHtml(voting.license || "ODbL")}</p>` : ""}
+      ${loyaltyHtml ? `<article class="analytics-card">
+        <h3>Lowest group loyalty, current term</h3>
+        <p class="meta card-note">Share of roll-call votes since ${escapeHtml(voting.since || "2024-07-16")} in which the MEP voted like the majority of their political group. Non-attached MEPs have no group and are left out, as are MEPs with fewer than ${fmt(voting.ranking_min_votes || 500)} votes cast. Voting against one's group is a normal part of parliamentary work; this figure says nothing about integrity.</p>
+        <div class="gifts-list">${loyaltyHtml}</div>
+        <p class="meta odbl-note">Source: ${escapeHtml(voting.source || "HowTheyVote.eu")} · ${escapeHtml(voting.license || "ODbL")}${DATA.votingSummary?.fetched_at ? ` · data as of ${escapeHtml(DATA.votingSummary.fetched_at.slice(0, 10))}` : ""}</p>
       </article>` : ""}
       ${footprintHtml ? `<article class="analytics-card analytics-card-wide">
         <h3>Lobby footprint by topic</h3>
@@ -938,14 +921,6 @@ function renderAnalytics(analytics) {
     });
   });
 
-  box.querySelector(".gifts-filter-btn")?.addEventListener("click", () => {
-    showGiftsOnly = true;
-    document.getElementById("profile-gifts-only").checked = true;
-    profileShown = PROFILE_PAGE;
-    document.getElementById("profiles").scrollIntoView({ behavior: "smooth" });
-    renderProfileList();
-    toast("Showing MEPs with declared gifts");
-  });
 }
 
 function setupScrollSpy() {
@@ -1041,7 +1016,6 @@ function filteredProfileIndex() {
     if (grp && m.group !== grp) return false;
     if (paidOnly && !(m.links_paid > 0 || (m.outside_income_max || 0) > 0)) return false;
     if (conflictsOnly && !(m.conflicts > 0)) return false;
-    if (showGiftsOnly && !m.has_gifts) return false;
     if (activeCommittee && !(m.committee_codes || []).includes(activeCommittee)) return false;
     if (activeProcedure && !(m.procedures || []).includes(activeProcedure)) return false;
     if (!q) return true;
@@ -1073,9 +1047,6 @@ function renderActiveFilters() {
   if (showSavedOnly) pills.push({ label: "★ Saved", clear: () => { showSavedOnly = false; document.getElementById("profile-saved-chip").classList.remove("active"); } });
   if (document.getElementById("profile-conflicts-only")?.checked) {
     pills.push({ label: "Conflicts", clear: () => { showConflictsOnly = false; document.getElementById("profile-conflicts-only").checked = false; } });
-  }
-  if (showGiftsOnly) {
-    pills.push({ label: "Gifts", clear: () => { showGiftsOnly = false; document.getElementById("profile-gifts-only").checked = false; } });
   }
   if (activeCommittee) {
     pills.push({ label: activeCommittee, clear: () => { activeCommittee = ""; renderCommitteeChips(); } });
@@ -1137,7 +1108,7 @@ function renderProfileList() {
     btn.innerHTML = `
       <span class="mep-avatar" style="border-color:${color};color:${color}">${escapeHtml((m.name || "?").slice(0, 2))}${savedMeps.has(m.id) ? '<span class="saved-dot">★</span>' : ""}</span>
       <span>
-        <div class="mep-item-name">${escapeHtml(m.name)}${m.has_gifts ? '<span class="list-tag">Gifts</span>' : ""}${m.opensanctions ? '<span class="list-tag os">PEP</span>' : ""}${m.rebel_votes ? `<span class="list-tag rebel" title="Rebel votes (HowTheyVote)">${m.rebel_votes}△</span>` : ""}</div>
+        <div class="mep-item-name">${escapeHtml(m.name)}${m.opensanctions ? '<span class="list-tag os">PEP</span>' : ""}</div>
         <div class="mep-item-meta">${escapeHtml(m.country || "")} · ${escapeHtml(m.group || "")}${committeeMini ? `<span class="mep-committees">${committeeMini}</span>` : ""}</div>
       </span>
       <span class="mep-item-stats">
@@ -1227,6 +1198,7 @@ function renderMepDetailContent(m) {
     { id: "overview", label: "Overview" },
     { id: "links", label: "Organisations", count: (m.lobby_links || []).length },
     { id: "income", label: "Income", count: (m.outside_activities || []).length + (m.gifts_hospitality || []).length },
+    { id: "meetings", label: "Meetings", count: m.ep_meetings?.collected ? m.ep_meetings.count : null },
     { id: "conflicts", label: "Conflicts", count: conflictCount },
   ];
 
@@ -1255,10 +1227,14 @@ function renderMepDetailContent(m) {
     ? `<p class="opensanctions-link">${sourceLink(osUrl, "OpenSanctions PEP profile")}${(m.opensanctions?.topics || []).length ? `<span class="meta"> · ${escapeHtml((m.opensanctions.topics || []).join(", "))}</span>` : ""}</p>`
     : "";
   const voting = m.voting;
-  const votingHtml =
-    voting?.rcv_participated
-      ? `<div class="voting-box"><span class="meta">Roll-call participation (HowTheyVote, ODbL)</span><p><strong>${fmt(voting.rebel_votes || 0)}</strong> votes against group majority · rebel rate <strong>${formatPct(voting.rebel_rate)}</strong> · ${fmt(voting.rcv_participated)} votes tracked</p></div>`
-      : "";
+  const listed = voting ? (voting.votes_cast || 0) + (voting.did_not_vote || 0) : 0;
+  const loyaltyText =
+    voting?.group_loyalty != null
+      ? `group loyalty <strong>${formatPct(voting.group_loyalty)}</strong> (${fmt(voting.with_group)} of ${fmt(voting.with_group + voting.against_group)} votes with the group majority)`
+      : "group loyalty not applicable (non-attached member)";
+  const votingHtml = listed
+    ? `<div class="voting-box"><span class="meta">Roll-call votes this term, since ${escapeHtml(DATA.votingSummary?.since || "2024-07-16")} (HowTheyVote, ODbL)</span><p>Turnout <strong>${formatPct(voting.turnout)}</strong> (voted in ${fmt(voting.votes_cast)} of ${fmt(listed)}) · ${loyaltyText}</p><p class="meta">Turnout counts for, against and abstain as voting. "Did not vote" can mean absent or present without voting.</p></div>`
+    : "";
   const ext = m.external_links || {};
   const extHtml =
     ext.howtheyvote || ext.parltrack
@@ -1278,7 +1254,7 @@ function renderMepDetailContent(m) {
     <div class="metric-strip metric-strip-compact">
       <div class="metric-box"><strong>${conflictCount}</strong><span>Dossier rows</span></div>
       <div class="metric-box"><strong>${m.declarations_meta?.financial_pdf_count ?? 0}</strong><span>Financial PDFs</span></div>
-      <div class="metric-box"><strong>${(m.meetings_sample || []).length || m.totals?.declared_lobby_meetings_count || 0}</strong><span>Meetings</span></div>
+      <div class="metric-box"><strong>${m.ep_meetings?.collected ? m.ep_meetings.count : "n/c"}</strong><span>${m.ep_meetings?.collected ? "Declared meetings" : "Meetings not collected"}</span></div>
     </div>`;
 
   let incomePane = "";
@@ -1296,12 +1272,8 @@ function renderMepDetailContent(m) {
       .map((g) => `<div class="income-row"><span>${escapeHtml(g.line || g.role || "Gift")}</span>${g.amount_eur ? `<strong>${formatEur(g.amount_eur)}</strong>` : `<span class="meta">${escapeHtml(g.income_label || "")}</span>`}</div>`)
       .join("")}</div>`;
   }
-  if ((m.meetings_sample || []).length) {
-    incomePane += `<h4 class="pane-subtitle">Declared meetings (sample)</h4><div class="income-list">${m.meetings_sample
-      .map((mt) => `<div class="income-row"><strong>${escapeHtml(mt.organization || "Org")}</strong><span class="meta">${escapeHtml(mt.date || "")} · ${escapeHtml(mt.subject || "")}</span></div>`)
-      .join("")}</div>`;
-  }
-  if (!incomePane) incomePane = '<p class="meta">No outside income or meeting rows exported for this MEP.</p>';
+  if (!incomePane) incomePane = '<p class="meta">No outside income rows exported for this MEP.</p>';
+  const meetingsPane = renderMepMeetings(m);
 
   let linksPane = `${tabsHtml}<div class="flow-cards">${cards || '<p class="meta">No organisation links in declarations.</p>'}</div>`;
   let conflictsPane = renderConflictCards(conflicts);
@@ -1330,8 +1302,40 @@ function renderMepDetailContent(m) {
     <div class="profile-pane${activeProfileTab === "overview" ? " active" : ""}" data-pane="overview">${overviewPane}</div>
     <div class="profile-pane${activeProfileTab === "links" ? " active" : ""}" data-pane="links">${linksPane}</div>
     <div class="profile-pane${activeProfileTab === "income" ? " active" : ""}" data-pane="income">${incomePane}</div>
+    <div class="profile-pane${activeProfileTab === "meetings" ? " active" : ""}" data-pane="meetings">${meetingsPane}</div>
     <div class="profile-pane${activeProfileTab === "conflicts" ? " active" : ""}" data-pane="conflicts">${conflictsPane}</div>
   `;
+}
+
+function renderMepMeetings(m) {
+  const em = m.ep_meetings || {};
+  const epPage = m.declarations_url
+    ? m.declarations_url.replace(/\/declarations$/, "/meetings/past")
+    : `https://www.europarl.europa.eu/meps/en/${m.id}/meetings/past`;
+  if (!em.collected) {
+    return `<p class="meta">Meetings with interest representatives: not collected yet for this MEP. The Parliament publishes them on the MEP's own page.</p>
+      <div class="source-chip-row">${sourceLink(epPage, "EP page: past meetings")}</div>`;
+  }
+  if (!em.count) {
+    return `<p class="meta">The Parliament's page listed no declared meetings for this term when it was read${em.fetched_at ? ` (${escapeHtml(em.fetched_at.slice(0, 10))})` : ""}.</p>
+      <div class="source-chip-row">${sourceLink(em.source_url || epPage, "EP page: past meetings")}</div>`;
+  }
+  const rows = em.meetings
+    .map((mt) => {
+      const who = (mt.attendees || [])
+        .map((a) =>
+          a.register_id
+            ? `<button type="button" class="linked-org-btn" data-register-id="${escapeHtml(a.register_id)}" title="${a.link_basis === "ep_page_link" ? "Register entry linked on the EP page" : "Exact name match with one register entry"}">${escapeHtml(a.name)}</button>`
+            : `<span>${escapeHtml(a.name)}</span>`
+        )
+        .join(", ");
+      const extra = [mt.capacity, ...(mt.procedures || []), ...(mt.committees || []), mt.location].filter(Boolean).map(escapeHtml).join(" · ");
+      return `<div class="income-row"><div><span class="badge-evidence documented">Declared meeting</span> ${who || "—"}</div><div class="meta">${escapeHtml(mt.date || "")}${mt.title ? ` · ${escapeHtml(mt.title)}` : ""}${extra ? ` · ${extra}` : ""}</div></div>`;
+    })
+    .join("");
+  return `<p class="meta">Meetings the MEP declared on the Parliament's website (Rule 11). A declared meeting is a documented contact, not evidence of influence. Organisation names link to the register only when the EP page links the entry or the name matches exactly one register entry.</p>
+    <div class="income-list">${rows}</div>
+    <div class="source-chip-row">${sourceLink(em.source_url || epPage, "Source: EP page, past meetings")}</div>`;
 }
 
 function bindProfileTabs(root) {
@@ -1365,6 +1369,11 @@ function bindFlowTabs(root) {
 }
 
 function bindPreviewActions(root, m) {
+  root.querySelectorAll(".linked-org-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      location.hash = `#org/${encodeURIComponent(btn.dataset.registerId)}`;
+    });
+  });
   root.querySelector('[data-action="save"]')?.addEventListener("click", () => {
     toggleSaved(String(m.id));
     paintMepDetail(m);
@@ -1815,7 +1824,7 @@ function renderSources(curated) {
     { title: "EU Transparency Register", url: "https://transparency-register.europa.eu/" },
     { title: "EP Open Data", url: "https://data.europarl.europa.eu/" },
     { title: "Where's My MEP", url: "https://www.wheresmymep.eu/" },
-    { title: "APPF funding", url: "https://www.appf.europa.eu/appf/en/donations-and-contributions" },
+    { title: "APPF funding", url: "https://www.appf.europa.eu/en/donations-and-contributions" },
     { title: "EC lobby meetings", url: "https://ec.europa.eu/transparencyinitiative/meetings/" },
   ];
   const ext = DATA.externalSources || {};
@@ -1836,8 +1845,65 @@ function renderSources(curated) {
   });
 }
 
+const orgFinanceShards = {};
+
+async function loadOrgFinance(registerId) {
+  const key = String(registerId).slice(-2);
+  if (!(key in orgFinanceShards)) {
+    orgFinanceShards[key] = await loadJson(`data/org_finance/${key}.json`)
+      .then((p) => p.by_register_id || {})
+      .catch(() => ({}));
+  }
+  return orgFinanceShards[key][registerId] || null;
+}
+
+function eurRange(r) {
+  if (!r) return "";
+  const [lo, hi] = r;
+  if (lo != null && hi != null) return lo === hi ? formatEur(lo) : `${formatEur(lo)}–${formatEur(hi)}`;
+  if (hi != null) return `up to ${formatEur(hi)}`;
+  return lo != null ? `${formatEur(lo)} or more` : "";
+}
+
+function renderOrgFinance(f, registerUrl) {
+  if (!f) return "";
+  const row = (label, value) => (value ? `<div class="income-row"><span>${escapeHtml(label)}</span><strong>${value}</strong></div>` : "");
+  const named = (title, rows, limit = 12) =>
+    rows?.length
+      ? `<h4 class="pane-subtitle">${escapeHtml(title)}</h4><div class="income-list">${rows
+          .slice(0, limit)
+          .map(([name, lo, hi]) => `<div class="income-row"><span>${escapeHtml(name)}</span><strong>${escapeHtml(eurRange([lo, hi]) || "—")}</strong></div>`)
+          .join("")}${rows.length > limit ? `<p class="meta">and ${fmt(rows.length - limit)} more on the register page</p>` : ""}</div>`
+      : "";
+  const text = (title, value) => (value ? `<h4 class="pane-subtitle">${escapeHtml(title)}</h4><p class="meta org-free-text">${escapeHtml(value)}</p>` : "");
+  const period = f.period ? `Financial year ${escapeHtml(f.period[0] || "")} to ${escapeHtml(f.period[1] || "")}` : "Latest closed financial year";
+  const staff = f.staff_persons != null ? `${fmt(f.staff_persons)} people${f.staff_fte != null ? ` (${f.staff_fte} full-time equivalent)` : ""}` : "";
+  return `<div class="org-detail-block org-finance">
+    <h4>Declared finances</h4>
+    <p class="meta"><span class="badge-evidence register">Self-declared</span> ${period}. Figures as the organisation entered them in the EU Transparency Register; neither the register nor this site verifies them.</p>
+    <div class="income-list">
+      ${row("Lobbying costs", escapeHtml(eurRange(f.lobby_costs)))}
+      ${row("Total budget", escapeHtml(eurRange(f.total_budget)))}
+      ${row("Revenue from lobbying clients", escapeHtml(eurRange(f.revenue)))}
+      ${row("EU grants (total declared)", f.eu_grants_total ? formatEur(f.eu_grants_total) : "")}
+      ${row("Staff working on EU representation", escapeHtml(staff))}
+      ${row("EP access passes", f.ep_accredited ? fmt(f.ep_accredited) : "")}
+      ${row("Registered / last updated", escapeHtml([f.registered, f.updated].filter(Boolean).join(" / ")))}
+    </div>
+    ${named("EU grants", f.eu_grants)}
+    ${f.funding_sources?.length ? `<h4 class="pane-subtitle">Funding sources</h4><div class="interest-chips">${f.funding_sources.map((s) => `<span class="interest-chip">${escapeHtml(s)}</span>`).join("")}</div>` : ""}
+    ${named("Main contributions", f.contributions)}
+    ${named("Clients (revenue band per client)", f.clients)}
+    ${named("Consultancies hired (cost band)", f.intermediaries)}
+    ${text("Declared memberships and affiliations", [f.member_of, f.has_members].filter(Boolean).join("\n\n"))}
+    ${text("Intergroups and forums", f.intergroups)}
+    ${registerUrl ? `<div class="source-chip-row">${sourceLink(registerUrl, "Source: EU Transparency Register entry")}</div>` : ""}
+  </div>`;
+}
+
 async function openOrgPreview(org) {
   await ensureOrgExtras();
+  const finance = await loadOrgFinance(org.register_id);
   setOrgHash(org.register_id);
   document.getElementById("drawer-title").textContent = org.name || "Organisation";
   document.querySelector(".drawer-eyebrow").textContent = "Register entry";
@@ -1888,11 +1954,12 @@ async function openOrgPreview(org) {
     ${curatedHtml}
     <p>${escapeHtml(org.goals_excerpt || "")}</p>
     <div class="metric-strip">
-      <div class="metric-box"><strong>${org.budget_max_eur ? "€" + fmt(org.budget_max_eur) + "+" : "—"}</strong><span>Budget band</span></div>
-      <div class="metric-box"><strong>${fmt(org.accredited_persons)}</strong><span>Staff</span></div>
+      <div class="metric-box"><strong>${org.budget_max_eur ? "€" + fmt(org.budget_max_eur) : "—"}</strong><span>Lobby costs (max)</span></div>
+      <div class="metric-box"><strong>${fmt(org.accredited_persons)}</strong><span>EP passes</span></div>
       <div class="metric-box"><strong>${entry?.mep_count || 0}</strong><span>MEP links</span></div>
       <div class="metric-box"><strong>${extras?.ec_meeting_count || 0}</strong><span>EC meetings</span></div>
     </div>
+    ${renderOrgFinance(finance, org.register_url)}
     ${interestsHtml}
     ${accreditedHtml}
     ${ecHtml}
@@ -2592,10 +2659,9 @@ function bindEvents() {
       renderProfileList();
     })
   );
-  ["profile-sort", "profile-paid-only", "profile-conflicts-only", "profile-gifts-only"].forEach((id) => {
+  ["profile-sort", "profile-paid-only", "profile-conflicts-only"].forEach((id) => {
     document.getElementById(id)?.addEventListener("change", () => {
       if (id === "profile-conflicts-only") showConflictsOnly = document.getElementById(id).checked;
-      if (id === "profile-gifts-only") showGiftsOnly = document.getElementById(id).checked;
       profileShown = PROFILE_PAGE;
       renderProfileList();
     });
@@ -2678,7 +2744,7 @@ function bindEvents() {
 
 async function init() {
   try {
-    const [stats, curated, mepIndexPayload, analytics, orgMepIndex, conflictsSummary, appfFunding, ecMeetings, giftsSpotlight, externalSources, votingSummary] = await Promise.all([
+    const [stats, curated, mepIndexPayload, analytics, orgMepIndex, conflictsSummary, appfFunding, ecMeetings, externalSources, votingSummary] = await Promise.all([
       loadJson("data/stats.json"),
       loadJson("data/curated.json"),
       loadJson("data/mep_index.json"),
@@ -2687,7 +2753,6 @@ async function init() {
       loadJson("data/conflicts_summary.json").catch(() => null),
       loadJson("data/appf_funding.json").catch(() => null),
       loadJson("data/ec_meetings_summary.json").catch(() => null),
-      loadJson("data/gifts_spotlight.json").catch(() => null),
       loadJson("data/external_sources.json").catch(() => null),
       loadJson("data/voting_summary.json").catch(() => null),
     ]);
@@ -2699,7 +2764,6 @@ async function init() {
     DATA.conflictsSummary = conflictsSummary;
     DATA.appfFunding = appfFunding;
     DATA.ecMeetings = ecMeetings;
-    DATA.giftsSpotlight = giftsSpotlight;
     DATA.externalSources = externalSources;
     DATA.votingSummary = votingSummary;
     DATA.curatedOrgsByReg = {};

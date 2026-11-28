@@ -2742,7 +2742,17 @@ kbd {
 
 .gifts-row:hover { border-color: var(--accent); }
 
-.gifts-filter-btn { margin-top: 0.5rem; }
+.org-finance .income-row { display: flex; justify-content: space-between; gap: 0.75rem; }
+.org-free-text { white-space: pre-line; }
+.linked-org-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--accent);
+  text-decoration: underline;
+  cursor: pointer;
+}
 
 .groups-narratives {
   display: grid;
