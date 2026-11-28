@@ -8,12 +8,11 @@
   "initials": "AE",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257035",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257035/ALMA_EZCURRA_ALMANSA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 4 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 4 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €24.750–27.225/yr (WMM)",
     "Receives €750/yr — Collaboration and occasional celebration of seminars. confer",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "4 financial declaration PDF(s) on EP profile"
   ],
   "lobby_links": [
@@ -57,7 +56,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Collaboration and occasional celebration of seminars, conferences and courses in…",
@@ -84,7 +85,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 24750,
     "declared_outside_income_eur_max": 27225,
     "financial_pdf_count": 4,
@@ -120,7 +121,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -140,10 +141,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 1204,
-    "rebel_votes": 67,
+    "votes_cast": 1204,
+    "did_not_vote": 3832,
+    "with_group": 1137,
+    "against_group": 67,
     "group_code": "EPP",
-    "rebel_rate": 0.0556
+    "turnout": 0.2391,
+    "group_loyalty": 0.9444
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257035",

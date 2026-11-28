@@ -8,12 +8,11 @@
   "initials": "GB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257067",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257067/GRZEGORZ_BRAUN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 3 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €10.572–11.629/yr (WMM)",
     "Receives €10.572/yr — Books and films",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "3 financial declaration PDF(s) on EP profile"
   ],
   "lobby_links": [
@@ -44,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Copyright - Books and films",
@@ -66,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 10572,
     "declared_outside_income_eur_max": 11629,
     "financial_pdf_count": 3,
@@ -110,10 +111,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 4051,
-    "rebel_votes": 2622,
+    "votes_cast": 4051,
+    "did_not_vote": 985,
+    "with_group": 0,
+    "against_group": 0,
     "group_code": "NI",
-    "rebel_rate": 0.6472
+    "turnout": 0.8044,
+    "group_loyalty": null
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257067",

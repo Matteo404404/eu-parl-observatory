@@ -8,7 +8,7 @@
   "initials": "LY",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257011",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257011/LUCIA_YAR/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 30 financial PDF(s), 27 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 30 financial PDF(s), 27 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "27 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -30,7 +32,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 30,
@@ -66,7 +68,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -474,10 +476,13 @@
     "conflict_declaration_count": 27
   },
   "voting": {
-    "rcv_participated": 4977,
-    "rebel_votes": 146,
+    "votes_cast": 4977,
+    "did_not_vote": 59,
+    "with_group": 4831,
+    "against_group": 142,
     "group_code": "RENEW",
-    "rebel_rate": 0.0293
+    "turnout": 0.9883,
+    "group_loyalty": 0.9714
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257011",

@@ -8,7 +8,7 @@
   "initials": "AA",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197403",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197403/ALEX_AGIUS_SALIBA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 18 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 18 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -43,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "National Executive and Parliamentary Group of the Labour Party",
@@ -66,7 +68,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 18,
@@ -102,7 +104,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -323,10 +325,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 21984,
-    "rebel_votes": 2991,
+    "votes_cast": 3891,
+    "did_not_vote": 1145,
+    "with_group": 3147,
+    "against_group": 742,
     "group_code": "SD",
-    "rebel_rate": 0.1361
+    "turnout": 0.7726,
+    "group_loyalty": 0.8092
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197403",

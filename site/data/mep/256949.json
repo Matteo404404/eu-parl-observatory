@@ -8,12 +8,11 @@
   "initials": "SF",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256949",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256949/SIEGBERT_FRANK_DROESE/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 4 paid role(s), 0 meeting(s), 19 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 4 paid role(s), 19 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €14.904–16.394/yr (WMM)",
     "Receives €2.500/yr — Member of the Supervisory Board of the LVV LEIPZIG",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "19 financial declaration PDF(s) on EP profile",
     "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -97,7 +96,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member of the Supervisory Board of the LVV LEIPZIG",
@@ -141,7 +142,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 14904,
     "declared_outside_income_eur_max": 16394,
     "financial_pdf_count": 19,
@@ -177,7 +178,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -394,10 +395,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 4536,
-    "rebel_votes": 124,
+    "votes_cast": 4536,
+    "did_not_vote": 500,
+    "with_group": 4410,
+    "against_group": 121,
     "group_code": "ESN",
-    "rebel_rate": 0.0273
+    "turnout": 0.9007,
+    "group_loyalty": 0.9733
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256949",

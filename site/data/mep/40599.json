@@ -8,7 +8,7 @@
   "initials": "SP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/40599",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/40599/SIRPA_PIETIKAINEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 15 financial PDF(s), 5 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 15 financial PDF(s), 5 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €18.360–20.196/yr (WMM)",
@@ -109,7 +109,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Banking, vice-president - Lammin Säästöpankki",
@@ -157,7 +159,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 18360,
     "declared_outside_income_eur_max": 20196,
     "financial_pdf_count": 15,
@@ -193,7 +195,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -289,10 +291,13 @@
     "conflict_declaration_count": 5
   },
   "voting": {
-    "rcv_participated": 21873,
-    "rebel_votes": 4437,
+    "votes_cast": 4248,
+    "did_not_vote": 363,
+    "with_group": 3596,
+    "against_group": 652,
     "group_code": "EPP",
-    "rebel_rate": 0.2029
+    "turnout": 0.9213,
+    "group_loyalty": 0.8465
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/40599",

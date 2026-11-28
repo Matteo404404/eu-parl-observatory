@@ -8,7 +8,7 @@
   "initials": "IL",
   "profile_url": "https://www.europarl.europa.eu/meps/en/96675",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/96675/ISABELLA_LOVIN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 24 financial PDF(s), 20 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 24 financial PDF(s), 20 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Co-chair Friends of Ocean Action, Secretariat at World Economic Forum",
@@ -38,24 +40,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "PECH",
     "DEVE",
@@ -64,7 +49,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 24,
@@ -100,7 +85,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -399,10 +384,13 @@
     "conflict_declaration_count": 20
   },
   "voting": {
-    "rcv_participated": 4385,
-    "rebel_votes": 154,
+    "votes_cast": 4385,
+    "did_not_vote": 651,
+    "with_group": 4231,
+    "against_group": 153,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0351
+    "turnout": 0.8707,
+    "group_loyalty": 0.9651
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/96675",

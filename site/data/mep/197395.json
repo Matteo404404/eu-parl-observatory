@@ -8,7 +8,7 @@
   "initials": "AK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197395",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197395/ALICE_KUHNKE/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 18 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 18 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,18 +16,11 @@
     "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
-  "gifts_hospitality": [
-    {
-      "line": "1. Europaparlamentariker Offentliga uppgifter Monthly",
-      "amount_eur": null
-    },
-    {
-      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "FEMM",
     "LIBE",
@@ -37,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 18,
@@ -73,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -294,10 +287,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 23678,
-    "rebel_votes": 728,
+    "votes_cast": 4961,
+    "did_not_vote": 75,
+    "with_group": 4779,
+    "against_group": 181,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0307
+    "turnout": 0.9851,
+    "group_loyalty": 0.9635
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197395",

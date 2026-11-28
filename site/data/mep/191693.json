@@ -8,7 +8,7 @@
   "initials": "EK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/191693",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/191693/ELSI_KATAINEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 14 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 14 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €175–193/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member of Kuopio city council, from 06/2021 - Kuopion kaupunki",
@@ -101,7 +103,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 175,
     "declared_outside_income_eur_max": 193,
     "financial_pdf_count": 14,
@@ -137,7 +139,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -296,10 +298,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 23267,
-    "rebel_votes": 1559,
+    "votes_cast": 4912,
+    "did_not_vote": 124,
+    "with_group": 4749,
+    "against_group": 159,
     "group_code": "RENEW",
-    "rebel_rate": 0.067
+    "turnout": 0.9754,
+    "group_loyalty": 0.9676
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/191693",

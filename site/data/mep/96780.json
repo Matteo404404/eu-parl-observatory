@@ -8,7 +8,7 @@
   "initials": "MH",
   "profile_url": "https://www.europarl.europa.eu/meps/en/96780",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/96780/MONIKA_HOHLMEIER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 20 financial PDF(s), 17 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €77.000–84.700/yr (WMM)",
@@ -239,7 +239,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member of the Supervisory Board - BayWa AG",
@@ -335,7 +337,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 77000,
     "declared_outside_income_eur_max": 84700,
     "financial_pdf_count": 20,
@@ -371,7 +373,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -635,10 +637,13 @@
     "conflict_declaration_count": 17
   },
   "voting": {
-    "rcv_participated": 21544,
-    "rebel_votes": 826,
+    "votes_cast": 3916,
+    "did_not_vote": 1120,
+    "with_group": 3782,
+    "against_group": 134,
     "group_code": "EPP",
-    "rebel_rate": 0.0383
+    "turnout": 0.7776,
+    "group_loyalty": 0.9658
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/96780",

@@ -8,7 +8,7 @@
   "initials": "TW",
   "profile_url": "https://www.europarl.europa.eu/meps/en/190464",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/190464/THOMAS_WAITZ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 20 financial PDF(s), 15 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 20 financial PDF(s), 15 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.000–9.900/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Agriculture (forestry and beekeeping) - Thomas Waitz",
@@ -103,7 +105,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9000,
     "declared_outside_income_eur_max": 9900,
     "financial_pdf_count": 20,
@@ -139,7 +141,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -369,10 +371,13 @@
     "conflict_declaration_count": 15
   },
   "voting": {
-    "rcv_participated": 23085,
-    "rebel_votes": 358,
+    "votes_cast": 4756,
+    "did_not_vote": 280,
+    "with_group": 4625,
+    "against_group": 130,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0155
+    "turnout": 0.9444,
+    "group_loyalty": 0.9727
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/190464",

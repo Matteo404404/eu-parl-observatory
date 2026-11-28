@@ -8,7 +8,7 @@
   "initials": "JR",
   "profile_url": "https://www.europarl.europa.eu/meps/en/188096",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/188096/JURI_RATAS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 13 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €6.000–6.600/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member of Tallinn City Council since October 2023",
@@ -102,7 +104,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 6000,
     "declared_outside_income_eur_max": 6600,
     "financial_pdf_count": 13,
@@ -138,7 +140,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -301,10 +303,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 4951,
-    "rebel_votes": 96,
+    "votes_cast": 4951,
+    "did_not_vote": 85,
+    "with_group": 4855,
+    "against_group": 96,
     "group_code": "EPP",
-    "rebel_rate": 0.0194
+    "turnout": 0.9831,
+    "group_loyalty": 0.9806
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/188096",

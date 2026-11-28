@@ -8,7 +8,7 @@
   "initials": "HP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257257",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257257/HRISTO_PETROV/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 25 financial PDF(s), 20 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 25 financial PDF(s), 20 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Founder NGO Edin Bulgarin",
@@ -38,40 +40,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "3. Founder NGO Edin Bulgarin no income - NGO donation based",
-      "amount_eur": null
-    },
-    {
-      "line": "1. Founder NGO Edin Bulgarin no income - NGO donation based",
-      "amount_eur": null
-    },
-    {
-      "line": "3. Founder NGO Edin Bulgarin no income - NGO donation based",
-      "amount_eur": null
-    },
-    {
-      "line": "1. Founder NGO Edin Bulgarin no income - NGO donation based",
-      "amount_eur": null
-    },
-    {
-      "line": "in kind benefits or gifts from “Poshtenska Kutia za Prikazki”/“Fairy Tale Mailbox\" or any other company for my participation in these",
-      "amount_eur": null
-    },
-    {
-      "line": "3. Founder NGO Edin Bulgarin no income - NGO donation based",
-      "amount_eur": null
-    },
-    {
-      "line": "1. Founder NGO Edin Bulgarin no income - NGO donation based",
-      "amount_eur": null
-    },
-    {
-      "line": "in kind benefits or gifts from “Poshtenska Kutia za Prikazki”/“Fairy Tale Mailbox\" or any other company for my participation in these",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "CULT",
     "D-MK",
@@ -80,7 +49,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 25,
@@ -116,7 +85,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -413,10 +382,13 @@
     "conflict_declaration_count": 20
   },
   "voting": {
-    "rcv_participated": 4705,
-    "rebel_votes": 161,
+    "votes_cast": 4705,
+    "did_not_vote": 331,
+    "with_group": 4543,
+    "against_group": 158,
     "group_code": "RENEW",
-    "rebel_rate": 0.0342
+    "turnout": 0.9343,
+    "group_loyalty": 0.9664
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257257",

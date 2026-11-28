@@ -8,7 +8,7 @@
   "initials": "AS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257113",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257113/ANTONELLA_SBERNA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 18 financial PDF(s), 11 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 18 financial PDF(s), 11 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -95,7 +95,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Secretary FIDAPA Viterbo Section",
@@ -137,7 +139,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 18,
@@ -173,7 +175,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -353,10 +355,13 @@
     "conflict_declaration_count": 11
   },
   "voting": {
-    "rcv_participated": 4349,
-    "rebel_votes": 311,
+    "votes_cast": 4349,
+    "did_not_vote": 687,
+    "with_group": 4023,
+    "against_group": 311,
     "group_code": "ECR",
-    "rebel_rate": 0.0715
+    "turnout": 0.8636,
+    "group_loyalty": 0.9282
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257113",

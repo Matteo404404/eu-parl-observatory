@@ -8,7 +8,7 @@
   "initials": "VD",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256870",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256870/VALERIE_DEVAUX/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 22 financial PDF(s), 19 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 22 financial PDF(s), 19 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €21.780–23.958/yr (WMM)",
@@ -187,7 +187,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Departmental councillor - Departmental Council of Somme",
@@ -265,7 +267,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 21780,
     "declared_outside_income_eur_max": 23958,
     "financial_pdf_count": 22,
@@ -301,7 +303,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -591,10 +593,13 @@
     "conflict_declaration_count": 19
   },
   "voting": {
-    "rcv_participated": 4539,
-    "rebel_votes": 181,
+    "votes_cast": 4539,
+    "did_not_vote": 497,
+    "with_group": 4357,
+    "against_group": 178,
     "group_code": "RENEW",
-    "rebel_rate": 0.0399
+    "turnout": 0.9013,
+    "group_loyalty": 0.9607
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256870",

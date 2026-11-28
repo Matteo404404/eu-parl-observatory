@@ -8,7 +8,7 @@
   "initials": "AV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257061",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257061/ANA_VASCONCELOS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 27 financial PDF(s), 18 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 27 financial PDF(s), 18 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Vice-President of Iniciativa Liberal",
@@ -38,44 +40,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "Sponsored bythe Office ofInternational Visitors",
-      "amount_eur": null
-    },
-    {
-      "line": "hospitality/travel, transportation/logistics, manufacturing, retail, real estate,",
-      "amount_eur": null
-    },
-    {
-      "line": "Program Sponsor:",
-      "amount_eur": null
-    },
-    {
-      "line": "The U.S. Department ofState is sponsoring a Regional Project entitled \"Investment Screening in",
-      "amount_eur": null
-    },
-    {
-      "line": "Home Hospitality: The group will have the opportunityto share a meal with local families.",
-      "amount_eur": null
-    },
-    {
-      "line": "Sponsored by the Office ofInternational Visitors",
-      "amount_eur": null
-    },
-    {
-      "line": "5:00 pm You haveHomeHospitality scheduled forthis evening, you will receiveyour",
-      "amount_eur": null
-    },
-    {
-      "line": "City Tour Project EmpireState The JP Morgan hospitality",
-      "amount_eur": null
-    },
-    {
-      "line": "CityTour Project EmpireState The JP Morgan hospitality",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "ENVI",
     "LIBE",
@@ -85,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 27,
@@ -121,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -398,10 +363,13 @@
     "conflict_declaration_count": 18
   },
   "voting": {
-    "rcv_participated": 4641,
-    "rebel_votes": 259,
+    "votes_cast": 4641,
+    "did_not_vote": 395,
+    "with_group": 4379,
+    "against_group": 258,
     "group_code": "RENEW",
-    "rebel_rate": 0.0558
+    "turnout": 0.9216,
+    "group_loyalty": 0.9444
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257061",

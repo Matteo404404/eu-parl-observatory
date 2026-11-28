@@ -8,7 +8,7 @@
   "initials": "MS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257070",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257070/MARCIN_SYPNIEWSKI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 33 financial PDF(s), 25 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 33 financial PDF(s), 25 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -69,7 +69,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Konfederacja Nowa Nadzieja - vice-president",
@@ -102,7 +104,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 33,
@@ -138,7 +140,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -514,10 +516,13 @@
     "conflict_declaration_count": 25
   },
   "voting": {
-    "rcv_participated": 4655,
-    "rebel_votes": 1175,
+    "votes_cast": 4655,
+    "did_not_vote": 381,
+    "with_group": 3479,
+    "against_group": 1172,
     "group_code": "ESN",
-    "rebel_rate": 0.2524
+    "turnout": 0.9243,
+    "group_loyalty": 0.748
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257070",

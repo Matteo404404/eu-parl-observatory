@@ -8,7 +8,7 @@
   "initials": "SS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256991",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256991/SEBASTIAAN_STOTELER/declarations",
-  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 17 financial PDF(s), 11 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 17 financial PDF(s), 11 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "17 financial declaration PDF(s) on EP profile",
@@ -16,14 +16,16 @@
     "Mandate ended 2025-11-11 (EP API)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [],
   "mandate_active": false,
   "mandate_ended": "2025-11-11",
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": null,
     "declared_outside_income_eur_max": null,
     "financial_pdf_count": 17,
@@ -46,7 +48,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -218,10 +220,13 @@
     "conflict_declaration_count": 11
   },
   "voting": {
-    "rcv_participated": 2169,
-    "rebel_votes": 445,
+    "votes_cast": 2169,
+    "did_not_vote": 779,
+    "with_group": 1724,
+    "against_group": 438,
     "group_code": "PFE",
-    "rebel_rate": 0.2052
+    "turnout": 0.7358,
+    "group_loyalty": 0.7974
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256991",

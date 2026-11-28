@@ -8,7 +8,7 @@
   "initials": "BT",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256885",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256885/BRUNO_TOBBACK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 10 financial PDF(s), 6 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 10 financial PDF(s), 6 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.000–9.900/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Council member - City council of Leuven",
@@ -101,7 +103,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9000,
     "declared_outside_income_eur_max": 9900,
     "financial_pdf_count": 10,
@@ -137,7 +139,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -240,10 +242,13 @@
     "conflict_declaration_count": 6
   },
   "voting": {
-    "rcv_participated": 4747,
-    "rebel_votes": 69,
+    "votes_cast": 4747,
+    "did_not_vote": 289,
+    "with_group": 4677,
+    "against_group": 68,
     "group_code": "SD",
-    "rebel_rate": 0.0145
+    "turnout": 0.9426,
+    "group_loyalty": 0.9857
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256885",

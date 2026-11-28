@@ -8,11 +8,10 @@
   "initials": "NF",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256823",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256823/NIKOLAS_FARANTOURIS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 53 financial PDF(s), 49 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 53 financial PDF(s), 49 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "53 financial declaration PDF(s) on EP profile",
     "49 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -44,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Board member, Spinelli Group",
@@ -67,7 +68,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 53,
@@ -103,7 +104,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -807,10 +808,13 @@
     "conflict_declaration_count": 49
   },
   "voting": {
-    "rcv_participated": 3702,
-    "rebel_votes": 271,
+    "votes_cast": 3702,
+    "did_not_vote": 1334,
+    "with_group": 3430,
+    "against_group": 267,
     "group_code": "SD",
-    "rebel_rate": 0.0732
+    "turnout": 0.7351,
+    "group_loyalty": 0.9278
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256823",

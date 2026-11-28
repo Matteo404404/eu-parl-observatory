@@ -8,7 +8,7 @@
   "initials": "JB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197829",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197829/JORGE_BUXADE_VILLALBA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 13 financial PDF(s), 9 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 13 financial PDF(s), 9 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €36.000–39.600/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Lawyer. - In private practice. Member of the Colegio de Abogados de Barcelona.",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 36000,
     "declared_outside_income_eur_max": 39600,
     "financial_pdf_count": 13,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -247,10 +249,13 @@
     "conflict_declaration_count": 9
   },
   "voting": {
-    "rcv_participated": 22775,
-    "rebel_votes": 4084,
+    "votes_cast": 4800,
+    "did_not_vote": 236,
+    "with_group": 3891,
+    "against_group": 892,
     "group_code": "PFE",
-    "rebel_rate": 0.1793
+    "turnout": 0.9531,
+    "group_loyalty": 0.8135
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197829",

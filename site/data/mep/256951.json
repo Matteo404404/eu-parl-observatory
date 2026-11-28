@@ -8,11 +8,10 @@
   "initials": "AA",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256951",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256951/ANJA_ARNDT/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 27 financial PDF(s), 24 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 27 financial PDF(s), 24 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "27 financial declaration PDF(s) on EP profile",
     "24 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -44,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chairwoman of the AfD District Association Ostfriesland",
@@ -65,7 +66,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 27,
@@ -101,7 +102,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -474,10 +475,13 @@
     "conflict_declaration_count": 24
   },
   "voting": {
-    "rcv_participated": 4308,
-    "rebel_votes": 40,
+    "votes_cast": 4308,
+    "did_not_vote": 728,
+    "with_group": 4266,
+    "against_group": 39,
     "group_code": "ESN",
-    "rebel_rate": 0.0093
+    "turnout": 0.8554,
+    "group_loyalty": 0.9909
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256951",

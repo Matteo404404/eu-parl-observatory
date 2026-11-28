@@ -8,7 +8,7 @@
   "initials": "CS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197422",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197422/CHRISTINE_SCHNEIDER/declarations",
-  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 7 financial PDF(s), 4 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 7 financial PDF(s), 4 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "7 financial declaration PDF(s) on EP profile",
@@ -16,14 +16,16 @@
     "Mandate ended 2026-05-25 (EP API)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [],
   "mandate_active": false,
   "mandate_ended": "2026-05-25",
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": null,
     "declared_outside_income_eur_max": null,
     "financial_pdf_count": 7,
@@ -46,7 +48,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -127,10 +129,13 @@
     "conflict_declaration_count": 4
   },
   "voting": {
-    "rcv_participated": 21696,
-    "rebel_votes": 657,
+    "votes_cast": 3698,
+    "did_not_vote": 1338,
+    "with_group": 3640,
+    "against_group": 58,
     "group_code": "EPP",
-    "rebel_rate": 0.0303
+    "turnout": 0.7343,
+    "group_loyalty": 0.9843
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197422",

@@ -8,7 +8,7 @@
   "initials": "MG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256803",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256803/MARIA_GUZENINA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 14 financial PDF(s), 9 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 14 financial PDF(s), 9 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €16.000–17.600/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Vice Chair of the Espoo City Council",
@@ -66,7 +68,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 16000,
     "declared_outside_income_eur_max": 17600,
     "financial_pdf_count": 14,
@@ -102,7 +104,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -254,10 +256,13 @@
     "conflict_declaration_count": 9
   },
   "voting": {
-    "rcv_participated": 4592,
-    "rebel_votes": 166,
+    "votes_cast": 4592,
+    "did_not_vote": 444,
+    "with_group": 4426,
+    "against_group": 164,
     "group_code": "SD",
-    "rebel_rate": 0.0361
+    "turnout": 0.9118,
+    "group_loyalty": 0.9643
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256803",

@@ -8,7 +8,7 @@
   "initials": "SY",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197581",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197581/STEPHANIE_YON-COURTIN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 35 financial PDF(s), 26 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 35 financial PDF(s), 26 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -69,7 +69,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Founding President of Association Caen Les Femmes",
@@ -101,7 +103,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 35,
@@ -137,7 +139,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -526,10 +528,13 @@
     "conflict_declaration_count": 26
   },
   "voting": {
-    "rcv_participated": 22691,
-    "rebel_votes": 1141,
+    "votes_cast": 4588,
+    "did_not_vote": 448,
+    "with_group": 4392,
+    "against_group": 192,
     "group_code": "RENEW",
-    "rebel_rate": 0.0503
+    "turnout": 0.911,
+    "group_loyalty": 0.9581
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197581",

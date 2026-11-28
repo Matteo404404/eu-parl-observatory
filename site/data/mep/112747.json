@@ -8,7 +8,7 @@
   "initials": "RJ",
   "profile_url": "https://www.europarl.europa.eu/meps/en/112747",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/112747/ROMANA_JERKOVIC/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 12 financial PDF(s), 6 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 12 financial PDF(s), 6 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €6.192–6.811/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "University professor at the Faculty of Medicine in Rijeka - Faculty of Medicine-…",
@@ -85,7 +87,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 6192,
     "declared_outside_income_eur_max": 6811,
     "financial_pdf_count": 12,
@@ -121,7 +123,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -226,10 +228,13 @@
     "conflict_declaration_count": 6
   },
   "voting": {
-    "rcv_participated": 20409,
-    "rebel_votes": 606,
+    "votes_cast": 3815,
+    "did_not_vote": 1221,
+    "with_group": 3541,
+    "against_group": 272,
     "group_code": "SD",
-    "rebel_rate": 0.0297
+    "turnout": 0.7575,
+    "group_loyalty": 0.9287
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/112747",

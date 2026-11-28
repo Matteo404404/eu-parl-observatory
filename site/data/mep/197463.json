@@ -8,7 +8,7 @@
   "initials": "OC",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197463",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197463/OLIVIER_CHASTEL/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 85 financial PDF(s), 50 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 85 financial PDF(s), 50 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €2.000–2.200/yr (WMM)",
@@ -109,7 +109,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Municipal Councillor City of Charleroi",
@@ -157,7 +159,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 2000,
     "declared_outside_income_eur_max": 2200,
     "financial_pdf_count": 85,
@@ -193,7 +195,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -940,10 +942,13 @@
     "conflict_declaration_count": 50
   },
   "voting": {
-    "rcv_participated": 23626,
-    "rebel_votes": 777,
+    "votes_cast": 4676,
+    "did_not_vote": 360,
+    "with_group": 4462,
+    "against_group": 210,
     "group_code": "RENEW",
-    "rebel_rate": 0.0329
+    "turnout": 0.9285,
+    "group_loyalty": 0.9551
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197463",

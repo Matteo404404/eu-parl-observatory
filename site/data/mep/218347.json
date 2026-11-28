@@ -8,7 +8,7 @@
   "initials": "TR",
   "profile_url": "https://www.europarl.europa.eu/meps/en/218347",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/218347/THIJS_REUTEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 12 financial PDF(s), 9 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 12 financial PDF(s), 9 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "9 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -32,7 +34,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 12,
@@ -68,7 +70,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -212,10 +214,13 @@
     "conflict_declaration_count": 9
   },
   "voting": {
-    "rcv_participated": 16311,
-    "rebel_votes": 641,
+    "votes_cast": 4907,
+    "did_not_vote": 129,
+    "with_group": 4689,
+    "against_group": 216,
     "group_code": "SD",
-    "rebel_rate": 0.0393
+    "turnout": 0.9744,
+    "group_loyalty": 0.956
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/218347",

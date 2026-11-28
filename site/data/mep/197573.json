@@ -8,7 +8,7 @@
   "initials": "KM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197573",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197573/KIRA_MARIE_PETER-HANSEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 47 financial PDF(s), 42 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 47 financial PDF(s), 42 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €5.806–6.386/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chairman of the board for Europaskolen i København",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 5806,
     "declared_outside_income_eur_max": 6386,
     "financial_pdf_count": 47,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -720,10 +722,13 @@
     "conflict_declaration_count": 42
   },
   "voting": {
-    "rcv_participated": 22380,
-    "rebel_votes": 357,
+    "votes_cast": 4900,
+    "did_not_vote": 136,
+    "with_group": 4787,
+    "against_group": 112,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.016
+    "turnout": 0.973,
+    "group_loyalty": 0.9771
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197573",

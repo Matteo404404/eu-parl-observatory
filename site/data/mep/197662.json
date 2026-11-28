@@ -8,16 +8,17 @@
   "initials": "VM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197662",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197662/VANGELIS_MEIMARAKIS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 5 financial PDF(s), 2 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 5 financial PDF(s), 2 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "5 financial declaration PDF(s) on EP profile",
     "2 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -27,7 +28,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 5,
@@ -63,7 +64,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -112,10 +113,13 @@
     "conflict_declaration_count": 2
   },
   "voting": {
-    "rcv_participated": 22018,
-    "rebel_votes": 964,
+    "votes_cast": 3967,
+    "did_not_vote": 1069,
+    "with_group": 3724,
+    "against_group": 243,
     "group_code": "EPP",
-    "rebel_rate": 0.0438
+    "turnout": 0.7877,
+    "group_loyalty": 0.9387
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197662",

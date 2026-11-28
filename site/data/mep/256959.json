@@ -8,11 +8,10 @@
   "initials": "AS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256959",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256959/ALEXANDER_SELL/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 18 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 18 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "18 financial declaration PDF(s) on EP profile",
     "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -70,7 +69,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Board Member of AfD in Charlottenburg-Wilmersdorf",
@@ -102,7 +103,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 18,
@@ -138,7 +139,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -355,10 +356,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 4619,
-    "rebel_votes": 58,
+    "votes_cast": 4619,
+    "did_not_vote": 417,
+    "with_group": 4560,
+    "against_group": 55,
     "group_code": "ESN",
-    "rebel_rate": 0.0126
+    "turnout": 0.9172,
+    "group_loyalty": 0.9881
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256959",

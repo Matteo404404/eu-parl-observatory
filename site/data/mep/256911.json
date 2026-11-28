@@ -8,7 +8,7 @@
   "initials": "AS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256911",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256911/ARASH_SAEIDI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 46 financial PDF(s), 42 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 46 financial PDF(s), 42 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €24.000–26.400/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "business owner (associate-manager), café-restaurant - SARL suds and soda, SARL H…",
@@ -103,7 +105,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 24000,
     "declared_outside_income_eur_max": 26400,
     "financial_pdf_count": 46,
@@ -139,7 +141,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -746,10 +748,13 @@
     "conflict_declaration_count": 42
   },
   "voting": {
-    "rcv_participated": 3713,
-    "rebel_votes": 224,
+    "votes_cast": 3713,
+    "did_not_vote": 1323,
+    "with_group": 3485,
+    "against_group": 220,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.0603
+    "turnout": 0.7373,
+    "group_loyalty": 0.9406
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256911",

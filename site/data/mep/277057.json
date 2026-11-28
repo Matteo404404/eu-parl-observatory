@@ -8,14 +8,15 @@
   "initials": "ML",
   "profile_url": "https://www.europarl.europa.eu/meps/en/277057",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/277057/MARIE-SOPHIE_LANIG/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 3 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "3 financial declaration PDF(s) on EP profile"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -25,7 +26,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": null,
     "declared_outside_income_eur_max": null,
     "financial_pdf_count": 3,
@@ -61,7 +62,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -81,10 +82,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 752,
-    "rebel_votes": 16,
+    "votes_cast": 752,
+    "did_not_vote": 40,
+    "with_group": 736,
+    "against_group": 16,
     "group_code": "EPP",
-    "rebel_rate": 0.0213
+    "turnout": 0.9495,
+    "group_loyalty": 0.9787
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/277057",

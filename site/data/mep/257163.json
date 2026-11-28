@@ -8,7 +8,7 @@
   "initials": "FT",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257163",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257163/FRANCESCO_TORSELLI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 45 financial PDF(s), 40 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 45 financial PDF(s), 40 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €15.000–16.500/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Insurance pension and financial consultant - Cacciola Assicurazioni snc",
@@ -50,7 +52,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 15000,
     "declared_outside_income_eur_max": 16500,
     "financial_pdf_count": 45,
@@ -86,7 +88,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -677,10 +679,13 @@
     "conflict_declaration_count": 40
   },
   "voting": {
-    "rcv_participated": 4898,
-    "rebel_votes": 336,
+    "votes_cast": 4898,
+    "did_not_vote": 138,
+    "with_group": 4547,
+    "against_group": 336,
     "group_code": "ECR",
-    "rebel_rate": 0.0686
+    "turnout": 0.9726,
+    "group_loyalty": 0.9312
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257163",

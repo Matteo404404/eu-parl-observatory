@@ -8,7 +8,7 @@
   "initials": "SL",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197460",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197460/SERGEY_LAGODINSKY/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 26 financial PDF(s), 21 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 26 financial PDF(s), 21 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -82,7 +82,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Fellow, Global Public Policy Institute",
@@ -120,7 +122,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 26,
@@ -156,7 +158,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -474,10 +476,13 @@
     "conflict_declaration_count": 21
   },
   "voting": {
-    "rcv_participated": 20878,
-    "rebel_votes": 524,
+    "votes_cast": 3529,
+    "did_not_vote": 1507,
+    "with_group": 3387,
+    "against_group": 141,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0251
+    "turnout": 0.7008,
+    "group_loyalty": 0.96
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197460",

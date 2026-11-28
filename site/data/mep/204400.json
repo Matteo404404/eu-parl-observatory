@@ -8,7 +8,7 @@
   "initials": "AV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/204400",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/204400/ADRIAN_VAZQUEZ_LAZARA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 28 financial PDF(s), 23 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 28 financial PDF(s), 23 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €16.800–18.480/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Property rental - In my own name",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 16800,
     "declared_outside_income_eur_max": 18480,
     "financial_pdf_count": 28,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -433,10 +435,13 @@
     "conflict_declaration_count": 23
   },
   "voting": {
-    "rcv_participated": 20669,
-    "rebel_votes": 837,
+    "votes_cast": 4068,
+    "did_not_vote": 968,
+    "with_group": 3838,
+    "against_group": 230,
     "group_code": "EPP",
-    "rebel_rate": 0.0405
+    "turnout": 0.8078,
+    "group_loyalty": 0.9435
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/204400",

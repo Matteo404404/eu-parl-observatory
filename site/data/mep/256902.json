@@ -8,7 +8,7 @@
   "initials": "ER",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256902",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256902/EMMA_RAFOWICZ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 12 financial PDF(s), 9 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 12 financial PDF(s), 9 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -56,7 +56,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "District Councillor of the 11th arrondissement of Paris",
@@ -84,7 +86,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 12,
@@ -120,7 +122,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -264,10 +266,13 @@
     "conflict_declaration_count": 9
   },
   "voting": {
-    "rcv_participated": 3653,
-    "rebel_votes": 247,
+    "votes_cast": 3653,
+    "did_not_vote": 1383,
+    "with_group": 3406,
+    "against_group": 246,
     "group_code": "SD",
-    "rebel_rate": 0.0676
+    "turnout": 0.7254,
+    "group_loyalty": 0.9326
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256902",

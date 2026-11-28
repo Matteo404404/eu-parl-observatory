@@ -8,7 +8,7 @@
   "initials": "JG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/124807",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/124807/JENS_GIESEKE/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 18 financial PDF(s), 15 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 18 financial PDF(s), 15 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €500–550/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Lawyer - Self-employed lawyer admitted to OLG District Oldenburg",
@@ -103,7 +105,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 500,
     "declared_outside_income_eur_max": 550,
     "financial_pdf_count": 18,
@@ -139,7 +141,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -369,10 +371,13 @@
     "conflict_declaration_count": 15
   },
   "voting": {
-    "rcv_participated": 23327,
-    "rebel_votes": 1065,
+    "votes_cast": 4890,
+    "did_not_vote": 146,
+    "with_group": 4707,
+    "against_group": 183,
     "group_code": "EPP",
-    "rebel_rate": 0.0457
+    "turnout": 0.971,
+    "group_loyalty": 0.9626
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124807",

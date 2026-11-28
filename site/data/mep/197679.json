@@ -8,7 +8,7 @@
   "initials": "IB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197679",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197679/ISABEL_BENJUMEA_BENJUMEA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 26 financial PDF(s), 23 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 26 financial PDF(s), 23 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -43,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "PATRONATO FUNDACION EDUCACION CATOLICA",
@@ -65,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 26,
@@ -101,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -449,10 +451,13 @@
     "conflict_declaration_count": 23
   },
   "voting": {
-    "rcv_participated": 23469,
-    "rebel_votes": 1538,
+    "votes_cast": 4842,
+    "did_not_vote": 194,
+    "with_group": 4506,
+    "against_group": 336,
     "group_code": "EPP",
-    "rebel_rate": 0.0655
+    "turnout": 0.9615,
+    "group_loyalty": 0.9306
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197679",

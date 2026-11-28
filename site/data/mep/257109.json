@@ -8,7 +8,7 @@
   "initials": "MS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257109",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257109/MARCO_SQUARTA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 13 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -27,7 +29,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 13,
@@ -63,7 +65,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -226,10 +228,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 4057,
-    "rebel_votes": 281,
+    "votes_cast": 4057,
+    "did_not_vote": 979,
+    "with_group": 3764,
+    "against_group": 281,
     "group_code": "ECR",
-    "rebel_rate": 0.0693
+    "turnout": 0.8056,
+    "group_loyalty": 0.9305
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257109",

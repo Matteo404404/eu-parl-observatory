@@ -8,7 +8,7 @@
   "initials": "SC",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257096",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257096/STEFANO_CAVEDAGNA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 19 financial PDF(s), 15 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 19 financial PDF(s), 15 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €8.400–9.240/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Foreign sales representative for veterinary medical devices - Massimo Cavedagna …",
@@ -85,7 +87,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 8400,
     "declared_outside_income_eur_max": 9240,
     "financial_pdf_count": 19,
@@ -121,7 +123,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -357,10 +359,13 @@
     "conflict_declaration_count": 15
   },
   "voting": {
-    "rcv_participated": 4403,
-    "rebel_votes": 316,
+    "votes_cast": 4403,
+    "did_not_vote": 633,
+    "with_group": 4072,
+    "against_group": 316,
     "group_code": "ECR",
-    "rebel_rate": 0.0718
+    "turnout": 0.8743,
+    "group_loyalty": 0.928
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257096",

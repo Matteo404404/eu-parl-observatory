@@ -8,7 +8,7 @@
   "initials": "VN",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197802",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197802/VILLE_NIINISTO/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 27 financial PDF(s), 24 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 27 financial PDF(s), 24 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €10.980–12.078/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chair of the Board of the Harbour of Turku (owned by the municipality of Turku)",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 10980,
     "declared_outside_income_eur_max": 12078,
     "financial_pdf_count": 27,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -468,10 +470,13 @@
     "conflict_declaration_count": 24
   },
   "voting": {
-    "rcv_participated": 22140,
-    "rebel_votes": 164,
+    "votes_cast": 4107,
+    "did_not_vote": 929,
+    "with_group": 4073,
+    "against_group": 33,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0074
+    "turnout": 0.8155,
+    "group_loyalty": 0.992
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197802",

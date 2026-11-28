@@ -8,7 +8,7 @@
   "initials": "AG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197443",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197443/ANDREAS_GLUCK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 9 financial PDF(s), 5 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 9 financial PDF(s), 5 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €16.800–18.480/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Specialist in Surgery (income varies slightly depending on monthly working hours…",
@@ -48,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 16800,
     "declared_outside_income_eur_max": 18480,
     "financial_pdf_count": 9,
@@ -84,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -176,10 +178,13 @@
     "conflict_declaration_count": 5
   },
   "voting": {
-    "rcv_participated": 21895,
-    "rebel_votes": 2465,
+    "votes_cast": 3242,
+    "did_not_vote": 1794,
+    "with_group": 2987,
+    "against_group": 252,
     "group_code": "RENEW",
-    "rebel_rate": 0.1126
+    "turnout": 0.6438,
+    "group_loyalty": 0.9222
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197443",

@@ -8,12 +8,11 @@
   "initials": "SG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/202036",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/202036/SUNCANA_GLAVAK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 7 financial PDF(s), 4 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 7 financial PDF(s), 4 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €2.000–2.200/yr (WMM)",
     "Receives €2.000/yr — assistant",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "7 financial declaration PDF(s) on EP profile",
     "4 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -110,7 +109,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Sveučilište Sjever - assistant - Sveučilište Sjever - assistant",
@@ -158,7 +159,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 2000,
     "declared_outside_income_eur_max": 2200,
     "financial_pdf_count": 7,
@@ -194,7 +195,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -271,10 +272,13 @@
     "conflict_declaration_count": 4
   },
   "voting": {
-    "rcv_participated": 22113,
-    "rebel_votes": 1478,
+    "votes_cast": 4715,
+    "did_not_vote": 321,
+    "with_group": 4331,
+    "against_group": 384,
     "group_code": "EPP",
-    "rebel_rate": 0.0668
+    "turnout": 0.9363,
+    "group_loyalty": 0.9186
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/202036",

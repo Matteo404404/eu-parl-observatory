@@ -8,7 +8,7 @@
   "initials": "ED",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256834",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256834/ELISABETH_DIERINGER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 17 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 17 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -95,7 +95,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Municipal councilor Villach",
@@ -140,7 +142,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 17,
@@ -176,7 +178,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -395,10 +397,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 4986,
-    "rebel_votes": 1199,
+    "votes_cast": 4986,
+    "did_not_vote": 50,
+    "with_group": 3782,
+    "against_group": 1187,
     "group_code": "PFE",
-    "rebel_rate": 0.2405
+    "turnout": 0.9901,
+    "group_loyalty": 0.7611
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256834",

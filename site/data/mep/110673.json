@@ -8,11 +8,10 @@
   "initials": "AM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/110673",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/110673/ANA_MIGUEL_PEDRO/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 13 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "13 financial declaration PDF(s) on EP profile",
     "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -31,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member of the executive committee of CDS/ PP",
@@ -49,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 13,
@@ -85,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -244,10 +245,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 4315,
-    "rebel_votes": 261,
+    "votes_cast": 4315,
+    "did_not_vote": 721,
+    "with_group": 4054,
+    "against_group": 261,
     "group_code": "EPP",
-    "rebel_rate": 0.0605
+    "turnout": 0.8568,
+    "group_loyalty": 0.9395
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/110673",

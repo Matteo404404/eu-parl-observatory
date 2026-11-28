@@ -8,7 +8,7 @@
   "initials": "VP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257135",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257135/VALENTINA_PALMISANO/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 31 financial PDF(s), 28 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 31 financial PDF(s), 28 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €30.000–33.000/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "President of the Municipal Council of Ostuni",
@@ -49,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 30000,
     "declared_outside_income_eur_max": 33000,
     "financial_pdf_count": 31,
@@ -85,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -512,10 +514,13 @@
     "conflict_declaration_count": 28
   },
   "voting": {
-    "rcv_participated": 4877,
-    "rebel_votes": 488,
+    "votes_cast": 4877,
+    "did_not_vote": 159,
+    "with_group": 4387,
+    "against_group": 480,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.1001
+    "turnout": 0.9684,
+    "group_loyalty": 0.9014
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257135",

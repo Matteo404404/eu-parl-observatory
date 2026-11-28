@@ -8,122 +8,23 @@
   "initials": "AV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/124875",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/124875/ANDERS_VISTISEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 12 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 12 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "12 financial declaration PDF(s) on EP profile",
     "Mandate ended 2026-04-13 (EP API)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
-  "gifts_hospitality": [
-    {
-      "line": "begivenhed arrangeret af en tredjepart, hvor mine rejse-, hotel- og opholdsudgifter er",
-      "amount_eur": null
-    },
-    {
-      "line": "eller afholdt medlemmets udgifter2",
-      "amount_eur": null
-    },
-    {
-      "line": "Rejseudgifter: Fly",
-      "amount_eur": null
-    },
-    {
-      "line": "FORMER FOR UDGIFTER, DER ER",
-      "amount_eur": null
-    },
-    {
-      "line": "Hoteludgifter: St. Regis, Kuala Lumpur",
-      "amount_eur": null
-    },
-    {
-      "line": "Opholdsudgifter: Ja",
-      "amount_eur": null
-    },
-    {
-      "line": "begivenhed arrangeret af en tredjepart, hvor mine rejse-, hotel- og opholdsudgifter er",
-      "amount_eur": null
-    },
-    {
-      "line": "eller afholdt medlemmets udgifter2",
-      "amount_eur": null
-    },
-    {
-      "line": "Rejseudgifter: Nej",
-      "amount_eur": null
-    },
-    {
-      "line": "Hoteludgifter: Nej",
-      "amount_eur": null
-    },
-    {
-      "line": "FORMER FOR UDGIFTER, DER ER",
-      "amount_eur": null
-    },
-    {
-      "line": "Opholdsudgifter:",
-      "amount_eur": null
-    },
-    {
-      "line": "begivenhed arrangeret af en tredjepart, hvor mine rejse-, hotel- og opholdsudgifter er",
-      "amount_eur": null
-    },
-    {
-      "line": "eller afholdt medlemmets udgifter2",
-      "amount_eur": null
-    },
-    {
-      "line": "Rejseudgifter: Fly",
-      "amount_eur": null
-    },
-    {
-      "line": "FORMER FOR UDGIFTER, DER ER",
-      "amount_eur": null
-    },
-    {
-      "line": "Hoteludgifter: Emerald Hotel & Suites",
-      "amount_eur": null
-    },
-    {
-      "line": "Opholdsudgifter: Nej",
-      "amount_eur": null
-    },
-    {
-      "line": "AF GODTGØRELSEN FOR GENERELLE UDGIFTER",
-      "amount_eur": null
-    },
-    {
-      "line": "AF GODTGØRELSEN FOR GENERELLE UDGIFTER",
-      "amount_eur": null
-    },
-    {
-      "line": "Undertegnede bekræfter herved, at jeg i perioden fra 16/07/2024 til 31/12/2024 har anvendt godtgørelsen for generelle udgifter i",
-      "amount_eur": null
-    },
-    {
-      "line": "godtgørelsen for generelle udgifter. Underskriveren af denne erklæring har ret til at få adgang til sine personoplysninger og ret til at få dem berigtiget (på ) samt ret",
-      "amount_eur": null
-    },
-    {
-      "line": "AF GODTGØRELSEN FOR GENERELLE UDGIFTER",
-      "amount_eur": null
-    },
-    {
-      "line": "AF GODTGØRELSEN FOR GENERELLE UDGIFTER",
-      "amount_eur": null
-    },
-    {
-      "line": "Undertegnede bekræfter herved, at jeg i perioden fra 01/01/2025 til 31/12/2025 har anvendt godtgørelsen for generelle udgifter i",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [],
   "mandate_active": false,
   "mandate_ended": "2026-04-13",
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": null,
     "declared_outside_income_eur_max": null,
     "financial_pdf_count": 12,
@@ -146,7 +47,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -166,10 +67,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 7898,
-    "rebel_votes": 1875,
+    "votes_cast": 3630,
+    "did_not_vote": 614,
+    "with_group": 3047,
+    "against_group": 573,
     "group_code": "PFE",
-    "rebel_rate": 0.2374
+    "turnout": 0.8553,
+    "group_loyalty": 0.8417
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124875",

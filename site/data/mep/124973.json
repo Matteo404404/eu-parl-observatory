@@ -8,12 +8,11 @@
   "initials": "GA",
   "profile_url": "https://www.europarl.europa.eu/meps/en/124973",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/124973/GEROLF_ANNEMANS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 10 financial PDF(s), 5 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 10 financial PDF(s), 5 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €6.880–7.568/yr (WMM)",
     "Receives €6.880/yr — STAD ANTWERPEN",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "10 financial declaration PDF(s) on EP profile",
     "5 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -188,7 +187,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "CITY COUNCILLOR - STAD ANTWERPEN",
@@ -264,7 +265,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 6880,
     "declared_outside_income_eur_max": 7568,
     "financial_pdf_count": 10,
@@ -300,7 +301,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -390,10 +391,13 @@
     "conflict_declaration_count": 5
   },
   "voting": {
-    "rcv_participated": 22444,
-    "rebel_votes": 6392,
+    "votes_cast": 4201,
+    "did_not_vote": 835,
+    "with_group": 3477,
+    "against_group": 709,
     "group_code": "PFE",
-    "rebel_rate": 0.2848
+    "turnout": 0.8342,
+    "group_loyalty": 0.8306
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124973",

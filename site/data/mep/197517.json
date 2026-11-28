@@ -8,7 +8,7 @@
   "initials": "AJ",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197517",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197517/ADAM_JARUBAS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 17 financial PDF(s), 13 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 17 financial PDF(s), 13 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.209–10.130/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "University Lecturer (half-time) - Uniwersytet Jana Kochanowskiego w Kielcach",
@@ -48,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9209,
     "declared_outside_income_eur_max": 10130,
     "financial_pdf_count": 17,
@@ -84,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -288,10 +290,13 @@
     "conflict_declaration_count": 13
   },
   "voting": {
-    "rcv_participated": 21114,
-    "rebel_votes": 1278,
+    "votes_cast": 3601,
+    "did_not_vote": 1435,
+    "with_group": 3238,
+    "against_group": 363,
     "group_code": "EPP",
-    "rebel_rate": 0.0605
+    "turnout": 0.7151,
+    "group_loyalty": 0.8992
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197517",

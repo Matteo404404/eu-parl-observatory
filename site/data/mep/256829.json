@@ -8,7 +8,7 @@
   "initials": "SA",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256829",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256829/SAKIS_ARNAOUTOGLOU/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 12 financial PDF(s), 9 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 12 financial PDF(s), 9 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €6.000–6.600/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Announcer of three-minute weather bulletin - Morning radio show on Sfera Fm",
@@ -49,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 6000,
     "declared_outside_income_eur_max": 6600,
     "financial_pdf_count": 12,
@@ -85,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -233,10 +235,13 @@
     "conflict_declaration_count": 9
   },
   "voting": {
-    "rcv_participated": 4941,
-    "rebel_votes": 196,
+    "votes_cast": 4941,
+    "did_not_vote": 95,
+    "with_group": 4743,
+    "against_group": 196,
     "group_code": "SD",
-    "rebel_rate": 0.0397
+    "turnout": 0.9811,
+    "group_loyalty": 0.9603
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256829",

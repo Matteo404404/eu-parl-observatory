@@ -8,12 +8,11 @@
   "initials": "KS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257025",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257025/KRISTOFFER_STORM/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 20 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 20 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €13.399–14.739/yr (WMM)",
     "Receives €3.349/yr — Helsefonden: Board member",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "20 financial declaration PDF(s) on EP profile",
     "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -45,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Helsefonden: Board member",
@@ -67,7 +68,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 13399,
     "declared_outside_income_eur_max": 14739,
     "financial_pdf_count": 20,
@@ -103,7 +104,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -318,10 +319,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 4571,
-    "rebel_votes": 1178,
+    "votes_cast": 4571,
+    "did_not_vote": 465,
+    "with_group": 3389,
+    "against_group": 1168,
     "group_code": "ECR",
-    "rebel_rate": 0.2577
+    "turnout": 0.9077,
+    "group_loyalty": 0.7437
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257025",

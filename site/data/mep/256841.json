@@ -8,7 +8,7 @@
   "initials": "HB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256841",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256841/HELMUT_BRANDSTATTER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 35 financial PDF(s), 17 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 35 financial PDF(s), 17 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €7.000–7.700/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Author - freelance activity",
@@ -68,7 +70,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 7000,
     "declared_outside_income_eur_max": 7700,
     "financial_pdf_count": 35,
@@ -104,7 +106,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -360,10 +362,13 @@
     "conflict_declaration_count": 17
   },
   "voting": {
-    "rcv_participated": 4108,
-    "rebel_votes": 147,
+    "votes_cast": 4108,
+    "did_not_vote": 928,
+    "with_group": 3958,
+    "against_group": 146,
     "group_code": "RENEW",
-    "rebel_rate": 0.0358
+    "turnout": 0.8157,
+    "group_loyalty": 0.9644
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256841",

@@ -8,7 +8,7 @@
   "initials": "DP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257145",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257145/DANIELE_POLATO/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 10 financial PDF(s), 7 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 10 financial PDF(s), 7 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €70.000–77.000/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Entrepreneur in the logistics and transport sector - Individual business",
@@ -48,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 70000,
     "declared_outside_income_eur_max": 77000,
     "financial_pdf_count": 10,
@@ -84,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -210,10 +212,13 @@
     "conflict_declaration_count": 7
   },
   "voting": {
-    "rcv_participated": 4940,
-    "rebel_votes": 355,
+    "votes_cast": 4940,
+    "did_not_vote": 96,
+    "with_group": 4569,
+    "against_group": 355,
     "group_code": "ECR",
-    "rebel_rate": 0.0719
+    "turnout": 0.9809,
+    "group_loyalty": 0.9279
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257145",

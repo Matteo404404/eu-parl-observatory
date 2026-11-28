@@ -8,7 +8,7 @@
   "initials": "AB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197648",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197648/ALEXANDER_BERNHUBER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 10 financial PDF(s), 6 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 10 financial PDF(s), 6 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €15.240–16.764/yr (WMM)",
@@ -96,7 +96,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Municipal Councilor - Municipality Kilb",
@@ -139,7 +141,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 15240,
     "declared_outside_income_eur_max": 16764,
     "financial_pdf_count": 10,
@@ -175,7 +177,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -278,10 +280,13 @@
     "conflict_declaration_count": 6
   },
   "voting": {
-    "rcv_participated": 21963,
-    "rebel_votes": 1646,
+    "votes_cast": 4251,
+    "did_not_vote": 785,
+    "with_group": 3924,
+    "against_group": 327,
     "group_code": "EPP",
-    "rebel_rate": 0.0749
+    "turnout": 0.8441,
+    "group_loyalty": 0.9231
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197648",

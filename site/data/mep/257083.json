@@ -8,16 +8,17 @@
   "initials": "JO",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257083",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257083/JOAO_OLIVEIRA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 38 financial PDF(s), 35 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 38 financial PDF(s), 35 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "38 financial declaration PDF(s) on EP profile",
     "35 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -29,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 38,
@@ -65,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -567,10 +568,13 @@
     "conflict_declaration_count": 35
   },
   "voting": {
-    "rcv_participated": 3861,
-    "rebel_votes": 604,
+    "votes_cast": 3861,
+    "did_not_vote": 1175,
+    "with_group": 3251,
+    "against_group": 599,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.1564
+    "turnout": 0.7667,
+    "group_loyalty": 0.8444
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257083",

@@ -8,12 +8,11 @@
   "initials": "AP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257019",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257019/ALVISE_PEREZ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 0 meeting(s), 5 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 5 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €142.000–156.200/yr (WMM)",
     "Receives €6.000/yr — Meta Platform Ireland",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "5 financial declaration PDF(s) on EP profile"
   ],
   "lobby_links": [
@@ -70,7 +69,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Subscription of social media activity (Instagram) - Meta Platform Ireland",
@@ -93,39 +94,14 @@
       "flow": "receives"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "3. Influencer - microdonations from individuals who support my Exact generated Yearly",
-      "amount_eur": null
-    },
-    {
-      "line": "My previous and current activity as Influencer, declared in sections A and B, includes only microdonations of individuals who support",
-      "amount_eur": null
-    },
-    {
-      "line": "Madrid. I do not receive any direct payments from sponsors or any companies for my former and current Influencer activities, nor from",
-      "amount_eur": null
-    },
-    {
-      "line": "3. Influencer - microdonations from individuals who support my Exact generated Yearly",
-      "amount_eur": null
-    },
-    {
-      "line": "My previous and current activity as Influencer, declared in sections A and B, includes only microdonations of individuals who support",
-      "amount_eur": null
-    },
-    {
-      "line": "Madrid. I do not receive any direct payments from sponsors or any companies for my former and current Influencer activities, nor from",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "PETI"
   ],
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 142000,
     "declared_outside_income_eur_max": 156200,
     "financial_pdf_count": 5,
@@ -169,10 +145,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 2920,
-    "rebel_votes": 1508,
+    "votes_cast": 2920,
+    "did_not_vote": 2116,
+    "with_group": 0,
+    "against_group": 0,
     "group_code": "NI",
-    "rebel_rate": 0.5164
+    "turnout": 0.5798,
+    "group_loyalty": null
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257019",

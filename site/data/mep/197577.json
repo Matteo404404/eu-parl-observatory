@@ -8,7 +8,7 @@
   "initials": "GB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197577",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197577/GILLES_BOYER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 41 financial PDF(s), 37 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 41 financial PDF(s), 37 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €40.000–44.000/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Copyright - Editions Lattès",
@@ -85,7 +87,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 40000,
     "declared_outside_income_eur_max": 44000,
     "financial_pdf_count": 41,
@@ -121,7 +123,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -679,10 +681,13 @@
     "conflict_declaration_count": 37
   },
   "voting": {
-    "rcv_participated": 23991,
-    "rebel_votes": 1206,
+    "votes_cast": 5010,
+    "did_not_vote": 26,
+    "with_group": 4773,
+    "against_group": 233,
     "group_code": "RENEW",
-    "rebel_rate": 0.0503
+    "turnout": 0.9948,
+    "group_loyalty": 0.9535
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197577",

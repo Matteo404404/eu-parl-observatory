@@ -8,16 +8,17 @@
   "initials": "EY",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197842",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197842/ELENA_YONCHEVA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 5 financial PDF(s), 1 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 5 financial PDF(s), 1 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "5 financial declaration PDF(s) on EP profile",
     "1 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -26,7 +27,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 5,
@@ -86,10 +87,13 @@
     "conflict_declaration_count": 1
   },
   "voting": {
-    "rcv_participated": 18025,
-    "rebel_votes": 1694,
+    "votes_cast": 2626,
+    "did_not_vote": 2410,
+    "with_group": 219,
+    "against_group": 7,
     "group_code": "NI",
-    "rebel_rate": 0.094
+    "turnout": 0.5214,
+    "group_loyalty": null
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197842",

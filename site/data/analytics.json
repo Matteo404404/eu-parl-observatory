@@ -10,7 +10,8 @@
     "with_conflicts": 689,
     "total_conflict_rows": 10803,
     "with_meetings": 0,
-    "with_paid_roles": 188
+    "with_paid_roles": 188,
+    "mep_meetings_collected": 0
   },
   "flow_totals": {
     "member_unpaid": 1362,
@@ -271,208 +272,285 @@
   "voting": {
     "source": "HowTheyVote.eu — https://howtheyvote.eu/about",
     "license": "ODbL-1.0",
-    "vote_count": 24313,
-    "mep_count": 1269,
-    "top_rebels": [
-      {
-        "mep_id": "197438",
-        "name": "Mislav KOLAKUŠIĆ",
-        "rcv_participated": 18258,
-        "rebel_votes": 14497,
-        "group_code": "NI",
-        "rebel_rate": 0.794
-      },
-      {
-        "mep_id": "125093",
-        "name": "Kostas PAPADAKIS",
-        "rcv_participated": 20934,
-        "rebel_votes": 14178,
-        "group_code": "NI",
-        "rebel_rate": 0.6773
-      },
-      {
-        "mep_id": "197734",
-        "name": "Lefteris NIKOLAOU-ALAVANOS",
-        "rcv_participated": 20842,
-        "rebel_votes": 14102,
-        "group_code": "NI",
-        "rebel_rate": 0.6766
-      },
-      {
-        "mep_id": "197935",
-        "name": "Ivan Vilibor SINČIĆ",
-        "rcv_participated": 17437,
-        "rebel_votes": 12229,
-        "group_code": "NI",
-        "rebel_rate": 0.7013
-      },
-      {
-        "mep_id": "197763",
-        "name": "Milan UHRÍK",
-        "rcv_participated": 22907,
-        "rebel_votes": 11854,
-        "group_code": "ESN",
-        "rebel_rate": 0.5175
-      },
-      {
-        "mep_id": "197764",
-        "name": "Miroslav RADAČOVSKÝ",
-        "rcv_participated": 17270,
-        "rebel_votes": 9368,
-        "group_code": "NI",
-        "rebel_rate": 0.5424
-      },
-      {
-        "mep_id": "197556",
-        "name": "Ivan DAVID",
-        "rcv_participated": 22730,
-        "rebel_votes": 8791,
-        "group_code": "ESN",
-        "rebel_rate": 0.3868
-      },
-      {
-        "mep_id": "123562",
-        "name": "Charlie WEIMERS",
-        "rcv_participated": 23526,
-        "rebel_votes": 8469,
-        "group_code": "ECR",
-        "rebel_rate": 0.36
-      },
-      {
-        "mep_id": "124834",
-        "name": "Martin SONNEBORN",
-        "rcv_participated": 21580,
-        "rebel_votes": 7968,
-        "group_code": "NI",
-        "rebel_rate": 0.3692
-      },
-      {
-        "mep_id": "125025",
-        "name": "Marcel de GRAAFF",
-        "rcv_participated": 15904,
-        "rebel_votes": 7920,
-        "group_code": "NI",
-        "rebel_rate": 0.498
-      },
-      {
-        "mep_id": "197709",
-        "name": "Robert ROOS",
-        "rcv_participated": 18102,
-        "rebel_votes": 7399,
-        "group_code": "ECR",
-        "rebel_rate": 0.4087
-      },
+    "vote_count": 5036,
+    "mep_count": 739,
+    "since": "2024-07-16",
+    "ranking_min_votes": 500,
+    "lowest_loyalty": [
       {
         "mep_id": "197469",
         "name": "Assita KANKO",
-        "rcv_participated": 21970,
-        "rebel_votes": 7329,
+        "votes_cast": 3323,
+        "did_not_vote": 1713,
+        "with_group": 2216,
+        "against_group": 1097,
         "group_code": "ECR",
-        "rebel_rate": 0.3336
+        "turnout": 0.6598,
+        "group_loyalty": 0.6689
       },
       {
-        "mep_id": "198176",
-        "name": "Roman HAIDER",
-        "rcv_participated": 24083,
-        "rebel_votes": 7211,
-        "group_code": "PFE",
-        "rebel_rate": 0.2994
-      },
-      {
-        "mep_id": "125001",
-        "name": "Harald VILIMSKY",
-        "rcv_participated": 23512,
-        "rebel_votes": 7076,
-        "group_code": "PFE",
-        "rebel_rate": 0.301
-      },
-      {
-        "mep_id": "197776",
-        "name": "Rob ROOKEN",
-        "rcv_participated": 16527,
-        "rebel_votes": 6929,
+        "mep_id": "256884",
+        "name": "Kris VAN DIJCK",
+        "votes_cast": 4508,
+        "did_not_vote": 528,
+        "with_group": 3009,
+        "against_group": 1484,
         "group_code": "ECR",
-        "rebel_rate": 0.4193
-      },
-      {
-        "mep_id": "124996",
-        "name": "Peter LUNDGREN",
-        "rcv_participated": 18647,
-        "rebel_votes": 6904,
-        "group_code": "ECR",
-        "rebel_rate": 0.3702
-      },
-      {
-        "mep_id": "204733",
-        "name": "Dorien ROOKMAKER",
-        "rcv_participated": 17390,
-        "rebel_votes": 6871,
-        "group_code": "ECR",
-        "rebel_rate": 0.3951
-      },
-      {
-        "mep_id": "38511",
-        "name": "Georg MAYER",
-        "rcv_participated": 22700,
-        "rebel_votes": 6828,
-        "group_code": "PFE",
-        "rebel_rate": 0.3008
+        "turnout": 0.8952,
+        "group_loyalty": 0.6697
       },
       {
         "mep_id": "125106",
         "name": "Johan VAN OVERTVELDT",
-        "rcv_participated": 20561,
-        "rebel_votes": 6809,
+        "votes_cast": 2893,
+        "did_not_vote": 2143,
+        "with_group": 1948,
+        "against_group": 936,
         "group_code": "ECR",
-        "rebel_rate": 0.3312
+        "turnout": 0.5745,
+        "group_loyalty": 0.6755
       },
       {
-        "mep_id": "197493",
-        "name": "Jaak MADISON",
-        "rcv_participated": 22377,
-        "rebel_votes": 6598,
+        "mep_id": "198490",
+        "name": "Emmanouil FRAGKOS",
+        "votes_cast": 4814,
+        "did_not_vote": 222,
+        "with_group": 3302,
+        "against_group": 1496,
         "group_code": "ECR",
-        "rebel_rate": 0.2949
+        "turnout": 0.9559,
+        "group_loyalty": 0.6882
       },
       {
-        "mep_id": "185771",
-        "name": "Tom VANDENDRIESSCHE",
-        "rcv_participated": 24054,
-        "rebel_votes": 6569,
+        "mep_id": "256808",
+        "name": "Petras GRAŽULIS",
+        "votes_cast": 4146,
+        "did_not_vote": 890,
+        "with_group": 2857,
+        "against_group": 1285,
+        "group_code": "ESN",
+        "turnout": 0.8233,
+        "group_loyalty": 0.6898
+      },
+      {
+        "mep_id": "256919",
+        "name": "Christophe GOMART",
+        "votes_cast": 4633,
+        "did_not_vote": 403,
+        "with_group": 3200,
+        "against_group": 1433,
+        "group_code": "EPP",
+        "turnout": 0.92,
+        "group_loyalty": 0.6907
+      },
+      {
+        "mep_id": "220908",
+        "name": "Branko GRIMS",
+        "votes_cast": 4791,
+        "did_not_vote": 245,
+        "with_group": 3319,
+        "against_group": 1472,
+        "group_code": "EPP",
+        "turnout": 0.9514,
+        "group_loyalty": 0.6928
+      },
+      {
+        "mep_id": "256956",
+        "name": "Galato ALEXANDRAKI",
+        "votes_cast": 3336,
+        "did_not_vote": 1700,
+        "with_group": 2316,
+        "against_group": 1007,
+        "group_code": "ECR",
+        "turnout": 0.6624,
+        "group_loyalty": 0.697
+      },
+      {
+        "mep_id": "197556",
+        "name": "Ivan DAVID",
+        "votes_cast": 4607,
+        "did_not_vote": 429,
+        "with_group": 3222,
+        "against_group": 1380,
+        "group_code": "ESN",
+        "turnout": 0.9148,
+        "group_loyalty": 0.7001
+      },
+      {
+        "mep_id": "256920",
+        "name": "Isabelle LE CALLENNEC",
+        "votes_cast": 4534,
+        "did_not_vote": 502,
+        "with_group": 3281,
+        "against_group": 1253,
+        "group_code": "EPP",
+        "turnout": 0.9003,
+        "group_loyalty": 0.7236
+      },
+      {
+        "mep_id": "118949",
+        "name": "Ondřej KOVAŘÍK",
+        "votes_cast": 1185,
+        "did_not_vote": 909,
+        "with_group": 859,
+        "against_group": 325,
         "group_code": "PFE",
-        "rebel_rate": 0.2731
+        "turnout": 0.5659,
+        "group_loyalty": 0.7255
       },
       {
-        "mep_id": "197767",
-        "name": "Eugen JURZYCA",
-        "rcv_participated": 19207,
-        "rebel_votes": 6524,
+        "mep_id": "72779",
+        "name": "Nadine MORANO",
+        "votes_cast": 4463,
+        "did_not_vote": 573,
+        "with_group": 3240,
+        "against_group": 1223,
+        "group_code": "EPP",
+        "turnout": 0.8862,
+        "group_loyalty": 0.726
+      },
+      {
+        "mep_id": "256983",
+        "name": "Jessika VAN LEEUWEN",
+        "votes_cast": 4941,
+        "did_not_vote": 95,
+        "with_group": 3605,
+        "against_group": 1334,
         "group_code": "ECR",
-        "rebel_rate": 0.3397
+        "turnout": 0.9811,
+        "group_loyalty": 0.7299
       },
       {
-        "mep_id": "124973",
-        "name": "Gerolf ANNEMANS",
-        "rcv_participated": 22444,
-        "rebel_votes": 6392,
+        "mep_id": "256806",
+        "name": "Sebastian TYNKKYNEN",
+        "votes_cast": 4205,
+        "did_not_vote": 831,
+        "with_group": 3073,
+        "against_group": 1120,
+        "group_code": "ECR",
+        "turnout": 0.835,
+        "group_loyalty": 0.7329
+      },
+      {
+        "mep_id": "125325",
+        "name": "Sander SMIT",
+        "votes_cast": 4458,
+        "did_not_vote": 578,
+        "with_group": 3272,
+        "against_group": 1185,
+        "group_code": "ECR",
+        "turnout": 0.8852,
+        "group_loyalty": 0.7341
+      },
+      {
+        "mep_id": "123562",
+        "name": "Charlie WEIMERS",
+        "votes_cast": 4889,
+        "did_not_vote": 147,
+        "with_group": 3595,
+        "against_group": 1279,
+        "group_code": "ECR",
+        "turnout": 0.9708,
+        "group_loyalty": 0.7376
+      },
+      {
+        "mep_id": "257091",
+        "name": "Dick ERIXON",
+        "votes_cast": 4984,
+        "did_not_vote": 52,
+        "with_group": 3666,
+        "against_group": 1302,
+        "group_code": "ECR",
+        "turnout": 0.9897,
+        "group_loyalty": 0.7379
+      },
+      {
+        "mep_id": "257090",
+        "name": "Beatrice TIMGREN",
+        "votes_cast": 4955,
+        "did_not_vote": 81,
+        "with_group": 3645,
+        "against_group": 1294,
+        "group_code": "ECR",
+        "turnout": 0.9839,
+        "group_loyalty": 0.738
+      },
+      {
+        "mep_id": "256921",
+        "name": "Laurent CASTILLO",
+        "votes_cast": 4355,
+        "did_not_vote": 681,
+        "with_group": 3213,
+        "against_group": 1139,
         "group_code": "PFE",
-        "rebel_rate": 0.2848
+        "turnout": 0.8648,
+        "group_loyalty": 0.7383
       },
       {
-        "mep_id": "197564",
-        "name": "Hynek BLAŠKO",
-        "rcv_participated": 17879,
-        "rebel_votes": 6375,
-        "group_code": "NI",
-        "rebel_rate": 0.3566
+        "mep_id": "220840",
+        "name": "Jaroslav BŽOCH",
+        "votes_cast": 4706,
+        "did_not_vote": 330,
+        "with_group": 3485,
+        "against_group": 1205,
+        "group_code": "PFE",
+        "turnout": 0.9345,
+        "group_loyalty": 0.7431
       },
       {
-        "mep_id": "190518",
-        "name": "Jörg MEUTHEN",
-        "rcv_participated": 18929,
-        "rebel_votes": 6291,
-        "group_code": "NI",
-        "rebel_rate": 0.3323
+        "mep_id": "257025",
+        "name": "Kristoffer STORM",
+        "votes_cast": 4571,
+        "did_not_vote": 465,
+        "with_group": 3389,
+        "against_group": 1168,
+        "group_code": "ECR",
+        "turnout": 0.9077,
+        "group_loyalty": 0.7437
+      },
+      {
+        "mep_id": "256843",
+        "name": "Jana NAGYOVÁ",
+        "votes_cast": 4355,
+        "did_not_vote": 681,
+        "with_group": 3230,
+        "against_group": 1110,
+        "group_code": "PFE",
+        "turnout": 0.8648,
+        "group_loyalty": 0.7442
+      },
+      {
+        "mep_id": "197528",
+        "name": "Ondřej KNOTEK",
+        "votes_cast": 4730,
+        "did_not_vote": 306,
+        "with_group": 3516,
+        "against_group": 1201,
+        "group_code": "PFE",
+        "turnout": 0.9392,
+        "group_loyalty": 0.7454
+      },
+      {
+        "mep_id": "197534",
+        "name": "François-Xavier BELLAMY",
+        "votes_cast": 4536,
+        "did_not_vote": 500,
+        "with_group": 3388,
+        "against_group": 1148,
+        "group_code": "EPP",
+        "turnout": 0.9007,
+        "group_loyalty": 0.7469
+      },
+      {
+        "mep_id": "257070",
+        "name": "Marcin SYPNIEWSKI",
+        "votes_cast": 4655,
+        "did_not_vote": 381,
+        "with_group": 3479,
+        "against_group": 1172,
+        "group_code": "ESN",
+        "turnout": 0.9243,
+        "group_loyalty": 0.748
       }
     ]
   }

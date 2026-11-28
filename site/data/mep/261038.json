@@ -8,7 +8,7 @@
   "initials": "TK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/261038",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/261038/TOMAS_KUBIN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 32 financial PDF(s), 27 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 32 financial PDF(s), 27 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €11.146–12.261/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "supervisory board member, Teplárna České Budějovice, a.s.",
@@ -49,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 11146,
     "declared_outside_income_eur_max": 12261,
     "financial_pdf_count": 32,
@@ -85,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -503,10 +505,13 @@
     "conflict_declaration_count": 27
   },
   "voting": {
-    "rcv_participated": 4728,
-    "rebel_votes": 1176,
+    "votes_cast": 4728,
+    "did_not_vote": 190,
+    "with_group": 3551,
+    "against_group": 1164,
     "group_code": "PFE",
-    "rebel_rate": 0.2487
+    "turnout": 0.9614,
+    "group_loyalty": 0.7531
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/261038",

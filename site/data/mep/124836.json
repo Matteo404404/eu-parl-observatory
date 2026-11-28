@@ -8,7 +8,7 @@
   "initials": "MN",
   "profile_url": "https://www.europarl.europa.eu/meps/en/124836",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/124836/MARIA_NOICHL/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 14 financial PDF(s), 9 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 14 financial PDF(s), 9 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €4.940–5.434/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chairwoman Deutscher Verband für Landschaftspflege",
@@ -86,7 +88,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 4940,
     "declared_outside_income_eur_max": 5434,
     "financial_pdf_count": 14,
@@ -122,7 +124,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -270,10 +272,13 @@
     "conflict_declaration_count": 9
   },
   "voting": {
-    "rcv_participated": 22653,
-    "rebel_votes": 1358,
+    "votes_cast": 4803,
+    "did_not_vote": 233,
+    "with_group": 4633,
+    "against_group": 168,
     "group_code": "SD",
-    "rebel_rate": 0.0599
+    "turnout": 0.9537,
+    "group_loyalty": 0.965
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124836",

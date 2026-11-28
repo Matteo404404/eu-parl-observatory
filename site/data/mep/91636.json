@@ -8,7 +8,7 @@
   "initials": "MM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/91636",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/91636/MARIT_MAIJ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 35 financial PDF(s), 32 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 35 financial PDF(s), 32 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chairman Taal aan Zee",
@@ -49,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 35,
@@ -85,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -556,10 +558,13 @@
     "conflict_declaration_count": 32
   },
   "voting": {
-    "rcv_participated": 5016,
-    "rebel_votes": 228,
+    "votes_cast": 5016,
+    "did_not_vote": 20,
+    "with_group": 4787,
+    "against_group": 227,
     "group_code": "SD",
-    "rebel_rate": 0.0455
+    "turnout": 0.996,
+    "group_loyalty": 0.9547
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/91636",

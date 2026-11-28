@@ -8,7 +8,7 @@
   "initials": "CH",
   "profile_url": "https://www.europarl.europa.eu/meps/en/193419",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/193419/CHRISTOPHE_HANSEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 5 financial PDF(s), 1 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 5 financial PDF(s), 1 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "5 financial declaration PDF(s) on EP profile",
@@ -16,14 +16,16 @@
     "Mandate ended 2024-11-30 (EP API)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [],
   "mandate_active": false,
   "mandate_ended": "2024-11-30",
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": null,
     "declared_outside_income_eur_max": null,
     "financial_pdf_count": 5,
@@ -46,7 +48,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -80,10 +82,13 @@
     "conflict_declaration_count": 1
   },
   "voting": {
-    "rcv_participated": 16425,
-    "rebel_votes": 1008,
+    "votes_cast": 214,
+    "did_not_vote": 211,
+    "with_group": 201,
+    "against_group": 13,
     "group_code": "EPP",
-    "rebel_rate": 0.0614
+    "turnout": 0.5035,
+    "group_loyalty": 0.9393
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/193419",

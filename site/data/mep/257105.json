@@ -8,21 +8,23 @@
   "initials": "RM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257105",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257105/ROXANA_MINZATU/declarations",
-  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 2 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 2 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "2 financial declaration PDF(s) on EP profile",
     "Mandate ended 2024-11-30 (EP API)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [],
   "mandate_active": false,
   "mandate_ended": "2024-11-30",
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": null,
     "declared_outside_income_eur_max": null,
     "financial_pdf_count": 2,
@@ -45,7 +47,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -65,10 +67,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 129,
-    "rebel_votes": 6,
+    "votes_cast": 129,
+    "did_not_vote": 296,
+    "with_group": 123,
+    "against_group": 6,
     "group_code": "SD",
-    "rebel_rate": 0.0465
+    "turnout": 0.3035,
+    "group_loyalty": 0.9535
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257105",

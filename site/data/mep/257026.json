@@ -8,11 +8,10 @@
   "initials": "MS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257026",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257026/MICHA_SZCZERBA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 23 financial PDF(s), 17 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 23 financial PDF(s), 17 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "23 financial declaration PDF(s) on EP profile",
     "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -44,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Board of Towarzystwo Przyjaciół Woli",
@@ -66,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 23,
@@ -102,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -350,10 +351,13 @@
     "conflict_declaration_count": 17
   },
   "voting": {
-    "rcv_participated": 4900,
-    "rebel_votes": 480,
+    "votes_cast": 4900,
+    "did_not_vote": 136,
+    "with_group": 4420,
+    "against_group": 480,
     "group_code": "EPP",
-    "rebel_rate": 0.098
+    "turnout": 0.973,
+    "group_loyalty": 0.902
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257026",

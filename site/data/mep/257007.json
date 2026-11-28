@@ -8,12 +8,11 @@
   "initials": "EK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257007",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257007/ERIK_KALINAK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 3 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €6.000–6.600/yr (WMM)",
     "Receives €6.000/yr — Chairman of the board of advisors for the Prime Minister of ",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "3 financial declaration PDF(s) on EP profile"
   ],
   "lobby_links": [
@@ -31,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chairman of the board of advisors for the Prime Minister of Slovakia",
@@ -47,7 +48,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 6000,
     "declared_outside_income_eur_max": 6600,
     "financial_pdf_count": 3,
@@ -91,10 +92,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 4525,
-    "rebel_votes": 1119,
+    "votes_cast": 4525,
+    "did_not_vote": 511,
+    "with_group": 0,
+    "against_group": 0,
     "group_code": "NI",
-    "rebel_rate": 0.2473
+    "turnout": 0.8985,
+    "group_loyalty": null
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257007",

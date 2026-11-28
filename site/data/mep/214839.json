@@ -8,7 +8,7 @@
   "initials": "EW",
   "profile_url": "https://www.europarl.europa.eu/meps/en/214839",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/214839/EMMA_WIESNER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 38 financial PDF(s), 35 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 38 financial PDF(s), 35 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €5.558–6.114/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member party board, Centerpartiet",
@@ -75,84 +77,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "AGRI",
     "ENVI",
@@ -162,7 +87,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 5558,
     "declared_outside_income_eur_max": 6114,
     "financial_pdf_count": 38,
@@ -198,7 +123,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -712,10 +637,13 @@
     "conflict_declaration_count": 35
   },
   "voting": {
-    "rcv_participated": 16352,
-    "rebel_votes": 1951,
+    "votes_cast": 3887,
+    "did_not_vote": 1149,
+    "with_group": 3606,
+    "against_group": 278,
     "group_code": "RENEW",
-    "rebel_rate": 0.1193
+    "turnout": 0.7718,
+    "group_loyalty": 0.9284
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/214839",

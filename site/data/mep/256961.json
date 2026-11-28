@@ -8,7 +8,7 @@
   "initials": "SE",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256961",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256961/SEBASTIAN_EVERDING/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 22 financial PDF(s), 18 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 22 financial PDF(s), 18 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €6.000–6.600/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Self-employment as owner - Sole proprietorship Better World Machines & Biobilie …",
@@ -68,7 +70,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 6000,
     "declared_outside_income_eur_max": 6600,
     "financial_pdf_count": 22,
@@ -104,7 +106,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -389,10 +391,13 @@
     "conflict_declaration_count": 18
   },
   "voting": {
-    "rcv_participated": 4718,
-    "rebel_votes": 305,
+    "votes_cast": 4718,
+    "did_not_vote": 318,
+    "with_group": 4411,
+    "against_group": 300,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.0646
+    "turnout": 0.9369,
+    "group_loyalty": 0.9363
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256961",

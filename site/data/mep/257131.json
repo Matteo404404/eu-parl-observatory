@@ -8,12 +8,11 @@
   "initials": "AM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257131",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257131/ANNA_MARIA_CISINT/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 8 financial PDF(s), 5 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 8 financial PDF(s), 5 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €200–220/yr (WMM)",
     "Receives €200/yr — Member of ANCI board of directors",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "8 financial declaration PDF(s) on EP profile",
     "5 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -32,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member of ANCI board of directors",
@@ -50,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 200,
     "declared_outside_income_eur_max": 220,
     "financial_pdf_count": 8,
@@ -86,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -176,10 +177,13 @@
     "conflict_declaration_count": 5
   },
   "voting": {
-    "rcv_participated": 4128,
-    "rebel_votes": 750,
+    "votes_cast": 4128,
+    "did_not_vote": 908,
+    "with_group": 3376,
+    "against_group": 736,
     "group_code": "PFE",
-    "rebel_rate": 0.1817
+    "turnout": 0.8197,
+    "group_loyalty": 0.821
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257131",

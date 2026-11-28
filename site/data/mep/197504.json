@@ -8,7 +8,7 @@
   "initials": "JD",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197504",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197504/JEREMY_DECERLE/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 7 financial PDF(s), 4 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 7 financial PDF(s), 4 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Municipal councillor of the municipality of Chevagny-Sur-Guye, in France (since …",
@@ -46,7 +48,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 7,
@@ -82,7 +84,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -163,10 +165,13 @@
     "conflict_declaration_count": 4
   },
   "voting": {
-    "rcv_participated": 21104,
-    "rebel_votes": 1169,
+    "votes_cast": 2116,
+    "did_not_vote": 496,
+    "with_group": 2026,
+    "against_group": 89,
     "group_code": "RENEW",
-    "rebel_rate": 0.0554
+    "turnout": 0.8101,
+    "group_loyalty": 0.9579
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197504",

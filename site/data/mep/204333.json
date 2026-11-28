@@ -8,7 +8,7 @@
   "initials": "SD",
   "profile_url": "https://www.europarl.europa.eu/meps/en/204333",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/204333/SALVATORE_DE_MEO/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 13 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -28,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 13,
@@ -64,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -221,10 +223,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 21943,
-    "rebel_votes": 1511,
+    "votes_cast": 4400,
+    "did_not_vote": 636,
+    "with_group": 4046,
+    "against_group": 354,
     "group_code": "EPP",
-    "rebel_rate": 0.0689
+    "turnout": 0.8737,
+    "group_loyalty": 0.9195
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/204333",

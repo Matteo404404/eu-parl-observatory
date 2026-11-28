@@ -8,7 +8,7 @@
   "initials": "PC",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257023",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257023/PER_CLAUSEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 19 financial PDF(s), 16 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 19 financial PDF(s), 16 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €15.409–16.950/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Board member - Akademikerpension",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 15409,
     "declared_outside_income_eur_max": 16950,
     "financial_pdf_count": 19,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -350,10 +352,13 @@
     "conflict_declaration_count": 16
   },
   "voting": {
-    "rcv_participated": 4643,
-    "rebel_votes": 649,
+    "votes_cast": 4643,
+    "did_not_vote": 393,
+    "with_group": 3990,
+    "against_group": 645,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.1398
+    "turnout": 0.922,
+    "group_loyalty": 0.8608
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257023",

@@ -8,7 +8,7 @@
   "initials": "CG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197794",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197794/CHIARA_GEMMA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 26 financial PDF(s), 23 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 26 financial PDF(s), 23 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "University lecturer on leave for political mandate, Universita' degli Studi di B…",
@@ -49,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 26,
@@ -85,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -431,10 +433,13 @@
     "conflict_declaration_count": 23
   },
   "voting": {
-    "rcv_participated": 22917,
-    "rebel_votes": 3910,
+    "votes_cast": 4978,
+    "did_not_vote": 58,
+    "with_group": 4594,
+    "against_group": 368,
     "group_code": "ECR",
-    "rebel_rate": 0.1706
+    "turnout": 0.9885,
+    "group_loyalty": 0.9258
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197794",

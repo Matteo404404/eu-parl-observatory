@@ -8,20 +8,22 @@
   "initials": "M",
   "profile_url": "https://www.europarl.europa.eu/meps/en/280663",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/280663/MEP_280663/declarations",
-  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 0 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "EP metadata only — no WMM profile yet"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [],
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": null,
     "declared_outside_income_eur_max": null,
     "financial_pdf_count": 0,

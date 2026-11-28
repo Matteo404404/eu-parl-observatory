@@ -8,7 +8,7 @@
   "initials": "AD",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257122",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257122/ANTONIO_DECARO/declarations",
-  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 25 financial PDF(s), 22 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 25 financial PDF(s), 22 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "25 financial declaration PDF(s) on EP profile",
@@ -16,14 +16,16 @@
     "Mandate ended 2026-02-01 (EP API)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [],
   "mandate_active": false,
   "mandate_ended": "2026-02-01",
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": null,
     "declared_outside_income_eur_max": null,
     "financial_pdf_count": 25,
@@ -46,7 +48,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -381,10 +383,13 @@
     "conflict_declaration_count": 22
   },
   "voting": {
-    "rcv_participated": 2195,
-    "rebel_votes": 64,
+    "votes_cast": 2195,
+    "did_not_vote": 1642,
+    "with_group": 2131,
+    "against_group": 63,
     "group_code": "SD",
-    "rebel_rate": 0.0292
+    "turnout": 0.5721,
+    "group_loyalty": 0.9713
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257122",

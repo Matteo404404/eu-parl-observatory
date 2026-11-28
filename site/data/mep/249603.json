@@ -8,7 +8,7 @@
   "initials": "MK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/249603",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/249603/MARTINE_KEMP/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 16 financial PDF(s), 12 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 16 financial PDF(s), 12 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Training commissioner - LGS ASBL",
@@ -49,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 16,
@@ -85,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -278,10 +280,13 @@
     "conflict_declaration_count": 12
   },
   "voting": {
-    "rcv_participated": 6306,
-    "rebel_votes": 305,
+    "votes_cast": 3988,
+    "did_not_vote": 623,
+    "with_group": 3832,
+    "against_group": 156,
     "group_code": "EPP",
-    "rebel_rate": 0.0484
+    "turnout": 0.8649,
+    "group_loyalty": 0.9609
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/249603",

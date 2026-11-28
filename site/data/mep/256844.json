@@ -8,12 +8,11 @@
   "initials": "JP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256844",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256844/JAROSLAVA_POKORNA_JERMANOVA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 20 financial PDF(s), 17 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.268–10.195/yr (WMM)",
     "Receives €4.390/yr — Member of assembly of Central Bohemian Region",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "20 financial declaration PDF(s) on EP profile",
     "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -58,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member of assembly of Central Bohemian Region",
@@ -86,7 +87,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9268,
     "declared_outside_income_eur_max": 10195,
     "financial_pdf_count": 20,
@@ -122,7 +123,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -386,10 +387,13 @@
     "conflict_declaration_count": 17
   },
   "voting": {
-    "rcv_participated": 4282,
-    "rebel_votes": 1082,
+    "votes_cast": 4282,
+    "did_not_vote": 754,
+    "with_group": 3199,
+    "against_group": 1069,
     "group_code": "PFE",
-    "rebel_rate": 0.2527
+    "turnout": 0.8503,
+    "group_loyalty": 0.7495
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256844",

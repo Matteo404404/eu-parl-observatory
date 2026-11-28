@@ -8,7 +8,7 @@
   "initials": "MG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197549",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197549/MARKETA_GREGOROVA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 39 financial PDF(s), 32 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 39 financial PDF(s), 32 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -43,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Deputy chairwoman of the party",
@@ -66,7 +68,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 39,
@@ -102,7 +104,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -577,10 +579,13 @@
     "conflict_declaration_count": 32
   },
   "voting": {
-    "rcv_participated": 23048,
-    "rebel_votes": 851,
+    "votes_cast": 4491,
+    "did_not_vote": 545,
+    "with_group": 4332,
+    "against_group": 158,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0369
+    "turnout": 0.8918,
+    "group_loyalty": 0.9648
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197549",

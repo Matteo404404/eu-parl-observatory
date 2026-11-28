@@ -8,7 +8,7 @@
   "initials": "II",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197624",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197624/IVARS_IJABS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 20 financial PDF(s), 12 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 20 financial PDF(s), 12 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.200–10.120/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Professor - University of Latvia",
@@ -102,7 +104,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9200,
     "declared_outside_income_eur_max": 10120,
     "financial_pdf_count": 20,
@@ -138,7 +140,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -335,10 +337,13 @@
     "conflict_declaration_count": 12
   },
   "voting": {
-    "rcv_participated": 22103,
-    "rebel_votes": 919,
+    "votes_cast": 3663,
+    "did_not_vote": 1373,
+    "with_group": 3428,
+    "against_group": 232,
     "group_code": "RENEW",
-    "rebel_rate": 0.0416
+    "turnout": 0.7274,
+    "group_loyalty": 0.9366
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197624",

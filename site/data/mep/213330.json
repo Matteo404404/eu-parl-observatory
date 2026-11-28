@@ -8,7 +8,7 @@
   "initials": "ES",
   "profile_url": "https://www.europarl.europa.eu/meps/en/213330",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/213330/ERNO_SCHALLER-BAROSS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 24 financial PDF(s), 8 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 24 financial PDF(s), 8 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €34.730–38.203/yr (WMM)",
@@ -83,7 +83,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Supervisory board member - Habsburg Ottó Alapítvány",
@@ -122,7 +124,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 34730,
     "declared_outside_income_eur_max": 38203,
     "financial_pdf_count": 24,
@@ -158,7 +160,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -295,10 +297,13 @@
     "conflict_declaration_count": 8
   },
   "voting": {
-    "rcv_participated": 15138,
-    "rebel_votes": 3469,
+    "votes_cast": 3465,
+    "did_not_vote": 1571,
+    "with_group": 2725,
+    "against_group": 728,
     "group_code": "PFE",
-    "rebel_rate": 0.2292
+    "turnout": 0.688,
+    "group_loyalty": 0.7892
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/213330",

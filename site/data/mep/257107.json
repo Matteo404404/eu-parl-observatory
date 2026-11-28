@@ -8,7 +8,7 @@
   "initials": "VP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257107",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257107/VIRGIL-DANIEL_POPESCU/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 7 financial PDF(s), 4 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 7 financial PDF(s), 4 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €20.118–22.130/yr (WMM)",
@@ -83,7 +83,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "University lecturer - Universitatea din Craiova",
@@ -120,7 +122,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 20118,
     "declared_outside_income_eur_max": 22130,
     "financial_pdf_count": 7,
@@ -156,7 +158,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -233,10 +235,13 @@
     "conflict_declaration_count": 4
   },
   "voting": {
-    "rcv_participated": 4214,
-    "rebel_votes": 102,
+    "votes_cast": 4214,
+    "did_not_vote": 822,
+    "with_group": 4112,
+    "against_group": 102,
     "group_code": "EPP",
-    "rebel_rate": 0.0242
+    "turnout": 0.8368,
+    "group_loyalty": 0.9758
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257107",

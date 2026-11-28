@@ -8,16 +8,17 @@
   "initials": "MS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256871",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256871/MALIKA_SOREL/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 13 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "13 financial declaration PDF(s) on EP profile",
     "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -26,7 +27,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 13,
@@ -201,10 +202,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 4970,
-    "rebel_votes": 2407,
+    "votes_cast": 4970,
+    "did_not_vote": 66,
+    "with_group": 1068,
+    "against_group": 160,
     "group_code": "NI",
-    "rebel_rate": 0.4843
+    "turnout": 0.9869,
+    "group_loyalty": null
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256871",

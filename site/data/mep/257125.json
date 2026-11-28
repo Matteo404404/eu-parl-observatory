@@ -8,7 +8,7 @@
   "initials": "RV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257125",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257125/ROBERTO_VANNACCI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 19 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 19 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €200.000–220.000/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Writer, book sales. Estimated income fiscal year 2024 - Independent activity pro…",
@@ -65,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 200000,
     "declared_outside_income_eur_max": 220000,
     "financial_pdf_count": 19,
@@ -101,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -324,10 +326,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 4985,
-    "rebel_votes": 947,
+    "votes_cast": 4985,
+    "did_not_vote": 51,
+    "with_group": 3947,
+    "against_group": 834,
     "group_code": "ESN",
-    "rebel_rate": 0.19
+    "turnout": 0.9899,
+    "group_loyalty": 0.8256
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257125",

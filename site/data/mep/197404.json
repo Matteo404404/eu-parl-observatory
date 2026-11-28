@@ -8,7 +8,7 @@
   "initials": "JP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197404",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197404/JESSICA_POLFJARD/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 16 financial PDF(s), 13 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 16 financial PDF(s), 13 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,26 +16,11 @@
     "13 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
-  "gifts_hospitality": [
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "SANT",
     "AGRI",
@@ -45,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 16,
@@ -81,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -291,10 +276,13 @@
     "conflict_declaration_count": 13
   },
   "voting": {
-    "rcv_participated": 23587,
-    "rebel_votes": 2230,
+    "votes_cast": 5005,
+    "did_not_vote": 31,
+    "with_group": 4596,
+    "against_group": 409,
     "group_code": "EPP",
-    "rebel_rate": 0.0945
+    "turnout": 0.9938,
+    "group_loyalty": 0.9183
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197404",

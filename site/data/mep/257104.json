@@ -8,7 +8,7 @@
   "initials": "RR",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257104",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257104/RUGGERO_RAZZA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 36 financial PDF(s), 33 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 36 financial PDF(s), 33 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €30.000–33.000/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Criminal lawyer - Studio Legale Razza",
@@ -48,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 30000,
     "declared_outside_income_eur_max": 33000,
     "financial_pdf_count": 36,
@@ -84,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -568,10 +570,13 @@
     "conflict_declaration_count": 33
   },
   "voting": {
-    "rcv_participated": 3821,
-    "rebel_votes": 267,
+    "votes_cast": 3821,
+    "did_not_vote": 1215,
+    "with_group": 3543,
+    "against_group": 266,
     "group_code": "ECR",
-    "rebel_rate": 0.0699
+    "turnout": 0.7587,
+    "group_loyalty": 0.9302
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257104",

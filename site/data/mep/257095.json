@@ -8,7 +8,7 @@
   "initials": "ED",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257095",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257095/ELENA_DONAZZAN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 24 financial PDF(s), 21 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 24 financial PDF(s), 21 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "21 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -28,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 24,
@@ -64,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -382,10 +384,13 @@
     "conflict_declaration_count": 21
   },
   "voting": {
-    "rcv_participated": 4344,
-    "rebel_votes": 308,
+    "votes_cast": 4344,
+    "did_not_vote": 692,
+    "with_group": 4022,
+    "against_group": 307,
     "group_code": "ECR",
-    "rebel_rate": 0.0709
+    "turnout": 0.8626,
+    "group_loyalty": 0.9291
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257095",

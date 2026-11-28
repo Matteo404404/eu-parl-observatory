@@ -8,7 +8,7 @@
   "initials": "AT",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257089",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257089/ALICE_TEODORESCU_MAWE/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 18 financial PDF(s), 8 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 18 financial PDF(s), 8 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Own limited company Klartext Stockholm AB",
@@ -38,88 +40,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "Geneva Summit Coalition, Conference (sponsored by a",
-      "amount_eur": null
-    },
-    {
-      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "AFET",
     "DROI",
@@ -129,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 18,
@@ -165,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -304,10 +225,13 @@
     "conflict_declaration_count": 8
   },
   "voting": {
-    "rcv_participated": 4232,
-    "rebel_votes": 795,
+    "votes_cast": 4232,
+    "did_not_vote": 804,
+    "with_group": 3437,
+    "against_group": 795,
     "group_code": "EPP",
-    "rebel_rate": 0.1879
+    "turnout": 0.8403,
+    "group_loyalty": 0.8121
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257089",

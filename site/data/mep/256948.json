@@ -8,12 +8,11 @@
   "initials": "AB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256948",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256948/ARNO_BAUSEMER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 9 financial PDF(s), 6 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 9 financial PDF(s), 6 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €5.040–5.544/yr (WMM)",
     "Receives €4.080/yr — Chairman of the AfD faction in the City Council Stendal",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "9 financial declaration PDF(s) on EP profile",
     "6 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -58,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chairman of the AfD faction in the City Council Stendal",
@@ -86,7 +87,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 5040,
     "declared_outside_income_eur_max": 5544,
     "financial_pdf_count": 9,
@@ -122,7 +123,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -229,10 +230,13 @@
     "conflict_declaration_count": 6
   },
   "voting": {
-    "rcv_participated": 4231,
-    "rebel_votes": 51,
+    "votes_cast": 4231,
+    "did_not_vote": 805,
+    "with_group": 4178,
+    "against_group": 49,
     "group_code": "ESN",
-    "rebel_rate": 0.0121
+    "turnout": 0.8402,
+    "group_loyalty": 0.9884
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256948",

@@ -8,12 +8,11 @@
   "initials": "MA",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197490",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197490/MAGDALENA_ADAMOWICZ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 5 paid role(s), 0 meeting(s), 13 financial PDF(s), 8 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 5 paid role(s), 13 financial PDF(s), 8 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €106.680–117.348/yr (WMM)",
     "Receives €19.016/yr — Uniwersystet Gdański",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "13 financial declaration PDF(s) on EP profile",
     "8 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -136,7 +135,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Academic lecturer - Uniwersystet Gdański",
@@ -194,7 +195,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 106680,
     "declared_outside_income_eur_max": 117348,
     "financial_pdf_count": 13,
@@ -230,7 +231,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -355,10 +356,13 @@
     "conflict_declaration_count": 8
   },
   "voting": {
-    "rcv_participated": 22583,
-    "rebel_votes": 1642,
+    "votes_cast": 4646,
+    "did_not_vote": 390,
+    "with_group": 4263,
+    "against_group": 383,
     "group_code": "EPP",
-    "rebel_rate": 0.0727
+    "turnout": 0.9226,
+    "group_loyalty": 0.9176
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197490",

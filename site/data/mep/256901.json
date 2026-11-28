@@ -8,12 +8,11 @@
   "initials": "JG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256901",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256901/JEAN-MARC_GERMAIN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 42 financial PDF(s), 36 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 42 financial PDF(s), 36 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €35.940–39.534/yr (WMM)",
     "Receives €35.940/yr — Regional Councillor of Ile de France",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "42 financial declaration PDF(s) on EP profile",
     "36 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -32,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Regional Councillor of Ile de France",
@@ -50,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 35940,
     "declared_outside_income_eur_max": 39534,
     "financial_pdf_count": 42,
@@ -86,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -607,10 +608,13 @@
     "conflict_declaration_count": 36
   },
   "voting": {
-    "rcv_participated": 4472,
-    "rebel_votes": 271,
+    "votes_cast": 4472,
+    "did_not_vote": 564,
+    "with_group": 4201,
+    "against_group": 270,
     "group_code": "SD",
-    "rebel_rate": 0.0606
+    "turnout": 0.888,
+    "group_loyalty": 0.9396
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256901",

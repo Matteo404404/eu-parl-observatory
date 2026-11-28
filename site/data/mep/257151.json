@@ -8,7 +8,7 @@
   "initials": "LM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257151",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257151/LETIZIA_MORATTI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 6 financial PDF(s), 2 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 6 financial PDF(s), 2 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €18.333–20.167/yr (WMM)",
@@ -96,7 +96,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chairman of the Board SECURFIN HOLDINGS srl C.F. 09940150965 company operating i…",
@@ -139,7 +141,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 18333,
     "declared_outside_income_eur_max": 20167,
     "financial_pdf_count": 6,
@@ -175,7 +177,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -222,10 +224,13 @@
     "conflict_declaration_count": 2
   },
   "voting": {
-    "rcv_participated": 3357,
-    "rebel_votes": 213,
+    "votes_cast": 3357,
+    "did_not_vote": 1679,
+    "with_group": 3144,
+    "against_group": 213,
     "group_code": "EPP",
-    "rebel_rate": 0.0634
+    "turnout": 0.6666,
+    "group_loyalty": 0.9366
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257151",

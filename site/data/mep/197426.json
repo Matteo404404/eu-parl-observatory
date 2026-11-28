@@ -8,7 +8,7 @@
   "initials": "SS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197426",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197426/SVEN_SIMON/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 34 financial PDF(s), 21 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 34 financial PDF(s), 21 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €26.413–29.054/yr (WMM)",
@@ -96,7 +96,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Professor for International Law and European Law with Public Law in scope of 25%…",
@@ -137,7 +139,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 26413,
     "declared_outside_income_eur_max": 29054,
     "financial_pdf_count": 34,
@@ -173,7 +175,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -485,10 +487,13 @@
     "conflict_declaration_count": 21
   },
   "voting": {
-    "rcv_participated": 22106,
-    "rebel_votes": 656,
+    "votes_cast": 4021,
+    "did_not_vote": 1015,
+    "with_group": 3939,
+    "against_group": 82,
     "group_code": "EPP",
-    "rebel_rate": 0.0297
+    "turnout": 0.7985,
+    "group_loyalty": 0.9796
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197426",

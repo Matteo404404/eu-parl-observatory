@@ -8,7 +8,7 @@
   "initials": "LB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/247735",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/247735/LAURA_BALLARIN_CEREZA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 13 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -43,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member of the Executive Board of the Party of Catalan Socialists",
@@ -65,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 13,
@@ -101,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -258,10 +260,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 6086,
-    "rebel_votes": 163,
+    "votes_cast": 3164,
+    "did_not_vote": 1872,
+    "with_group": 3116,
+    "against_group": 47,
     "group_code": "SD",
-    "rebel_rate": 0.0268
+    "turnout": 0.6283,
+    "group_loyalty": 0.9851
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/247735",

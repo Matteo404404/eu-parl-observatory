@@ -8,16 +8,17 @@
   "initials": "DO",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257058",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257058/DANIEL_OBAJTEK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 9 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 14 financial PDF(s), 9 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €139.297–153.227/yr (WMM)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "14 financial declaration PDF(s) on EP profile",
     "9 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -27,7 +28,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 139297,
     "declared_outside_income_eur_max": 153227,
     "financial_pdf_count": 14,
@@ -63,7 +64,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -209,10 +210,13 @@
     "conflict_declaration_count": 9
   },
   "voting": {
-    "rcv_participated": 4119,
-    "rebel_votes": 337,
+    "votes_cast": 4119,
+    "did_not_vote": 917,
+    "with_group": 3782,
+    "against_group": 322,
     "group_code": "ECR",
-    "rebel_rate": 0.0818
+    "turnout": 0.8179,
+    "group_loyalty": 0.9215
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257058",

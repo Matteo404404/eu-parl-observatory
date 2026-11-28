@@ -8,12 +8,11 @@
   "initials": "KB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/251324",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/251324/KRZYSZTOF_BREJZA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 11 financial PDF(s), 6 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 11 financial PDF(s), 6 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €7.278–8.006/yr (WMM)",
     "Receives €7.043/yr — apartments",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "11 financial declaration PDF(s) on EP profile",
     "6 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -58,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Rental - apartments",
@@ -84,7 +85,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 7278,
     "declared_outside_income_eur_max": 8006,
     "financial_pdf_count": 11,
@@ -120,7 +121,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -225,10 +226,13 @@
     "conflict_declaration_count": 6
   },
   "voting": {
-    "rcv_participated": 6002,
-    "rebel_votes": 462,
+    "votes_cast": 4602,
+    "did_not_vote": 434,
+    "with_group": 4209,
+    "against_group": 393,
     "group_code": "EPP",
-    "rebel_rate": 0.077
+    "turnout": 0.9138,
+    "group_loyalty": 0.9146
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/251324",

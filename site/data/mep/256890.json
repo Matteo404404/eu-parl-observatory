@@ -8,7 +8,7 @@
   "initials": "RK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256890",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256890/RUDI_KENNES/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 49 financial PDF(s), 46 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 49 financial PDF(s), 46 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €4.800–5.280/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Municipal councillor Willebroek",
@@ -49,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 4800,
     "declared_outside_income_eur_max": 5280,
     "financial_pdf_count": 49,
@@ -85,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -762,10 +764,13 @@
     "conflict_declaration_count": 46
   },
   "voting": {
-    "rcv_participated": 4924,
-    "rebel_votes": 258,
+    "votes_cast": 4924,
+    "did_not_vote": 112,
+    "with_group": 4665,
+    "against_group": 252,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.0524
+    "turnout": 0.9778,
+    "group_loyalty": 0.9487
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256890",

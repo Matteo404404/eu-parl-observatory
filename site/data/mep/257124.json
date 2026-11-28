@@ -8,7 +8,7 @@
   "initials": "GL",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257124",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257124/GIUSEPPE_LUPO/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 36 financial PDF(s), 33 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 36 financial PDF(s), 33 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €192–211/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "President of association Audacia della Speraza Onlus",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 192,
     "declared_outside_income_eur_max": 211,
     "financial_pdf_count": 36,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -589,10 +591,13 @@
     "conflict_declaration_count": 33
   },
   "voting": {
-    "rcv_participated": 4935,
-    "rebel_votes": 137,
+    "votes_cast": 4935,
+    "did_not_vote": 101,
+    "with_group": 4797,
+    "against_group": 136,
     "group_code": "SD",
-    "rebel_rate": 0.0278
+    "turnout": 0.9799,
+    "group_loyalty": 0.9724
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257124",

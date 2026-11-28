@@ -8,7 +8,7 @@
   "initials": "OK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197528",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197528/ONDREJ_KNOTEK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 46 financial PDF(s), 36 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 46 financial PDF(s), 36 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €17.073–18.780/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Representative of Karlovarsky kraj",
@@ -49,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 17073,
     "declared_outside_income_eur_max": 18780,
     "financial_pdf_count": 46,
@@ -85,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -636,10 +638,13 @@
     "conflict_declaration_count": 36
   },
   "voting": {
-    "rcv_participated": 22852,
-    "rebel_votes": 5567,
+    "votes_cast": 4730,
+    "did_not_vote": 306,
+    "with_group": 3516,
+    "against_group": 1201,
     "group_code": "PFE",
-    "rebel_rate": 0.2436
+    "turnout": 0.9392,
+    "group_loyalty": 0.7454
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197528",

@@ -8,7 +8,7 @@
   "initials": "AS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/272024",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/272024/ANTONIN_STANEK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 10 financial PDF(s), 7 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 10 financial PDF(s), 7 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €26.098–28.707/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "University teacher - Faculty of Education, Palacký University Olomouc, Departmen…",
@@ -84,7 +86,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 26098,
     "declared_outside_income_eur_max": 28707,
     "financial_pdf_count": 10,
@@ -120,7 +122,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -240,10 +242,13 @@
     "conflict_declaration_count": 7
   },
   "voting": {
-    "rcv_participated": 2596,
-    "rebel_votes": 401,
+    "votes_cast": 2596,
+    "did_not_vote": 16,
+    "with_group": 2194,
+    "against_group": 394,
     "group_code": "PFE",
-    "rebel_rate": 0.1545
+    "turnout": 0.9939,
+    "group_loyalty": 0.8478
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/272024",

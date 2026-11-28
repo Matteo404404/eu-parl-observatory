@@ -8,11 +8,10 @@
   "initials": "JL",
   "profile_url": "https://www.europarl.europa.eu/meps/en/125042",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/125042/JAVI_LOPEZ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 20 financial PDF(s), 17 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "20 financial declaration PDF(s) on EP profile",
     "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -70,7 +69,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Ex-officio Member Executive Committee Partit dels Socialistes de Catalunya (PSC)",
@@ -103,7 +104,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 20,
@@ -139,7 +140,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -387,10 +388,13 @@
     "conflict_declaration_count": 17
   },
   "voting": {
-    "rcv_participated": 22032,
-    "rebel_votes": 444,
+    "votes_cast": 3906,
+    "did_not_vote": 1130,
+    "with_group": 3820,
+    "against_group": 84,
     "group_code": "SD",
-    "rebel_rate": 0.0202
+    "turnout": 0.7756,
+    "group_loyalty": 0.9785
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/125042",

@@ -8,7 +8,7 @@
   "initials": "DN",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256847",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256847/DANUSE_NERUDOVA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 26 financial PDF(s), 22 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 26 financial PDF(s), 22 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €28.455–31.301/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Academic - Mendel university Brno",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 28455,
     "declared_outside_income_eur_max": 31301,
     "financial_pdf_count": 26,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -438,10 +440,13 @@
     "conflict_declaration_count": 22
   },
   "voting": {
-    "rcv_participated": 4768,
-    "rebel_votes": 459,
+    "votes_cast": 4768,
+    "did_not_vote": 268,
+    "with_group": 4309,
+    "against_group": 459,
     "group_code": "EPP",
-    "rebel_rate": 0.0963
+    "turnout": 0.9468,
+    "group_loyalty": 0.9037
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256847",

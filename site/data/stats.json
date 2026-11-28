@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:14:27.088702+00:00",
+  "generated_at": "2026-11-28T14:54:31.756166+00:00",
   "lobby_organizations": 18144,
   "lobby_tagged": 11525,
   "mep_count": 747,
@@ -45,8 +45,9 @@
     "NI": "#94a3b8",
     "ESN": "#64748b"
   },
-  "vote_count": 24313,
-  "voting_mep_count": 1269,
+  "vote_count": 5036,
+  "voting_mep_count": 739,
   "conflict_declarations": 10803,
-  "conflict_aware": 33
+  "conflict_aware": 33,
+  "mep_meetings_collected": 0
 }

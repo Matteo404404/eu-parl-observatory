@@ -8,7 +8,7 @@
   "initials": "MS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256916",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256916/MARTINS_STAKIS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 36 financial PDF(s), 31 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 36 financial PDF(s), 31 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €1.045–1.150/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "National Guard - Zemessardzes štābs.",
@@ -57,12 +59,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "Sorglos Hospitality Paket C zu € 100,– beinhaltet:",
-      "amount_eur": "100"
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "REGI",
     "SEDE"
@@ -70,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 1045,
     "declared_outside_income_eur_max": 1150,
     "financial_pdf_count": 36,
@@ -106,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -564,10 +561,13 @@
     "conflict_declaration_count": 31
   },
   "voting": {
-    "rcv_participated": 4894,
-    "rebel_votes": 318,
+    "votes_cast": 4894,
+    "did_not_vote": 142,
+    "with_group": 4575,
+    "against_group": 318,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.065
+    "turnout": 0.9718,
+    "group_loyalty": 0.935
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256916",

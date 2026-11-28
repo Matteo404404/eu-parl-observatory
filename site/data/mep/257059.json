@@ -8,7 +8,7 @@
   "initials": "BG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257059",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257059/BRUNO_GONCALVES/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 17 financial PDF(s), 12 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 17 financial PDF(s), 12 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.674–10.641/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member - Municipal Assembly of Braga",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9674,
     "declared_outside_income_eur_max": 10641,
     "financial_pdf_count": 17,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -294,10 +296,13 @@
     "conflict_declaration_count": 12
   },
   "voting": {
-    "rcv_participated": 4308,
-    "rebel_votes": 187,
+    "votes_cast": 4308,
+    "did_not_vote": 728,
+    "with_group": 4119,
+    "against_group": 187,
     "group_code": "SD",
-    "rebel_rate": 0.0434
+    "turnout": 0.8554,
+    "group_loyalty": 0.9566
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257059",

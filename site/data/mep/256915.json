@@ -8,7 +8,7 @@
   "initials": "MC",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256915",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256915/MELISSA_CAMARA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 35 financial PDF(s), 32 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 35 financial PDF(s), 32 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.300–10.230/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Municipal Council Member in Lille",
@@ -86,7 +88,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9300,
     "declared_outside_income_eur_max": 10230,
     "financial_pdf_count": 35,
@@ -122,7 +124,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -601,10 +603,13 @@
     "conflict_declaration_count": 32
   },
   "voting": {
-    "rcv_participated": 4491,
-    "rebel_votes": 338,
+    "votes_cast": 4491,
+    "did_not_vote": 545,
+    "with_group": 4153,
+    "against_group": 337,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0753
+    "turnout": 0.8918,
+    "group_loyalty": 0.9249
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256915",

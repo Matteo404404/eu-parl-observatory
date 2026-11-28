@@ -8,11 +8,10 @@
   "initials": "JI",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197621",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197621/JUAN_IGNACIO_ZOIDO_ALVAREZ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 19 financial PDF(s), 16 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 19 financial PDF(s), 16 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "19 financial declaration PDF(s) on EP profile",
     "16 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -31,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Member Autonomous Executive Committee PP",
@@ -51,7 +52,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 19,
@@ -87,7 +88,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -324,10 +325,13 @@
     "conflict_declaration_count": 16
   },
   "voting": {
-    "rcv_participated": 22670,
-    "rebel_votes": 1370,
+    "votes_cast": 4583,
+    "did_not_vote": 453,
+    "with_group": 4258,
+    "against_group": 325,
     "group_code": "EPP",
-    "rebel_rate": 0.0604
+    "turnout": 0.91,
+    "group_loyalty": 0.9291
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197621",

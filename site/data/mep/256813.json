@@ -8,7 +8,7 @@
   "initials": "VP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256813",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256813/VLADIMIR_PREBILIC/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 30 financial PDF(s), 20 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 30 financial PDF(s), 20 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "University Professor - University of Ljubjana",
@@ -50,7 +52,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 30,
@@ -86,7 +88,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -373,10 +375,13 @@
     "conflict_declaration_count": 20
   },
   "voting": {
-    "rcv_participated": 4211,
-    "rebel_votes": 130,
+    "votes_cast": 4211,
+    "did_not_vote": 825,
+    "with_group": 4081,
+    "against_group": 129,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0309
+    "turnout": 0.8362,
+    "group_loyalty": 0.9694
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256813",

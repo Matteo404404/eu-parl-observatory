@@ -8,7 +8,7 @@
   "initials": "FT",
   "profile_url": "https://www.europarl.europa.eu/meps/en/124795",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/124795/FLAVIO_TOSI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 6 financial PDF(s), 2 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 6 financial PDF(s), 2 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €12.000–13.200/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Business agent - MGM srl",
@@ -65,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 12000,
     "declared_outside_income_eur_max": 13200,
     "financial_pdf_count": 6,
@@ -101,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -148,10 +150,13 @@
     "conflict_declaration_count": 2
   },
   "voting": {
-    "rcv_participated": 4368,
-    "rebel_votes": 257,
+    "votes_cast": 4368,
+    "did_not_vote": 668,
+    "with_group": 4111,
+    "against_group": 257,
     "group_code": "EPP",
-    "rebel_rate": 0.0588
+    "turnout": 0.8674,
+    "group_loyalty": 0.9412
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124795",

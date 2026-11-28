@@ -76,7 +76,7 @@
       "sources": [
         {
           "label": "APPF donations register",
-          "url": "https://www.appf.europa.eu/appf/en/donations-and-contributions"
+          "url": "https://www.appf.europa.eu/en/donations-and-contributions"
         }
       ],
       "_generated": true
@@ -298,7 +298,7 @@
       "label": "European People's Party — public contributions (2024)",
       "detail": "Donations from legal persons: €0",
       "source_label": "APPF official register",
-      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "source_url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "kind": "official"
     },
     {
@@ -307,7 +307,7 @@
       "label": "Party of European Socialists — public contributions (2024)",
       "detail": "Donations from legal persons: €0",
       "source_label": "APPF official register",
-      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "source_url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "kind": "official"
     },
     {
@@ -316,7 +316,7 @@
       "label": "European Green Party — public contributions (2024)",
       "detail": "Donations from legal persons: €18,247",
       "source_label": "APPF official register",
-      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "source_url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "kind": "official"
     },
     {
@@ -325,7 +325,7 @@
       "label": "European Conservatives and Reformists Party — public contributions (2024)",
       "detail": "Donations from legal persons: €123,258",
       "source_label": "APPF official register",
-      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "source_url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "kind": "official"
     },
     {
@@ -334,7 +334,7 @@
       "label": "Alliance of Liberals and Democrats for Europe Party — public contributions (2024)",
       "detail": "Donations from legal persons: €125,000",
       "source_label": "APPF official register",
-      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "source_url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "kind": "official"
     },
     {
@@ -343,7 +343,7 @@
       "label": "Party of the European Left — public contributions (2024)",
       "detail": "Donations from legal persons: €5,068",
       "source_label": "APPF official register",
-      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "source_url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "kind": "official"
     },
     {
@@ -664,11 +664,11 @@
       "finance",
       "agriculture",
       "defense",
-      "fossil_fuels",
       "big_tech",
+      "fossil_fuels",
       "other",
-      "russia_energy",
       "pharma",
+      "russia_energy",
       "israel_palestine"
     ],
     "tag_labels": {

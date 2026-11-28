@@ -8,12 +8,11 @@
   "initials": "PJ",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197516",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197516/PATRYK_JAKI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 13 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.204–10.125/yr (WMM)",
     "Receives €9.204/yr — youtube",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "13 financial declaration PDF(s) on EP profile",
     "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -32,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Journalism - youtube",
@@ -48,7 +49,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9204,
     "declared_outside_income_eur_max": 10125,
     "financial_pdf_count": 13,
@@ -84,7 +85,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -253,10 +254,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 23162,
-    "rebel_votes": 956,
+    "votes_cast": 4598,
+    "did_not_vote": 438,
+    "with_group": 4174,
+    "against_group": 408,
     "group_code": "ECR",
-    "rebel_rate": 0.0413
+    "turnout": 0.913,
+    "group_loyalty": 0.911
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197516",

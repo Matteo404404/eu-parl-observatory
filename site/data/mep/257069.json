@@ -8,11 +8,10 @@
   "initials": "EZ",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257069",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257069/EWA_ZAJACZKOWSKA-HERNIK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 14 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "14 financial declaration PDF(s) on EP profile",
     "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -31,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "President of district no. 20 (Podwarszawski) - Partia Nowa Nadzieja",
@@ -47,7 +48,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 14,
@@ -83,7 +84,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -248,10 +249,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 4024,
-    "rebel_votes": 992,
+    "votes_cast": 4024,
+    "did_not_vote": 1012,
+    "with_group": 3030,
+    "against_group": 987,
     "group_code": "PFE",
-    "rebel_rate": 0.2465
+    "turnout": 0.799,
+    "group_loyalty": 0.7543
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257069",

@@ -8,11 +8,10 @@
   "initials": "LM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197841",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197841/LIUDAS_MAZYLIS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 5 financial PDF(s), 2 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 5 financial PDF(s), 2 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "5 financial declaration PDF(s) on EP profile",
     "2 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -122,7 +121,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Lithuanian Philatelists Union",
@@ -175,7 +176,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 5,
@@ -211,7 +212,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -260,10 +261,13 @@
     "conflict_declaration_count": 2
   },
   "voting": {
-    "rcv_participated": 23599,
-    "rebel_votes": 976,
+    "votes_cast": 4589,
+    "did_not_vote": 22,
+    "with_group": 4446,
+    "against_group": 143,
     "group_code": "EPP",
-    "rebel_rate": 0.0414
+    "turnout": 0.9952,
+    "group_loyalty": 0.9688
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197841",

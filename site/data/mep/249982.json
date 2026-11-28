@@ -8,7 +8,7 @@
   "initials": "MM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/249982",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/249982/MILAN_MAZUREK/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 3 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €17.000–18.700/yr (WMM)",
@@ -56,7 +56,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Real estate rental in personal ownership - Milan Mazurek",
@@ -81,7 +83,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 17000,
     "declared_outside_income_eur_max": 18700,
     "financial_pdf_count": 3,
@@ -117,7 +119,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -137,10 +139,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 4730,
-    "rebel_votes": 1085,
+    "votes_cast": 4730,
+    "did_not_vote": 306,
+    "with_group": 3334,
+    "against_group": 892,
     "group_code": "ESN",
-    "rebel_rate": 0.2294
+    "turnout": 0.9392,
+    "group_loyalty": 0.7889
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/249982",

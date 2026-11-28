@@ -8,7 +8,7 @@
   "initials": "RT",
   "profile_url": "https://www.europarl.europa.eu/meps/en/204449",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/204449/RIHO_TERRAS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 15 financial PDF(s), 9 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 15 financial PDF(s), 9 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €24.000–26.400/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "advisor - GoCraft",
@@ -102,7 +104,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 24000,
     "declared_outside_income_eur_max": 26400,
     "financial_pdf_count": 15,
@@ -138,7 +140,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -280,10 +282,13 @@
     "conflict_declaration_count": 9
   },
   "voting": {
-    "rcv_participated": 21885,
-    "rebel_votes": 1081,
+    "votes_cast": 4319,
+    "did_not_vote": 717,
+    "with_group": 4149,
+    "against_group": 170,
     "group_code": "EPP",
-    "rebel_rate": 0.0494
+    "turnout": 0.8576,
+    "group_loyalty": 0.9606
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/204449",

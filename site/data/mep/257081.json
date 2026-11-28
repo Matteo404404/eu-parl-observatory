@@ -8,7 +8,7 @@
   "initials": "SB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257081",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257081/SEBASTIAO_BUGALHO/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 18 financial PDF(s), 13 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 18 financial PDF(s), 13 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €42.000–46.200/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Freelance analyst - Impresa",
@@ -51,7 +53,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 42000,
     "declared_outside_income_eur_max": 46200,
     "financial_pdf_count": 18,
@@ -87,7 +89,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -287,10 +289,13 @@
     "conflict_declaration_count": 13
   },
   "voting": {
-    "rcv_participated": 4538,
-    "rebel_votes": 234,
+    "votes_cast": 4538,
+    "did_not_vote": 498,
+    "with_group": 4304,
+    "against_group": 234,
     "group_code": "EPP",
-    "rebel_rate": 0.0516
+    "turnout": 0.9011,
+    "group_loyalty": 0.9484
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257081",

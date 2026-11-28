@@ -8,7 +8,7 @@
   "initials": "CS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256946",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256946/CHRISTINE_SINGER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 5 paid role(s), 0 meeting(s), 12 financial PDF(s), 6 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 5 paid role(s), 12 financial PDF(s), 6 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €35.334–38.867/yr (WMM)",
@@ -161,7 +161,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "State Farmer of the Bayerischen Bauernverband",
@@ -227,7 +229,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 35334,
     "declared_outside_income_eur_max": 38867,
     "financial_pdf_count": 12,
@@ -263,7 +265,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -372,10 +374,13 @@
     "conflict_declaration_count": 6
   },
   "voting": {
-    "rcv_participated": 4579,
-    "rebel_votes": 911,
+    "votes_cast": 4579,
+    "did_not_vote": 457,
+    "with_group": 3665,
+    "against_group": 910,
     "group_code": "RENEW",
-    "rebel_rate": 0.199
+    "turnout": 0.9093,
+    "group_loyalty": 0.8011
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256946",

@@ -8,7 +8,7 @@
   "initials": "FD",
   "profile_url": "https://www.europarl.europa.eu/meps/en/124858",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/124858/FABIO_DE_MASI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 19 financial PDF(s), 3 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 19 financial PDF(s), 3 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €52.229–57.452/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Film production consulting (expected in second half of 2024) - Sperl GmbH",
@@ -102,7 +104,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 52229,
     "declared_outside_income_eur_max": 57452,
     "financial_pdf_count": 19,
@@ -186,10 +188,13 @@
     "conflict_declaration_count": 3
   },
   "voting": {
-    "rcv_participated": 4987,
-    "rebel_votes": 1289,
+    "votes_cast": 4987,
+    "did_not_vote": 49,
+    "with_group": 0,
+    "against_group": 0,
     "group_code": "NI",
-    "rebel_rate": 0.2585
+    "turnout": 0.9903,
+    "group_loyalty": null
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124858",

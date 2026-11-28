@@ -8,7 +8,7 @@
   "initials": "SW",
   "profile_url": "https://www.europarl.europa.eu/meps/en/220801",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/220801/SOPHIE_WILMES/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 24 financial PDF(s), 20 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 24 financial PDF(s), 20 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €40.320–44.352/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Alderman - Municipality of Rhode-Saint-Genèse",
@@ -84,7 +86,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 40320,
     "declared_outside_income_eur_max": 44352,
     "financial_pdf_count": 24,
@@ -120,7 +122,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -423,10 +425,13 @@
     "conflict_declaration_count": 20
   },
   "voting": {
-    "rcv_participated": 3659,
-    "rebel_votes": 172,
+    "votes_cast": 3659,
+    "did_not_vote": 1377,
+    "with_group": 3487,
+    "against_group": 171,
     "group_code": "RENEW",
-    "rebel_rate": 0.047
+    "turnout": 0.7266,
+    "group_loyalty": 0.9533
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/220801",

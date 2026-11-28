@@ -8,7 +8,7 @@
   "initials": "GB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197435",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197435/GABRIELE_BISCHOFF/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 14 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 14 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.996–10.996/yr (WMM)",
@@ -161,7 +161,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Europa-Union - Vice President",
@@ -228,7 +230,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9996,
     "declared_outside_income_eur_max": 10996,
     "financial_pdf_count": 14,
@@ -264,7 +266,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -419,10 +421,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 23737,
-    "rebel_votes": 711,
+    "votes_cast": 4814,
+    "did_not_vote": 222,
+    "with_group": 4726,
+    "against_group": 86,
     "group_code": "SD",
-    "rebel_rate": 0.03
+    "turnout": 0.9559,
+    "group_loyalty": 0.9821
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197435",

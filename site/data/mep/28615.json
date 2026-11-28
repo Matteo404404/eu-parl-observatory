@@ -8,7 +8,7 @@
   "initials": "RZ",
   "profile_url": "https://www.europarl.europa.eu/meps/en/28615",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/28615/ROBERTS_ZILE/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 56 financial PDF(s), 49 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 56 financial PDF(s), 49 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -69,7 +69,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Nacionala Apvieniba, political party, board",
@@ -102,7 +104,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 56,
@@ -138,7 +140,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -872,10 +874,13 @@
     "conflict_declaration_count": 49
   },
   "voting": {
-    "rcv_participated": 20150,
-    "rebel_votes": 2121,
+    "votes_cast": 3486,
+    "did_not_vote": 1550,
+    "with_group": 3091,
+    "against_group": 382,
     "group_code": "ECR",
-    "rebel_rate": 0.1053
+    "turnout": 0.6922,
+    "group_loyalty": 0.89
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/28615",

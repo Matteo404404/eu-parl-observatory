@@ -8,7 +8,7 @@
   "initials": "FP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256989",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256989/FIDIAS_PANAYIOTOU/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 10 financial PDF(s), 4 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 10 financial PDF(s), 4 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €14.400–15.840/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Director - monetization and sponsorship of social media activity - Snepwind Limi…",
@@ -39,40 +41,7 @@
       "flow": "receives"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "1. Director - monetization and sponsorship of social media activity - 1200 EUR Monthly",
-      "amount_eur": null
-    },
-    {
-      "line": "work. Snepwind Limited owns my social media platforms and receives all payments from monetization and sponsorships. I do not receive",
-      "amount_eur": null
-    },
-    {
-      "line": "any direct payments from sponsors. I receive a salary from Snepwind Limited as declared in section B. Snepwind Limited collaborates",
-      "amount_eur": null
-    },
-    {
-      "line": "with Lighthouse Agents, who manage and bring in sponsorship opportunities on its behalf.",
-      "amount_eur": null
-    },
-    {
-      "line": "1. Director - monetization and sponsorship of social media activity - 1200 EUR Monthly",
-      "amount_eur": null
-    },
-    {
-      "line": "work. Snepwind Limited owns my social media platforms and receives all payments from monetization and sponsorships. I do not receive",
-      "amount_eur": null
-    },
-    {
-      "line": "any direct payments from sponsors. I receive a salary from Snepwind Limited as declared in section B. Snepwind Limited collaborates",
-      "amount_eur": null
-    },
-    {
-      "line": "with Lighthouse Agents, who manage and bring in sponsorship opportunities on its behalf.",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "PETI",
     "CONT",
@@ -82,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 14400,
     "declared_outside_income_eur_max": 15840,
     "financial_pdf_count": 10,
@@ -179,10 +148,13 @@
     "conflict_declaration_count": 4
   },
   "voting": {
-    "rcv_participated": 3863,
-    "rebel_votes": 1786,
+    "votes_cast": 3863,
+    "did_not_vote": 1173,
+    "with_group": 0,
+    "against_group": 0,
     "group_code": "NI",
-    "rebel_rate": 0.4623
+    "turnout": 0.7671,
+    "group_loyalty": null
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256989",

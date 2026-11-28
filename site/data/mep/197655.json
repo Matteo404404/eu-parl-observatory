@@ -8,7 +8,7 @@
   "initials": "CT",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197655",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197655/CRISTIAN_TERHES/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 25 financial PDF(s), 22 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 25 financial PDF(s), 22 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -121,7 +121,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "President Romanian Community Coalition",
@@ -175,7 +177,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 25,
@@ -211,7 +213,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -548,10 +550,13 @@
     "conflict_declaration_count": 22
   },
   "voting": {
-    "rcv_participated": 19527,
-    "rebel_votes": 3171,
+    "votes_cast": 3886,
+    "did_not_vote": 1150,
+    "with_group": 3305,
+    "against_group": 570,
     "group_code": "ECR",
-    "rebel_rate": 0.1624
+    "turnout": 0.7716,
+    "group_loyalty": 0.8529
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197655",

@@ -8,7 +8,7 @@
   "initials": "CF",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256906",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256906/CLAIRE_FITA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 18 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 18 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €45.504–50.054/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Regional Councillor Occitanie - Region Occitanie",
@@ -83,7 +85,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 45504,
     "declared_outside_income_eur_max": 50054,
     "financial_pdf_count": 18,
@@ -119,7 +121,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -338,10 +340,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 3784,
-    "rebel_votes": 272,
+    "votes_cast": 3784,
+    "did_not_vote": 1252,
+    "with_group": 3511,
+    "against_group": 272,
     "group_code": "SD",
-    "rebel_rate": 0.0719
+    "turnout": 0.7514,
+    "group_loyalty": 0.9281
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256906",

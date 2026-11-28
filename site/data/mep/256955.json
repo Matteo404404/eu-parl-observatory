@@ -8,7 +8,7 @@
   "initials": "MZ",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256955",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256955/MARIA_ZACHARIA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 4 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 4 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €900–990/yr (WMM)",
@@ -69,7 +69,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Elected trade unionist in the General Council of ΓΣΕΕ",
@@ -103,7 +105,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 900,
     "declared_outside_income_eur_max": 990,
     "financial_pdf_count": 4,
@@ -147,10 +149,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 4966,
-    "rebel_votes": 2265,
+    "votes_cast": 4966,
+    "did_not_vote": 70,
+    "with_group": 0,
+    "against_group": 0,
     "group_code": "NI",
-    "rebel_rate": 0.4561
+    "turnout": 0.9861,
+    "group_loyalty": null
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256955",

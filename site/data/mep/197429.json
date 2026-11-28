@@ -8,7 +8,7 @@
   "initials": "MW",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197429",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197429/MARION_WALSMANN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 11 financial PDF(s), 6 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 11 financial PDF(s), 6 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -147,7 +147,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Regional Chairwoman of Weissen Rings Thüringen",
@@ -212,7 +214,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 11,
@@ -248,7 +250,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -355,10 +357,13 @@
     "conflict_declaration_count": 6
   },
   "voting": {
-    "rcv_participated": 23854,
-    "rebel_votes": 647,
+    "votes_cast": 4889,
+    "did_not_vote": 147,
+    "with_group": 4794,
+    "against_group": 95,
     "group_code": "EPP",
-    "rebel_rate": 0.0271
+    "turnout": 0.9708,
+    "group_loyalty": 0.9806
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197429",

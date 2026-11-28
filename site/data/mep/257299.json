@@ -8,7 +8,7 @@
   "initials": "KF",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257299",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257299/KATHLEEN_FUNCHION/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 35 financial PDF(s), 32 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 35 financial PDF(s), 32 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "32 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -28,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 35,
@@ -64,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -551,10 +553,13 @@
     "conflict_declaration_count": 32
   },
   "voting": {
-    "rcv_participated": 4838,
-    "rebel_votes": 486,
+    "votes_cast": 4838,
+    "did_not_vote": 198,
+    "with_group": 4347,
+    "against_group": 480,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.1005
+    "turnout": 0.9607,
+    "group_loyalty": 0.9006
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257299",

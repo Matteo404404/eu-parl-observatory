@@ -8,7 +8,7 @@
   "initials": "JC",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257002",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257002/JOSE_CEPEDA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 39 financial PDF(s), 36 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 39 financial PDF(s), 36 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "36 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -28,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 39,
@@ -64,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -591,10 +593,13 @@
     "conflict_declaration_count": 36
   },
   "voting": {
-    "rcv_participated": 4411,
-    "rebel_votes": 82,
+    "votes_cast": 4411,
+    "did_not_vote": 625,
+    "with_group": 4327,
+    "against_group": 82,
     "group_code": "SD",
-    "rebel_rate": 0.0186
+    "turnout": 0.8759,
+    "group_loyalty": 0.9814
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257002",

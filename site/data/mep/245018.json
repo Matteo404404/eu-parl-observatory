@@ -8,7 +8,7 @@
   "initials": "CC",
   "profile_url": "https://www.europarl.europa.eu/meps/en/245018",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/245018/CHRISTOPHE_CLERGEAU/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 17 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 17 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €7.200–7.920/yr (WMM)",
@@ -96,7 +96,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "President of C2Stratégies et associés",
@@ -139,7 +141,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 7200,
     "declared_outside_income_eur_max": 7920,
     "financial_pdf_count": 17,
@@ -175,7 +177,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -388,10 +390,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 7173,
-    "rebel_votes": 642,
+    "votes_cast": 4153,
+    "did_not_vote": 883,
+    "with_group": 3848,
+    "against_group": 303,
     "group_code": "SD",
-    "rebel_rate": 0.0895
+    "turnout": 0.8247,
+    "group_loyalty": 0.927
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/245018",

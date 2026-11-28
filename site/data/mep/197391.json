@@ -8,7 +8,7 @@
   "initials": "HF",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197391",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197391/HELENE_FRITZON/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 11 financial PDF(s), 6 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 11 financial PDF(s), 6 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -43,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Lease, owner of agricultural property, small business - Degeberga 92:6",
@@ -56,40 +58,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
-      "amount_eur": null
-    },
-    {
-      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
-      "amount_eur": null
-    },
-    {
-      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
-      "amount_eur": null
-    },
-    {
-      "line": "tryck och distribution, kostnader for kontorsutrustning, administrativa utgifter,",
-      "amount_eur": null
-    },
-    {
-      "line": "tryck och distribution, kostnader for kontorsutrustning, administrativa utgifter,",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "ENVI",
     "FEMM",
@@ -98,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 11,
@@ -134,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -235,10 +204,13 @@
     "conflict_declaration_count": 6
   },
   "voting": {
-    "rcv_participated": 23655,
-    "rebel_votes": 2165,
+    "votes_cast": 4590,
+    "did_not_vote": 446,
+    "with_group": 4308,
+    "against_group": 280,
     "group_code": "SD",
-    "rebel_rate": 0.0915
+    "turnout": 0.9114,
+    "group_loyalty": 0.939
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197391",

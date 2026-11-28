@@ -8,12 +8,11 @@
   "initials": "CM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257140",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257140/CAROLINA_MORACE/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 24 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 24 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €12.000–13.200/yr (WMM)",
     "Receives €12.000/yr — Self-employed",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "24 financial declaration PDF(s) on EP profile",
     "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -32,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Civil law lawyer activity - Self-employed",
@@ -50,7 +51,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 12000,
     "declared_outside_income_eur_max": 13200,
     "financial_pdf_count": 24,
@@ -86,7 +87,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -303,10 +304,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 4861,
-    "rebel_votes": 502,
+    "votes_cast": 4861,
+    "did_not_vote": 175,
+    "with_group": 4356,
+    "against_group": 494,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.1033
+    "turnout": 0.9653,
+    "group_loyalty": 0.8981
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257140",

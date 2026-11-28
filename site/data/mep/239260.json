@@ -8,12 +8,11 @@
   "initials": "DN",
   "profile_url": "https://www.europarl.europa.eu/meps/en/239260",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/239260/DENIS_NESCI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 30 financial PDF(s), 27 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 30 financial PDF(s), 27 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €31.584–34.742/yr (WMM)",
     "Receives €31.584/yr — CISA",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "30 financial declaration PDF(s) on EP profile",
     "27 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -45,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "UNION LEADER CISA - CISA",
@@ -68,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 31584,
     "declared_outside_income_eur_max": 34742,
     "financial_pdf_count": 30,
@@ -104,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -506,10 +507,13 @@
     "conflict_declaration_count": 27
   },
   "voting": {
-    "rcv_participated": 9738,
-    "rebel_votes": 1089,
+    "votes_cast": 5016,
+    "did_not_vote": 20,
+    "with_group": 4645,
+    "against_group": 355,
     "group_code": "ECR",
-    "rebel_rate": 0.1118
+    "turnout": 0.996,
+    "group_loyalty": 0.929
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/239260",

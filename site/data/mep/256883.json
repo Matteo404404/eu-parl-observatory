@@ -8,7 +8,7 @@
   "initials": "AN",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256883",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256883/ALEKSANDAR_NIKOLIC/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 8 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 14 financial PDF(s), 8 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -43,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Regional Councillor Centre Val de Loire",
@@ -66,7 +68,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 14,
@@ -102,7 +104,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -239,10 +241,13 @@
     "conflict_declaration_count": 8
   },
   "voting": {
-    "rcv_participated": 4419,
-    "rebel_votes": 328,
+    "votes_cast": 4419,
+    "did_not_vote": 617,
+    "with_group": 4077,
+    "against_group": 326,
     "group_code": "PFE",
-    "rebel_rate": 0.0742
+    "turnout": 0.8775,
+    "group_loyalty": 0.926
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256883",

@@ -8,7 +8,7 @@
   "initials": "AT",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256864",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256864/ANDRAS_TIVADAR_KULJA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 14 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -26,7 +28,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 14,
@@ -62,7 +64,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -219,10 +221,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 2798,
-    "rebel_votes": 420,
+    "votes_cast": 2798,
+    "did_not_vote": 2238,
+    "with_group": 2378,
+    "against_group": 420,
     "group_code": "EPP",
-    "rebel_rate": 0.1501
+    "turnout": 0.5556,
+    "group_loyalty": 0.8499
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256864",

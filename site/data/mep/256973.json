@@ -8,7 +8,7 @@
   "initials": "SK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256973",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256973/STEFAN_KOHLER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 6 paid role(s), 0 meeting(s), 13 financial PDF(s), 7 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 6 paid role(s), 13 financial PDF(s), 7 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €40.860–44.946/yr (WMM)",
@@ -135,7 +135,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "District president of the Bavarian farmers' association",
@@ -193,7 +195,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 40860,
     "declared_outside_income_eur_max": 44946,
     "financial_pdf_count": 13,
@@ -229,7 +231,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -343,10 +345,13 @@
     "conflict_declaration_count": 7
   },
   "voting": {
-    "rcv_participated": 4529,
-    "rebel_votes": 93,
+    "votes_cast": 4529,
+    "did_not_vote": 507,
+    "with_group": 4436,
+    "against_group": 93,
     "group_code": "EPP",
-    "rebel_rate": 0.0205
+    "turnout": 0.8993,
+    "group_loyalty": 0.9795
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256973",

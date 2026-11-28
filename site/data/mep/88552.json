@@ -8,12 +8,11 @@
   "initials": "JS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/88552",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/88552/JULIEN_SANCHEZ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 35 financial PDF(s), 32 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 35 financial PDF(s), 32 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €9.036–9.940/yr (WMM)",
     "Receives €9.036/yr — President of SIVU swimming pool of Beaucaire Tarascon (resig",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "35 financial declaration PDF(s) on EP profile",
     "32 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -71,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Municipal Councillor of Beaucaire from July 29, 2024 (In this capacity, I sit on…",
@@ -102,7 +103,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 9036,
     "declared_outside_income_eur_max": 9940,
     "financial_pdf_count": 35,
@@ -138,7 +139,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -617,10 +618,13 @@
     "conflict_declaration_count": 32
   },
   "voting": {
-    "rcv_participated": 4919,
-    "rebel_votes": 371,
+    "votes_cast": 4919,
+    "did_not_vote": 117,
+    "with_group": 4532,
+    "against_group": 370,
     "group_code": "PFE",
-    "rebel_rate": 0.0754
+    "turnout": 0.9768,
+    "group_loyalty": 0.9245
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/88552",

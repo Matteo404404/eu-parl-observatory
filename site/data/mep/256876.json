@@ -8,7 +8,7 @@
   "initials": "AF",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256876",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256876/ANNE-SOPHIE_FRIGOUT/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 14 financial PDF(s), 11 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 14 financial PDF(s), 11 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €69.324–76.256/yr (WMM)",
@@ -109,7 +109,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "history-geography teacher - rectorat de Reims-Education Nationale",
@@ -155,7 +157,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 69324,
     "declared_outside_income_eur_max": 76256,
     "financial_pdf_count": 14,
@@ -191,7 +193,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -375,10 +377,13 @@
     "conflict_declaration_count": 11
   },
   "voting": {
-    "rcv_participated": 4469,
-    "rebel_votes": 339,
+    "votes_cast": 4469,
+    "did_not_vote": 567,
+    "with_group": 4115,
+    "against_group": 338,
     "group_code": "PFE",
-    "rebel_rate": 0.0759
+    "turnout": 0.8874,
+    "group_loyalty": 0.9241
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256876",

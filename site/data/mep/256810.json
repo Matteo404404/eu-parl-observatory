@@ -8,7 +8,7 @@
   "initials": "MA",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256810",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256810/MIKA_AALTOLA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 9 financial PDF(s), 11 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 9 financial PDF(s), 11 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €1.200–1.320/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Board Member of Artic Center University of Lapland",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 1200,
     "declared_outside_income_eur_max": 1320,
     "financial_pdf_count": 9,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -275,10 +277,13 @@
     "conflict_declaration_count": 11
   },
   "voting": {
-    "rcv_participated": 4280,
-    "rebel_votes": 69,
+    "votes_cast": 4280,
+    "did_not_vote": 756,
+    "with_group": 4211,
+    "against_group": 69,
     "group_code": "EPP",
-    "rebel_rate": 0.0161
+    "turnout": 0.8499,
+    "group_loyalty": 0.9839
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256810",

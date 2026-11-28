@@ -8,7 +8,7 @@
   "initials": "AH",
   "profile_url": "https://www.europarl.europa.eu/meps/en/125023",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/125023/ANJA_HAZEKAMP/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 33 financial PDF(s), 28 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 33 financial PDF(s), 28 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €325–358/yr (WMM)",
@@ -57,7 +57,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Ambassador Voedselbank Groningen",
@@ -85,7 +87,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 325,
     "declared_outside_income_eur_max": 358,
     "financial_pdf_count": 33,
@@ -121,7 +123,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -536,10 +538,13 @@
     "conflict_declaration_count": 28
   },
   "voting": {
-    "rcv_participated": 20195,
-    "rebel_votes": 3209,
+    "votes_cast": 2162,
+    "did_not_vote": 2874,
+    "with_group": 1828,
+    "against_group": 326,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.1589
+    "turnout": 0.4293,
+    "group_loyalty": 0.8487
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/125023",

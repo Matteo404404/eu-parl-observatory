@@ -8,7 +8,7 @@
   "initials": "RR",
   "profile_url": "https://www.europarl.europa.eu/meps/en/229839",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/229839/RENE_REPASI/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 6 paid role(s), 0 meeting(s), 22 financial PDF(s), 18 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 6 paid role(s), 22 financial PDF(s), 18 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €49.263–54.189/yr (WMM)",
@@ -213,7 +213,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Professor - Erasmus Universiteit Rotterdam",
@@ -301,7 +303,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 49263,
     "declared_outside_income_eur_max": 54189,
     "financial_pdf_count": 22,
@@ -337,7 +339,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -616,10 +618,13 @@
     "conflict_declaration_count": 18
   },
   "voting": {
-    "rcv_participated": 11727,
-    "rebel_votes": 493,
+    "votes_cast": 4695,
+    "did_not_vote": 341,
+    "with_group": 4589,
+    "against_group": 104,
     "group_code": "SD",
-    "rebel_rate": 0.042
+    "turnout": 0.9323,
+    "group_loyalty": 0.9778
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/229839",

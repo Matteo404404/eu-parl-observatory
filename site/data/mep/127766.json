@@ -8,7 +8,7 @@
   "initials": "JS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/127766",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/127766/JUSSI_SARAMO/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 4 paid role(s), 0 meeting(s), 58 financial PDF(s), 50 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 4 paid role(s), 58 financial PDF(s), 50 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €10.446–11.491/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Council Member - Vantaa and Kerava County",
@@ -103,7 +105,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 10446,
     "declared_outside_income_eur_max": 11491,
     "financial_pdf_count": 58,
@@ -139,7 +141,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -872,10 +874,13 @@
     "conflict_declaration_count": 50
   },
   "voting": {
-    "rcv_participated": 4999,
-    "rebel_votes": 584,
+    "votes_cast": 4999,
+    "did_not_vote": 37,
+    "with_group": 4412,
+    "against_group": 576,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.1168
+    "turnout": 0.9927,
+    "group_loyalty": 0.8845
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/127766",

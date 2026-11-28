@@ -8,7 +8,7 @@
   "initials": "SV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/96756",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/96756/SABINE_VERHEYEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 3 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 13 financial PDF(s), 3 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -186,7 +186,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Chairwoman of the Senology Advisory Board of the Fördervereins Katholische Stift…",
@@ -254,12 +256,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "Name, Funktion und Anschrift des Dritten, der die Kosten des StädteRegion Aachen, Sponsor/Organiser,",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "CULT",
     "IMCO",
@@ -268,7 +265,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 13,
@@ -304,7 +301,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -366,10 +363,13 @@
     "conflict_declaration_count": 3
   },
   "voting": {
-    "rcv_participated": 22818,
-    "rebel_votes": 703,
+    "votes_cast": 4044,
+    "did_not_vote": 992,
+    "with_group": 3963,
+    "against_group": 81,
     "group_code": "EPP",
-    "rebel_rate": 0.0308
+    "turnout": 0.803,
+    "group_loyalty": 0.98
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/96756",

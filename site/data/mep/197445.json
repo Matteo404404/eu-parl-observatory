@@ -8,7 +8,7 @@
   "initials": "MK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197445",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197445/MORITZ_KORNER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 14 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 14 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €2.000–2.200/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "General Secretary of FDP NRW",
@@ -65,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 2000,
     "declared_outside_income_eur_max": 2200,
     "financial_pdf_count": 14,
@@ -101,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -260,10 +262,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 23351,
-    "rebel_votes": 2630,
+    "votes_cast": 4919,
+    "did_not_vote": 117,
+    "with_group": 4508,
+    "against_group": 407,
     "group_code": "RENEW",
-    "rebel_rate": 0.1126
+    "turnout": 0.9768,
+    "group_loyalty": 0.9172
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197445",

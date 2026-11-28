@@ -8,7 +8,7 @@
   "initials": "AV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197537",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197537/ALEXANDR_VONDRA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 46 financial PDF(s), 32 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 46 financial PDF(s), 32 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -108,7 +108,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Nadační fond Kalich",
@@ -146,12 +148,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "Energy and Industry Holding (EPH) includes more than 70 companies in 10 European countries. It a donation of 30 000 CZK for the purchase of sports equipment for young players. We invite you to the n D á r. m E ě . B st e í n eše",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "ENVI",
     "SEDE",
@@ -160,7 +157,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 46,
@@ -196,7 +193,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -677,10 +674,13 @@
     "conflict_declaration_count": 32
   },
   "voting": {
-    "rcv_participated": 23608,
-    "rebel_votes": 4259,
+    "votes_cast": 4831,
+    "did_not_vote": 205,
+    "with_group": 4116,
+    "against_group": 699,
     "group_code": "ECR",
-    "rebel_rate": 0.1804
+    "turnout": 0.9593,
+    "group_loyalty": 0.8548
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197537",

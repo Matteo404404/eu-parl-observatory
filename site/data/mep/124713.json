@@ -8,7 +8,7 @@
   "initials": "TZ",
   "profile_url": "https://www.europarl.europa.eu/meps/en/124713",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/124713/TOMAS_ZDECHOVSKY/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 49 financial PDF(s), 41 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 49 financial PDF(s), 41 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €21.895–24.084/yr (WMM)",
@@ -70,7 +70,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "First Lieutenant in Active Reserves of Armed Forces of the Czech Republic",
@@ -93,16 +95,7 @@
       "flow": "member_unpaid"
     }
   ],
-  "gifts_hospitality": [
-    {
-      "line": "6:30 pm Departure in Ubers/Taxis to Home Hospitality Dinners",
-      "amount_eur": null
-    },
-    {
-      "line": "7:00 - 9:00 pm Home Hospitality Dinners with Senior AJC Board Members",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "CONT",
     "EUDS",
@@ -112,7 +105,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 21895,
     "declared_outside_income_eur_max": 24084,
     "financial_pdf_count": 49,
@@ -148,7 +141,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -754,10 +747,13 @@
     "conflict_declaration_count": 41
   },
   "voting": {
-    "rcv_participated": 22504,
-    "rebel_votes": 2098,
+    "votes_cast": 4461,
+    "did_not_vote": 575,
+    "with_group": 4071,
+    "against_group": 390,
     "group_code": "EPP",
-    "rebel_rate": 0.0932
+    "turnout": 0.8858,
+    "group_loyalty": 0.9126
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124713",

@@ -8,7 +8,7 @@
   "initials": "NB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/204129",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/204129/NIKOLINA_BRNJAC/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 22 financial PDF(s), 8 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 22 financial PDF(s), 8 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,26 +16,11 @@
     "8 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
-  "gifts_hospitality": [
-    {
-      "line": "hospitality to entrepreneurship, the conversation will highlight best practices in building resilient",
-      "amount_eur": null
-    },
-    {
-      "line": "hospitality to entrepreneurship, the conversation will highlight best practices in building resilient",
-      "amount_eur": null
-    },
-    {
-      "line": "SPEAKERS PROGRAMME SPONSORS NEWS",
-      "amount_eur": null
-    },
-    {
-      "line": "Sponsors News Archive",
-      "amount_eur": null
-    }
-  ],
+  "gifts_hospitality": [],
   "committees": [
     "REGI",
     "HOUS",
@@ -45,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 22,
@@ -81,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -216,10 +201,13 @@
     "conflict_declaration_count": 8
   },
   "voting": {
-    "rcv_participated": 3458,
-    "rebel_votes": 236,
+    "votes_cast": 3458,
+    "did_not_vote": 1578,
+    "with_group": 3222,
+    "against_group": 236,
     "group_code": "EPP",
-    "rebel_rate": 0.0682
+    "turnout": 0.6867,
+    "group_loyalty": 0.9318
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/204129",

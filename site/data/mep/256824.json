@@ -8,7 +8,7 @@
   "initials": "YM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256824",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256824/YANNIS_MANIATIS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 10 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 14 financial PDF(s), 10 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -30,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Board member of Charitable Foundation \"MARIA TSAKOS\" – INTERNATIONAL CENTER FOR …",
@@ -51,7 +53,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 14,
@@ -87,7 +89,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -244,10 +246,13 @@
     "conflict_declaration_count": 10
   },
   "voting": {
-    "rcv_participated": 4104,
-    "rebel_votes": 188,
+    "votes_cast": 4104,
+    "did_not_vote": 932,
+    "with_group": 3915,
+    "against_group": 187,
     "group_code": "SD",
-    "rebel_rate": 0.0458
+    "turnout": 0.8149,
+    "group_loyalty": 0.9544
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256824",

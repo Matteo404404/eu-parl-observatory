@@ -8,7 +8,7 @@
   "initials": "MT",
   "profile_url": "https://www.europarl.europa.eu/meps/en/97236",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/97236/MARIE_TOUSSAINT/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 24 financial PDF(s), 15 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 24 financial PDF(s), 15 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -56,7 +56,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Board member of Notre affaire à tous",
@@ -86,7 +88,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 24,
@@ -122,7 +124,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -362,10 +364,13 @@
     "conflict_declaration_count": 15
   },
   "voting": {
-    "rcv_participated": 22866,
-    "rebel_votes": 884,
+    "votes_cast": 4747,
+    "did_not_vote": 289,
+    "with_group": 4370,
+    "against_group": 376,
     "group_code": "GREEN_EFA",
-    "rebel_rate": 0.0387
+    "turnout": 0.9426,
+    "group_loyalty": 0.9208
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/97236",

@@ -8,7 +8,7 @@
   "initials": "RA",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256929",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256929/RENE_AUST/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 3 financial PDF(s), 0 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €2.400–2.640/yr (WMM)",
@@ -43,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Board member of the AfD state association Thuringia",
@@ -65,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 2400,
     "declared_outside_income_eur_max": 2640,
     "financial_pdf_count": 3,
@@ -101,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -121,10 +123,13 @@
     "conflict_declaration_count": 0
   },
   "voting": {
-    "rcv_participated": 4576,
-    "rebel_votes": 84,
+    "votes_cast": 4576,
+    "did_not_vote": 460,
+    "with_group": 4491,
+    "against_group": 81,
     "group_code": "ESN",
-    "rebel_rate": 0.0184
+    "turnout": 0.9087,
+    "group_loyalty": 0.9823
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256929",

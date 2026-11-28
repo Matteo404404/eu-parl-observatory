@@ -8,7 +8,7 @@
   "initials": "ST",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256806",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256806/SEBASTIAN_TYNKKYNEN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 24 financial PDF(s), 21 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 24 financial PDF(s), 21 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €12.000–13.200/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Vice Chair of The Finns Party",
@@ -65,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 12000,
     "declared_outside_income_eur_max": 13200,
     "financial_pdf_count": 24,
@@ -101,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -419,10 +421,13 @@
     "conflict_declaration_count": 21
   },
   "voting": {
-    "rcv_participated": 4205,
-    "rebel_votes": 1131,
+    "votes_cast": 4205,
+    "did_not_vote": 831,
+    "with_group": 3073,
+    "against_group": 1120,
     "group_code": "ECR",
-    "rebel_rate": 0.269
+    "turnout": 0.835,
+    "group_loyalty": 0.7329
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256806",

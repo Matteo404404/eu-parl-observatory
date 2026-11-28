@@ -8,7 +8,7 @@
   "initials": "CG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/840",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/840/CHARLES_GOERENS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 22 financial PDF(s), 18 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 22 financial PDF(s), 18 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -56,7 +56,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Manager of S-M-H SARL",
@@ -83,7 +85,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 22,
@@ -119,7 +121,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -392,10 +394,13 @@
     "conflict_declaration_count": 18
   },
   "voting": {
-    "rcv_participated": 23301,
-    "rebel_votes": 921,
+    "votes_cast": 4667,
+    "did_not_vote": 369,
+    "with_group": 4546,
+    "against_group": 117,
     "group_code": "RENEW",
-    "rebel_rate": 0.0395
+    "turnout": 0.9267,
+    "group_loyalty": 0.9749
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/840",

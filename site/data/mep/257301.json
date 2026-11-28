@@ -8,7 +8,7 @@
   "initials": "CN",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257301",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257301/CYNTHIA_NI_MHURCHU/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 22 financial PDF(s), 18 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 22 financial PDF(s), 18 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "18 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -28,7 +30,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 22,
@@ -64,7 +66,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -327,10 +329,13 @@
     "conflict_declaration_count": 18
   },
   "voting": {
-    "rcv_participated": 4942,
-    "rebel_votes": 437,
+    "votes_cast": 4942,
+    "did_not_vote": 94,
+    "with_group": 4502,
+    "against_group": 436,
     "group_code": "RENEW",
-    "rebel_rate": 0.0884
+    "turnout": 0.9813,
+    "group_loyalty": 0.9117
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257301",

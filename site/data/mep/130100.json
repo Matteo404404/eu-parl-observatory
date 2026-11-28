@@ -8,7 +8,7 @@
   "initials": "HV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/130100",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/130100/HILDE_VAUTMANS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 42 financial PDF(s), 33 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 42 financial PDF(s), 33 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €433–476/yr (WMM)",
@@ -96,7 +96,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Municipal councilor - City of Sint-Truiden",
@@ -139,7 +141,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 433,
     "declared_outside_income_eur_max": 476,
     "financial_pdf_count": 42,
@@ -175,7 +177,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -659,10 +661,13 @@
     "conflict_declaration_count": 33
   },
   "voting": {
-    "rcv_participated": 23382,
-    "rebel_votes": 628,
+    "votes_cast": 4856,
+    "did_not_vote": 180,
+    "with_group": 4691,
+    "against_group": 161,
     "group_code": "RENEW",
-    "rebel_rate": 0.0269
+    "turnout": 0.9643,
+    "group_loyalty": 0.9668
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/130100",

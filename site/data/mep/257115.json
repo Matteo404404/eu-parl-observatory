@@ -8,7 +8,7 @@
   "initials": "GP",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257115",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257115/GHEORGHE_PIPEREA/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 4 paid role(s), 0 meeting(s), 21 financial PDF(s), 18 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 4 paid role(s), 21 financial PDF(s), 18 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €644.262–708.688/yr (WMM)",
@@ -96,7 +96,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Professor Law School - Bucharest University",
@@ -138,7 +140,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 644262,
     "declared_outside_income_eur_max": 708688,
     "financial_pdf_count": 21,
@@ -174,7 +176,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -455,10 +457,13 @@
     "conflict_declaration_count": 18
   },
   "voting": {
-    "rcv_participated": 4114,
-    "rebel_votes": 592,
+    "votes_cast": 4114,
+    "did_not_vote": 922,
+    "with_group": 3517,
+    "against_group": 582,
     "group_code": "ECR",
-    "rebel_rate": 0.1439
+    "turnout": 0.8169,
+    "group_loyalty": 0.858
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257115",

@@ -8,7 +8,7 @@
   "initials": "IS",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257127",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257127/ILARIA_SALIS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 19 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 19 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €15.000–16.500/yr (WMM)",
@@ -44,7 +44,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Assignment of author's rights related to a work I authored - G. G. Feltrinelli E…",
@@ -67,7 +69,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 15000,
     "declared_outside_income_eur_max": 16500,
     "financial_pdf_count": 19,
@@ -103,7 +105,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -326,10 +328,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 4399,
-    "rebel_votes": 166,
+    "votes_cast": 4399,
+    "did_not_vote": 637,
+    "with_group": 4229,
+    "against_group": 159,
     "group_code": "GUE_NGL",
-    "rebel_rate": 0.0377
+    "turnout": 0.8735,
+    "group_loyalty": 0.9638
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257127",

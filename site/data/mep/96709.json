@@ -8,7 +8,7 @@
   "initials": "ML",
   "profile_url": "https://www.europarl.europa.eu/meps/en/96709",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/96709/MORTEN_LKKEGAARD/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 18 financial PDF(s), 15 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 18 financial PDF(s), 15 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €36.982–40.680/yr (WMM)",
@@ -31,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Communication Consultancy - Løkkegaard Kommunikation",
@@ -48,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 36982,
     "declared_outside_income_eur_max": 40680,
     "financial_pdf_count": 18,
@@ -84,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -314,10 +316,13 @@
     "conflict_declaration_count": 15
   },
   "voting": {
-    "rcv_participated": 22974,
-    "rebel_votes": 3155,
+    "votes_cast": 4631,
+    "did_not_vote": 405,
+    "with_group": 4184,
+    "against_group": 443,
     "group_code": "RENEW",
-    "rebel_rate": 0.1373
+    "turnout": 0.9196,
+    "group_loyalty": 0.9043
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/96709",

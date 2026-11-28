@@ -8,7 +8,7 @@
   "initials": "PM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257080",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257080/PIOTR_MULLER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 21 financial PDF(s), 18 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 21 financial PDF(s), 18 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -16,7 +16,9 @@
     "18 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -26,7 +28,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 21,
@@ -62,7 +64,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -339,10 +341,13 @@
     "conflict_declaration_count": 18
   },
   "voting": {
-    "rcv_participated": 4543,
-    "rebel_votes": 371,
+    "votes_cast": 4543,
+    "did_not_vote": 493,
+    "with_group": 4171,
+    "against_group": 357,
     "group_code": "ECR",
-    "rebel_rate": 0.0817
+    "turnout": 0.9021,
+    "group_loyalty": 0.9212
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257080",

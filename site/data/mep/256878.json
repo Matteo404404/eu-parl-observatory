@@ -8,16 +8,17 @@
   "initials": "MB",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256878",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256878/MARIE-LUCE_BRASIER-CLAIN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 17 financial PDF(s), 14 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 17 financial PDF(s), 14 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "17 financial declaration PDF(s) on EP profile",
     "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -28,7 +29,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 17,
@@ -64,7 +65,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -295,10 +296,13 @@
     "conflict_declaration_count": 14
   },
   "voting": {
-    "rcv_participated": 5033,
-    "rebel_votes": 384,
+    "votes_cast": 5033,
+    "did_not_vote": 3,
+    "with_group": 4633,
+    "against_group": 383,
     "group_code": "PFE",
-    "rebel_rate": 0.0763
+    "turnout": 0.9994,
+    "group_loyalty": 0.9236
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256878",

@@ -8,16 +8,17 @@
   "initials": "AR",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257238",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257238/AODHAN_O_RIORDAIN/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 10 financial PDF(s), 7 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 10 financial PDF(s), 7 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "10 financial declaration PDF(s) on EP profile",
     "7 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
   "lobby_links": [],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [],
   "gifts_hospitality": [],
   "committees": [
@@ -30,7 +31,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 10,
@@ -66,7 +67,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -190,10 +191,13 @@
     "conflict_declaration_count": 7
   },
   "voting": {
-    "rcv_participated": 3883,
-    "rebel_votes": 179,
+    "votes_cast": 3883,
+    "did_not_vote": 1153,
+    "with_group": 3703,
+    "against_group": 179,
     "group_code": "SD",
-    "rebel_rate": 0.0461
+    "turnout": 0.771,
+    "group_loyalty": 0.9539
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257238",

@@ -8,7 +8,7 @@
   "initials": "JV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/125106",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/125106/JOHAN_VAN_OVERTVELDT/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 35 financial PDF(s), 32 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 35 financial PDF(s), 32 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €37.200–40.920/yr (WMM)",
@@ -122,7 +122,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Payment systems technology Board member - NBX",
@@ -175,7 +177,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 37200,
     "declared_outside_income_eur_max": 40920,
     "financial_pdf_count": 35,
@@ -211,7 +213,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -684,10 +686,13 @@
     "conflict_declaration_count": 32
   },
   "voting": {
-    "rcv_participated": 20561,
-    "rebel_votes": 6809,
+    "votes_cast": 2893,
+    "did_not_vote": 2143,
+    "with_group": 1948,
+    "against_group": 936,
     "group_code": "ECR",
-    "rebel_rate": 0.3312
+    "turnout": 0.5745,
+    "group_loyalty": 0.6755
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/125106",

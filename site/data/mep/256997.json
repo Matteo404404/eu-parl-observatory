@@ -8,11 +8,10 @@
   "initials": "SG",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256997",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256997/SANDRA_GOMEZ_LOPEZ/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 28 financial PDF(s), 25 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 28 financial PDF(s), 25 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "28 financial declaration PDF(s) on EP profile",
     "25 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -31,7 +30,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "General Secretary of PSOE - Valencia",
@@ -49,7 +50,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 28,
@@ -85,7 +86,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -463,10 +464,13 @@
     "conflict_declaration_count": 25
   },
   "voting": {
-    "rcv_participated": 4321,
-    "rebel_votes": 127,
+    "votes_cast": 4321,
+    "did_not_vote": 715,
+    "with_group": 4192,
+    "against_group": 127,
     "group_code": "SD",
-    "rebel_rate": 0.0294
+    "turnout": 0.858,
+    "group_loyalty": 0.9706
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256997",

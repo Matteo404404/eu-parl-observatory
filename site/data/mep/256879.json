@@ -8,7 +8,7 @@
   "initials": "YV",
   "profile_url": "https://www.europarl.europa.eu/meps/en/256879",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/256879/YVAN_VEROUGSTRAETE/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 8 financial PDF(s), 4 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 8 financial PDF(s), 4 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -56,7 +56,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Manager of Build up Consulting SRL company (independent consultant)",
@@ -84,7 +86,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 8,
@@ -120,7 +122,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -197,10 +199,13 @@
     "conflict_declaration_count": 4
   },
   "voting": {
-    "rcv_participated": 3423,
-    "rebel_votes": 135,
+    "votes_cast": 3423,
+    "did_not_vote": 1613,
+    "with_group": 3288,
+    "against_group": 131,
     "group_code": "RENEW",
-    "rebel_rate": 0.0394
+    "turnout": 0.6797,
+    "group_loyalty": 0.9617
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256879",

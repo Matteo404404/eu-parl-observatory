@@ -8,7 +8,7 @@
   "initials": "SF",
   "profile_url": "https://www.europarl.europa.eu/meps/en/257038",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/257038/SIGRID_FRIIS/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 12 financial PDF(s), 8 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 12 financial PDF(s), 8 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €0/yr (WMM / EP declarations)",
@@ -43,7 +43,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Main board member, Radikale Venstre (from 2020)",
@@ -65,7 +67,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 0,
     "declared_outside_income_eur_max": 0,
     "financial_pdf_count": 12,
@@ -101,7 +103,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -236,10 +238,13 @@
     "conflict_declaration_count": 8
   },
   "voting": {
-    "rcv_participated": 3895,
-    "rebel_votes": 203,
+    "votes_cast": 3895,
+    "did_not_vote": 1141,
+    "with_group": 3692,
+    "against_group": 199,
     "group_code": "RENEW",
-    "rebel_rate": 0.0521
+    "turnout": 0.7734,
+    "group_loyalty": 0.9489
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257038",

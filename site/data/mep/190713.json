@@ -8,7 +8,7 @@
   "initials": "LM",
   "profile_url": "https://www.europarl.europa.eu/meps/en/190713",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/190713/LUKAS_MANDL/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 40 financial PDF(s), 27 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 40 financial PDF(s), 27 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €3.840–4.224/yr (WMM)",
@@ -213,7 +213,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Assembly of European Regions: President",
@@ -301,7 +303,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 3840,
     "declared_outside_income_eur_max": 4224,
     "financial_pdf_count": 40,
@@ -337,7 +339,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -731,10 +733,13 @@
     "conflict_declaration_count": 27
   },
   "voting": {
-    "rcv_participated": 23351,
-    "rebel_votes": 1993,
+    "votes_cast": 4425,
+    "did_not_vote": 611,
+    "with_group": 4129,
+    "against_group": 296,
     "group_code": "EPP",
-    "rebel_rate": 0.0853
+    "turnout": 0.8787,
+    "group_loyalty": 0.9331
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/190713",

@@ -8,12 +8,11 @@
   "initials": "BK",
   "profile_url": "https://www.europarl.europa.eu/meps/en/197818",
   "declarations_url": "https://www.europarl.europa.eu/meps/en/197818/BILLY_KELLEHER/declarations",
-  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 29 financial PDF(s), 25 conflict row(s).",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 29 financial PDF(s), 25 conflict row(s).",
   "badges": [],
   "money_at_a_glance": [
     "Declared outside income €24.000–26.400/yr (WMM)",
     "Receives €24.000/yr — Agriculture farm",
-    "No disclosed lobby meetings in last 6 months (WMM)",
     "29 financial declaration PDF(s) on EP profile",
     "25 conflict-of-interest declaration(s) on record (0 with declared conflict)"
   ],
@@ -32,7 +31,9 @@
       "source_title": "Where's My MEP — financial declarations"
     }
   ],
-  "meetings_sample": [],
+  "ep_meetings": {
+    "collected": false
+  },
   "outside_activities": [
     {
       "role": "Agriculture Farm - Agriculture farm",
@@ -51,7 +52,7 @@
   "mandate_active": null,
   "mandate_ended": null,
   "totals": {
-    "declared_lobby_meetings_count": 0,
+    "declared_lobby_meetings_count": null,
     "declared_outside_income_eur_min": 24000,
     "declared_outside_income_eur_max": 26400,
     "financial_pdf_count": 29,
@@ -87,7 +88,7 @@
     },
     {
       "title": "APPF europarty funding",
-      "url": "https://www.appf.europa.eu/",
+      "url": "https://www.appf.europa.eu/en/donations-and-contributions",
       "publisher": "APPF"
     }
   ],
@@ -467,10 +468,13 @@
     "conflict_declaration_count": 25
   },
   "voting": {
-    "rcv_participated": 23587,
-    "rebel_votes": 2203,
+    "votes_cast": 4792,
+    "did_not_vote": 244,
+    "with_group": 4388,
+    "against_group": 400,
     "group_code": "RENEW",
-    "rebel_rate": 0.0934
+    "turnout": 0.9515,
+    "group_loyalty": 0.9165
   },
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197818",
