@@ -47,6 +47,6 @@ def load_assistants(dump: Path, mep_ids: set[str]) -> dict[str, dict[str, Any]]:
             out[mid] = {
                 "groups": [g for g in groups if g["names"]],
                 "updated": (rec.get("meta") or {}).get("updated"),
-                "source_url": f"https://parltrack.eu/mep/{mid}",
+                "source_url": f"https://parltrack.eu/meps/{mid}",  # same pattern as the parltrack source module
             }
     return out
