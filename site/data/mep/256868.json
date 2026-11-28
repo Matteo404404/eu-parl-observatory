@@ -70,6 +70,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom MAGYAR\nPrénom Péter\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-président de commission\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nConflit d’intérêts\nJe n’ai pas connaissance d’un conflit d’intérêts e",
@@ -93,5 +94,128 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256868",
     "parltrack": "https://parltrack.eu/meps/256868"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/9efc19a6-b636-481b-9935-65d43576f696_1721726400278.pdf",
+    "declared_on": "2024-07-23",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Jogi Igazgató, befektetési tanácsadó Hodler Alapkezelő Zrt. 2022 április - 2024 március",
+          "source_line": "1. Jogi Igazgató, befektetési tanácsadó Hodler 3000000 HUF Havonta Alapkezelő Zrt. 2022 április - 2024 március",
+          "amount": 3000000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Vezérigazgató Diákhitel Központ Zrt. 2019 június - 2022 február",
+          "source_line": "2. Vezérigazgató Diákhitel Központ Zrt. 2019 3500000 HUF Havonta június - 2022 február",
+          "amount": 3500000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Magyar Közút Zrt. igazgatósági tagság 2022 augusztus - december",
+          "source_line": "3. Magyar Közút Zrt. igazgatósági tagság 2022 1875000 HUF Évente augusztus - december",
+          "amount": 1875000.0,
+          "currency": "HUF",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Magyar Közút Zrt igazgatósági tagság 2023 január- december",
+          "source_line": "4. Magyar Közút Zrt igazgatósági tagság 2023 1475800 HUF Évente január- december",
+          "amount": 1475800.0,
+          "currency": "HUF",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Magyar Közút Zrt. igazgatósági tagság 2024 január- február",
+          "source_line": "5. Magyar Közút Zrt. igazgatósági tagság 2024 1794000 HUF Évente január- február",
+          "amount": 1794000.0,
+          "currency": "HUF",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Diákhitel Központ Zrt. igazgatósági tag 2021 január - 2022 július",
+          "source_line": "6. Diákhitel Központ Zrt. igazgatósági tag 2021 400000 HUF Havonta január - 2022 július",
+          "amount": 400000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Hiventures Zrt. befektetési bizottsági tag 2021 - 2024 február",
+          "source_line": "7. Hiventures Zrt. befektetési bizottsági tag 400000 HUF Havonta 2021 - 2024 február",
+          "amount": 400000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Volánbusz Zrt. igazgatósági tagság 2023 április -december",
+          "source_line": "8. Volánbusz Zrt. igazgatósági tagság 2023 1100000 HUF Havonta április -december",
+          "amount": 1100000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "MBH Bank Nyrt. felügyelő bizottság tagja 2022 szeptember - 2024 február",
+          "source_line": "9. MBH Bank Nyrt. felügyelő bizottság tagja 1500000 HUF Havonta 2022 szeptember - 2024 február",
+          "amount": 1500000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Magyar Állami Operaház Balettnövendékeiért Alapítvány - kuratóriumi tag 2021 - 2023",
+          "source_line": "10. Magyar Állami Operaház X Balettnövendékeiért Alapítvány - kuratóriumi tag 2021 - 2023",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Tisztelet és Szabadság Párt - elnök 2024 júliustól",
+          "source_line": "1. Tisztelet és Szabadság Párt - elnök 2024 X júliustól",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "LLM Zrt. - X részvények 100 %-a",
+          "source_line": "1. LLM Zrt. - X részvények 100 %-a",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

@@ -125,6 +125,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0052",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0052"
       ],
@@ -140,6 +141,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2214",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2214"
       ],
@@ -155,6 +157,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2208",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2208"
       ],
@@ -180,5 +183,109 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197410",
     "parltrack": "https://parltrack.eu/meps/197410"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ba1f1f69-7608-4e6b-9a81-8e2ee387eb35_1718211613981.pdf",
+    "declared_on": "2024-06-12",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments Öffentliche monatlich Information",
+          "source_line": "1. Mitglied des Europäischen Parlaments Öffentliche monatlich Information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Vize-Präsident ASB-NRW",
+          "source_line": "2. Vize-Präsident ASB-NRW X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Stv. Vorsitzender der CDU im Kreis Viersen",
+          "source_line": "3. Stv. Vorsitzender der CDU im Kreis Viersen X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Vize-Präsident ASB-NRW",
+          "source_line": "1. Vize-Präsident ASB-NRW X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Stv. Vorsitzender der CDU im Kreis Viersen",
+          "source_line": "2. Stv. Vorsitzender der CDU im Kreis Viersen X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2208",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197410-2025-11-18-508903_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0052",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197410-2025-06-10-471107_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2214",
+      "reference": "2025/2214(INI)",
+      "title": "European Semester for economic policy coordination 2026",
+      "declared_on": "2025-11-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197410-2025-11-10-505582_de.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "European Semester for economic policy coordination 2026",
+          "url": "https://howtheyvote.eu/votes/186118",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

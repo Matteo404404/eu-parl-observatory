@@ -269,6 +269,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname BURKHARDT\nVorname Delara\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umweltfragen, öffentliche Gesundheit\nund Lebensmittelsicherheit\nParlamentarisches Verfahren: Gewöhnliches Gesetzgeb",
@@ -282,6 +283,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname BURKHARDT\nVorname Delara\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umweltfragen, öffentliche Gesundheit\nund Lebensmittelsicherheit\nParlamentarisches Verfahren: Deforestation ",
@@ -295,6 +297,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0329",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0329"
       ],
@@ -310,6 +313,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0396",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0396"
       ],
@@ -325,6 +329,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0395",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0395"
       ],
@@ -350,5 +355,255 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197440",
     "parltrack": "https://parltrack.eu/meps/197440"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/4a52f0a0-1219-466f-8a62-a746a1939ce1_1718617202480.pdf",
+    "declared_on": "2024-06-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments öffentliche monatlich Information",
+          "source_line": "1. Mitglied des Europäischen Parlaments öffentliche monatlich Information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Vorstand des Willy-BrandtCenter Jerusalem e.V.",
+          "source_line": "2. Vorstand des Willy-BrandtCenter Jerusalem X e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "SPD Landesvorstand Schleswig-Holstein",
+          "source_line": "3. SPD Landesvorstand Schleswig-Holstein X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vorstandsmitglied Europäische Bewegung Deutschlands e.V.",
+          "source_line": "4. Vorstandsmitglied Europäische Bewegung X Deutschlands e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Advisory Board Earth Percent",
+          "source_line": "5. Advisory Board Earth Percent X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Obama Foundation Alumnis",
+          "source_line": "6. Mitglied Obama Foundation Alumnis X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Gewerkschaft Nahrung-Genuss- Gaststätten (NGG)",
+          "source_line": "7. Mitglied Gewerkschaft Nahrung-Genuss- X Gaststätten (NGG)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Vereinte Dienstleistungsgewerkschaft (kurz Verdi)",
+          "source_line": "8. Mitglied Vereinte X Dienstleistungsgewerkschaft (kurz Verdi)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied NABU (Naturschutzbund Deutschland e.v.)",
+          "source_line": "9. Mitglied NABU (Naturschutzbund X Deutschland e.v.)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Arbeiterwohlfahrt (e.V.)",
+          "source_line": "10. Mitglied Arbeiterwohlfahrt (e.V.) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Naturfreunde Deutschlands",
+          "source_line": "11. Mitglied Naturfreunde Deutschlands X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "SPD Landesvorstand Schleswig-Holstein",
+          "source_line": "1. SPD Landesvorstand Schleswig-Holstein X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vorstandsmitglied Europäische Bewegung Deutschlands e.V.",
+          "source_line": "2. Vorstandsmitglied Europäische Bewegung X Deutschlands e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Advisory Board Earth Percent",
+          "source_line": "3. Advisory Board Earth Percent X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Obama Foundation Alumnis",
+          "source_line": "4. Mitglied Obama Foundation Alumnis X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Gewerkschaft Nahrung-Genuss- Gaststätten (NGG)",
+          "source_line": "5. Mitglied Gewerkschaft Nahrung-Genuss- X Gaststätten (NGG)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Vereinte Dienstleistungsgewerkschaft (kurz Verdi)",
+          "source_line": "6. Mitglied Vereinte X Dienstleistungsgewerkschaft (kurz Verdi)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied NABU (Naturschutzbund Deutschland e.v.)",
+          "source_line": "7. Mitglied NABU (Naturschutzbund X Deutschland e.v.)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Arbeiterwohlfahrt (e.V.)",
+          "source_line": "8. Mitglied Arbeiterwohlfahrt (e.V.) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Naturfreunde Deutschlands",
+          "source_line": "9. Mitglied Naturfreunde Deutschlands X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied Willy-Brandt-Center Jerusalem e.V",
+          "source_line": "10. Mitglied Willy-Brandt-Center Jerusalem e.V X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 10,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0329",
+      "reference": "2025/0329(COD)",
+      "title": "Deforestation Regulation: certain obligations of operators and traders",
+      "declared_on": "2025-12-01",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197440-2025-12-01-512261_de.pdf",
+      "votes": [
+        {
+          "date": "2025-11-26",
+          "title": "Deforestation Regulation: certain obligations of operators and traders",
+          "url": "https://howtheyvote.eu/votes/181813",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-11-26",
+          "title": "Deforestation Regulation: certain obligations of operators and traders",
+          "url": "https://howtheyvote.eu/votes/181885",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-12-17",
+          "title": "Deforestation Regulation: certain obligations of operators and traders",
+          "url": "https://howtheyvote.eu/votes/182885",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-12-17",
+          "title": "Deforestation Regulation: certain obligations of operators and traders",
+          "url": "https://howtheyvote.eu/votes/182886",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0396",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-20",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197440-2026-03-20-543189_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0395",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-20",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197440-2026-03-20-543191_de.pdf",
+      "votes": []
+    }
+  ]
 }

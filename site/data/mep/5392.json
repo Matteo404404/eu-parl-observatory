@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WOLTERS\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office hold",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0315",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0315"
       ],
@@ -115,6 +117,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2024/2079",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2079"
       ],
@@ -130,6 +133,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2015",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2015"
       ],
@@ -145,6 +149,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0045",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0045"
       ],
@@ -160,6 +165,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WOLTERS\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nMission or delegation: ECON Committee mission to Paris, 14-16 April 2025\nConflict of ",
@@ -173,6 +179,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0574",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0574"
       ],
@@ -188,6 +195,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0361",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0361"
       ],
@@ -203,6 +211,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WOLTERS\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nMission or delegation: JURI Extraordinary Committee meeting in Luxembourg, 10 April 2025\nConflict of ",
@@ -216,6 +225,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0358",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0358"
       ],
@@ -231,6 +241,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2026/2052",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2052"
       ],
@@ -256,5 +267,165 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/5392",
     "parltrack": "https://parltrack.eu/meps/5392"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/e3875ffc-7157-413a-92b1-982c6c43556c_1720778435631.pdf",
+    "declared_on": "2024-07-12",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of the European Parliament Public information Monthly",
+          "source_line": "1. Member of the European Parliament Public information Monthly",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0045",
+      "reference": "2025/0045(COD)",
+      "title": "Certain corporate sustainability reporting and due diligence requirements",
+      "declared_on": "2025-04-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2025-04-02-452948_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Certain corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/180948",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-11-13",
+          "title": "Certain corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/180983",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/182518",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/182614",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0574",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-11",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2025-11-11-506558_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2079",
+      "reference": "2024/2079(INI)",
+      "title": "Competition policy – annual report 2024",
+      "declared_on": "2025-01-29",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2025-01-29-434074_en.pdf",
+      "votes": [
+        {
+          "date": "2025-05-08",
+          "title": "Competition policy – annual report 2024",
+          "url": "https://howtheyvote.eu/votes/175594",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0315",
+      "reference": "2023/0315(COD)",
+      "title": "European cross-border associations",
+      "declared_on": "2024-11-07",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2024-11-07-412993_en.pdf",
+      "votes": [
+        {
+          "date": "2024-03-13",
+          "title": "European cross-border associations",
+          "url": "https://howtheyvote.eu/votes/166262",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2015",
+      "reference": "2025/2015(INI)",
+      "title": "European Union regulatory fitness and subsidiarity and proportionality – report on Better Law-Making covering 2023 and 2024",
+      "declared_on": "2025-02-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2025-02-19-441877_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-10",
+          "title": "European Union regulatory fitness and subsidiarity and proportionality – report on Better Law-Making covering 2023 and 2024",
+          "url": "https://howtheyvote.eu/votes/186902",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0361",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-27",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2026-01-27-528294_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0358",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-17",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2026-02-17-535545_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/2052",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-05",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5392-2026-06-05-564335_en.pdf",
+      "votes": []
+    }
+  ]
 }

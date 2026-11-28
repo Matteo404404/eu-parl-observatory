@@ -165,6 +165,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TÂRZIU\nFirst name Claudiu-Richard\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Standing rapporteur on Vietnam (AFET)\nConflict of interest\nI am not aware o",
@@ -178,6 +179,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TÂRZIU\nFirst name Claudiu-Richard\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: EU FARM AND FOOD PRODUCTS - REVIEW OF POLICY ON\nPR",
@@ -191,6 +193,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2179",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2179"
       ],
@@ -206,6 +209,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0237",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0237"
       ],
@@ -221,6 +225,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2089",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2089"
       ],
@@ -236,6 +241,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0400",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0400"
       ],
@@ -251,6 +257,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2212",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2212"
       ],
@@ -266,6 +273,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0545",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0545"
       ],
@@ -291,5 +299,164 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257114",
     "parltrack": "https://parltrack.eu/meps/257114"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/7212cec1-00d4-4240-b4bd-2baf6f4fbae1_1721085734229.pdf",
+    "declared_on": "2024-06-13",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Senator al României",
+          "source_line": "1. Senator al României 12000 RON Lunar",
+          "amount": 12000.0,
+          "currency": "RON",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Presedinte al Consiliului National de Conducere al AUR",
+          "source_line": "2. Presedinte al Consiliului National de X Conducere al AUR",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte al Institutului de Studii Politice Conservatoare Mihai Eminescu",
+          "source_line": "3. Presedinte al Institutului de Studii Politice X Conservatoare Mihai Eminescu",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte al Asociatiei Rost",
+          "source_line": "4. Presedinte al Asociatiei Rost X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vicepresedinte al Asociatiei M.O.R.E.",
+          "source_line": "5. Vicepresedinte al Asociatiei M.O.R.E. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Presedinte al Consiliului National de Conducere al AUR",
+          "source_line": "1. Presedinte al Consiliului National de X Conducere al AUR",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte al Institutului de Studii Politice Conservatoare Mihai Eminescu",
+          "source_line": "2. Presedinte al Institutului de Studii Politice X Conservatoare Mihai Eminescu",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte al Asociatiei Rost",
+          "source_line": "3. Presedinte al Asociatiei Rost X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vicepresedinte al Asociatiei M.O.R.E.",
+          "source_line": "4. Vicepresedinte al Asociatiei M.O.R.E. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 4,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0545",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-22",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-05-22-559628_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0400",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-11",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-03-11-540722_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2179",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2025-12-11-516810_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2212",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-03-19-543147_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0237",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-01-29-529214_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2089",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257114-2026-02-10-533206_en.pdf",
+      "votes": []
+    }
+  ]
 }

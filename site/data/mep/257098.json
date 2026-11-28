@@ -116,5 +116,64 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257098",
     "parltrack": "https://parltrack.eu/meps/257098"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/8f8136aa-8cf0-4489-999d-e775c894a8ed_1721085742652.pdf",
+    "declared_on": "2024-06-24",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "SENATOR (UNTIL 1 July 2024)",
+          "source_line": "1. SENATOR (UNTIL 1 July 2024) 11000 RON Lunar",
+          "amount": 11000.0,
+          "currency": "RON",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "President PSD Bucharest",
+          "source_line": "2. President PSD Bucharest X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "President PSD Bucharest",
+          "source_line": "1. President PSD Bucharest X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Tudor Imob Media X SRL",
+          "source_line": "1. Tudor Imob Media X SRL",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

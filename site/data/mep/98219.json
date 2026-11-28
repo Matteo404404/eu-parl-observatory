@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SALLA\nFirst name Aura\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Rapporteur in the file \"A revamped long-term budget for the",
@@ -120,6 +121,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0040",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0040"
       ],
@@ -135,6 +137,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0176",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0176"
       ],
@@ -150,6 +153,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0326",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0326"
       ],
@@ -165,6 +169,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0360",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0360"
       ],
@@ -190,5 +195,143 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/98219",
     "parltrack": "https://parltrack.eu/meps/98219"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/da629684-55b2-4269-b7cc-20d950d6f51e_1765895400464.pdf",
+    "declared_on": "2025-12-16",
+    "is_latest_filed": true,
+    "dpi_count": 3,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of Parliament, Finland",
+          "source_line": "1. Member of Parliament, Finland 7137 EUR Kuukausittain",
+          "amount": 7137.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Public Affairs Director, Meta",
+          "source_line": "2. Public Affairs Director, Meta 309816 EUR Vuosittain",
+          "amount": 309816.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Vice President of the board of SME Europe",
+          "source_line": "1. Vice President of the board of SME Europe X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/dec823d7-4a2a-47cb-b5fe-c8cbf6bc2887_1764323401430.pdf",
+        "attended_from": "2025-09-18",
+        "attended_to": "2025-09-20",
+        "declared_on": "2025-11-27",
+        "attendance_source_line": "18/09/2025 - 20/09/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/46d43828-089e-45a0-a61a-7aae922b716b_1764323400777.pdf",
+        "attended_from": "2025-02-13",
+        "attended_to": "2025-02-16",
+        "declared_on": "2025-11-27",
+        "attendance_source_line": "13/02/2025 - 16/02/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/3e40f17f-e150-4e52-9952-fb43367e90e9_1736353202381.pdf",
+        "attended_from": "2024-11-20",
+        "attended_to": "2024-11-21",
+        "declared_on": "2024-12-19",
+        "attendance_source_line": "20/11/2024 - 21/11/2024",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/74798a2f-9a67-458a-bd66-d2974891c611_1736353202655.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 4
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0040",
+      "reference": "2025/0040(COD)",
+      "title": "Increasing the efficiency of the EU guarantee under the InvestEU Regulation and simplifying reporting requirements",
+      "declared_on": "2025-03-24",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2025-03-24-450140_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-26",
+          "title": "Increasing the efficiency of the EU guarantee under the InvestEU Regulation and simplifying reporting requirements",
+          "url": "https://howtheyvote.eu/votes/181522",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0326",
+      "reference": "2025/0326(BUD)",
+      "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2025/003 SE/Northvolt – Sweden",
+      "declared_on": "2025-10-31",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2025-10-31-502900_en.pdf",
+      "votes": [
+        {
+          "date": "2025-12-16",
+          "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2025/003 SE/Northvolt – Sweden",
+          "url": "https://howtheyvote.eu/votes/182470",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0360",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-12",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2026-02-12-533571_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0176",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-16",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2025-10-16-499876_en.pdf",
+      "votes": []
+    }
+  ]
 }

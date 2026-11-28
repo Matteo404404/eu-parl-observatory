@@ -114,5 +114,89 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197618",
     "parltrack": "https://parltrack.eu/meps/197618"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ba1df27d-fc2e-4315-a6d5-db178cb1aa95_1747315200508.pdf",
+    "declared_on": "2025-05-14",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Membro del Parlamento europeo Informazione Annuale pubblica",
+          "source_line": "1. Membro del Parlamento europeo Informazione Annuale pubblica",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Collaborazione con Huffington Post Italia",
+          "source_line": "2. Collaborazione con Huffington Post Italia 100 EUR Mensile",
+          "amount": 100.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Membro del comitato scientifico di IA, istituto di formazione CISL",
+          "source_line": "3. Membro del comitato scientifico di IA, X istituto di formazione CISL",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Partecipazione al Comitato scientifico dello IAL (Innovazione, Apprendimento e Lavoro) .",
+          "source_line": "1. Partecipazione al Comitato scientifico dello X IAL (Innovazione, Apprendimento e Lavoro) .",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. in denaro: 5 000,00 EUR (*) conferito/i: da Sostegno finanziario dalla European Ceramic Industry Association a favore dello European Parliament Ceramics Forum per n. 2 colazioni all'anno (dentro al Parlamento europeo) e per n. 1 evento collettivo annuale chiamato \"Ceramic Days\" (organizzato fuori dal PE) .",
+          "source_line": "1. in denaro: 5 000,00 EUR (*) conferito/i: da Sostegno finanziario dalla European Ceramic Industry Association a favore dello European Parliament Ceramics Forum per n. 2 colazioni all'anno (dentro al Parlamento europeo) e per n. 1 evento collettivo annuale chiamato \"Ceramic Days\" (organizzato fuori dal PE) ."
+        },
+        {
+          "text": "2. in personale: Sostegno amministrativo dalla European Ceramic Industry Association per l'organizzazione di n. 2 colazioni all'anno (dentro al PE) e n. 1 evento collettivo annuale (Ceramic days, fuori dal PE) dello European Parliament Ceramics Forum. (*) conferito/i: da European Ceramic Industry Association per lo European Parliament Ceramic Forum di cui sono Presidente.",
+          "source_line": "2. in personale: Sostegno amministrativo dalla European Ceramic Industry Association per l'organizzazione di n. 2 colazioni all'anno (dentro al PE) e n. 1 evento collettivo annuale (Ceramic days, fuori dal PE) dello European Parliament Ceramics Forum. (*) conferito/i: da European Ceramic Industry Association per lo European Parliament Ceramic Forum di cui sono Presidente."
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 2,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/007fbf1c-7e6c-488b-9e80-b8b0689a6d06_1752056281590.pdf",
+        "attended_from": "2025-06-30",
+        "attended_to": "2025-07-01",
+        "declared_on": "2025-07-08",
+        "attendance_source_line": "30/06/2025 - 01/07/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/eb4b8330-a6fd-4292-885c-3d9f6d2df363_1752056281760.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": []
 }

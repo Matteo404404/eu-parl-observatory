@@ -88,6 +88,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko WIŚNIEWSKA\nImię Jadwiga\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: LIBE - Komisja Wolności Obywatelskich,\nSprawiedliwości i Spraw Wewnętrznych\nprocedura parlamentarna: LIBE Discharge 2023\nKonflikt i",
@@ -101,6 +102,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2023/0008",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0008"
       ],
@@ -116,6 +118,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko WIŚNIEWSKA\nImię Jadwiga\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: LIBE - Komisja Wolności Obywatelskich,\nSprawiedliwości i Spraw Wewnętrznych\nprocedura parlamentarna: Implementation report on the I",
@@ -129,6 +132,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/0035",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0035"
       ],
@@ -144,6 +148,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2080",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2080"
       ],
@@ -159,6 +164,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/0321",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0321"
       ],
@@ -174,6 +180,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2008/0090",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2008-0090"
       ],
@@ -189,6 +196,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2095",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2095"
       ],
@@ -204,6 +212,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2081",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2081"
       ],
@@ -219,6 +228,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2137",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2137"
       ],
@@ -234,6 +244,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/0305",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0305"
       ],
@@ -249,6 +260,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2145",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2145"
       ],
@@ -264,6 +276,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2154",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2154"
       ],
@@ -279,6 +292,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2155",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2155"
       ],
@@ -294,6 +308,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2156",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2156"
       ],
@@ -309,6 +324,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0429",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0429"
       ],
@@ -324,6 +340,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0059",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0059"
       ],
@@ -349,5 +366,285 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124877",
     "parltrack": "https://parltrack.eu/meps/124877"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/4e641722-9e61-49c8-8e16-18347510dc7e_1718814037951.pdf",
+    "declared_on": "2024-06-19",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł do Parlamentu Europejskiego Informacja miesięcznie publiczna",
+          "source_line": "1. Poseł do Parlamentu Europejskiego Informacja miesięcznie publiczna",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2156",
+      "reference": "2025/2156(DEC)",
+      "title": "Discharge 2024: Agencies",
+      "declared_on": "2025-10-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-10-16-499961_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: Agencies",
+          "url": "https://howtheyvote.eu/votes/190847",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2145",
+      "reference": "2025/2145(DEC)",
+      "title": "Discharge 2024: EU general budget - Commission",
+      "declared_on": "2025-10-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-10-16-499957_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: EU general budget – Commission",
+          "url": "https://howtheyvote.eu/votes/190729",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2154",
+      "reference": "2025/2154(DEC)",
+      "title": "Discharge 2024: General budget of the EU - European Data Protection Supervisor",
+      "declared_on": "2025-10-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-10-16-499958_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: EU general budget – European Data Protection Supervisor",
+          "url": "https://howtheyvote.eu/votes/190402",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2155",
+      "reference": "2025/2155(DEC)",
+      "title": "Discharge 2024: European Public Prosecutors Office",
+      "declared_on": "2025-10-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-10-16-499959_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: European Public Prosecutor’s Office",
+          "url": "https://howtheyvote.eu/votes/190339",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/0321",
+      "reference": "2024/0321(NLE)",
+      "title": "EU/Brazil Agreement: cooperation with and through Europol and the Federal Police of Brazil",
+      "declared_on": "2025-05-08",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-05-08-460759_pl.pdf",
+      "votes": [
+        {
+          "date": "2025-09-09",
+          "title": "EU-Brazil Agreement: cooperation with and through Europol and the Federal Police of Brazil",
+          "url": "https://howtheyvote.eu/votes/178336",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2095",
+      "reference": "2025/2095(INI)",
+      "title": "Developing a new EU anti-poverty strategy",
+      "declared_on": "2025-09-02",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-09-02-489254_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-02-12",
+          "title": "Developing a new EU anti-poverty strategy",
+          "url": "https://howtheyvote.eu/votes/184393",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/0035",
+      "reference": "2024/0035(COD)",
+      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
+      "declared_on": "2025-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-01-16-431351_pl.pdf",
+      "votes": [
+        {
+          "date": "2025-06-17",
+          "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast)",
+          "url": "https://howtheyvote.eu/votes/177025",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0429",
+      "reference": "2025/0429(COD)",
+      "title": "Extension of the temporary derogation from the ePrivacy Directive to combat online child sexual abuse",
+      "declared_on": "2026-01-28",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2026-01-28-528983_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2021/1232 as regards the extension of its period of application",
+          "url": "https://howtheyvote.eu/votes/186941",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2026-03-11",
+          "title": "Proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2021/1232 as regards the extension of its period of application",
+          "url": "https://howtheyvote.eu/votes/186972",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2021/1232 as regards the extension of its period of application",
+          "url": "https://howtheyvote.eu/votes/189270",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0008",
+      "reference": "2023/0008(COD)",
+      "title": "Statistics on population and housing",
+      "declared_on": "2024-11-19",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2024-11-19-416413_pl.pdf",
+      "votes": [
+        {
+          "date": "2024-04-24",
+          "title": "Statistics on population and housing",
+          "url": "https://howtheyvote.eu/votes/168469",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2080",
+      "reference": "2025/2080(INL)",
+      "title": "Digitalisation, artificial intelligence and algorithmic management in the workplace – shaping the future of work",
+      "declared_on": "2025-05-08",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-05-08-460757_pl.pdf",
+      "votes": [
+        {
+          "date": "2025-12-17",
+          "title": "Digitalisation, artificial intelligence and algorithmic management in the workplace – shaping the future of work",
+          "url": "https://howtheyvote.eu/votes/182797",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2008/0090",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-09-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-09-02-489186_pl.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2081",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-09-02",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-09-02-489256_pl.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2137",
+      "reference": "2025/2137(INI)",
+      "title": "Public access to documents – report covering the years 2022 - 2024",
+      "declared_on": "2025-09-08",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-09-08-490443_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-03-10",
+          "title": "Public access to documents - report 2022 - 2024",
+          "url": "https://howtheyvote.eu/votes/186375",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/0305",
+      "reference": "2024/0305(NLE)",
+      "title": "EU/Bosnia and Herzegovina Agreement: operational activities carried out by the European Border and Coast Guard Agency in Bosnia and Herzegovina",
+      "declared_on": "2025-10-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2025-10-09-496703_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-01-21",
+          "title": "EU-Bosnia and Herzegovina Agreement on operational activities carried out by the European Border and Coast Guard Agency in Bosnia and Herzegovina",
+          "url": "https://howtheyvote.eu/votes/183058",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0059",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124877-2026-04-29-553491_pl.pdf",
+      "votes": []
+    }
+  ]
 }

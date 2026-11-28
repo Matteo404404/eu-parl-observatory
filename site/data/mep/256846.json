@@ -109,6 +109,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KOLÁŘ\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: I will be responsible for negotiating the Parliament´s resolution on\nthe Commission r",
@@ -122,6 +123,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0540",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0540"
       ],
@@ -137,6 +139,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/2004",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2004"
       ],
@@ -162,5 +165,90 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256846",
     "parltrack": "https://parltrack.eu/meps/256846"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/b221f387-968b-464b-8413-ec5081f1db76_1777469160735.pdf",
+    "declared_on": "2026-04-29",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poslanec Parlamentu České republiky",
+          "source_line": "1. Poslanec Parlamentu České republiky 134353 CZK měsíční",
+          "amount": 134353.0,
+          "currency": "CZK",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Člen spravni rady ČVUT",
+          "source_line": "1. Člen spravni rady ČVUT X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. personální: Organizational support and assistance with room logistics for a round table discussion on the reconstruction of Ukraine, held on 25 March 2026. (*) kterou poskytuje AMO - Association for International Affairs (Asociace pro mezinárodní otázky)",
+          "source_line": "1. personální: Organizational support and assistance with room logistics for a round table discussion on the reconstruction of Ukraine, held on 25 March 2026. (*) kterou poskytuje AMO - Association for International Affairs (Asociace pro mezinárodní otázky)"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/e05e9348-c95c-40e6-bfd2-741164a1e256_1736778024478.pdf",
+        "attended_from": "2024-10-27",
+        "attended_to": "2024-11-01",
+        "declared_on": "2024-12-11",
+        "attendance_source_line": "27/10/2024 - 01/11/2024",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/7917b57a-abad-4a1c-a1d0-7a9f05bb7bc1_1736778024630.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0540",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-14",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256846-2026-01-14-524936_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/2004",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256846-2026-04-09-548168_en.pdf",
+      "votes": []
+    }
+  ]
 }

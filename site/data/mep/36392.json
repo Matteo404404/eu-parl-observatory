@@ -91,6 +91,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2057",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2057"
       ],
@@ -106,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/2023",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2023"
       ],
@@ -131,5 +133,95 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/36392",
     "parltrack": "https://parltrack.eu/meps/36392"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/b5966a04-f9d9-4398-97d2-8feff9458d8f_1781275440833.pdf",
+    "declared_on": "2026-06-09",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Deputato al Parlamento europeo Informazione Mensile pubblica",
+          "source_line": "1. Deputato al Parlamento europeo Informazione Mensile pubblica",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Socio Accomandatario e legale rappresentante della società ALPA di Patriciello Aldo & C. S.a.s (cessato il 14/11/2023)",
+          "source_line": "2. Socio Accomandatario e legale X rappresentante della società ALPA di Patriciello Aldo & C. S.a.s (cessato il 14/11/2023)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Consigliere Pro.Med S.r.l. (già S.p.A.) dal 12/03 2018 al 24/02/2023",
+          "source_line": "3. Consigliere Pro.Med S.r.l. (già S.p.A.) dal X 12/03 2018 al 24/02/2023",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Amministratore e L.R. ISVIS SRL (cessato in data 14/11/2023)",
+          "source_line": "4. Amministratore e L.R. ISVIS SRL (cessato in X data 14/11/2023)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. in materiale: Meeting: Towards the Implementation of the Safe Hearts Plan\" ; 4 June 2026 Details: Secretariat support; drafting and sending invitations, drafting the agenda and live interpretation (Italian–English–Italian) (*) conferito/i: da Provided by: TEHA Group S.p.A. (095081595373-70)",
+          "source_line": "1. in materiale: Meeting: Towards the Implementation of the Safe Hearts Plan\" ; 4 June 2026 Details: Secretariat support; drafting and sending invitations, drafting the agenda and live interpretation (Italian–English–Italian) (*) conferito/i: da Provided by: TEHA Group S.p.A. (095081595373-70)"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2057",
+      "reference": "2025/2057(INI)",
+      "title": "EU strategy for the rights of persons with disabilities post-2024",
+      "declared_on": "2025-04-30",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-36392-2025-04-30-459765_it.pdf",
+      "votes": [
+        {
+          "date": "2025-11-27",
+          "title": "EU strategy for the rights of persons with disabilities post-2024",
+          "url": "https://howtheyvote.eu/votes/181550",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/2023",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-01",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-36392-2026-04-01-546347_it.pdf",
+      "votes": []
+    }
+  ]
 }

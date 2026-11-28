@@ -84,5 +84,54 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/277777",
     "parltrack": "https://parltrack.eu/meps/277777"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/f8802e55-25f8-4628-835f-0c5dcac4f597_1780653601461.pdf",
+    "declared_on": "2026-06-04",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Ügyvezető igazgató* RADITEC Kft. Kezdődátum: 2025. április 17. Végdátum: 2026. március 2. *Cégjegyzékbe történő bejegyzési folyamatok akadályoztatása következtében 2025. augusztus 18-tól 2025 december 13-ig helyettes ügyvezetői funkcióban.",
+          "source_line": "1. Ügyvezető igazgató* RADITEC Kft. 2500000 HUF Havonta Kezdődátum: 2025. április 17. Végdátum: 2026. március 2. *Cégjegyzékbe történő bejegyzési folyamatok akadályoztatása következtében 2025. augusztus 18-tól 2025 december 13-ig helyettes ügyvezetői funkcióban.",
+          "amount": 2500000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Techpark igazgató Intézmény: Moholy-Nagy Művészeti Egyetem Kezdődátum: 2023. április",
+          "source_line": "2. Techpark igazgató Intézmény: Moholy-Nagy 2300000 HUF Havonta Művészeti Egyetem Kezdődátum: 2023. április",
+          "amount": 2300000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Végdátum: 2024. február 2. Megjegyzés: az",
+          "source_line": "3. Végdátum: 2024. február 2. Megjegyzés: az alapbérhez 250 000 HUF béren kívüli juttatás is tartozott.",
+          "amount": 250000.0,
+          "currency": "HUF",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

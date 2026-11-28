@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2042",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2042"
       ],
@@ -132,5 +133,81 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/220908",
     "parltrack": "https://parltrack.eu/meps/220908"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/5338b223-9073-4b41-8578-c83b7fea2743_1721085752934.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poslanec slovenskega parlamenta",
+          "source_line": "1. Poslanec slovenskega parlamenta 4588 EUR mesečno",
+          "amount": 4588.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Član Sveta Mestne občine Kranj",
+          "source_line": "2. Član Sveta Mestne občine Kranj 200 EUR približno na sejo",
+          "amount": 200.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Član izvršnega odbora Slovenske demokratske stranke",
+          "source_line": "3. Član izvršnega odbora Slovenske X demokratske stranke",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Član izvršnega odbora Slovenske demokratske stranke",
+          "source_line": "1. Član izvršnega odbora Slovenske X demokratske stranke",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2042",
+      "reference": "2025/2042(INI)",
+      "title": "Application of the Treaty provisions related to the principles of subsidiarity and proportionality and the role of national parliaments in the EU legislative process",
+      "declared_on": "2025-10-22",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220908-2025-10-22-501505_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-27",
+          "title": "Application of the Treaty provisions related to the principles of subsidiarity and proportionality and the role of national parliaments in the EU legislative process",
+          "url": "https://howtheyvote.eu/votes/181566",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

@@ -138,5 +138,96 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257120",
     "parltrack": "https://parltrack.eu/meps/257120"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ce36d8eb-7de9-4abd-b2f7-f02a6cd1a541_1721085681981.pdf",
+    "declared_on": "2024-06-19",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Senator Senatul Romaniei 143 RON 2022 anual net 130 975 RON 2023 anual net 130 515 RON",
+          "source_line": "1. Senator Senatul Romaniei 132143 RON 2021 anual net 132 143 RON 2022 anual net 130 975 RON 2023 anual net 130 515 RON",
+          "amount": 132143.0,
+          "currency": "RON",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Avocatura Cabinet avocat IOVANOVICI SOSOACA DIANA RON 2022 anual net14200 RON 2023 0 RON",
+          "source_line": "2. Avocatura Cabinet avocat IOVANOVICI 7355 RON 2021 anual net 7355 SOSOACA DIANA RON 2022 anual net14200 RON 2023 0 RON",
+          "amount": 7355.0,
+          "currency": "RON",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Presedinte Asociatia Cavalerii Arhanghelului Mihail",
+          "source_line": "3. Presedinte Asociatia Cavalerii Arhanghelului X Mihail",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Secretar Fundatia O lume mai buna",
+          "source_line": "4. Secretar Fundatia O lume mai buna X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Avocatura Cabinet avocat IOVANOVICI SOSOACA DIANA",
+          "source_line": "1. Avocatura Cabinet avocat IOVANOVICI X SOSOACA DIANA",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Secretar Fundatia O lume mai buna",
+          "source_line": "2. Secretar Fundatia O lume mai buna X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte Asociatia Cavalerii Arhanghelului Mihail",
+          "source_line": "3. Presedinte Asociatia Cavalerii Arhanghelului X Mihail",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/97093ac4-9302-4796-9e8c-00c6be4d44f2_1739442000639.pdf",
+        "attended_from": "2024-12-06",
+        "attended_to": "2024-12-08",
+        "declared_on": "2025-02-10",
+        "attendance_source_line": "06/12/2024 - 08/12/2024",
+        "third_parties": []
+      }
+    ],
+    "paid_events": 1
+  },
+  "declared_file_votes": []
 }

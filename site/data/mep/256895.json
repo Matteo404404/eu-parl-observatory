@@ -125,6 +125,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LEONARDELLI\nPrénom Julien\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nparticipant à une délégation officielle\ny compris, le cas échéant,\ntype de mission et destination: Mission de la commission TRAN à Marseille du 28 octobre au 30 octobre\nConflit d’intérêts\nJe n’ai pas connaissance d’un c",
@@ -138,6 +139,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0096",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0096"
       ],
@@ -153,6 +155,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LEONARDELLI\nPrénom Julien\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: REGI - Commission du développement régional\nMission ou délégation: Mission de la commission REGI à Cor",
@@ -166,6 +169,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2120",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2120"
       ],
@@ -181,6 +185,7 @@
       "awareness_of_conflict": false,
       "role": "member negotiation interinstitutional",
       "procedure": "2013/0072",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2013-0072"
       ],
@@ -196,6 +201,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LEONARDELLI\nPrénom Julien\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nMission ou délégation: Mission de la commission TRAN e",
@@ -209,6 +215,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LEONARDELLI\nPrénom Julien\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: DAFR - Délégation à l'Assemblée parlementaire Afrique-\nUE\nprocédure parlementaire: Mission Eswatini\nCo",
@@ -232,5 +239,117 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256895",
     "parltrack": "https://parltrack.eu/meps/256895"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ddb7e97f-f005-45f6-af48-aa08f142ef55_1721085700213.pdf",
+    "declared_on": "2024-06-27",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Auto entrepreneur Julien Leonardelli",
+          "source_line": "1. Auto entrepreneur Julien Leonardelli X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Conseiller régional Occitanie",
+          "source_line": "2. Conseiller régional Occitanie 31296 EUR Annuelle",
+          "amount": 31296.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Conseiller municipal Fronton",
+          "source_line": "3. Conseiller municipal Fronton X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Assistant parlementaire d'un député à l'Assemblée Nationale (CDD de 9 mois)",
+          "source_line": "4. Assistant parlementaire d'un député à 1425 EUR montant mensuel l'Assemblée Nationale (CDD de 9 mois)",
+          "amount": 1425.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Conseiller régional Occitanie",
+          "source_line": "1. Conseiller régional Occitanie X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Auto entrepreneur Julien Leonardelli",
+          "source_line": "2. Auto entrepreneur Julien Leonardelli X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2013/0072",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-11",
+      "role": "member negotiation interinstitutional",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256895-2026-03-11-540730_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2120",
+      "reference": "2025/2120(INI)",
+      "title": "Enhancing connectivity, preserving cultural heritage and driving local excellence in European tourism – destination management and regional tourism growth",
+      "declared_on": "2025-11-25",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256895-2025-11-25-510732_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Enhancing connectivity, preserving cultural heritage and driving local excellence in European tourism – destination management and regional tourism growth",
+          "url": "https://howtheyvote.eu/votes/190052",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0096",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256895-2025-06-23-474241_fr.pdf",
+      "votes": []
+    }
+  ]
 }

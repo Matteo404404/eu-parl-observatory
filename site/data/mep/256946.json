@@ -287,6 +287,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SINGER\nVorname Christine\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: Opinion to FEMM - INI on “Women’s ent",
@@ -300,6 +301,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2014",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2014"
       ],
@@ -315,6 +317,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0236",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0236"
       ],
@@ -330,6 +333,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2124",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2124"
       ],
@@ -345,6 +349,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0394",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0394"
       ],
@@ -360,6 +365,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0545",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0545"
       ],
@@ -385,5 +391,318 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256946",
     "parltrack": "https://parltrack.eu/meps/256946"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/34c781ab-0faa-4a8a-b069-96806823ad52_1757062440708.pdf",
+    "declared_on": "2025-09-02",
+    "is_latest_filed": true,
+    "dpi_count": 4,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Kreisbäuerin des Bayerischen Bauernverbandes",
+          "source_line": "1. Kreisbäuerin des Bayerischen 556 EUR monatlich Bauernverbandes",
+          "amount": 556.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Aufsichtsrat der VVG Bayern eG",
+          "source_line": "2. Mitglied im Aufsichtsrat der VVG Bayern eG 500 EUR jährlich",
+          "amount": 500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Rundfunkrätin des BR",
+          "source_line": "3. Rundfunkrätin des BR 800 EUR monatlich",
+          "amount": 800.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Landwirtschaftsbeirat der Versicherungskammer Bayern",
+          "source_line": "4. Mitglied im Landwirtschaftsbeirat der 2333 EUR jährlich Versicherungskammer Bayern",
+          "amount": 2333.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Landes- und Bezirksbäuerin des Bayerischen Bauernverband",
+          "source_line": "5. Landes- und Bezirksbäuerin des Bayerischen 5500 EUR monatlich Bauernverband",
+          "amount": 5500.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Vorsitzende des Bäuerlichen Hilfsdienstes e.V.",
+          "source_line": "6. Vorsitzende des Bäuerlichen Hilfsdienstes X e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Vorstandschaft Unsere Bayerischen Bauern e.V.",
+          "source_line": "7. Mitglied der Vorstandschaft Unsere X Bayerischen Bauern e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vorsitzende des Stiftungsrats BBV Stiftung Land und Leben",
+          "source_line": "8. Vorsitzende des Stiftungsrats BBV Stiftung X Land und Leben",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitgliedschaft im Vorstand des Stiftungsrats Bayerische Kulturlandstiftung",
+          "source_line": "9. Mitgliedschaft im Vorstand des Stiftungsrats X Bayerische Kulturlandstiftung",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Vertreterversammlung der Sozialversicherung für Landwirtschaft, Forsten 3 Sitzungen) und Gartenbau (SVLFG) und Mitglied im Gesundheitsserviceausschuss",
+          "source_line": "10. Mitglied der Vertreterversammlung der 158 EUR pro Sitzung (2023: Sozialversicherung für Landwirtschaft, Forsten 3 Sitzungen) und Gartenbau (SVLFG) und Mitglied im Gesundheitsserviceausschuss",
+          "amount": 158.0,
+          "currency": "EUR",
+          "period": "per_session",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied des Kreistags Landkreis Garmisch - Partenkirchen Vorsitzende des Beirats für 6 Sitzungen) Landwirtschaft und Umwelt Zugspitzregion GmbH",
+          "source_line": "11. Mitglied des Kreistags Landkreis Garmisch 60 EUR pro Sitzung, (2023: - Partenkirchen Vorsitzende des Beirats für 6 Sitzungen) Landwirtschaft und Umwelt Zugspitzregion GmbH",
+          "amount": 60.0,
+          "currency": "EUR",
+          "period": "per_session",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Landeskomitee der Katholiken in Bayern",
+          "source_line": "12. Mitglied im Landeskomitee der Katholiken X in Bayern",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Vollversammlung Stiftung Wertebündnis Bayern",
+          "source_line": "13. Mitglied der Vollversammlung Stiftung X Wertebündnis Bayern",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Verwaltungsausschuss des Bayerischen Milchförderfonds 2 Sitzungen)",
+          "source_line": "14. Mitglied im Verwaltungsausschuss des 100 EUR pro Sitzung, (2023: Bayerischen Milchförderfonds 2 Sitzungen)",
+          "amount": 100.0,
+          "currency": "EUR",
+          "period": "per_session",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Landesbäuerin des Bayerischen Bauernverband",
+          "source_line": "1. Landesbäuerin des Bayerischen 2500 EUR monatlich Bauernverband",
+          "amount": 2500.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Aufsichtsrat der VVG Bayern eG",
+          "source_line": "2. Mitglied im Aufsichtsrat der VVG Bayern eG 500 EUR jährlich",
+          "amount": 500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Vorsitzende des Bäuerlichen Hilfsdienstes e.V.",
+          "source_line": "3. Vorsitzende des Bäuerlichen Hilfsdienstes X e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Vorstandschaft Unsere Bayerischen Bauern e.V.",
+          "source_line": "4. Mitglied der Vorstandschaft Unsere X Bayerischen Bauern e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vorsitzende des Stiftungsrats BBV Stiftung Land und Leben",
+          "source_line": "5. Vorsitzende des Stiftungsrats BBV Stiftung X Land und Leben",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitgliedschaft im Vorstand des Stiftungsrats Bayerische Kulturlandstiftung",
+          "source_line": "6. Mitgliedschaft im Vorstand des Stiftungsrats X Bayerische Kulturlandstiftung",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Vertreterversammlung der Sozialversicherung für Landwirtschaft, Forsten 3 Sitzungen) und Gartenbau (SVLFG) und Mitglied im Gesundheitsserviceausschuss",
+          "source_line": "7. Mitglied der Vertreterversammlung der 158 EUR pro Sitzung (2023: Sozialversicherung für Landwirtschaft, Forsten 3 Sitzungen) und Gartenbau (SVLFG) und Mitglied im Gesundheitsserviceausschuss",
+          "amount": 158.0,
+          "currency": "EUR",
+          "period": "per_session",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied des Kreistags Landkreis Garmisch - Partenkirchen 6 Sitzungen)",
+          "source_line": "8. Mitglied des Kreistags Landkreis Garmisch - 60 EUR pro Sitzung, (2023: Partenkirchen 6 Sitzungen)",
+          "amount": 60.0,
+          "currency": "EUR",
+          "period": "per_session",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Landwirtschaftsbeirat der Versicherungskammer Bayern",
+          "source_line": "9. Mitglied im Landwirtschaftsbeirat der 4000 EUR jährlich Versicherungskammer Bayern",
+          "amount": 4000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Landeskomitee der Katholiken in Bayern",
+          "source_line": "10. Mitglied im Landeskomitee der Katholiken X in Bayern",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Vollversammlung Stiftung Wertebündnis Bayern",
+          "source_line": "11. Mitglied der Vollversammlung Stiftung X Wertebündnis Bayern",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Mitgesellschafterin Singer-Sandlhof GbR, landwirtschaftlicher Betrieb",
+          "source_line": "1. Mitgesellschafterin 5343 EUR jährlich Singer-Sandlhof GbR, landwirtschaftlicher Betrieb",
+          "amount": 5343.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 11,
+    "paid_outside_roles": 5,
+    "annual_outside_income_eur": 34500,
+    "amounts_not_summed": 2,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0545",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-10",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256946-2026-04-10-548503_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2124",
+      "reference": "2024/2124(INI)",
+      "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+      "declared_on": "2025-10-02",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256946-2025-10-02-496848_de.pdf",
+      "votes": [
+        {
+          "date": "2026-04-30",
+          "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+          "url": "https://howtheyvote.eu/votes/190658",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0236",
+      "reference": "2025/0236(COD)",
+      "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+      "declared_on": "2025-07-07",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256946-2025-07-07-478920_de.pdf",
+      "votes": [
+        {
+          "date": "2025-10-08",
+          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+          "url": "https://howtheyvote.eu/votes/179558",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+          "url": "https://howtheyvote.eu/votes/182509",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2014",
+      "reference": "2025/2014(INI)",
+      "title": "Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum",
+      "declared_on": "2025-02-25",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256946-2025-02-25-443294_de.pdf",
+      "votes": [
+        {
+          "date": "2025-07-09",
+          "title": "Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum",
+          "url": "https://howtheyvote.eu/votes/177739",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0394",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-11",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256946-2026-02-11-533073_de.pdf",
+      "votes": []
+    }
+  ]
 }

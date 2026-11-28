@@ -126,6 +126,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0176",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0176"
       ],
@@ -141,6 +142,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname STEGER\nVorname Petra\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Der Bericht der Kommission über die Rec",
@@ -154,6 +156,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0542",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0542"
       ],
@@ -179,5 +182,100 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/220897",
     "parltrack": "https://parltrack.eu/meps/220897"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/3fa29094-0752-480d-a19b-90e039a7d051_1721085684580.pdf",
+    "declared_on": "2024-06-27",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Abgeordnete zum Nationalrat (2024)",
+          "source_line": "1. Abgeordnete zum Nationalrat (2024) 10351 EUR monatlich",
+          "amount": 10351.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Abgeordnete zum Nationalrat (2021-2023)",
+          "source_line": "2. Abgeordnete zum Nationalrat (2021-2023) 9376 EUR monatlich",
+          "amount": 9376.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Obfrau der FPÖ Meidling",
+          "source_line": "3. Obfrau der FPÖ Meidling X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der FPÖ Bundesparteileitung",
+          "source_line": "4. Mitglied der FPÖ Bundesparteileitung X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Obfrau der FPÖ Meidling",
+          "source_line": "1. Obfrau der FPÖ Meidling X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der FPÖ Bundesparteileitung",
+          "source_line": "2. Mitglied der FPÖ Bundesparteileitung X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0542",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220897-2025-12-09-516151_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0176",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-21",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220897-2025-10-21-501243_de.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -78,5 +78,132 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124726",
     "parltrack": "https://parltrack.eu/meps/124726"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/e1507a45-872d-43c4-be65-69926bcb0db4_1719409247135.pdf",
+    "declared_on": "2024-06-26",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Euroopan parlamentin jäsen julkinen tieto Kuukausittain",
+          "source_line": "1. Euroopan parlamentin jäsen julkinen tieto Kuukausittain",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Jyväskylän kaupunginvaltuutettu",
+          "source_line": "2. Jyväskylän kaupunginvaltuutettu 1500 EUR Vuosittain",
+          "amount": 1500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Suomen Unesco-toimikunnan puheenjohtaja",
+          "source_line": "3. Suomen Unesco-toimikunnan puheenjohtaja X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Kansallisen Kulttuurisäätiön hallituksen jäsen (Ajatuspaja Toivo)",
+          "source_line": "4. Kansallisen Kulttuurisäätiön hallituksen jäsen X (Ajatuspaja Toivo)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Suomen Atlantti-seuran hallituksen jäsen",
+          "source_line": "5. Suomen Atlantti-seuran hallituksen jäsen X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Jyväskylän Pesis ry (Kirittäret) puheenjohtaja",
+          "source_line": "6. Jyväskylän Pesis ry (Kirittäret) puheenjohtaja X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Suomen Hevosenomistajien Keskusliitto ry puheenjohtaja",
+          "source_line": "7. Suomen Hevosenomistajien Keskusliitto ry X puheenjohtaja",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Suomen Hippoksen valtuuskunnan jäsen",
+          "source_line": "8. Suomen Hippoksen valtuuskunnan jäsen X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Suomen Atlantti-seuran hallituksen jäsen",
+          "source_line": "1. Suomen Atlantti-seuran hallituksen jäsen X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Jyväskylän Kirittäret ry puheenjohtaja",
+          "source_line": "2. Jyväskylän Kirittäret ry puheenjohtaja X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Kansallisen kulttuurisäätiön hallituksen puheenjohtaja (Ajatuspaja Toivo)",
+          "source_line": "3. Kansallisen kulttuurisäätiön hallituksen X puheenjohtaja (Ajatuspaja Toivo)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Jyväskylän kaupunginvaltuutettu",
+          "source_line": "4. Jyväskylän kaupunginvaltuutettu 1500 EUR Vuosittain",
+          "amount": 1500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "EPP SME Circle, puheenjohtaja Animal welfare intergroup, jäsen LGBTIQ intergroup, jäsen Child rights intergroup, jäsen European Engery Forum, jäsen The Forum for Mobility and Society, puheenjohtaja",
+          "source_line": "EPP SME Circle, puheenjohtaja Animal welfare intergroup, jäsen LGBTIQ intergroup, jäsen Child rights intergroup, jäsen European Engery Forum, jäsen The Forum for Mobility and Society, puheenjohtaja"
+        }
+      ]
+    },
+    "outside_roles": 4,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 1500,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

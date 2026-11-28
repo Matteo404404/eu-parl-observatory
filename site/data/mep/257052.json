@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2061",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2061"
       ],
@@ -102,6 +103,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko WĄSIK\nImię Maciej\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: TRAN - Komisja Transportu i Turystyki\nMisja lub delegacja: Wyjazd komisji TRAN do Irlandii (tydzień 30, 2025 r.)\nKonflikt interesów\nN",
@@ -115,6 +117,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko WĄSIK\nImię Maciej\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: TRAN - Komisja Transportu i Turystyki\nMisja lub delegacja: Wyjazd komisji TRAN do Waszyngtonu D.C. (Stany Zjednoczone) w tygodniu 22.",
@@ -128,6 +131,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko WĄSIK\nImię Maciej\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: TRAN - Komisja Transportu i Turystyki\nMisja lub delegacja: Wyjazd komisji TRAN do Waszyngtonu D.C. (Stany Zjednoczone) w tygodniu 22.",
@@ -151,5 +155,56 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257052",
     "parltrack": "https://parltrack.eu/meps/257052"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/f3044ff9-1fdd-40dd-81fc-118cc7391b84_1721085749410.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł na Sejm i Sekretarz Stanu 962 PLN 2022 rocznie 232 663 PLN 2021 rocznie 186 242 PLN",
+          "source_line": "1. Poseł na Sejm i Sekretarz Stanu 233962 PLN 2023 rocznie 233 962 PLN 2022 rocznie 232 663 PLN 2021 rocznie 186 242 PLN",
+          "amount": 233962.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2061",
+      "reference": "2025/2061(INI)",
+      "title": "Implementation of the rule of law conditionality regime",
+      "declared_on": "2025-05-21",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257052-2025-05-21-464395_pl.pdf",
+      "votes": [
+        {
+          "date": "2025-12-18",
+          "title": "Implementation of the rule of law conditionality regime",
+          "url": "https://howtheyvote.eu/votes/182506",
+          "position": "AGAINST"
+        }
+      ]
+    }
+  ]
 }

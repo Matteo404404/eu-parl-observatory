@@ -86,7 +86,8 @@
       "title": "Declaration on awareness of conflicts of interest - Marta WCISŁO - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 30-01-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
-      "procedure": null,
+      "procedure": "2024/2105",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko WCISŁO\nImię Marta\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AGRI - Komisja Rolnictwa i Rozwoju Wsi\nprocedura parlamentarna: AGRI opinion on the REGI \"Strengthening rural areas in the EU through coh",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0085",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0085"
       ],
@@ -115,6 +117,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WCISŁO\nFirst name Marta\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Poland, 27-29 October 2025\nConflict of interest\nI am no",
@@ -128,6 +131,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2246",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2246"
       ],
@@ -143,6 +147,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0417",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0417"
       ],
@@ -168,5 +173,100 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257046",
     "parltrack": "https://parltrack.eu/meps/257046"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/68229a52-2d06-45bd-85c4-d099f730bf32_1721085666054.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł na Sejm RP 065 PLN 2022 rocznie 196 598 PLN 2021 rocznie 154 828 PLN",
+          "source_line": "1. Poseł na Sejm RP 196065 PLN 2023 rocznie 196 065 PLN 2022 rocznie 196 598 PLN 2021 rocznie 154 828 PLN",
+          "amount": 196065.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0085",
+      "reference": "2025/0085(COD)",
+      "title": "European Social Fund (ESF+): specific measures to address strategic challenges",
+      "declared_on": "2025-05-21",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257046-2025-05-21-464585_pl.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "European Social Fund (ESF+): specific measures to address strategic challenges",
+          "url": "https://howtheyvote.eu/votes/178702",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2246",
+      "reference": "2025/2246(BUI)",
+      "title": "Guidelines for the 2027 Budget - Section III",
+      "declared_on": "2026-01-27",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257046-2026-01-27-528539_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Guidelines for the 2027 budget - Section III",
+          "url": "https://howtheyvote.eu/votes/191239",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0417",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257046-2026-03-11-540703_pl.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2105",
+      "reference": "2024/2105(INI)",
+      "title": "Strengthening rural areas in the EU through cohesion policy",
+      "declared_on": "2025-01-30",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257046-2025-01-30-434489_pl.pdf",
+      "votes": [
+        {
+          "date": "2025-06-17",
+          "title": "Strengthening rural areas in the EU through cohesion policy",
+          "url": "https://howtheyvote.eu/votes/176981",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

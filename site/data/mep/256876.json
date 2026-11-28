@@ -215,6 +215,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom FRIGOUT\nPrénom Anne-Sophie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ENVI - Commission de l'environnement, de la santé\npublique et de la sécurité alimentaire\nprocédure parlementaire: Rapport",
@@ -228,6 +229,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0084"
       ],
@@ -243,6 +245,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2086",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2086"
       ],
@@ -258,6 +261,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0090",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0090"
       ],
@@ -273,6 +277,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0531",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0531"
       ],
@@ -288,6 +293,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0240",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0240"
       ],
@@ -303,6 +309,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0410",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0410"
       ],
@@ -318,6 +325,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0409",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0409"
       ],
@@ -333,6 +341,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0396",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0396"
       ],
@@ -348,6 +357,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0395",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0395"
       ],
@@ -363,6 +373,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0421",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0421"
       ],
@@ -388,5 +399,287 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256876",
     "parltrack": "https://parltrack.eu/meps/256876"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/9e0a007b-8985-4a68-a791-242447fe434c_1721085713492.pdf",
+    "declared_on": "2024-07-15",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Conseillère régionale Grand-Est 2021 à aujourd'hui",
+          "source_line": "1. Conseillère régionale Grand-Est 2817 EUR mensuel, de juin 2021 à aujourd'hui",
+          "amount": 2817.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Enseignante en Histoire-Géographie",
+          "source_line": "2. Enseignante en Histoire-Géographie 2386 EUR Mensuelle",
+          "amount": 2386.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Députée nationale 2022 à décembre 2022",
+          "source_line": "3. Députée nationale 9665 EUR mensuel, de juillet 2022 à décembre 2022",
+          "amount": 9665.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "conseil d'administration du conservatoire des espaces naturels de Lorraine en tant que conseillère régionale",
+          "source_line": "4. conseil d'administration du conservatoire X des espaces naturels de Lorraine en tant que conseillère régionale",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "conseil académique de la vie lycéenne en tant que conseillère régionale",
+          "source_line": "5. conseil académique de la vie lycéenne en tant X que conseillère régionale",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "conseil d'administration du parc naturel régional de la montagne de Reims",
+          "source_line": "6. conseil d'administration du parc naturel X régional de la montagne de Reims",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "conseil d'administration de l'agence régionale du tourisme du Grand-Est",
+          "source_line": "7. conseil d'administration de l'agence régionale X du tourisme du Grand-Est",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "conseil d'administration de l'ESAD à Reims",
+          "source_line": "8. conseil d'administration de l'ESAD à Reims X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "enseignante en histoire-géographie - rectorat de Reims-Education Nationale disponibilité à partir d'août 2024",
+          "source_line": "1. enseignante en histoire-géographie - rectorat de Reims-Education 2900 EUR mensuel mais Nationale disponibilité à partir d'août 2024",
+          "amount": 2900.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "conseillère régionale Grand-Est - conseil régional Grand-Est",
+          "source_line": "2. conseillère régionale Grand-Est - conseil régional Grand-Est 2877 EUR Mensuelle",
+          "amount": 2877.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "conseil d'administration du conservatoire naturel de Lorraine",
+          "source_line": "1. conseil d'administration du conservatoire X naturel de Lorraine",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "conseil académique de la vie lycéenne en tant que conseillère régionale",
+          "source_line": "2. conseil académique de la vie lycéenne en tant X que conseillère régionale",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "conseil d'administration de l'agence régionale du tourisme du Grand-Est",
+          "source_line": "3. conseil d'administration de l'agence régionale X du tourisme du Grand-Est",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "conseil d'administration de l'ESAD à Reims",
+          "source_line": "4. conseil d'administration de l'ESAD à Reims X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "conseil d'administration du parc naturel de la Montagne de Reims",
+          "source_line": "5. conseil d'administration du parc naturel de la X Montagne de Reims",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 7,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 69324,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0240",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-13",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2026-01-13-524130_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0084",
+      "reference": "2025/0084(COD)",
+      "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+      "declared_on": "2025-05-15",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2025-05-15-462684_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+          "url": "https://howtheyvote.eu/votes/178767",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0531",
+      "reference": "2025/0531(COD)",
+      "title": "Simplification of certain requirements and procedures for chemical products (Omnibus VI)",
+      "declared_on": "2025-12-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2025-12-19-519722_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Simplification of certain requirements and procedures for chemical products",
+          "url": "https://howtheyvote.eu/votes/190979",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-04-29",
+          "title": "Simplification of certain requirements and procedures for chemical products",
+          "url": "https://howtheyvote.eu/votes/191240",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0410",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2026-03-11-540769_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0409",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2026-03-11-540770_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0421",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-27",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2026-05-27-560409_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2086",
+      "reference": "2025/2086(INI)",
+      "title": "Ensuring faster registration and uptake of biological control agents",
+      "declared_on": "2025-06-30",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2025-06-30-476950_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-25",
+          "title": "Ensuring faster registration and uptake of biological control agents",
+          "url": "https://howtheyvote.eu/votes/181564",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0090",
+      "reference": "2025/0090(COD)",
+      "title": "Conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction",
+      "declared_on": "2025-06-30",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2025-06-30-476952_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction",
+          "url": "https://howtheyvote.eu/votes/180954",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0396",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2026-03-16-541297_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0395",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256876-2026-03-16-541301_fr.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -124,6 +124,7 @@
       "awareness_of_conflict": false,
       "role": "chair committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume BENEA\nPrenume Adrian-Dragoş\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nPreședinte de comisie\ninclusiv, dacă este cazul,\ncomisia sau delegația parlamentară competentă: REGI - Comisia pentru dezvoltare regională\nConflict de interese\nNu am cunoștință de existența unui conflict de inter",
@@ -137,6 +138,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume BENEA\nPrenume Adrian-Dragoş\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nRaportor alternativ pentru aviz\ninclusiv, dacă este cazul,\ncomisia sau delegația parlamentară competentă: REGI - Comisia pentru dezvoltare regională\nprocedură parlamentară: BUDG own - initiative report\nConflict d",
@@ -150,6 +152,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume BENEA\nPrenume Adrian-Dragoş\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nRaportor pentru aviz\ninclusiv, dacă este cazul,\ncomisia sau delegația parlamentară competentă: REGI - Comisia pentru dezvoltare regională\nprocedură parlamentară: Report named: Opinion on BUDG INI report on a a re",
@@ -163,6 +166,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0084"
       ],
@@ -177,7 +181,8 @@
       "title": "Declaration on awareness of conflicts of interest - Dragoş BENEA - Rapporteur for the opinion - Committee on Regional Development - 01-12-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
-      "procedure": null,
+      "procedure": "2025/0571",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume BENEA\nPrenume Dragoş\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nRaportor pentru aviz\ninclusiv, dacă este cazul,\ncomisia sau delegația parlamentară competentă: REGI - Comisia pentru dezvoltare regională\nprocedură parlamentară: 2025/0571R(APP) - Raport intermediar referitor la propune",
@@ -201,5 +206,115 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197658",
     "parltrack": "https://parltrack.eu/meps/197658"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/f3d8a345-d13d-4afc-b7fb-91c4aa928f09_1749805200859.pdf",
+    "declared_on": "2025-06-10",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "membru al Parlamentului European Informații destinate Lunar publicului",
+          "source_line": "1. membru al Parlamentului European Informații destinate Lunar publicului",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Vicepresedinte Partidul Social Democrat",
+          "source_line": "2. Vicepresedinte Partidul Social Democrat X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte PSD Bacau",
+          "source_line": "3. Presedinte PSD Bacau X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Vicepresedinte Partidul Social Democrat",
+          "source_line": "1. Vicepresedinte Partidul Social Democrat X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte PSD Bacau",
+          "source_line": "2. Presedinte PSD Bacau X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "SC Extremis Muzinpres srl Bacau",
+          "source_line": "1. SC Extremis 503311 RON Anual Muzinpres srl Bacau",
+          "amount": 503311.0,
+          "currency": "RON",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0571",
+      "reference": "2025/0571R(APP)",
+      "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
+      "declared_on": "2025-12-01",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197658-2025-12-01-512235_ro.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
+          "url": "https://howtheyvote.eu/votes/190026",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0084",
+      "reference": "2025/0084(COD)",
+      "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+      "declared_on": "2025-06-10",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197658-2025-06-10-471078_en.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+          "url": "https://howtheyvote.eu/votes/178767",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

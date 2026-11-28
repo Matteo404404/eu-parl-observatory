@@ -96,5 +96,51 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/262021",
     "parltrack": "https://parltrack.eu/meps/262021"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/d6a5fd18-d2ed-42d7-921a-05cf8b94bb49_1731511200494.pdf",
+    "declared_on": "2024-11-08",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Profesor Uniwersytetu Warszawskiego, Wydział Prawa i Administracji",
+          "source_line": "1. Profesor Uniwersytetu Warszawskiego, 92152 PLN rocznie Wydział Prawa i Administracji",
+          "amount": 92152.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Przewodnicząca misji doradczej Klimatyczno-neutralne i inteligentne miasta przy Komisji Europejskiej",
+          "source_line": "2. Przewodnicząca misji doradczej 7875 EUR rocznie Klimatyczno-neutralne i inteligentne miasta przy Komisji Europejskiej",
+          "amount": 7875.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Wykonuję pracę wykładowcy na Wydziale Prawa i Administracji Uniwersytetu Warszawskiego - od 1 listopada 2024 r. urlop bezpłatny.",
+          "source_line": "Wykonuję pracę wykładowcy na Wydziale Prawa i Administracji Uniwersytetu Warszawskiego - od 1 listopada 2024 r. urlop bezpłatny."
+        }
+      ]
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

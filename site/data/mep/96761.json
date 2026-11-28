@@ -648,6 +648,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0202",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0202"
       ],
@@ -663,6 +664,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2022/0303",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2022-0303"
       ],
@@ -678,6 +680,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Legal basis\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pfl",
@@ -691,6 +694,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/0051",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0051"
       ],
@@ -705,7 +709,8 @@
       "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Rapporteur - Committee on Legal Affairs - 07-11-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur",
-      "procedure": null,
+      "procedure": "2022/0303",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Proposal for a Directive of the European Parliament and of the Council on\nadapting non-contra",
@@ -719,6 +724,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/2058",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2058"
       ],
@@ -734,6 +740,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2079",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2079"
       ],
@@ -749,6 +756,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0358",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0358"
       ],
@@ -764,6 +772,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0359",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0359"
       ],
@@ -779,6 +788,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VOSS\nFirst name Axel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nMission or delegation: JURI Extraordinary Committee meeting in Luxembourg, 10 April 2025\nConflict of int",
@@ -792,6 +802,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VOSS\nFirst name Axel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nMission or delegation: Mission to Germany (Stuttgart and Heidelberg)\nConflict of interest\nI am not aware",
@@ -805,6 +816,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0074",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0074"
       ],
@@ -830,5 +842,660 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/96761",
     "parltrack": "https://parltrack.eu/meps/96761"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/4bfd7205-2ebf-4235-a20b-8b9b14fd53d5_1768811764198.pdf",
+    "declared_on": "2026-01-12",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments öffentliche monatlich Infomation",
+          "source_line": "1. Mitglied des Europäischen Parlaments öffentliche monatlich Infomation",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied der Mittelstands- und Wirtschaftsvereinigung der CDU/CSU",
+          "source_line": "2. Mitglied der Mittelstands- und X Wirtschaftsvereinigung der CDU/CSU",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Kommunalpolitischen Vereinigung der CDU und CSU Deutschlands",
+          "source_line": "3. Mitglied der Kommunalpolitischen X Vereinigung der CDU und CSU Deutschlands",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Evangelischen Arbeitskreises der CDU/CSU",
+          "source_line": "4. Mitglied des Evangelischen Arbeitskreises X der CDU/CSU",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Stiftung Christlich-Soziale Politik e.V.",
+          "source_line": "5. Mitglied der Stiftung Christlich-Soziale X Politik e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vorsitzender der Europa-Union Deutschland, Kreisverband Bonn/Rhein-Sieg e-V.",
+          "source_line": "6. Vorsitzender der Europa-Union Deutschland, X Kreisverband Bonn/Rhein-Sieg e-V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vize-Präsident des Mérite Européen Freundes- und Förderkreises Deutschland e.V.",
+          "source_line": "7. Vize-Präsident des Mérite Européen X Freundes- und Förderkreises Deutschland e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Senator der SME Europe, Mittelstandsvereinigung der Europäischen Volkspartei",
+          "source_line": "8. Senator der SME Europe, X Mittelstandsvereinigung der Europäischen Volkspartei",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Stellvertretender Vorsitzender des Mid- Atlantik Club Bonn e.V.",
+          "source_line": "9. Stellvertretender Vorsitzender des Mid- X Atlantik Club Bonn e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im c-netz - Verein für Netzpolitik e.V.",
+          "source_line": "10. Mitglied im c-netz - Verein für Netzpolitik X e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Partnerschaft Bonn-Cape Coast (Ghana) e.V.",
+          "source_line": "11. Mitglied der Partnerschaft Bonn-Cape Coast X (Ghana) e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Weißen Rings e.V. Fachbeirat Europa und Internationales",
+          "source_line": "12. Mitglied des Weißen Rings e.V. Fachbeirat X Europa und Internationales",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Rotary Clubs Bonn",
+          "source_line": "13. Mitglied des Rotary Clubs Bonn X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums Stiftung Bürger für Beethoven e.V.",
+          "source_line": "14. Mitglied des Kuratoriums Stiftung Bürger X für Beethoven e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Karnevalsgesellschaft Wiesse Müüs e.V.",
+          "source_line": "15. Mitglied der Karnevalsgesellschaft Wiesse X Müüs e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Bonner Stadtsoldaten-Corps von 1872 e.V.",
+          "source_line": "16. Mitglied des Bonner Stadtsoldaten-Corps X von 1872 e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Senioren - und Jugendhilfe e.V. im Bonner Stadtsoldaten-Corps von 1872 e.V.",
+          "source_line": "17. Mitglied des Senioren - und Jugendhilfe e.V. X im Bonner Stadtsoldaten-Corps von 1872 e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der European Internet Fondation",
+          "source_line": "18. Mitglied der European Internet Fondation X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Beirats der THW Landesvereinigung NRW e.V.",
+          "source_line": "19. Mitglied des Beirats der THW X Landesvereinigung NRW e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums des Kölner Forums für Internationale Beziehungen und Sicherheitspolitik e.V.",
+          "source_line": "20. Mitglied des Kuratoriums des Kölner X Forums für Internationale Beziehungen und Sicherheitspolitik e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums des Instituts für Europäische Partnerschaften und Internationale Zusammenarbeit e.V.",
+          "source_line": "21. Mitglied des Kuratoriums des Instituts für X Europäische Partnerschaften und Internationale Zusammenarbeit e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums der deutsch- französischen Gesellschaft Bonn und Rhein- Sieg e.V.",
+          "source_line": "22. Mitglied des Kuratoriums der deutsch- X französischen Gesellschaft Bonn und Rhein- Sieg e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Beirat Gustav-Stresemann-Institut e.V.",
+          "source_line": "23. Beirat Gustav-Stresemann-Institut e.V. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Netzwerk für Cyber Intelligence e.V. Bonn",
+          "source_line": "24. Mitglied im Netzwerk für Cyber Intelligence X e.V. Bonn",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums des Internationalen Demokratiepreises Bonn e.V.",
+          "source_line": "25. Mitglied des Kuratoriums des X Internationalen Demokratiepreises Bonn e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Deutschen Parlamentarischen Gesellschaft",
+          "source_line": "26. Mitglied der Deutschen Parlamentarischen X Gesellschaft",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Europäischen Parlamentarischen Gesellschaft",
+          "source_line": "27. Mitglied der Europäischen X Parlamentarischen Gesellschaft",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Deutschen Mittelstandsverbund e.V.",
+          "source_line": "28. Mitglied im Deutschen Mittelstandsverbund X e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Wirtschaftsrat der CDU e.V.",
+          "source_line": "29. Mitglied im Wirtschaftsrat der CDU e.V. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Komplementär der Vossix KG",
+          "source_line": "30. Komplementär der Vossix KG X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Beratung über datenschutzrechtliche Themen - Datenschutzbeirat Deutsche Telekom 1000 EUR year Verschwiegenheitsklausel für das Gehalt im privaten Arbeitsvertrag",
+          "source_line": "31. Beratung über datenschutzrechtliche 500 EUR - 3 - 4 meetings per Themen - Datenschutzbeirat Deutsche Telekom 1000 EUR year Verschwiegenheitsklausel für das Gehalt im privaten Arbeitsvertrag",
+          "amount": 500.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Freier Mitarbeiter - Bietmann Rechtsanwälte Steuerberater PartmbB - 5000 EUR Verschwiegenheitsklausel für das Gehalt im privaten Arbeitsvertrag",
+          "source_line": "32. Freier Mitarbeiter - Bietmann Rechtsanwälte 1001 EUR monatlich Steuerberater PartmbB - 5000 EUR Verschwiegenheitsklausel für das Gehalt im privaten Arbeitsvertrag",
+          "amount": 1001.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Freier Mitarbeiter - Bietmann Rechtsanwälte Steuerberater PartmbB - 5000 EUR Verschwiegenheitsklausel für das Gehalt im privaten Arbeitsvertrag",
+          "source_line": "1. Freier Mitarbeiter - Bietmann Rechtsanwälte Steuerberater 1001 EUR monatlich PartmbB - 5000 EUR Verschwiegenheitsklausel für das Gehalt im privaten Arbeitsvertrag",
+          "amount": 1001.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Mitglied der Mittelstands- und Wirtschaftsvereinigung der CDU/CSU",
+          "source_line": "1. Mitglied der Mittelstands- und X Wirtschaftsvereinigung der CDU/CSU",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Kommunalpolitischen Vereinigung der CDU und CSU Deutschlands",
+          "source_line": "2. Mitglied der Kommunalpolitischen X Vereinigung der CDU und CSU Deutschlands",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Evangelischen Arbeitskreises der CDU/CSU",
+          "source_line": "3. Mitglied des Evangelischen Arbeitskreises X der CDU/CSU",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Stiftung Christlich-Soziale Politik e.V.",
+          "source_line": "4. Mitglied der Stiftung Christlich-Soziale X Politik e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vorsitzender der Europa-Union Deutschland, Kreisverband Bonn/Rhein-Sieg e-V.",
+          "source_line": "5. Vorsitzender der Europa-Union Deutschland, X Kreisverband Bonn/Rhein-Sieg e-V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Präsident des Mérite Européen Freundes- und Förderkreises Deutschland e.V.",
+          "source_line": "6. Präsident des Mérite Européen Freundes- und X Förderkreises Deutschland e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Senator der SME Europe, Mittelstandsvereinigung der Europäischen Volkspartei",
+          "source_line": "7. Senator der SME Europe, X Mittelstandsvereinigung der Europäischen Volkspartei",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Stellvertretender Vorsitzender des Mid- Atlantik Club Bonn e.V.",
+          "source_line": "8. Stellvertretender Vorsitzender des Mid- X Atlantik Club Bonn e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im c-netz - Verein für Netzpolitik e.V.",
+          "source_line": "9. Mitglied im c-netz - Verein für Netzpolitik X e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Partnerschaft Bonn-Cape Coast (Ghana) e.V.",
+          "source_line": "10. Mitglied der Partnerschaft Bonn-Cape Coast X (Ghana) e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Weißen Rings e.V. Fachbeirat Europa und Internationales",
+          "source_line": "11. Mitglied des Weißen Rings e.V. Fachbeirat X Europa und Internationales",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Rotary Clubs Bonn",
+          "source_line": "12. Mitglied des Rotary Clubs Bonn X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums Stiftung Bürger für Beethoven e.V.",
+          "source_line": "13. Mitglied des Kuratoriums Stiftung Bürger X für Beethoven e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Karnevalsgesellschaft Wiesse Müüs e.V.",
+          "source_line": "14. Mitglied der Karnevalsgesellschaft Wiesse X Müüs e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Bonner Stadtsoldaten-Corps von 1872 e.V.",
+          "source_line": "15. Mitglied des Bonner Stadtsoldaten-Corps X von 1872 e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Senioren - und Jugendhilfe e.V. im Bonner Stadtsoldaten-Corps von 1872 e.V.",
+          "source_line": "16. Mitglied des Senioren - und Jugendhilfe e.V. X im Bonner Stadtsoldaten-Corps von 1872 e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der European Internet Fondation",
+          "source_line": "17. Mitglied der European Internet Fondation X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Beirats der THW Landesvereinigung NRW e.V.",
+          "source_line": "18. Mitglied des Beirats der THW X Landesvereinigung NRW e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums des Kölner Forums für Internationale Beziehungen und Sicherheitspolitik e.V.",
+          "source_line": "19. Mitglied des Kuratoriums des Kölner X Forums für Internationale Beziehungen und Sicherheitspolitik e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums des Instituts für Europäische Partnerschaften und Internationale Zusammenarbeit e.V.",
+          "source_line": "20. Mitglied des Kuratoriums des Instituts für X Europäische Partnerschaften und Internationale Zusammenarbeit e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums der deutsch- französischen Gesellschaft Bonn und Rhein- Sieg e.V.",
+          "source_line": "21. Mitglied des Kuratoriums der deutsch- X französischen Gesellschaft Bonn und Rhein- Sieg e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Beirat Gustav-Stresemann-Institut e.V.",
+          "source_line": "22. Beirat Gustav-Stresemann-Institut e.V. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Netzwerk für Cyber Intelligence e.V. Bonn",
+          "source_line": "23. Mitglied im Netzwerk für Cyber Intelligence X e.V. Bonn",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Kuratoriums des Internationalen Demokratiepreises Bonn e.V.",
+          "source_line": "24. Mitglied des Kuratoriums des X Internationalen Demokratiepreises Bonn e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Europäischen Parlamentarischen Gesellschaft",
+          "source_line": "25. Mitglied der Europäischen X Parlamentarischen Gesellschaft",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied der Deutschen Parlamentarischen Gesellschaft",
+          "source_line": "26. Mitglied der Deutschen Parlamentarischen X Gesellschaft",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Deutschen Mittelstandsverbund e.V.",
+          "source_line": "27. Mitglied im Deutschen Mittelstandsverbund X e.V.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Wirtschaftsrat der CDU e.V.",
+          "source_line": "28. Mitglied im Wirtschaftsrat der CDU e.V. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Komplementär der Vossix KG",
+          "source_line": "29. Komplementär der Vossix KG X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 30,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 12012,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2023/0202",
+      "reference": "2023/0202(COD)",
+      "title": "General Data Protection Regulation: additional procedural rules relating to the enforcement of the Regulation",
+      "declared_on": "2024-09-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://www.europarl.europa.eu/distribution/doc/DCI-96761-2024-09-16-396831_de.pdf",
+      "votes": [
+        {
+          "date": "2024-04-10",
+          "title": "Laying down additional procedural rules relating to the enforcement of Regulation (EU) 2016/679",
+          "url": "https://howtheyvote.eu/votes/167003",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-10-21",
+          "title": "General Data Protection Regulation: additional procedural rules relating to the enforcement of the Regulation",
+          "url": "https://howtheyvote.eu/votes/179820",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0359",
+      "reference": "2025/0359(COD)",
+      "title": "Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)",
+      "declared_on": "2026-02-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-02-02-529500_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)",
+          "url": "https://howtheyvote.eu/votes/189384",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2079",
+      "reference": "2025/2079(INL)",
+      "title": "",
+      "declared_on": "2025-04-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2025-04-23-458459_de.pdf",
+      "votes": [
+        {
+          "date": "2026-01-20",
+          "title": "The 28th Regime: a new legal framework for innovative companies",
+          "url": "https://howtheyvote.eu/votes/183160",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0074",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-27",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-04-27-552488_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0358",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-12",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-01-12-523753_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2022/0303",
+      "reference": null,
+      "title": null,
+      "declared_on": "2024-09-16",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-09-16-397210_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2022/0303",
+      "reference": null,
+      "title": null,
+      "declared_on": "2024-11-07",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-11-07-413261_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0051",
+      "reference": "2024/0051(NLE)",
+      "title": "EU/Canada Agreement: transfer and processing of passenger name record (PNR) data",
+      "declared_on": "2024-10-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-10-09-405221_de.pdf",
+      "votes": [
+        {
+          "date": "2025-03-12",
+          "title": "Agreement between Canada and the European Union on the transfer and processing of Passenger Name Record (PNR) data",
+          "url": "https://howtheyvote.eu/votes/172114",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2058",
+      "reference": "2025/2058(INI)",
+      "title": "Copyright and generative artificial intelligence – opportunities and challenges",
+      "declared_on": "2025-03-20",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2025-03-20-449618_de.pdf",
+      "votes": [
+        {
+          "date": "2026-03-10",
+          "title": "Copyright and generative artificial intelligence – opportunities and challenges",
+          "url": "https://howtheyvote.eu/votes/186169",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

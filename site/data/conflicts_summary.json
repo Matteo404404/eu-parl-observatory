@@ -57,18 +57,32 @@
       "latest": "2026-01-12"
     },
     {
+      "procedure": "2024/2051",
+      "count": 64,
+      "aware": 1,
+      "mep_count": 55,
+      "latest": "2025-04-08"
+    },
+    {
       "procedure": "2025/0045",
-      "count": 44,
+      "count": 45,
       "aware": 1,
       "mep_count": 39,
       "latest": "2025-07-09"
     },
     {
-      "procedure": "2024/2051",
-      "count": 38,
+      "procedure": "2024/2019",
+      "count": 36,
       "aware": 1,
-      "mep_count": 33,
-      "latest": "2025-04-08"
+      "mep_count": 36,
+      "latest": "2025-02-20"
+    },
+    {
+      "procedure": "2024/0176",
+      "count": 20,
+      "aware": 1,
+      "mep_count": 18,
+      "latest": "2024-10-03"
     },
     {
       "procedure": "2025/0410",
@@ -76,13 +90,6 @@
       "aware": 1,
       "mep_count": 14,
       "latest": "2026-06-03"
-    },
-    {
-      "procedure": "2024/0176",
-      "count": 15,
-      "aware": 1,
-      "mep_count": 14,
-      "latest": "2024-09-09"
     },
     {
       "procedure": "2024/0318",
@@ -99,18 +106,18 @@
       "latest": "2025-07-08"
     },
     {
-      "procedure": "2025/2052",
-      "count": 9,
+      "procedure": "2021/0387",
+      "count": 12,
       "aware": 1,
-      "mep_count": 9,
-      "latest": "2025-06-27"
+      "mep_count": 11,
+      "latest": "2025-03-04"
     },
     {
-      "procedure": "2021/0387",
-      "count": 9,
+      "procedure": "2025/2052",
+      "count": 10,
       "aware": 1,
-      "mep_count": 8,
-      "latest": "2025-03-04"
+      "mep_count": 10,
+      "latest": "2025-06-27"
     },
     {
       "procedure": "2025/0417",
@@ -118,6 +125,13 @@
       "aware": 1,
       "mep_count": 8,
       "latest": "2026-03-17"
+    },
+    {
+      "procedure": "2024/2118",
+      "count": 6,
+      "aware": 1,
+      "mep_count": 6,
+      "latest": "2025-02-05"
     },
     {
       "procedure": "2023/0226",
@@ -132,6 +146,13 @@
       "aware": 1,
       "mep_count": 1,
       "latest": "2025-04-02"
+    },
+    {
+      "procedure": "2025/0571",
+      "count": 137,
+      "aware": 0,
+      "mep_count": 102,
+      "latest": "2026-05-06"
     },
     {
       "procedure": "2025/0240",
@@ -155,6 +176,20 @@
       "latest": "2026-06-02"
     },
     {
+      "procedure": "2025/0210",
+      "count": 71,
+      "aware": 0,
+      "mep_count": 56,
+      "latest": "2025-11-05"
+    },
+    {
+      "procedure": "2024/2108",
+      "count": 71,
+      "aware": 0,
+      "mep_count": 60,
+      "latest": "2025-11-19"
+    },
+    {
       "procedure": "2025/0227",
       "count": 58,
       "aware": 0,
@@ -162,18 +197,18 @@
       "latest": "2026-04-19"
     },
     {
-      "procedure": "2024/2108",
-      "count": 57,
-      "aware": 0,
-      "mep_count": 49,
-      "latest": "2025-11-19"
-    },
-    {
       "procedure": "2025/0223",
       "count": 55,
       "aware": 0,
       "mep_count": 43,
       "latest": "2026-05-06"
+    },
+    {
+      "procedure": "2013/0072",
+      "count": 54,
+      "aware": 0,
+      "mep_count": 52,
+      "latest": "2026-06-01"
     },
     {
       "procedure": "2025/2246",
@@ -190,18 +225,18 @@
       "latest": "2026-04-08"
     },
     {
-      "procedure": "2013/0072",
-      "count": 49,
-      "aware": 0,
-      "mep_count": 47,
-      "latest": "2026-06-01"
-    },
-    {
       "procedure": "2025/0084",
       "count": 47,
       "aware": 0,
       "mep_count": 44,
       "latest": "2025-07-14"
+    },
+    {
+      "procedure": "2025/0162",
+      "count": 46,
+      "aware": 0,
+      "mep_count": 29,
+      "latest": "2026-06-01"
     },
     {
       "procedure": "2025/0221",
@@ -216,41 +251,6 @@
       "aware": 0,
       "mep_count": 37,
       "latest": "2026-06-09"
-    },
-    {
-      "procedure": "2025/0130",
-      "count": 37,
-      "aware": 0,
-      "mep_count": 32,
-      "latest": "2026-02-05"
-    },
-    {
-      "procedure": "2025/0550",
-      "count": 36,
-      "aware": 0,
-      "mep_count": 32,
-      "latest": "2026-05-06"
-    },
-    {
-      "procedure": "2025/0222",
-      "count": 35,
-      "aware": 0,
-      "mep_count": 27,
-      "latest": "2026-05-19"
-    },
-    {
-      "procedure": "2025/0359",
-      "count": 35,
-      "aware": 0,
-      "mep_count": 32,
-      "latest": "2026-03-17"
-    },
-    {
-      "procedure": "2025/2081",
-      "count": 35,
-      "aware": 0,
-      "mep_count": 28,
-      "latest": "2026-01-14"
     }
   ],
   "top_meps": [
@@ -1425,7 +1425,7 @@
       "date": "2026-06-05",
       "title": "Declaration on awareness of conflicts of interest - Manon AUBRY - Shadow rapporteur for report - Committee on International Trade - 05-06-2026",
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2025/0810",
       "awareness_of_conflict": false,
       "has_pdf_text": true,
       "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197533-2026-06-05-564458_fr.pdf"

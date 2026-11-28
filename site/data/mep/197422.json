@@ -70,6 +70,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2024/0249",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0249"
       ],
@@ -85,6 +86,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0329",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0329"
       ],
@@ -100,6 +102,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0408",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0408"
       ],
@@ -115,6 +118,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0410",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0410"
       ],
@@ -140,5 +144,192 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197422",
     "parltrack": "https://parltrack.eu/meps/197422"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/41266168-7d36-4d28-8044-31634a958065_1718190005993.pdf",
+    "declared_on": "2024-06-12",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments öffentliche monatlich Informationen",
+          "source_line": "1. Mitglied des Europäischen Parlaments öffentliche monatlich Informationen",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Kreistag Südliche Weinstraße",
+          "source_line": "2. Mitglied im Kreistag Südliche Weinstraße 90 EUR monatlich",
+          "amount": 90.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Förderverein Christine hilft e.V",
+          "source_line": "3. Mitglied im Förderverein Christine hilft e.V X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Bezirksvorsitzende CDU-Bezirk Rheinhessen-Pfalz",
+          "source_line": "4. Bezirksvorsitzende CDU-Bezirk X Rheinhessen-Pfalz",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Jagdbeirat der Kreisverwaltung Landau",
+          "source_line": "5. Mitglied im Jagdbeirat der Kreisverwaltung X Landau",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Stellvertretende Bundesvorsitzende der Frauen Union",
+          "source_line": "6. Stellvertretende Bundesvorsitzende der X Frauen Union",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Mitglied im Förderverein Christine hilft e.V.",
+          "source_line": "1. Mitglied im Förderverein Christine hilft e.V. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Bezirksvorsitzende CDU-Bezirk Rheinhessen-Pfalz",
+          "source_line": "2. Bezirksvorsitzende CDU-Bezirk X Rheinhessen-Pfalz",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Jagdbeirat der Kreisverwaltung Landau",
+          "source_line": "3. Mitglied im Jagdbeirat der Kreisverwaltung X Landau",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Kreistag Südliche Weinstraße",
+          "source_line": "4. Mitglied im Kreistag Südliche Weinstraße 90 EUR monatlich",
+          "amount": 90.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Stellvertretende Bundesvorsitzende der Frauen Union",
+          "source_line": "5. Stellvertretende Bundesvorsitzende der X Frauen Union",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 5,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 1080,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2024/0249",
+      "reference": null,
+      "title": null,
+      "declared_on": "2024-11-19",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197422-2024-11-19-416296_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0329",
+      "reference": "2025/0329(COD)",
+      "title": "Deforestation Regulation: certain obligations of operators and traders",
+      "declared_on": "2025-12-01",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197422-2025-12-01-511972_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-26",
+          "title": "Deforestation Regulation: certain obligations of operators and traders",
+          "url": "https://howtheyvote.eu/votes/181813",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-26",
+          "title": "Deforestation Regulation: certain obligations of operators and traders",
+          "url": "https://howtheyvote.eu/votes/181885",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-12-17",
+          "title": "Deforestation Regulation: certain obligations of operators and traders",
+          "url": "https://howtheyvote.eu/votes/182885",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-12-17",
+          "title": "Deforestation Regulation: certain obligations of operators and traders",
+          "url": "https://howtheyvote.eu/votes/182886",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0410",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-13",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197422-2026-03-13-541067_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0408",
+      "reference": "2025/0408(COD)",
+      "title": "Amendments to Biocidal Products Regulation as regards the extension of certain data protection periods (Omnibus X)",
+      "declared_on": "2026-03-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197422-2026-03-12-540958_de.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Amendments to Biocidal Products Regulation as regards the extension of certain data protection periods",
+          "url": "https://howtheyvote.eu/votes/190096",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    }
+  ]
 }

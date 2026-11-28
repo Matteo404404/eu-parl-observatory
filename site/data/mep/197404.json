@@ -88,6 +88,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office hold",
@@ -101,6 +102,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: REPORT on the proposal for a regulation of the Eur",
@@ -113,7 +115,8 @@
       "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on Fisheries - 13-01-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/0263",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Implementing Protocol (2025-2030) to the Sustainable Fisheries\nPartnership Agree",
@@ -127,6 +130,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0045",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0045"
       ],
@@ -142,6 +146,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0129",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0129"
       ],
@@ -157,6 +162,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0090",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0090"
       ],
@@ -172,6 +178,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0172",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0172"
       ],
@@ -187,6 +194,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2132",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2132"
       ],
@@ -202,6 +210,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0235",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0235"
       ],
@@ -217,6 +226,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0405",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0405"
       ],
@@ -232,6 +242,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0405",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0405"
       ],
@@ -247,6 +258,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0409",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0409"
       ],
@@ -262,6 +274,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0410",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0410"
       ],
@@ -287,5 +300,201 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197404",
     "parltrack": "https://parltrack.eu/meps/197404"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/99ff415e-691a-483d-819e-a8a117ddc2a4_1720453242477.pdf",
+    "declared_on": "2024-07-08",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "ledamot av Europaparlamentet offentlig Månadsvis information",
+          "source_line": "1. ledamot av Europaparlamentet offentlig Månadsvis information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0045",
+      "reference": "2025/0045(COD)",
+      "title": "Certain corporate sustainability reporting and due diligence requirements",
+      "declared_on": "2025-04-22",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-04-22-457323_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Certain corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/180948",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-13",
+          "title": "Certain corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/180983",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/182518",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/182614",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0172",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-02",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-10-02-496831_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0235",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-19",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-12-19-519320_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2132",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-12-19-519318_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0410",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-03",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2026-06-03-563828_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0405",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-06",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2026-03-06-539951_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0405",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-06",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2026-03-06-539952_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0409",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-06",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2026-03-06-539953_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0263",
+      "reference": "2024/0263(NLE)",
+      "title": "EU/Greenland/Denmark Sustainable Fisheries Partnership Agreement. Implementing Protocol (2025-2030)",
+      "declared_on": "2025-01-13",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-01-13-429825_en.pdf",
+      "votes": [
+        {
+          "date": "2025-07-08",
+          "title": "EU-Greenland and Denmark Sustainable Fisheries Partnership Agreement: Implementing Protocol 2025-2030 (Resolution)",
+          "url": "https://howtheyvote.eu/votes/177648",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-07-08",
+          "title": "EU-Greenland and Denmark Sustainable Fisheries Partnership Agreement: Implementing Protocol 2025-2030",
+          "url": "https://howtheyvote.eu/votes/177691",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0129",
+      "reference": "2025/0129(COD)",
+      "title": "Amending Regulation as regards obligations of economic operators concerning battery due diligence policies",
+      "declared_on": "2025-06-26",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-06-26-475535_en.pdf",
+      "votes": [
+        {
+          "date": "2025-07-10",
+          "title": "Amending Regulation (EU) 2023/1542 as regards obligations of economic operators concerning battery due diligence policies",
+          "url": "https://howtheyvote.eu/votes/178147",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0090",
+      "reference": "2025/0090(COD)",
+      "title": "Conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction",
+      "declared_on": "2025-08-28",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-08-28-488139_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction",
+          "url": "https://howtheyvote.eu/votes/180954",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

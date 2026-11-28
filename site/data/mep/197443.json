@@ -108,6 +108,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname GLÜCK\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nDienstreise oder Delegation: Reise einer gemeinsamen ",
@@ -121,6 +122,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0102",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0102"
       ],
@@ -136,6 +138,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0404",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0404"
       ],
@@ -151,6 +154,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0420",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0420"
       ],
@@ -166,6 +170,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname GLÜCK\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: D-ZA - Delegation für die Beziehungen zu Südafrika\nParlamentarisches Verfahren: 30th European Parliament-South Afri",
@@ -189,5 +194,99 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197443",
     "parltrack": "https://parltrack.eu/meps/197443"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/7b0fd5fc-5a1c-418e-80c9-90acafa4d4a7_1774548240590.pdf",
+    "declared_on": "2026-03-25",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Europaabgeordneter öffentliche monatlich Informationen",
+          "source_line": "1. Europaabgeordneter öffentliche monatlich Informationen",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Facharzt für Chirurgie (einkommen variiert leicht je nach Monatsarbeitsstunden) - Kreiskliniken Reultingen",
+          "source_line": "2. Facharzt für Chirurgie (einkommen variiert 1400 EUR monatlich leicht je nach Monatsarbeitsstunden) - Kreiskliniken Reultingen",
+          "amount": 1400.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Facharzt für Chirurgie (Einkommen variiert leicht je nach Monatsarbeitsstunden) - Kreiskliniken Reutlingen",
+          "source_line": "1. Facharzt für Chirurgie (Einkommen variiert leicht je nach 3000 EUR monatlich Monatsarbeitsstunden) - Kreiskliniken Reutlingen",
+          "amount": 3000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 36000,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0420",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-27",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197443-2026-05-27-560224_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0102",
+      "reference": "2025/0102(COD)",
+      "title": "Critical Medicines Act",
+      "declared_on": "2025-04-11",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197443-2025-04-11-455778_de.pdf",
+      "votes": [
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183050",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183244",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0404",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197443-2026-04-23-549507_de.pdf",
+      "votes": []
+    }
+  ]
 }

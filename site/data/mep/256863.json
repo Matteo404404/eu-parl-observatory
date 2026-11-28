@@ -70,6 +70,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TARR\nFirst name Zoltán\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: Destination: Bad Ischl, Austria Mission type: Official CULT Mission\nConflict of interest\nI am not aware of having a conflict of interest in relation to my",
@@ -83,6 +84,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TARR\nFirst name Zoltán\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Shadow rapporteur on Creative Europe\nConflict of interest\nI am not aware ",
@@ -96,6 +98,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2209",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2209"
       ],
@@ -111,6 +114,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0550",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0550"
       ],
@@ -126,6 +130,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/2180",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2180"
       ],
@@ -141,6 +146,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0359",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0359"
       ],
@@ -166,5 +172,159 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256863",
     "parltrack": "https://parltrack.eu/meps/256863"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/80f6d9e8-e4cc-4673-bb69-0d063e63c360_1721130000570.pdf",
+    "declared_on": "2024-07-16",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Business and Product development leader in CUBILOG Ltd. (January-August 2023)",
+          "source_line": "1. Business and Product development leader in 970730 HUF Monthly CUBILOG Ltd. (January-August 2023)",
+          "amount": 970730.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Private Entrepreneur as Consultant and Speaker the years 2021-2022-2023",
+          "source_line": "2. Private Entrepreneur as Consultant and 9000000 HUF Average for Speaker the years 2021-2022-2023",
+          "amount": 9000000.0,
+          "currency": "HUF",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Manager of the Friends of Hungary foundation (2 months of job)",
+          "source_line": "3. Manager of the Friends of Hungary 631000 HUF Monthly foundation (2 months of job)",
+          "amount": 631000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Advisor at Neumann Non-profit Ltd. (3 months, 15 January-8 April, 2024)",
+          "source_line": "4. Advisor at Neumann Non-profit Ltd. (3 992000 HUF Monthly months, 15 January-8 April, 2024)",
+          "amount": 992000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Marketing manager at Taramix Ltd. (May- July 2024)",
+          "source_line": "5. Marketing manager at Taramix Ltd. (May- 330000 HUF Monthly July 2024)",
+          "amount": 330000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "President of Association \"Be the Change\"",
+          "source_line": "6. President of Association \"Be the Change\" X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Shareholder of Masker Med Tech AB",
+          "source_line": "7. Shareholder of Masker Med Tech AB X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "President of Association \"Be the Change\"",
+          "source_line": "1. President of Association \"Be the Change\" X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Masker Med Tech X",
+          "source_line": "1. Masker Med Tech X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0359",
+      "reference": "2025/0359(COD)",
+      "title": "Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)",
+      "declared_on": "2026-02-27",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256863-2026-02-27-538182_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)",
+          "url": "https://howtheyvote.eu/votes/189384",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2180",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-26",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256863-2026-02-26-538023_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0550",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-07",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256863-2026-01-07-522120_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2209",
+      "reference": "2025/2209(INI)",
+      "title": "Financial literacy and the rise of finfluencers in the context of the savings and investments union",
+      "declared_on": "2025-12-10",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256863-2025-12-10-516449_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-30",
+          "title": "Financial literacy and the rise of finfluencers in the context of the savings and investments union",
+          "url": "https://howtheyvote.eu/votes/189917",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    }
+  ]
 }

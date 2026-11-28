@@ -109,6 +109,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: D-IQ - Delegation for relations with Iraq, including the EU-\nIraq Parliamentary Cooperation Committee\nConflict of interest\nI am not aware of havin",
@@ -122,6 +123,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: CULT opinion to EMPL \"Proposal for a Directive of the European\nParliament ",
@@ -135,6 +137,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Budgetary procedure 2026 (Budget and discharge)\nConflict of interes",
@@ -148,6 +151,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2120",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2120"
       ],
@@ -163,6 +167,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Standing rapporteur - Budget and discharge\nConflict of interest\nI a",
@@ -176,6 +181,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2184",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2184"
       ],
@@ -191,6 +197,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2026/2035",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2035"
       ],
@@ -216,5 +223,101 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/28419",
     "parltrack": "https://parltrack.eu/meps/28419"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/f39d9eaa-cbd9-4b88-8dc1-9589e112d4ea_1721047295183.pdf",
+    "declared_on": "2024-07-15",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Deputato al Parlamento Italiano (da Marzo 2022) media annua 2022-2023-2024 (primo semestre)",
+          "source_line": "1. Deputato al Parlamento Italiano (da Marzo 60841 EUR Remunerazione 2022) media annua 2022-2023-2024 (primo semestre)",
+          "amount": 60841.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Presidente regione Lazio (fino a Ottobre 2022) media annua 2021-2022",
+          "source_line": "2. Presidente regione Lazio (fino a Ottobre 109981 EUR Remunerazione 2022) media annua 2021-2022",
+          "amount": 109981.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Presidente Fondazione DEMO",
+          "source_line": "3. Presidente Fondazione DEMO X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Presidente Fondazione DEMO",
+          "source_line": "1. Presidente Fondazione DEMO X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2026/2035",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-12",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2026-05-12-557447_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2120",
+      "reference": "2025/2120(INI)",
+      "title": "Enhancing connectivity, preserving cultural heritage and driving local excellence in European tourism – destination management and regional tourism growth",
+      "declared_on": "2025-06-23",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2025-06-23-474021_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Enhancing connectivity, preserving cultural heritage and driving local excellence in European tourism – destination management and regional tourism growth",
+          "url": "https://howtheyvote.eu/votes/190052",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2184",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2026-03-16-541339_en.pdf",
+      "votes": []
+    }
+  ]
 }

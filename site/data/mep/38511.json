@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MAYER\nVorname Georg\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: DLAT - Delegation in der Parlamentarischen Versammlung\nEuropa-Lateinamerika\nParlamentarisches Verfahren: EuroLat Parl",
@@ -130,5 +131,81 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/38511",
     "parltrack": "https://parltrack.eu/meps/38511"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/19e15f48-276f-4490-80b2-8929e18965ec_1718811609113.pdf",
+    "declared_on": "2024-06-19",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "MEP Public Information monatlich",
+          "source_line": "1. MEP Public Information monatlich",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Geschäftsführung MAGE GmbH",
+          "source_line": "2. Geschäftsführung MAGE GmbH X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Geschäftsführung MAGE",
+          "source_line": "1. Geschäftsführung MAGE X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Gesellschafter X MAGE GmbH",
+          "source_line": "1. Gesellschafter X MAGE GmbH",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/ad37a0c8-a776-4827-950a-2d86c1354d91_1759136649944.pdf",
+        "attended_from": "2025-07-20",
+        "attended_to": "2025-07-25",
+        "declared_on": "2025-09-26",
+        "attendance_source_line": "20/07/2025 - 25/07/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/f4544546-a713-452e-8754-0c0c2ed57fd9_1759136650148.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": []
 }

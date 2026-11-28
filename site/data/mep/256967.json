@@ -157,5 +157,104 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256967",
     "parltrack": "https://parltrack.eu/meps/256967"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/226deafc-b715-43c8-a013-b1b67260bc0a_1721085717139.pdf",
+    "declared_on": "2024-06-24",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Chefarzt Neurochirurgische Klinik",
+          "source_line": "1. Chefarzt Neurochirurgische Klinik 200000 EUR jährlich",
+          "amount": 200000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Advisory board Adeor Medical",
+          "source_line": "2. Advisory board Adeor Medical 4500 EUR jährlich",
+          "amount": 4500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Board Vigdis Thompson Foundation",
+          "source_line": "3. Board Vigdis Thompson Foundation X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Board Hearthstitch Inc.",
+          "source_line": "4. Board Hearthstitch Inc. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Member of the Advisory Board - NOBLES Medical Technology II",
+          "source_line": "5. Member of the Advisory Board - NOBLES X Medical Technology II",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Advisory board - Adeor Medical",
+          "source_line": "1. Advisory board - Adeor Medical 4500 EUR jährlich",
+          "amount": 4500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Board Vigdis Thompson Foundation",
+          "source_line": "1. Board Vigdis Thompson Foundation X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Board Hearthstitch Inc.",
+          "source_line": "2. Board Hearthstitch Inc. X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Member of the Advisory Board - NOBLES Medical Technology II",
+          "source_line": "3. Member of the Advisory Board - NOBLES X Medical Technology II",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 4,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 4500,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

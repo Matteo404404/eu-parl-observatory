@@ -179,6 +179,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TOMASZEWSKI\nFirst name Waldemar\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: Budgetary discharge opinion\nConflict of interest\nI am not aware o",
@@ -192,6 +193,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0545",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0545"
       ],
@@ -217,5 +219,135 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/96697",
     "parltrack": "https://parltrack.eu/meps/96697"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/e5ca480c-a76c-48b4-b7e3-659ec9c6da15_1718811644438.pdf",
+    "declared_on": "2024-06-19",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "MEP Public information Monthly",
+          "source_line": "1. MEP Public information Monthly",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Association of Poles in Lithuania - President",
+          "source_line": "2. Association of Poles in Lithuania - President X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Electoral Action of Poles in Lithuania - Christian Families Alliance - President",
+          "source_line": "3. Electoral Action of Poles in Lithuania - X Christian Families Alliance - President",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "ECR Party (former ACRE) - member of Board of Directors",
+          "source_line": "4. ECR Party (former ACRE) - member of X Board of Directors",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "World Polonia Council - Board member",
+          "source_line": "5. World Polonia Council - Board member X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "New Direction - Vicepresident",
+          "source_line": "6. New Direction - Vicepresident X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Association of Poles in Lithuania - President",
+          "source_line": "1. Association of Poles in Lithuania - President X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Electoral Action of Poles in Lithuania - Christian Families Alliance - President",
+          "source_line": "2. Electoral Action of Poles in Lithuania - X Christian Families Alliance - President",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "ECR Party (former ACRE) - member of Board of Directors",
+          "source_line": "3. ECR Party (former ACRE) - member of X Board of Directors",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "New Direction - Vicepresident",
+          "source_line": "4. New Direction - Vicepresident X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "World Polonia Council - Board member",
+          "source_line": "5. World Polonia Council - Board member X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "None",
+          "source_line": "None"
+        }
+      ]
+    },
+    "outside_roles": 5,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0545",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-23",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96697-2026-02-23-536415_en.pdf",
+      "votes": []
+    }
+  ]
 }

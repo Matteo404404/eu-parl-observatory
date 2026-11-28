@@ -106,6 +106,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TYSZKA\nImię Stanisław\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: Reform of the electoral law of the European Union\nKonflikt interesów\nNie wiem o konflikcie in",
@@ -119,6 +120,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2044",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2044"
       ],
@@ -134,6 +136,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2067",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2067"
       ],
@@ -149,6 +152,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2262",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2262"
       ],
@@ -164,6 +168,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0571",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0571"
       ],
@@ -189,5 +194,109 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257062",
     "parltrack": "https://parltrack.eu/meps/257062"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/8f1ea484-6eb7-45ff-b9fd-57b1b9a19be5_1751460481030.pdf",
+    "declared_on": "2025-06-27",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł na Sejm RP 568 PLN 2022 rocznie 196 065 PLN 2021 rocznie 155 458 PLN",
+          "source_line": "1. Poseł na Sejm RP 194568 PLN 2023 rocznie 194 568 PLN 2022 rocznie 196 065 PLN 2021 rocznie 155 458 PLN",
+          "amount": 194568.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Konfederacja Wolność i Niepodległość - członek Rady Liderów",
+          "source_line": "1. Konfederacja Wolność i Niepodległość - X członek Rady Liderów",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0571",
+      "reference": "2025/0571R(APP)",
+      "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
+      "declared_on": "2026-02-23",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257062-2026-02-23-536380_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
+          "url": "https://howtheyvote.eu/votes/190026",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2044",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-03-24",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257062-2025-03-24-449959_pl.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2067",
+      "reference": "2025/2067(REG)",
+      "title": "Amendments to Parliament’s Rules of Procedure concerning the declaration of input (Article 8 of Annex I to the Rules of Procedure)",
+      "declared_on": "2025-05-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257062-2025-05-14-449372_pl.pdf",
+      "votes": [
+        {
+          "date": "2025-06-17",
+          "title": "Amendments to Parliament’s Rules of Procedure concerning the declaration of input (Article 8 of Annex I to the Rules of Procedure)",
+          "url": "https://howtheyvote.eu/votes/177027",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2262",
+      "reference": "2025/2262(REG)",
+      "title": "Amendments to Parliament's Rules of Procedure concerning appointments to Union agencies and bodies (Rule 135)",
+      "declared_on": "2026-02-04",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257062-2026-02-04-531419_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Amendments to Parliament's Rules of Procedure concerning appointments to Union agencies and bodies (Rule 135)",
+          "url": "https://howtheyvote.eu/votes/189909",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

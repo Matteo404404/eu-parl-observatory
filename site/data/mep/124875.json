@@ -78,5 +78,112 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124875",
     "parltrack": "https://parltrack.eu/meps/124875"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/8603e212-8715-4d5d-ae78-11286b504ffb_1752760890984.pdf",
+    "declared_on": "2025-07-14",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of the European Parliament public information Månedligt",
+          "source_line": "1. Member of the European Parliament public information Månedligt",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Public Affairs Director - Grace Public Affairs",
+          "source_line": "2. Public Affairs Director - Grace Public Affairs 50000 DKK Månedligt",
+          "amount": 50000.0,
+          "currency": "DKK",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Konsulent bistand i personlig virksomhed",
+          "source_line": "3. Konsulent bistand i personlig virksomhed 200000 DKK Årligt",
+          "amount": 200000.0,
+          "currency": "DKK",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Bestyrelsesmedlem - Dansk Erhvervsforening",
+          "source_line": "1. Bestyrelsesmedlem - Dansk Erhvervsforening X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/4b9dda72-456c-4441-96c0-d562eaa0607b_1759934280580.pdf",
+        "attended_from": "2025-09-18",
+        "attended_to": "2025-09-20",
+        "declared_on": "2025-10-08",
+        "attendance_source_line": "18/09/2025 - 20/09/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/4f1b5b0d-9aa7-4c0b-b07f-ab4b40305838_1759136646481.pdf",
+        "attended_from": "2025-07-20",
+        "attended_to": "2025-07-25",
+        "declared_on": "2025-09-26",
+        "attendance_source_line": "20/07/2025 - 25/07/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/2666fc0f-9f8d-4a38-b782-61869dbe2159_1752579065132.pdf",
+        "attended_from": "2025-05-29",
+        "attended_to": "2025-05-30",
+        "declared_on": "2025-07-14",
+        "attendance_source_line": "29/05/2025 - 30/05/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/400dc8d2-d937-412e-8086-67a460744d2e_1759934280865.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/1235d2fb-8b79-45ef-b013-da17cdb8e862_1759136648798.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/d5a28bb2-5cf2-4b15-acae-e64d33b4d92a_1752579067626.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 6
+  },
+  "declared_file_votes": []
 }

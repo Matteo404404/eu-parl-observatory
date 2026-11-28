@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "president vice",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KOPACZ\nFirst name Ewa\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nVice-President\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder or in relation to\nthe report or opinion or the delegation or negotiations declared.\nI am aware of havi",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2081",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2081"
       ],
@@ -115,6 +117,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0406",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0406"
       ],
@@ -140,5 +143,64 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197525",
     "parltrack": "https://parltrack.eu/meps/197525"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/5ce31b30-2b1e-437c-9fa9-0ca1480c4379_1718719247004.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Wiceprzewodnicząca w Parlamencie informacja miesięcznie Europejskim publiczna",
+          "source_line": "1. Wiceprzewodnicząca w Parlamencie informacja miesięcznie Europejskim publiczna",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Pobieram emeryturę w kraju.",
+          "source_line": "Pobieram emeryturę w kraju."
+        }
+      ]
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0406",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-10",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197525-2026-04-10-548472_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2081",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-09-26",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197525-2025-09-26-494174_en.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -159,7 +159,8 @@
       "title": "Declaration on awareness of conflicts of interest - Grégory ALLIONE - Shadow rapporteur for report - Committee on Employment and Social Affairs - 19-11-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/0275",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom ALLIONE\nPrénom Grégory\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EMPL - Commission de l'emploi et des affaires sociales\nprocédure parlementaire: ***I Restore Regional Emergency Support to Reco",
@@ -173,6 +174,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom ALLIONE\nPrénom Grégory\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ENVI - Commission de l'environnement, de la santé\npublique et de la sécurité alimentaire\nprocédure parlementaire: INL EU Water ",
@@ -186,6 +188,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0073",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0073"
       ],
@@ -201,6 +204,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ALLIONE\nFirst name Grégory\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: Mobilisation of the European Globalisation Adjust",
@@ -214,6 +218,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -229,6 +234,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0232",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0232"
       ],
@@ -244,6 +250,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0555",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0555"
       ],
@@ -259,6 +266,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0240",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0240"
       ],
@@ -274,6 +282,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2115",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2115"
       ],
@@ -289,6 +298,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/0001",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0001"
       ],
@@ -304,6 +314,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2026/0004",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0004"
       ],
@@ -319,6 +330,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/0038",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0038"
       ],
@@ -334,6 +346,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/0037",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0037"
       ],
@@ -349,6 +362,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/0004",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0004"
       ],
@@ -364,6 +378,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/0066",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0066"
       ],
@@ -379,6 +394,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/0097",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0097"
       ],
@@ -394,6 +410,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/0068",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0068"
       ],
@@ -419,5 +436,338 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256869",
     "parltrack": "https://parltrack.eu/meps/256869"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ff613e7a-8f2e-404c-b0dd-1fdacaf0017a_1776245160611.pdf",
+    "declared_on": "2026-04-14",
+    "is_latest_filed": true,
+    "dpi_count": 5,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Membre du Conseil d'Administration de la Fédération Nationale de Sapeurs Pompiers de France",
+          "source_line": "1. Membre du Conseil d'Administration de la X Fédération Nationale de Sapeurs Pompiers de France",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Directeur École Nationale des officiers de sapeurs pompiers",
+          "source_line": "2. Directeur École Nationale des officiers de 133551 EUR Annuel 2023 sapeurs pompiers",
+          "amount": 133551.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Directeur du service departemental d'incendie et de secours des Bouches du Rhône",
+          "source_line": "3. Directeur du service departemental d'incendie 106233 EUR Annuel 2022 et de secours des Bouches du Rhône",
+          "amount": 106233.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Directeur du service departemental d'incendie et de secours des Bouches du Rhône",
+          "source_line": "4. Directeur du service departemental d'incendie 106023 EUR Annuel 2021 et de secours des Bouches du Rhône",
+          "amount": 106023.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Membre du Conseil d'Administration de la Fédération Nationale de Sapeurs Pompiers de France",
+          "source_line": "1. Membre du Conseil d'Administration de la X Fédération Nationale de Sapeurs Pompiers de France",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Officier des sapeurs pompiers volontaires",
+          "source_line": "2. Officier des sapeurs pompiers volontaires X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Membre du comité consultatif d'experts externes (EEAB) d'HURRICANE",
+          "source_line": "3. Membre du comité consultatif d'experts X externes (EEAB) d'HURRICANE",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Membre du Conseil d’administration de l’OFPRA",
+          "source_line": "4. Membre du Conseil d’administration de X l’OFPRA",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Conseiller municipal d'Aix-en-Provence et Conseiller métropolitain de la métropole Aix- Marseille-Provence",
+          "source_line": "5. Conseiller municipal d'Aix-en-Provence et X Conseiller métropolitain de la métropole Aix- Marseille-Provence",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Participation à la campagne des municipales à Aix-en-Provence en soutien à la liste de la maire sortante UDI Sophie Joissains : - candidat en 14ème position sur la liste ; - directeur de campagne (fonction bénévole, non rémunérée).",
+          "source_line": "Participation à la campagne des municipales à Aix-en-Provence en soutien à la liste de la maire sortante UDI Sophie Joissains : - candidat en 14ème position sur la liste ; - directeur de campagne (fonction bénévole, non rémunérée)."
+        }
+      ]
+    },
+    "outside_roles": 5,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/d1a1d926-8333-4108-a7e5-38e9ddc87ec6_1736778031393.pdf",
+        "attended_from": "2024-09-25",
+        "attended_to": "2024-09-28",
+        "declared_on": "2024-11-21",
+        "attendance_source_line": "25/09/2024 - 28/09/2024",
+        "third_parties": [
+          {
+            "register_id": "631649616532-52",
+            "name": "Fédération nationale des sapeurs-pompiers de France",
+            "source_line": "France, 631649616532-52"
+          }
+        ]
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/40bb0d41-9022-4d01-a2a8-869931d5a928_1736778031567.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2026/0068",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-08",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-06-08-564962_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0240",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-19",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-12-19-519890_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-10-29-502483_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/0037",
+      "reference": "2026/0037(BUD)",
+      "title": "Mobilisation of the European Globalisation Adjustment Fund: application EGF/2025/005 AT/KTM – Austria",
+      "declared_on": "2026-02-13",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-02-13-533712_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2025/005 AT/KTM - Austria",
+          "url": "https://howtheyvote.eu/votes/189252",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0555",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-19",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-12-19-519886_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0275",
+      "reference": "2024/0275(COD)",
+      "title": "RESTORE – Regional Emergency Support to Reconstruction",
+      "declared_on": "2024-11-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2024-11-19-416388_fr.pdf",
+      "votes": [
+        {
+          "date": "2024-12-17",
+          "title": "Regional Emergency Support: RESTORE",
+          "url": "https://howtheyvote.eu/votes/171166",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0001",
+      "reference": "2026/0001(BUD)",
+      "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2025/006 BE/Audi – Belgium",
+      "declared_on": "2026-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-01-16-525681_en.pdf",
+      "votes": [
+        {
+          "date": "2026-02-11",
+          "title": "Mobilisation of the European Globalisation Adjustment Fund: application EGF/2025/006 BE/Audi – Belgium",
+          "url": "https://howtheyvote.eu/votes/184106",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0004",
+      "reference": "2026/0004(BUD)",
+      "title": "Mobilisation of the European Globalisation Adjustment Fund: application EGF/2025/004 BE/Tupperware - Belgium",
+      "declared_on": "2026-02-13",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-02-13-533653_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2025/004 BE/Tupperware – Belgium",
+          "url": "https://howtheyvote.eu/votes/186520",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0004",
+      "reference": "2026/0004(BUD)",
+      "title": "Mobilisation of the European Globalisation Adjustment Fund: application EGF/2025/004 BE/Tupperware - Belgium",
+      "declared_on": "2026-02-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-02-16-533654_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2025/004 BE/Tupperware – Belgium",
+          "url": "https://howtheyvote.eu/votes/186520",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0038",
+      "reference": "2026/0038(BUD)",
+      "title": "Mobilisation of the European Globalisation Adjustment Fund: application EGF/2025/007 BE/Casa – Belgium",
+      "declared_on": "2026-02-13",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-02-13-533657_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2025/007 BE/Casa - Belgium",
+          "url": "https://howtheyvote.eu/votes/189257",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0097",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-18",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-05-18-558048_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0073",
+      "reference": "2025/0073(COD)",
+      "title": "European Globalisation Adjustment Fund: workers affected by imminent job displacement",
+      "declared_on": "2025-10-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-10-23-501542_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "European Globalisation Adjustment Fund: workers affected by imminent job displacement",
+          "url": "https://howtheyvote.eu/votes/189916",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0066",
+      "reference": "2026/0066(BUD)",
+      "title": "Mobilisation of the European Globalisation Adjustment Fund: application EGF/2025/008 BE/Liberty – Belgium",
+      "declared_on": "2026-03-10",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-03-10-540462_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2025/008 BE/Liberty - Belgium",
+          "url": "https://howtheyvote.eu/votes/189919",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2115",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2026-01-16-525680_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0232",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-07",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256869-2025-11-07-504815_fr.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -88,6 +88,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LAKOS\nFirst name Eszter\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: AFET standing shadow rapporteur for Japan\nConflict of interest\nI am not aware ",
@@ -101,6 +102,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0544",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0544"
       ],
@@ -116,6 +118,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0543",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0543"
       ],
@@ -141,5 +144,67 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256865",
     "parltrack": "https://parltrack.eu/meps/256865"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/dff32a5e-0782-48e2-8450-7109a4ad904e_1721085631397.pdf",
+    "declared_on": "2024-07-09",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Attasé Magyarország Európai Unió melletti Állandó Képviseletén (2023 augusztusáig) 2021-2022-2023 (januártól augusztusig)",
+          "source_line": "1. Attasé Magyarország Európai Unió melletti 2952765 HUF Átlagos havi fizetés Állandó Képviseletén (2023 augusztusáig) 2021-2022-2023 (januártól augusztusig)",
+          "amount": 2952765.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Project support officer at EIT (2023. szeptember és 2024. június között) 2023 szeptemberétől 2024 júniusáig",
+          "source_line": "2. Project support officer at EIT (2023. 1253723 HUF Havi átlagkereset szeptember és 2024. június között) 2023 szeptemberétől 2024 júniusáig",
+          "amount": 1253723.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0543",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256865-2026-01-16-525743_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0544",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-03",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256865-2025-12-03-513236_en.pdf",
+      "votes": []
+    }
+  ]
 }

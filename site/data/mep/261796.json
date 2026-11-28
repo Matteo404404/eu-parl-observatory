@@ -142,6 +142,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2022/0134",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2022-0134"
       ],
@@ -157,6 +158,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2085",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2085"
       ],
@@ -172,6 +174,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2120",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2120"
       ],
@@ -187,6 +190,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0085",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0085"
       ],
@@ -202,6 +206,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2654",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2654"
       ],
@@ -217,6 +222,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0084"
       ],
@@ -232,6 +238,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2131",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2131"
       ],
@@ -247,6 +254,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0090",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0090"
       ],
@@ -262,6 +270,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom WERBROUCK\nPrénom Séverine\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nMission ou délégation: Mission dans le golfe de Gascogne (France)\nConfl",
@@ -275,6 +284,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0106",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0106"
       ],
@@ -290,6 +300,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2183",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2183"
       ],
@@ -305,6 +316,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0349",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0349"
       ],
@@ -320,6 +332,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0239",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0239"
       ],
@@ -335,6 +348,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0545",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0545"
       ],
@@ -360,5 +374,296 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/261796",
     "parltrack": "https://parltrack.eu/meps/261796"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/fd964408-c654-4868-a816-eef8b0afb580_1750257602011.pdf",
+    "declared_on": "2025-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 3,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Gérante SARL MPC non salariée entre 2021 et 2023",
+          "source_line": "1. Gérante SARL MPC non salariée 31652 EUR montant net perçu entre 2021 et 2023",
+          "amount": 31652.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Conseillère régionale - Conseil Régional Nouvelle Aquitaine",
+          "source_line": "2. Conseillère régionale - Conseil Régional 2278 EUR Mensuelle Nouvelle Aquitaine",
+          "amount": 2278.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Conseillère Municipale St Pierre d'Oléron de 2020 à octobre 2024",
+          "source_line": "3. Conseillère Municipale St Pierre d'Oléron de X 2020 à octobre 2024",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "SCI Martho (26 %)",
+          "source_line": "4. SCI Martho (26 %) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Déléguée Départementale Rassemblement National de Charente-Maritime - Membre du Conseil National",
+          "source_line": "5. Déléguée Départementale Rassemblement X National de Charente-Maritime - Membre du Conseil National",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Déléguée Départementale du Rassemblement National Charente-Maritime - Membre du Conseil National",
+          "source_line": "1. Déléguée Départementale du Rassemblement X National Charente-Maritime - Membre du Conseil National",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Conseillère régionale - Région Nouvelle Aquitaine",
+          "source_line": "2. Conseillère régionale - Région Nouvelle X Aquitaine",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Gérante non salariée de la société MPC - en procédure de liquidation",
+          "source_line": "3. Gérante non salariée de la société MPC - en X procédure de liquidation",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "SCI Martho - X pourcentage capital détenu 26 %",
+          "source_line": "1. SCI Martho - X pourcentage capital détenu 26 %",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Conjoint mandat parlementaire + conseiller régional. Déclaration faite sur l'honneur, toute erreur éventuelle serait involontaire.",
+          "source_line": "Conjoint mandat parlementaire + conseiller régional. Déclaration faite sur l'honneur, toute erreur éventuelle serait involontaire."
+        }
+      ]
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0545",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-25",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2026-02-25-537621_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0085",
+      "reference": "2025/0085(COD)",
+      "title": "European Social Fund (ESF+): specific measures to address strategic challenges",
+      "declared_on": "2025-05-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-05-19-464100_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "European Social Fund (ESF+): specific measures to address strategic challenges",
+          "url": "https://howtheyvote.eu/votes/178702",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0084",
+      "reference": "2025/0084(COD)",
+      "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+      "declared_on": "2025-05-21",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-05-21-464487_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+          "url": "https://howtheyvote.eu/votes/178767",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0239",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-25",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2026-02-25-537610_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2022/0134",
+      "reference": null,
+      "title": null,
+      "declared_on": "2024-11-08",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2024-11-08-413453_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2085",
+      "reference": "2024/2085(INI)",
+      "title": "Implementation report on the Recovery and Resilience Facility",
+      "declared_on": "2025-01-27",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-01-27-433546_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-06-18",
+          "title": "Implementation report on the Recovery and Resilience Facility",
+          "url": "https://howtheyvote.eu/votes/177332",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0106",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-12-02-512756_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0349",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2026-02-16-534141_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2120",
+      "reference": "2024/2120(INI)",
+      "title": "The role of cohesion policy investment in resolving the current housing crisis",
+      "declared_on": "2025-02-28",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-02-28-444039_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Role of cohesion policy investment in resolving the current housing crisis",
+          "url": "https://howtheyvote.eu/votes/178281",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2654",
+      "reference": "2025/2654(RSP)",
+      "title": "Second World Summit for Social Development",
+      "declared_on": "2025-05-21",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-05-21-464486_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-10-09",
+          "title": "Second World Summit for Social Development",
+          "url": "https://howtheyvote.eu/votes/179617",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2131",
+      "reference": "2025/2131(INL)",
+      "title": "",
+      "declared_on": "2025-07-03",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-07-03-478850_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-01-20",
+          "title": "Just transition directive in the world of work: ensuring the creation of jobs and revitalising local economies",
+          "url": "https://howtheyvote.eu/votes/183122",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0090",
+      "reference": "2025/0090(COD)",
+      "title": "Conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction",
+      "declared_on": "2025-07-29",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-07-29-485911_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction",
+          "url": "https://howtheyvote.eu/votes/180954",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2183",
+      "reference": "2025/2183(INI)",
+      "title": "European Semester for economic policy coordination: employment and social priorities – annual report 2026",
+      "declared_on": "2025-12-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261796-2025-12-02-512760_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "European Semester for economic policy coordination: employment and social priorities for 2026",
+          "url": "https://howtheyvote.eu/votes/186089",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    }
+  ]
 }

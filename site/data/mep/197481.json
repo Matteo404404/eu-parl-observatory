@@ -66,5 +66,75 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197481",
     "parltrack": "https://parltrack.eu/meps/197481"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/92ffdf1d-5922-483b-a8a7-d99dbc64aea8_1719925243224.pdf",
+    "declared_on": "2024-07-02",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments Öffentliche monatlich Information",
+          "source_line": "1. Mitglied des Europäischen Parlaments Öffentliche monatlich Information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Rechtsanwalt (bis Januar 2024)",
+          "source_line": "2. Rechtsanwalt (bis Januar 2024) 450 EUR monatlich",
+          "amount": 450.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Bundesvorstand der AfD (bis Mai 2024)",
+          "source_line": "3. Bundesvorstand der AfD (bis Mai 2024) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Aufsichtsrat Alternita GmbH (bis Juni 2024)",
+          "source_line": "4. Aufsichtsrat Alternita GmbH (bis Juni 2024) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Autor - Antaios Verlag",
+          "source_line": "5. Autor - Antaios Verlag 4500 EUR jährlich",
+          "amount": 4500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Ich bin Autor eines Buches und erhalte dafür einen Anteil vom Erlös.",
+          "source_line": "Ich bin Autor eines Buches und erhalte dafür einen Anteil vom Erlös."
+        }
+      ]
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

@@ -102,5 +102,47 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256960",
     "parltrack": "https://parltrack.eu/meps/256960"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/47ee2aae-c82f-47df-a930-818eaa04b854_1771338240882.pdf",
+    "declared_on": "2026-02-12",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Schriftstellerin und Dramatikerin",
+          "source_line": "1. Schriftstellerin und Dramatikerin 150000 EUR jährlich",
+          "amount": 150000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Schriftstellerin und Dramatikerin - Selbstständig 120000 jährlich",
+          "source_line": "1. Schriftstellerin und Dramatikerin - Selbstständig 120000 jährlich",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

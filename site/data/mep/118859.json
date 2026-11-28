@@ -103,6 +103,7 @@
       "awareness_of_conflict": false,
       "role": "member negotiation interinstitutional",
       "procedure": "2013/0072",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2013-0072"
       ],
@@ -128,5 +129,66 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/118859",
     "parltrack": "https://parltrack.eu/meps/118859"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/05ddc96d-f0f2-4597-8e9f-8c8f2d0eb36c_1718116801894.pdf",
+    "declared_on": "2024-06-11",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of the European Parliament Public information Monthly",
+          "source_line": "1. Member of the European Parliament Public information Monthly",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Member of the Executive Board of the Wilfried Martens Centre for European Studies",
+          "source_line": "2. Member of the Executive Board of the X Wilfried Martens Centre for European Studies",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Member of the Executive Board of the Wilfried Martens Centre for European Studies",
+          "source_line": "1. Member of the Executive Board of the X Wilfried Martens Centre for European Studies",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2013/0072",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-18",
+      "role": "member negotiation interinstitutional",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-118859-2026-02-18-535744_en.pdf",
+      "votes": []
+    }
+  ]
 }

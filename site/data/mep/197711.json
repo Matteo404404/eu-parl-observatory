@@ -134,5 +134,60 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197711",
     "parltrack": "https://parltrack.eu/meps/197711"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/0e6dce79-e1fb-4977-845e-0b54da329053_1760535720618.pdf",
+    "declared_on": "2025-10-15",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Diputada del Parlamento Europeo Información pública Mensual",
+          "source_line": "1. Diputada del Parlamento Europeo Información pública Mensual",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Miembro del Comité Directivo y del Comité Ejecutivo del PP en España",
+          "source_line": "1. Miembro del Comité Directivo y del Comité X Ejecutivo del PP en España",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Secretaria General del partido político EPP (más información en sección G)",
+          "source_line": "2. Secretaria General del partido político EPP X (más información en sección G)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Desde su nombramiento como Secretaria General, el partido EPP sólo compensa los gastos de viaje y la dieta diaria de 350 euros (la misma cantidad que tiene definida el Parlamento Europeo) únicamente los días que hay actividades del partido EPP y que la Secretaria General no participa en ninguna de las actividades oficiales del Parlamento Europeo. Por tanto, queda excluida cualquier duplicidad en la percepción de dietas diarias del Parlamento Europeo y del partido EPP. As of her appointment as Secretary General, EPP party only compensates travel expenses and daily allowance of 350 euros (same quantity as defined by the European Parliament) only for the days when there are activities of the EPP party and the Secretary General does not participate in any official activity of the European Parliament. Consequently, any double compensation of the daily allowance by the European Parliament and the EPP party is excluded.",
+          "source_line": "Desde su nombramiento como Secretaria General, el partido EPP sólo compensa los gastos de viaje y la dieta diaria de 350 euros (la misma cantidad que tiene definida el Parlamento Europeo) únicamente los días que hay actividades del partido EPP y que la Secretaria General no participa en ninguna de las actividades oficiales del Parlamento Europeo. Por tanto, queda excluida cualquier duplicidad en la percepción de dietas diarias del Parlamento Europeo y del partido EPP. As of her appointment as Secretary General, EPP party only compensates travel expenses and daily allowance of 350 euros (same quantity as defined by the European Parliament) only for the days when there are activities of the EPP party and the Secretary General does not participate in any official activity of the European Parliament. Consequently, any double compensation of the daily allowance by the European Parliament and the EPP party is excluded."
+        }
+      ]
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

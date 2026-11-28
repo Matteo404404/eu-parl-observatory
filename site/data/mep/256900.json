@@ -83,5 +83,84 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256900",
     "parltrack": "https://parltrack.eu/meps/256900"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/c376a642-349d-46fe-beb3-b3e2a3c8eb0f_1721085659479.pdf",
+    "declared_on": "2024-06-26",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Député à la Chambre des Députés du Grand Duché de Luxembourg",
+          "source_line": "1. Député à la Chambre des Députés du Grand 201595 EUR Annuelle Duché de Luxembourg",
+          "amount": 201595.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Membre du Conseil Communal Kaerjeng (Juin 2023 - Aout 2024)",
+          "source_line": "2. Membre du Conseil Communal Kaerjeng 864 EUR Annuelle (Juin 2023 - Aout 2024)",
+          "amount": 864.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. soutien en matériel: Utilisation de l'infrastructure de la fraction parlementaire lors de mes séjours à Luxembourg (*) fourni par ADR Groupe Parlementaire",
+          "source_line": "1. soutien en matériel: Utilisation de l'infrastructure de la fraction parlementaire lors de mes séjours à Luxembourg (*) fourni par ADR Groupe Parlementaire"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/9c3d2bbf-c7e6-4b25-94e7-c8f648d47fbb_1776157320622.pdf",
+        "attended_from": "2026-04-07",
+        "attended_to": "2026-04-08",
+        "declared_on": "2026-04-13",
+        "attendance_source_line": "07/04/2026 - 08/04/2026",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/7ce0e948-531b-4ddb-a0dc-dccca7360560_1763452920579.pdf",
+        "attended_from": "2025-11-13",
+        "attended_to": "2025-11-16",
+        "declared_on": "2025-11-17",
+        "attendance_source_line": "13/11/2025 - 16/11/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/0f7759d2-94ad-4f21-a785-c11aa5307044_1749025200878.pdf",
+        "attended_from": "2025-05-26",
+        "attended_to": "2025-05-27",
+        "declared_on": "2025-06-03",
+        "attendance_source_line": "26/05/2025 - 27/05/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/830239f8-c021-41ef-bd7c-7fddb5751060_1763452921241.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 4
+  },
+  "declared_file_votes": []
 }

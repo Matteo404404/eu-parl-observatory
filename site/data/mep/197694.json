@@ -108,6 +108,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom GLUCKSMANN\nPrénom Raphaël\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: INTA - Commission du commerce international\nprocédure parlementaire: Proposition de règlement du Parlement européen et du Conseil r",
@@ -121,6 +122,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom GLUCKSMANN\nPrénom Raphaël\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFET - Commission des affaires étrangères\nprocédure parlementaire: Rapporteur fictif permanent sur la Russie\nConflit d’intér",
@@ -134,6 +136,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom GLUCKSMANN\nPrénom Raphaël\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: INTA - Commission du commerce international\nprocédure parlementaire: Rapporteur permanent pour le suivi des législations sur le tra",
@@ -147,6 +150,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2021/0297",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2021-0297"
       ],
@@ -162,6 +166,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2024/0061",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0061"
       ],
@@ -187,5 +192,143 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197694",
     "parltrack": "https://parltrack.eu/meps/197694"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/aec228d9-a49b-4068-8e16-bc78811ba375_1738057200703.pdf",
+    "declared_on": "2025-01-21",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Député européen information Mensuelle publique",
+          "source_line": "1. Député européen information Mensuelle publique",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Ecrivain Allary Editions - 2024",
+          "source_line": "2. Ecrivain Allary Editions - 2024 3300 EUR Mensuelle",
+          "amount": 3300.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Ecrivain Allary Editions - 2023",
+          "source_line": "3. Ecrivain Allary Editions - 2023 4000 EUR Mensuelle",
+          "amount": 4000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Ecrivain Allary Editions - 2022",
+          "source_line": "4. Ecrivain Allary Editions - 2022 5900 EUR Mensuelle",
+          "amount": 5900.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Ecrivain Allary Editions - 2021",
+          "source_line": "5. Ecrivain Allary Editions - 2021 4823 EUR Mensuelle",
+          "amount": 4823.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Co-Président de Place publique",
+          "source_line": "6. Co-Président de Place publique X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Co-Président de Place publique",
+          "source_line": "1. Co-Président de Place publique X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/fcc17c9b-0795-4123-bc6a-773075bea69e_1744358401429.pdf",
+        "attended_from": "2025-02-24",
+        "attended_to": "2025-02-24",
+        "declared_on": "2025-03-25",
+        "attendance_source_line": "24/02/2025 - 24/02/2025",
+        "third_parties": []
+      }
+    ],
+    "paid_events": 1
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2024/0061",
+      "reference": "2024/0061(COD)",
+      "title": "European Defence Industry Programme and framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+      "declared_on": "2025-03-14",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197694-2025-03-14-448151_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-25",
+          "title": "European Defence Industry Programme and a framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+          "url": "https://howtheyvote.eu/votes/181587",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-25",
+          "title": "European Defence Industry Programme and a framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+          "url": "https://howtheyvote.eu/votes/181879",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2021/0297",
+      "reference": "2021/0297(COD)",
+      "title": "Generalised scheme of tariff preferences",
+      "declared_on": "2025-01-20",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197694-2025-01-20-431951_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Generalised scheme of tariff preferences",
+          "url": "https://howtheyvote.eu/votes/190095",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-04-28",
+          "title": "Generalised scheme of tariff preferences",
+          "url": "https://howtheyvote.eu/votes/190403",
+          "position": "AGAINST"
+        }
+      ]
+    }
+  ]
 }

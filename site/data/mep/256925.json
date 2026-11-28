@@ -108,6 +108,7 @@
       "awareness_of_conflict": false,
       "role": "president vice",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom TROCHU\nPrénom Laurence\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-présidente\nConflit d’intérêts\nJe n’ai pas connaissance d’un conflit d’intérêts en rapport avec mes responsabilités en tant que titulaire de\nfonctions, ou en relation avec le rapport, l’avis, la délégation ou les négoc",
@@ -121,6 +122,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TROCHU\nFirst name Laurence\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DSEE - Delegation for relations with Bosnia and\nHerzegovina and Kosovo, including the EU-Bosnia and Herzegovina Stabilisation and Association\nParlia",
@@ -134,6 +136,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/2057",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2057"
       ],
@@ -149,6 +152,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0250",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0250"
       ],
@@ -163,7 +167,8 @@
       "title": "Declaration on awareness of conflicts of interest - Laurence TROCHU - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 09-12-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/2081",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom TROCHU\nPrénom Laurence\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: 2024/2081(INI)\nConflit d’intérêts",
@@ -177,6 +182,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/2124",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2124"
       ],
@@ -192,6 +198,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2039",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2039"
       ],
@@ -207,6 +214,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2074",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2074"
       ],
@@ -222,6 +230,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/2125",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2125"
       ],
@@ -237,6 +246,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom TROCHU\nPrénom Laurence\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nMission ou délégation: Mission à Chyp",
@@ -250,6 +260,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2086",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2086"
       ],
@@ -265,6 +276,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2074",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2074"
       ],
@@ -290,5 +302,187 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256925",
     "parltrack": "https://parltrack.eu/meps/256925"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/33d348e1-aaf7-452a-8f3c-2bcf1a530e1b_1721293200330.pdf",
+    "declared_on": "2024-07-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Présidente du parti politique Mouvement Conservateur depuis 2018",
+          "source_line": "1. Présidente du parti politique Mouvement X Conservateur depuis 2018",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Présidente du parti politique Mouvement Conservateur depuis 2018",
+          "source_line": "1. Présidente du parti politique Mouvement X Conservateur depuis 2018",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2074",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-05-06",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2025-05-06-460585_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2074",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-23",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2026-04-23-552118_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2124",
+      "reference": "2024/2124(INI)",
+      "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+      "declared_on": "2025-03-27",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2025-03-27-451174_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-30",
+          "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+          "url": "https://howtheyvote.eu/votes/190658",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2039",
+      "reference": "2025/2039(INI)",
+      "title": "Advancing towards a care society: addressing the gender care gap",
+      "declared_on": "2025-04-28",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2025-04-28-458986_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-05-21",
+          "title": "Advancing towards a care society: addressing the gender care gap",
+          "url": "https://howtheyvote.eu/votes/192536",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0250",
+      "reference": "2023/0250(COD)",
+      "title": "Rights, support and protection of victims of crime",
+      "declared_on": "2024-11-07",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2024-11-07-413203_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-05-21",
+          "title": "Rights, support and protection of victims of crime",
+          "url": "https://howtheyvote.eu/votes/192434",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2086",
+      "reference": "2025/2086(INI)",
+      "title": "Ensuring faster registration and uptake of biological control agents",
+      "declared_on": "2025-06-30",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2025-06-30-476985_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-25",
+          "title": "Ensuring faster registration and uptake of biological control agents",
+          "url": "https://howtheyvote.eu/votes/181564",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/2125",
+      "reference": "2024/2125(INI)",
+      "title": "Gender Equality Strategy 2025",
+      "declared_on": "2025-05-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2025-05-19-463679_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Gender Equality Strategy 2025",
+          "url": "https://howtheyvote.eu/votes/181339",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/2081",
+      "reference": "2024/2081(INI)",
+      "title": "Human rights and democracy in the world and the European Union’s policy on the matter – annual report 2024",
+      "declared_on": "2024-12-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2024-12-09-422497_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-04-02",
+          "title": "Human rights and democracy in the world and the European Union’s policy on the matter – annual report 2024",
+          "url": "https://howtheyvote.eu/votes/173897",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/2057",
+      "reference": "2024/2057(INI)",
+      "title": "Recommendation to the Council on the EU priorities for the 69th session of the UN Commission on the Status of Women",
+      "declared_on": "2024-10-17",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256925-2024-10-17-407778_fr.pdf",
+      "votes": [
+        {
+          "date": "2024-12-19",
+          "title": "Recommendation to the Council on the EU priorities for the 69th session of the UN Commission on the Status of Women",
+          "url": "https://howtheyvote.eu/votes/171157",
+          "position": "AGAINST"
+        }
+      ]
+    }
+  ]
 }

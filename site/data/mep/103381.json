@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname REINTKE\nFirst name Terry\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2024/2031 2023 Discharge: General budget of the EU: Joint\nundertakings\nConf",
@@ -120,6 +121,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2157",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2157"
       ],
@@ -135,6 +137,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2034",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2034"
       ],
@@ -150,6 +153,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2157",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2157"
       ],
@@ -165,6 +169,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -180,6 +185,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0590",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0590"
       ],
@@ -205,5 +211,135 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/103381",
     "parltrack": "https://parltrack.eu/meps/103381"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/db88ad38-be06-4f13-8442-9cfef44d969b_1720706472218.pdf",
+    "declared_on": "2024-07-11",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments Öffentliche monatlich Information",
+          "source_line": "1. Mitglied des Europäischen Parlaments Öffentliche monatlich Information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Parteirat Bündnis 90/Die Grünen (Mitglied)",
+          "source_line": "2. Parteirat Bündnis 90/Die Grünen (Mitglied) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Come Out!- Stiftung (Stifterin)",
+          "source_line": "3. Come Out!- Stiftung (Stifterin) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Parteirat Bündnis 90/Die Grünen (Mitglied)",
+          "source_line": "1. Parteirat Bündnis 90/Die Grünen (Mitglied) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2157",
+      "reference": "2025/2157(DEC)",
+      "title": "Discharge 2024: Joint Undertakings",
+      "declared_on": "2025-10-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://www.europarl.europa.eu/distribution/doc/DCI-103381-2025-10-02-496867_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: Joint Undertakings",
+          "url": "https://howtheyvote.eu/votes/190369",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2157",
+      "reference": "2025/2157(DEC)",
+      "title": "Discharge 2024: Joint Undertakings",
+      "declared_on": "2025-11-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-103381-2025-11-18-508708_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: Joint Undertakings",
+          "url": "https://howtheyvote.eu/votes/190369",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-06",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-103381-2026-05-06-555711_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0590",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-07",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-103381-2026-05-07-556118_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2034",
+      "reference": "2025/2034(INI)",
+      "title": "Choice of performance indicators for audit and budgetary control in the context of financing measures to support the implementation of future European competitiveness",
+      "declared_on": "2025-11-13",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-103381-2025-11-13-507196_en.pdf",
+      "votes": [
+        {
+          "date": "2026-01-22",
+          "title": "Choice of performance indicators for audit and budgetary control in the context of financing measures to support the implementation of future European competitiveness",
+          "url": "https://howtheyvote.eu/votes/183057",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

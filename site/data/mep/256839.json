@@ -163,6 +163,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0290",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0290"
       ],
@@ -178,6 +179,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0314",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0314"
       ],
@@ -193,6 +195,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2037",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2037"
       ],
@@ -208,6 +211,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0162",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0162"
       ],
@@ -223,6 +227,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0172",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0172"
       ],
@@ -238,6 +243,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0162",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0162"
       ],
@@ -253,6 +259,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0399",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0399"
       ],
@@ -268,6 +275,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0400",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0400"
       ],
@@ -293,5 +301,219 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256839",
     "parltrack": "https://parltrack.eu/meps/256839"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/145af64e-16f9-4066-aa69-277e9be1afae_1733910002240.pdf",
+    "declared_on": "2024-11-19",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "President of Junos, Youth Organisation of NEOS",
+          "source_line": "1. President of Junos, Youth Organisation of X NEOS",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Volunteer Manager - Sindbad Social Business",
+          "source_line": "2. Volunteer Manager - Sindbad Social Business 1250 EUR monatlich",
+          "amount": 1250.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "customer and product management - Hollenstein GmbH",
+          "source_line": "3. customer and product management - 2054 EUR monatlich Hollenstein GmbH",
+          "amount": 2054.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "District representative - 4th district Vienna",
+          "source_line": "4. District representative - 4th district Vienna 450 EUR monatlich",
+          "amount": 450.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Board member - district chapter, NEOS 4th district Vienna",
+          "source_line": "5. Board member - district chapter, NEOS 4th X district Vienna",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Member of the extended Board - NEOS",
+          "source_line": "6. Member of the extended Board - NEOS X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "District representative - 4th district Vienna",
+          "source_line": "1. District representative - 4th district Vienna 450 EUR monatlich",
+          "amount": 450.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "board member - district chapter, 4th district Vienna NEOS",
+          "source_line": "1. board member - district chapter, 4th district X Vienna NEOS",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Board member - Extended Board of NEOS",
+          "source_line": "2. Board member - Extended Board of NEOS X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Board Member - Landesteam NEOS Vienna",
+          "source_line": "3. Board Member - Landesteam NEOS Vienna X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "HR service provider - customer and product management - Hollenstein GmbH (currently no income as on maternity leave)",
+          "source_line": "HR service provider - customer and product management - Hollenstein GmbH (currently no income as on maternity leave)"
+        }
+      ]
+    },
+    "outside_roles": 4,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 5400,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0400",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2026-02-23-537208_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0162",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-16",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2025-10-16-500023_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0162",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-22",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2025-10-22-501235_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0172",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-17",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2025-10-17-500113_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0399",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2026-02-23-537207_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0290",
+      "reference": "2023/0290(COD)",
+      "title": "Safety of toys",
+      "declared_on": "2024-09-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2024-09-18-398169_en.pdf",
+      "votes": [
+        {
+          "date": "2024-03-13",
+          "title": "Safety of toys and repealing Directive 2009/48/EC",
+          "url": "https://howtheyvote.eu/votes/166171",
+          "position": null
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2037",
+      "reference": "2025/2037(INI)",
+      "title": "Product safety and regulatory compliance in e-commerce and non-EU imports",
+      "declared_on": "2025-02-26",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2025-02-26-443505_en.pdf",
+      "votes": [
+        {
+          "date": "2025-07-09",
+          "title": "Product safety and regulatory compliance in e-commerce and non-EU imports",
+          "url": "https://howtheyvote.eu/votes/177742",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0314",
+      "reference": "2023/0314(COD)",
+      "title": "Use of the Internal Market Information System and the Single Digital Gateway for the purposes of certain requirements laid down by Directive on European cross-border associations",
+      "declared_on": "2024-10-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256839-2024-10-29-410748_en.pdf",
+      "votes": [
+        {
+          "date": "2024-03-13",
+          "title": "Use of the Internal Market Information System and the Single Digital Gateway for the purposes of certain requirements laid down by the Directive on European cross-border associations",
+          "url": "https://howtheyvote.eu/votes/166260",
+          "position": null
+        }
+      ]
+    }
+  ]
 }

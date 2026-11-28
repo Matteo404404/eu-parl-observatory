@@ -89,7 +89,8 @@
       "title": "Declaration on awareness of conflicts of interest - Petar VOLGIN - Shadow rapporteur for report - Committee on Foreign Affairs - 09-12-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2025/2026",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VOLGIN\nFirst name Petar\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: - Report on the 2023-2024 Commission Reports on Ukraine\n(Shadow Rapporteur: Pe",
@@ -103,6 +104,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2179",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2179"
       ],
@@ -118,6 +120,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/2046",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2046"
       ],
@@ -143,5 +146,101 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257260",
     "parltrack": "https://parltrack.eu/meps/257260"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/a06aecaf-0581-47a4-8dca-f59b44e369e9_1721085670972.pdf",
+    "declared_on": "2024-06-19",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Journalist Bulgarian National Radio",
+          "source_line": "1. Journalist Bulgarian National Radio 59671 BGN годишна",
+          "amount": 59671.0,
+          "currency": "BGN",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Journalist Newspaper Retro",
+          "source_line": "2. Journalist Newspaper Retro 400 BGN месечна",
+          "amount": 400.0,
+          "currency": "BGN",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/70516180-8e5c-404c-a049-f1b9973fb229_1765532762812.pdf",
+        "attended_from": "2025-11-13",
+        "attended_to": "2025-11-16",
+        "declared_on": "2025-12-08",
+        "attendance_source_line": "13/11/2025 - 16/11/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/8bcc2a14-8865-4404-96e7-e888bf353437_1765532764426.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2026",
+      "reference": "2025/2026(INI)",
+      "title": "2023 and 2024 Commission reports on Ukraine",
+      "declared_on": "2024-12-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257260-2024-12-09-422672_en.pdf",
+      "votes": [
+        {
+          "date": "2025-09-09",
+          "title": "2023 and 2024 reports on Ukraine",
+          "url": "https://howtheyvote.eu/votes/178334",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2179",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-25",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257260-2026-02-25-537800_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/2046",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257260-2026-06-12-566162_en.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -141,5 +141,113 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/23699",
     "parltrack": "https://parltrack.eu/meps/23699"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/15c37e83-a983-460e-b177-76bfcec2aff1_1720710103840.pdf",
+    "declared_on": "2024-07-10",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Zastupitelka města Nový Jičín 2010- součastnost",
+          "source_line": "1. Zastupitelka města Nový Jičín 2010- 55224 CZK roční součastnost",
+          "amount": 55224.0,
+          "currency": "CZK",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Odborové sdružení Čech, Moravy, Slezska",
+          "source_line": "2. Odborové sdružení Čech, Moravy, Slezska X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Předsedkyně Komunistické strany Čech, Moravy a Slezska (KSČM)",
+          "source_line": "3. Předsedkyně Komunistické strany Čech, X Moravy a Slezska (KSČM)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Europoslankyně veřejná informace měsíční",
+          "source_line": "4. Europoslankyně veřejná informace měsíční",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Příjem z pronájmu nemovitostí v SJM Kateřina Konečná",
+          "source_line": "5. Příjem z pronájmu nemovitostí v SJM 200000 CZK roční Kateřina Konečná",
+          "amount": 200000.0,
+          "currency": "CZK",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Příjem z pronájmu nemovitostí v SJM - Kateřina Konečná",
+          "source_line": "1. Příjem z pronájmu nemovitostí v SJM - Kateřina Konečná 202288 CZK roční",
+          "amount": 202288.0,
+          "currency": "CZK",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Zastupitelka města Nový Jičín - 2022-2026",
+          "source_line": "1. Zastupitelka města Nový Jičín - 2022-2026 55224 CZK roční",
+          "amount": 55224.0,
+          "currency": "CZK",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Odborové sdružení Čech, Moravy, Slezska",
+          "source_line": "2. Odborové sdružení Čech, Moravy, Slezska X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Předsedkyně Komunistické strany Čech a Moravy (KSČM)",
+          "source_line": "3. Předsedkyně Komunistické strany Čech a X Moravy (KSČM)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 4,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 2,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/d30dbd61-47dd-463d-859e-e20b15d6e813_1742379602933.pdf",
+        "attended_from": "2025-02-14",
+        "attended_to": "2025-02-19",
+        "declared_on": "2025-03-16",
+        "attendance_source_line": "14/02/2025 - 19/02/2025",
+        "third_parties": []
+      }
+    ],
+    "paid_events": 1
+  },
+  "declared_file_votes": []
 }

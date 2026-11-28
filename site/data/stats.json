@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:54:31.756166+00:00",
+  "generated_at": "2026-11-28T15:16:21.544731+00:00",
   "lobby_organizations": 18144,
   "lobby_tagged": 11525,
   "mep_count": 747,
@@ -49,5 +49,14 @@
   "voting_mep_count": 739,
   "conflict_declarations": 10803,
   "conflict_aware": 33,
-  "mep_meetings_collected": 0
+  "mep_meetings_collected": 0,
+  "procedure_match_methods": {
+    "title_tokens": 127,
+    "unmatched": 4153,
+    "title_exact": 128,
+    "reference": 5786,
+    "text_code": 539,
+    "title_prefix": 70
+  },
+  "files": 651
 }

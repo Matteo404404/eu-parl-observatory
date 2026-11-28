@@ -134,5 +134,71 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256929",
     "parltrack": "https://parltrack.eu/meps/256929"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/a690815a-70b6-46f2-8ab3-2237b73f5112_1721085684805.pdf",
+    "declared_on": "2024-06-20",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Abgeordneter des Thüringer Landtages",
+          "source_line": "1. Abgeordneter des Thüringer Landtages 6548 EUR monatlich",
+          "amount": 6548.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Kreistagsmitglied Schmalkalden-Meiningen",
+          "source_line": "2. Kreistagsmitglied Schmalkalden-Meiningen 200 EUR monatlich",
+          "amount": 200.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Vorstandsmitglied des AfD-Landesverbandes Thüringen",
+          "source_line": "3. Vorstandsmitglied des AfD-Landesverbandes X Thüringen",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Vorstandsmitglied des AfD-Landesverbandes Thüringen",
+          "source_line": "1. Vorstandsmitglied des AfD-Landesverbandes X Thüringen",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Kreistagsmitglied Schmalkalden-Meiningen",
+          "source_line": "2. Kreistagsmitglied Schmalkalden-Meiningen 200 EUR monatlich",
+          "amount": 200.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 2400,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

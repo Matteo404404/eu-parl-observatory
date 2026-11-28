@@ -122,5 +122,72 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257067",
     "parltrack": "https://parltrack.eu/meps/257067"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/c39179bb-e402-45dd-bf3b-fd789f11f3eb_1721144401190.pdf",
+    "declared_on": "2024-07-16",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Posel na Sejm 071 PLN 2022 rocznie 66 691 PLN 2021 rocznie 122 962 PLN",
+          "source_line": "1. Posel na Sejm 67071 PLN 2023 rocznie 67 071 PLN 2022 rocznie 66 691 PLN 2021 rocznie 122 962 PLN",
+          "amount": 67071.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Prawa autorskie 032 PLN 2022 rocznie 74 546 PLN 2021 rocznie 67 265 PLN",
+          "source_line": "2. Prawa autorskie 45032 PLN 2023 rocznie 45 032 PLN 2022 rocznie 74 546 PLN 2021 rocznie 67 265 PLN",
+          "amount": 45032.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Prezes partii politycznej Konfederacja Korony Polskiej",
+          "source_line": "3. Prezes partii politycznej Konfederacja X Korony Polskiej",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Prawa autorskie - Książki i filmy",
+          "source_line": "1. Prawa autorskie - Książki i filmy 45032 PLN rocznie",
+          "amount": 45032.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Prezes partii politycznej Konfederacja Korony Polskiej",
+          "source_line": "1. Prezes partii politycznej Konfederacja X Korony Polskiej",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 1,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

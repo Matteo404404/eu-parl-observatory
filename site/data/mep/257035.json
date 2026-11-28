@@ -152,5 +152,109 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257035",
     "parltrack": "https://parltrack.eu/meps/257035"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/5b0ea4ed-a51b-400d-a2f4-7bc0721cc472_1758878401978.pdf",
+    "declared_on": "2025-09-09",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Diputada de la Asamblea de Madrid",
+          "source_line": "1. Diputada de la Asamblea de Madrid 4720 EUR Mensual",
+          "amount": 4720.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Coordinadora General fundación Reformismo 21",
+          "source_line": "2. Coordinadora General fundación Reformismo X 21",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Consultora Senior - Directora Asuntos Públicos - Lasker Consulting",
+          "source_line": "3. Consultora Senior - Directora Asuntos 50000 EUR Anual Públicos - Lasker Consulting",
+          "amount": 50000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Asesora Senado España",
+          "source_line": "4. Asesora Senado España 60000 EUR Anual",
+          "amount": 60000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Colaboración y celebración ocasional de entre seminarios, conferencias y cursos en el ámbito 1000 EUR servicio de la fundación Reformismo 21. Escritos y publicaciones científicas y técnicas derivadas de la anterior actividad.",
+          "source_line": "5. Colaboración y celebración ocasional de entre 300 EUR y remuneración por seminarios, conferencias y cursos en el ámbito 1000 EUR servicio de la fundación Reformismo 21. Escritos y publicaciones científicas y técnicas derivadas de la anterior actividad.",
+          "amount": 300.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Miembro del Comité Ejecutivo Regional del Partido Popular de Madrid",
+          "source_line": "6. Miembro del Comité Ejecutivo Regional del X Partido Popular de Madrid",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Colaboración y celebración ocasional de seminarios, conferencias entre y cursos en el ámbito de la fundación Reformismo 21. Escritos y 1000 EUR servicio publicaciones científicas y técnicas derivadas de la anterior actividad. - Fundación Reformismo 21",
+          "source_line": "1. Colaboración y celebración ocasional de seminarios, conferencias entre 300 EUR y remuneración por y cursos en el ámbito de la fundación Reformismo 21. Escritos y 1000 EUR servicio publicaciones científicas y técnicas derivadas de la anterior actividad. - Fundación Reformismo 21",
+          "amount": 300.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Miembro del Comité Ejecutivo Regional del Partido Popular de Madrid",
+          "source_line": "1. Miembro del Comité Ejecutivo Regional del X Partido Popular de Madrid",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vicesecretaría de Coordinación Sectorial del Partido Popular",
+          "source_line": "2. Vicesecretaría de Coordinación Sectorial del 2000 EUR Mensual Partido Popular",
+          "amount": 2000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. de material: Teléfono móvil y espacio de trabajo (*) concedido por Reformismo 21",
+          "source_line": "1. de material: Teléfono móvil y espacio de trabajo (*) concedido por Reformismo 21"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 24000,
+    "amounts_not_summed": 1,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

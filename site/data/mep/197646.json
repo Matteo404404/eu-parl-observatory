@@ -96,5 +96,38 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197646",
     "parltrack": "https://parltrack.eu/meps/197646"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/2e96fee8-b9c8-4d92-8858-283ea1da98d1_1718728884218.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Membru al Parlamentului European Informații publice Lunar",
+          "source_line": "1. Membru al Parlamentului European Informații publice Lunar",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

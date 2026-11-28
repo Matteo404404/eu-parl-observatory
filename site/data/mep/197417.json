@@ -274,6 +274,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0131",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0131"
       ],
@@ -289,6 +290,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/0318",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0318"
       ],
@@ -304,6 +306,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0102",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0102"
       ],
@@ -319,6 +322,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0068",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0068"
       ],
@@ -334,6 +338,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2263",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2263"
       ],
@@ -359,5 +364,295 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197417",
     "parltrack": "https://parltrack.eu/meps/197417"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ce133274-4391-4139-8d4e-ade026918112_1767778202416.pdf",
+    "declared_on": "2025-12-16",
+    "is_latest_filed": true,
+    "dpi_count": 5,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Zastupnik u Europskom parlamentu Javno dostupna mjesečno informacija",
+          "source_line": "1. Zastupnik u Europskom parlamentu Javno dostupna mjesečno informacija",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "ZNANSTVENO-NASTAVNA DJELATNOST godišnje",
+          "source_line": "2. ZNANSTVENO-NASTAVNA 6023 EUR maksimalno DJELATNOST godišnje",
+          "amount": 6023.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "THE EUROPEAN ASSOCIATION OF HEALTH LAW - ČLAN",
+          "source_line": "3. THE EUROPEAN ASSOCIATION OF X HEALTH LAW - ČLAN",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "THE EUROPEAN INSTITUTE OF SOCIAL SECURITY (EISS) - ČLAN",
+          "source_line": "4. THE EUROPEAN INSTITUTE OF SOCIAL X SECURITY (EISS) - ČLAN",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "HRVATSKA DEMOKRATSKA ZAJEDNICA (HDZ) - član Nacionalnog odbora",
+          "source_line": "5. HRVATSKA DEMOKRATSKA X ZAJEDNICA (HDZ) - član Nacionalnog odbora",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "The European Parliamentary Association (APE) - potpredsjednik",
+          "source_line": "6. The European Parliamentary Association X (APE) - potpredsjednik",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Hrvatska paneuropska unija - član",
+          "source_line": "7. Hrvatska paneuropska unija - član X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "ZNANSTVENO-NASTAVNA DJELATNOST, polje pravo - HRVATSKO KATOLIČKO SVEUČILIŠTE polugodišnje",
+          "source_line": "1. ZNANSTVENO-NASTAVNA DJELATNOST, polje pravo - 4820 EUR maksimalno HRVATSKO KATOLIČKO SVEUČILIŠTE polugodišnje",
+          "amount": 4820.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "ZNANSTVENO-NASTAVNA DJELATNOST, polje pravo - ZAGREBAČKA ŠKOLA EKONOMIJE I MENAGEMENTA polugodišnje",
+          "source_line": "2. ZNANSTVENO-NASTAVNA DJELATNOST, polje pravo - 6239 EUR maksimalno ZAGREBAČKA ŠKOLA EKONOMIJE I MENAGEMENTA polugodišnje",
+          "amount": 6239.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "THE EUROPEAN ASSOCIATION OF HEALTH LAW - ČLAN",
+          "source_line": "1. THE EUROPEAN ASSOCIATION OF X HEALTH LAW - ČLAN",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "THE EUROPEAN INSTITUTE OF SOCIAL SECURITY (EISS) - ČLAN",
+          "source_line": "2. THE EUROPEAN INSTITUTE OF SOCIAL X SECURITY (EISS) - ČLAN",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "HRVATSKA DEMOKRATSKA ZAJEDNICA (HDZ) - član Nacionalnog odbora",
+          "source_line": "3. HRVATSKA DEMOKRATSKA X ZAJEDNICA (HDZ) - član Nacionalnog odbora",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Radna skupina za izradu Nacrta prijedloga Ugovora o suradnji Crkve i Vlade Republike Hrvatske iz područja zdravstva - član",
+          "source_line": "4. Radna skupina za izradu Nacrta prijedloga X Ugovora o suradnji Crkve i Vlade Republike Hrvatske iz područja zdravstva - član",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Odbor za kvalitetu Pravnog fakulteta Hrvatskog katoličkog sveučilišta - član",
+          "source_line": "5. Odbor za kvalitetu Pravnog fakulteta X Hrvatskog katoličkog sveučilišta - član",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "The European Parliamentary Association (APE) - potpredsjednik",
+          "source_line": "6. The European Parliamentary Association X (APE) - potpredsjednik",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Povjerenstvo za izradu Znanstvene strategije Hrvatskog katoličkog sveučilišta za razdoblje od 2026. do 2030. - član",
+          "source_line": "7. Povjerenstvo za izradu Znanstvene strategije X Hrvatskog katoličkog sveučilišta za razdoblje od 2026. do 2030. - član",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Hrvatska paneuropska unija, član",
+          "source_line": "8. Hrvatska paneuropska unija, član X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 10,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 11059,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/92e689fd-3f50-4d59-8d56-d05e7221edcd_1760515202319.pdf",
+        "attended_from": "2025-08-30",
+        "attended_to": "2025-08-31",
+        "declared_on": "2025-10-14",
+        "attendance_source_line": "30/08/2025 - 31/08/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/44b3eaa6-793b-46fc-afe3-1eb6d232cc7c_1751362261374.pdf",
+        "attended_from": "2025-05-28",
+        "attended_to": "2025-05-30",
+        "declared_on": "2025-06-12",
+        "attendance_source_line": "28/05/2025 - 30/05/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/c22da45f-80c5-4b8f-84bf-80e14dc85813_1736778029527.pdf",
+        "attended_from": "2024-10-25",
+        "attended_to": "2024-10-26",
+        "declared_on": "2024-11-04",
+        "attendance_source_line": "25/10/2024 - 26/10/2024",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/ca3af291-ffab-4513-8030-99f385133adc_1760515203898.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/9e6d9a18-c992-4d51-8766-c71344fc19cc_1751362261894.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/697eaf07-5b29-4a4f-bc9d-e4c1250ba22c_1736778029698.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 6
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2026/0068",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-30",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197417-2026-04-30-553448_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2263",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197417-2026-05-10-556495_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0102",
+      "reference": "2025/0102(COD)",
+      "title": "Critical Medicines Act",
+      "declared_on": "2025-07-18",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197417-2025-07-18-483728_en.pdf",
+      "votes": [
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183050",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183244",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/0318",
+      "reference": "2024/0318(COD)",
+      "title": "Unfair trading practices in business-to-business relationships in the food supply chain: cooperation among enforcement authorities",
+      "declared_on": "2025-03-22",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197417-2025-03-22-449810_en.pdf",
+      "votes": [
+        {
+          "date": "2026-02-12",
+          "title": "Cooperation among enforcement authorities regarding unfair trading practices in the agri-food supply chain",
+          "url": "https://howtheyvote.eu/votes/184110",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0131",
+      "reference": "2023/0131(COD)",
+      "title": "Authorisation and supervision of medicinal products for human use and governing rules for the European Medicines Agency",
+      "declared_on": "2024-12-06",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197417-2024-12-06-419326_en.pdf",
+      "votes": [
+        {
+          "date": "2024-04-10",
+          "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
+          "url": "https://howtheyvote.eu/votes/166879",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

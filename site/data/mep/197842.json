@@ -73,6 +73,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0438",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0438"
       ],
@@ -98,5 +99,71 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197842",
     "parltrack": "https://parltrack.eu/meps/197842"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/8f7a8262-8fd5-4377-b0c7-2f61f5eb51d3_1721314800317.pdf",
+    "declared_on": "2024-07-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Член на Европейския парламент Обществена месечна информация",
+          "source_line": "1. Член на Европейския парламент Обществена месечна информация",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/0b0cadb6-2af2-4495-a639-05b1c54cfddd_1749734400972.pdf",
+        "attended_from": "2025-05-24",
+        "attended_to": "2025-05-28",
+        "declared_on": "2025-06-11",
+        "attendance_source_line": "24/05/2025 - 28/05/2025",
+        "third_parties": [
+          {
+            "register_id": "95713206856-14",
+            "name": "AJC Transatlantic Institute",
+            "source_line": "Brussels Belgium, 95713206856-14"
+          }
+        ]
+      }
+    ],
+    "paid_events": 1
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2023/0438",
+      "reference": "2023/0438(COD)",
+      "title": "Enhancing police cooperation in relation to the prevention, detection and investigation of migrant smuggling and trafficking in human beings; enhancing Europol’s support to preventing and combating such crimes",
+      "declared_on": "2024-09-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197842-2024-09-18-398155_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-25",
+          "title": "Enhancing police cooperation in relation to the prevention, detection and investigation of migrant smuggling and trafficking in human beings; enhancing Europol’s support to preventing and combating such crimes",
+          "url": "https://howtheyvote.eu/votes/181995",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

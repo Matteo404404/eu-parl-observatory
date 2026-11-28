@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2062",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2062"
       ],
@@ -102,6 +103,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0210",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0210"
       ],
@@ -117,6 +119,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2156",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2156"
       ],
@@ -132,6 +135,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2145",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2145"
       ],
@@ -147,6 +151,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -162,6 +167,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -177,6 +183,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2145",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2145"
       ],
@@ -192,6 +199,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2246",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2246"
       ],
@@ -207,6 +215,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -222,6 +231,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -237,6 +247,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2130",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2130"
       ],
@@ -252,6 +263,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0385",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0385"
       ],
@@ -267,6 +279,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0240",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0240"
       ],
@@ -282,6 +295,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0240",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0240"
       ],
@@ -307,5 +321,225 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256878",
     "parltrack": "https://parltrack.eu/meps/256878"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/efe91201-bedd-4d57-8bda-05c0d40f7001_1721377200541.pdf",
+    "declared_on": "2024-07-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Infirmière fonction publique hospitalière (jusqu'au 30 avril 2022) juillet 2021 à avril 2022",
+          "source_line": "1. Infirmière fonction publique hospitalière 46937 EUR revenu brut de (jusqu'au 30 avril 2022) juillet 2021 à avril 2022",
+          "amount": 46937.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "A partir du 1er mai, je perçois une pension de retraite.",
+          "source_line": "A partir du 1er mai, je perçois une pension de retraite."
+        }
+      ]
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0240",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-24",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2026-03-24-544250_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0240",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-06",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2026-05-06-555735_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2156",
+      "reference": "2025/2156(DEC)",
+      "title": "Discharge 2024: Agencies",
+      "declared_on": "2025-11-04",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2025-11-04-503776_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: Agencies",
+          "url": "https://howtheyvote.eu/votes/190847",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0210",
+      "reference": "2025/0210(BUD)",
+      "title": "General budget of the European Union for the financial year 2026 - all sections",
+      "declared_on": "2025-07-15",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2025-07-15-481833_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-10-22",
+          "title": "General budget of the European Union for the financial year 2026 – all sections",
+          "url": "https://howtheyvote.eu/votes/180153",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-11-26",
+          "title": "2026 budgetary procedure: joint text",
+          "url": "https://howtheyvote.eu/votes/181633",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2145",
+      "reference": "2025/2145(DEC)",
+      "title": "Discharge 2024: EU general budget - Commission",
+      "declared_on": "2025-11-04",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2025-11-04-503779_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: EU general budget – Commission",
+          "url": "https://howtheyvote.eu/votes/190729",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2145",
+      "reference": "2025/2145(DEC)",
+      "title": "Discharge 2024: EU general budget - Commission",
+      "declared_on": "2025-12-03",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2025-12-03-513338_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: EU general budget – Commission",
+          "url": "https://howtheyvote.eu/votes/190729",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-05",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2025-11-05-504210_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-21",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2025-11-21-509676_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-02",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2026-03-02-538518_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-05",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2026-03-05-539713_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2246",
+      "reference": "2025/2246(BUI)",
+      "title": "Guidelines for the 2027 Budget - Section III",
+      "declared_on": "2026-01-15",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2026-01-15-525496_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Guidelines for the 2027 budget - Section III",
+          "url": "https://howtheyvote.eu/votes/191239",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0385",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-24",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2026-03-24-544248_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2130",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-05",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2026-03-05-539714_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2062",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256878-2025-06-19-472964_fr.pdf",
+      "votes": []
+    }
+  ]
 }

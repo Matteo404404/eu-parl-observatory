@@ -86,6 +86,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2103",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2103"
       ],
@@ -101,6 +102,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DEKLARATSIOON TEADLIKKUSE KOHTA HUVIDE KONFLIKTIDEST\nVASTAVALT EUROOPA PARLAMENDI KODUKORRA I LISA ARTIKLILE 3\nPerekonnanimi MADISON\nEesnimi Jaak\nKäesolevaga võtan kohustuse järgida Euroopa Parlamendi liikmete käitumisjuhendi artiklit 3, mis käsitleb\nparlamendiliikmete usaldusväärsust ja nende tegevuse läbipaistvust.\nAmetiülesanne, mida täites ma deklaratsiooni esitan:\nametlikus delegatsioonis osaleja\nkui see on kohaldatav,\nasjaomane parlamendikomisjon või delegatsioon: INTA - Rahvusvahelise kaubanduse komisjon\nLähetus või delegatsioon: Ajutise delegatsiooni lähetus Ameerika Ühendriikidesse Wa",
@@ -114,6 +116,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DEKLARATSIOON TEADLIKKUSE KOHTA HUVIDE KONFLIKTIDEST\nVASTAVALT EUROOPA PARLAMENDI KODUKORRA I LISA ARTIKLILE 3\nPerekonnanimi MADISON\nEesnimi Jaak\nKäesolevaga võtan kohustuse järgida Euroopa Parlamendi liikmete käitumisjuhendi artiklit 3, mis käsitleb\nparlamendiliikmete usaldusväärsust ja nende tegevuse läbipaistvust.\nAmetiülesanne, mida täites ma deklaratsiooni esitan:\nametlikus delegatsioonis osaleja\nkui see on kohaldatav,\nasjaomane parlamendikomisjon või delegatsioon: INTA - Rahvusvahelise kaubanduse komisjon\nLähetus või delegatsioon: Ajutise delegatsiooni lähetus Brasíliasse and São Pauloss",
@@ -127,6 +130,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DEKLARATSIOON TEADLIKKUSE KOHTA HUVIDE KONFLIKTIDEST\nVASTAVALT EUROOPA PARLAMENDI KODUKORRA I LISA ARTIKLILE 3\nPerekonnanimi MADISON\nEesnimi Jaak\nKäesolevaga võtan kohustuse järgida Euroopa Parlamendi liikmete käitumisjuhendi artiklit 3, mis käsitleb\nparlamendiliikmete usaldusväärsust ja nende tegevuse läbipaistvust.\nAmetiülesanne, mida täites ma deklaratsiooni esitan:\nraportöör\nkui see on kohaldatav,\nasjaomane parlamendikomisjon või delegatsioon: INTA - Rahvusvahelise kaubanduse komisjon\nparlamendimenetlus: INTA-komisjoni alaline raportöör / variraportöörid – Kesk-Ameerika ja Kuuba\nHuvide kon",
@@ -140,6 +144,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2021/0042",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2021-0042"
       ],
@@ -155,6 +160,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2113",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2113"
       ],
@@ -180,5 +186,84 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197493",
     "parltrack": "https://parltrack.eu/meps/197493"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/3670cc2a-6e28-4d93-9dfc-ff3427ea02cc_1718732422406.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of the European Parliament Public information Monthly",
+          "source_line": "1. Member of the European Parliament Public information Monthly",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Vice-President of the Conservative Peoples Party of Estonia (until 06/2024)",
+          "source_line": "2. Vice-President of the Conservative Peoples X Party of Estonia (until 06/2024)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2024/2103",
+      "reference": "2024/2103(INI)",
+      "title": "Public procurement",
+      "declared_on": "2025-04-08",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197493-2025-04-08-454794_en.pdf",
+      "votes": [
+        {
+          "date": "2025-09-09",
+          "title": "Public procurement",
+          "url": "https://howtheyvote.eu/votes/178384",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2113",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-15",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197493-2026-04-15-549922_et.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2021/0042",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-15",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197493-2026-04-15-549918_et.pdf",
+      "votes": []
+    }
+  ]
 }

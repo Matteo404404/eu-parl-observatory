@@ -86,6 +86,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: JURI - Komisja Prawna\nprocedura parlamentarna: Członek Komisji Prawnej, stały sprawozdawca ds. immunitetów\nKonflikt interesów\nNie wiem o konflikcie interesów ",
@@ -99,6 +100,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: D-US - Delegacja do spraw stosunków ze\nStanami Zjednoczonymi\nprocedura parlamentarna: 90th EU-US IPM/TLD in Warsaw 14-15 June 2",
@@ -112,6 +114,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2084"
       ],
@@ -127,6 +130,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2168",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2168"
       ],
@@ -142,6 +146,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2023/0183",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0183"
       ],
@@ -157,6 +162,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0260",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0260"
       ],
@@ -172,6 +178,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0261",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0261"
       ],
@@ -197,5 +204,139 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/204346",
     "parltrack": "https://parltrack.eu/meps/204346"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/554bb85a-493f-4ddd-9d27-ed8ed0a6547d_1718719246761.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł do Parlamentu Europejskiego Informacja rocznie Publiczna",
+          "source_line": "1. Poseł do Parlamentu Europejskiego Informacja rocznie Publiczna",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Instytut Doradztwa Kreatywnego",
+          "source_line": "2. Instytut Doradztwa Kreatywnego X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/1df8c93a-d491-4086-82b7-c206c1afd524_1762779960870.pdf",
+        "attended_from": "2025-10-12",
+        "attended_to": "2025-10-15",
+        "declared_on": "2025-11-06",
+        "attendance_source_line": "12/10/2025 - 15/10/2025",
+        "third_parties": []
+      }
+    ],
+    "paid_events": 1
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2084",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-09-04",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2025-09-04-489772_pl.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2168",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-01",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2025-12-01-512459_pl.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0183",
+      "reference": "2023/0183(NLE)",
+      "title": "EU/China Agreement: modification of concessions on all the tariff rate quotas included in the EU Schedule CLXXV as a consequence of the United Kingdom's withdrawal from the European Union",
+      "declared_on": "2026-01-27",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2026-01-27-528252_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "EU-China Agreement: modification of concessions on all the tariff rate quotas included in the EU Schedule CLXXV",
+          "url": "https://howtheyvote.eu/votes/189251",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0261",
+      "reference": "2025/0261(COD)",
+      "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+      "declared_on": "2026-04-14",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2026-04-14-549569_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+          "url": "https://howtheyvote.eu/votes/189333",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+          "url": "https://howtheyvote.eu/votes/189581",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0260",
+      "reference": "2025/0260(COD)",
+      "title": "Non-application of customs duties on imports of certain goods",
+      "declared_on": "2026-04-14",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2026-04-14-549567_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Non-application of customs duties on imports of certain goods",
+          "url": "https://howtheyvote.eu/votes/189313",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Non-application of customs duties on imports of certain goods",
+          "url": "https://howtheyvote.eu/votes/189596",
+          "position": "AGAINST"
+        }
+      ]
+    }
+  ]
 }

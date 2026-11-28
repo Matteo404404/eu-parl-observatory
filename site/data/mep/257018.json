@@ -123,5 +123,72 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257018",
     "parltrack": "https://parltrack.eu/meps/257018"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/f6d7fa2f-b3c7-41eb-8d5a-81533fce9cae_1721085739501.pdf",
+    "declared_on": "2024-06-14",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "President of Social Economy Slovakia",
+          "source_line": "1. President of Social Economy Slovakia X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "State Secretary - Ministry of Labour, Social affairs and Family of the Slovak Republic",
+          "source_line": "2. State Secretary - Ministry of Labour, Social 4076 EUR Monthly affairs and Family of the Slovak Republic",
+          "amount": 4076.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Advisor to the Minister of Labour, Social affairs and Family of the Slovak Republic - Ministry of Labour, Social affairs and Family of the Slovak Republic",
+          "source_line": "1. Advisor to the Minister of Labour, Social affairs and Family of the 1 EUR Monthly Slovak Republic - Ministry of Labour, Social affairs and Family of the Slovak Republic",
+          "amount": 1.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Twinning- project leader - Ministry of Labour, Social affairs and Family of the Slovak Republic meeting quarterly)",
+          "source_line": "2. Twinning- project leader - Ministry of Labour, Social affairs and 300 EUR per working day (1 Family of the Slovak Republic meeting quarterly)",
+          "amount": 300.0,
+          "currency": "EUR",
+          "period": "per_session",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "President of Social Economy Slovakia",
+          "source_line": "1. President of Social Economy Slovakia X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 12,
+    "amounts_not_summed": 1,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

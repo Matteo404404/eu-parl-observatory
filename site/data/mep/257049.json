@@ -88,6 +88,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/2038",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2038"
       ],
@@ -103,6 +104,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NYKIEL\nFirst name Mirosława\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nMission or delegation: FEMM Mission to India 2026\nConflict of interest\nI am ",
@@ -116,6 +118,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NYKIEL\nFirst name Mirosława\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nMission or delegation: Mission to United States (Houston, Austin (TX)), 26 - 30 M",
@@ -139,5 +142,65 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257049",
     "parltrack": "https://parltrack.eu/meps/257049"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/45b0932e-4a46-47ad-a2a0-0552fe2cb3ea_1721085607381.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł na Sejm RP",
+          "source_line": "1. Poseł na Sejm RP 13000 PLN miesięcznie",
+          "amount": 13000.0,
+          "currency": "PLN",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [
+        {
+          "text": "10% Akcje - Promarket Computers dywidendę rocznie (Spółka z ograniczoną - 2023 odpowiedzialnością)",
+          "source_line": "1. 10% Akcje - 13 000 PLN rocznie Promarket Computers dywidendę rocznie (Spółka z ograniczoną - 2023 odpowiedzialnością)",
+          "amount": 13000.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2038",
+      "reference": "2025/2038(INI)",
+      "title": "Gender pay and pension gap in the EU: state of play, challenges and the way forward, and developing guidelines for the better evaluation and fairer remuneration of work in female-dominated sectors",
+      "declared_on": "2025-07-16",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257049-2025-07-16-482071_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Gender pay and pension gap in the EU: state of play, challenges and the way forward, and developing guidelines for the better evaluation and fairer remuneration of work in female-dominated sectors",
+          "url": "https://howtheyvote.eu/votes/186909",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

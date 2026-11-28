@@ -86,6 +86,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom PIERA\nPrénom Pascale\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: Rapporteur permanent pour les immunités\nConflit d’intérêts\nJe n’ai p",
@@ -99,6 +100,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2024/0017",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0017"
       ],
@@ -113,7 +115,8 @@
       "title": "Declaration on awareness of conflicts of interest - Pascale PIERA - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 23-09-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2023/0371",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom PIERA\nPrénom Pascale\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: LIBE - Commission des libertés civiles, de la justice et\ndes affaires intérieures\nprocédure parlementaire: Visa suspension mech",
@@ -126,7 +129,8 @@
       "title": "Declaration on awareness of conflicts of interest - Pascale PIERA - Shadow rapporteur for report - Committee on Legal Affairs - 06-11-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2017/0035",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom PIERA\nPrénom Pascale\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: Rules and general principles concerning mechanisms for contr",
@@ -140,6 +144,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2023/0463",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0463"
       ],
@@ -155,6 +160,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/2078",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2078"
       ],
@@ -170,6 +176,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2040",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2040"
       ],
@@ -185,6 +192,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0045",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0045"
       ],
@@ -200,6 +208,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2079",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2079"
       ],
@@ -215,6 +224,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0221",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0221"
       ],
@@ -230,6 +240,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0255",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0255"
       ],
@@ -245,6 +256,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2016",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2016"
       ],
@@ -260,6 +272,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0074",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0074"
       ],
@@ -275,6 +288,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/2061",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2061"
       ],
@@ -300,5 +314,256 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256877",
     "parltrack": "https://parltrack.eu/meps/256877"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/d8554a17-f408-4d83-8067-dd6c982a86e2_1721085713911.pdf",
+    "declared_on": "2024-06-26",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Magistrat (ordre judiciare) pour 2023",
+          "source_line": "1. Magistrat (ordre judiciare) 87421 EUR montant net annuel pour 2023",
+          "amount": 87421.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0221",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-11-14-507430_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0017",
+      "reference": "2024/0017(COD)",
+      "title": "Screening of foreign investments in the Union",
+      "declared_on": "2024-09-12",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2024-09-12-396905_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-05-08",
+          "title": "Screening of foreign investments in the Union",
+          "url": "https://howtheyvote.eu/votes/175667",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2026-05-19",
+          "title": "Screening of foreign investments in the Union",
+          "url": "https://howtheyvote.eu/votes/192436",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0045",
+      "reference": "2025/0045(COD)",
+      "title": "Certain corporate sustainability reporting and due diligence requirements",
+      "declared_on": "2025-03-28",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-03-28-451397_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Certain corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/180948",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-13",
+          "title": "Certain corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/180983",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/182518",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/182614",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0463",
+      "reference": "2023/0463(COD)",
+      "title": "Establishing harmonised requirements in the internal market on transparency of interest representation carried out on behalf of third countries",
+      "declared_on": "2024-12-17",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2024-12-17-425162_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-27",
+          "title": "Harmonised requirements in the internal market on transparency of third countries interest representation",
+          "url": "https://howtheyvote.eu/votes/181559",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2079",
+      "reference": "2025/2079(INL)",
+      "title": "",
+      "declared_on": "2025-04-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-04-23-458368_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-01-20",
+          "title": "The 28th Regime: a new legal framework for innovative companies",
+          "url": "https://howtheyvote.eu/votes/183160",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0074",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-24",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2026-04-24-552242_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0255",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-26",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-11-26-510996_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0371",
+      "reference": "2023/0371(COD)",
+      "title": "Revision of the Visa Suspension Mechanism",
+      "declared_on": "2024-09-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2024-09-23-399279_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-10-07",
+          "title": "Revision of the Visa Suspension Mechanism",
+          "url": "https://howtheyvote.eu/votes/179213",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/2078",
+      "reference": "2024/2078(INI)",
+      "title": "The Commission’s 2024 Rule of Law report",
+      "declared_on": "2025-01-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-01-29-434007_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-06-18",
+          "title": "The Commission’s 2024 Rule of Law report",
+          "url": "https://howtheyvote.eu/votes/177229",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2016",
+      "reference": "2025/2016(INI)",
+      "title": "Monitoring the application of European Union law in 2023, 2024 and 2025",
+      "declared_on": "2025-11-26",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-11-26-511040_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Monitoring the application of European Union law in 2023, 2024 and 2025",
+          "url": "https://howtheyvote.eu/votes/190594",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/2061",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-01",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2026-06-01-561068_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2040",
+      "reference": "2025/2040(INI)",
+      "title": "Importance of consent-based rape legislation in the EU",
+      "declared_on": "2025-02-21",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2025-02-21-442263_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Importance of consent-based rape legislation in the EU",
+          "url": "https://howtheyvote.eu/votes/189914",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2017/0035",
+      "reference": "2017/0035(COD)",
+      "title": "Mechanisms for control by Member States of the Commission’s exercise of implementing powers: implementing acts at appeal committee level",
+      "declared_on": "2024-11-06",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256877-2024-11-06-412779_fr.pdf",
+      "votes": [
+        {
+          "date": "2020-12-17",
+          "title": "Mechanisms for control by Member States of the Commission’s exercise of implementing powers: implementing acts at appeal committee level",
+          "url": "https://howtheyvote.eu/votes/126241",
+          "position": null
+        }
+      ]
+    }
+  ]
 }

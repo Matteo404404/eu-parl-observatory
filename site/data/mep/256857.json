@@ -88,6 +88,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FERENC\nFirst name Viktória\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DEPA - Delegation to the Euronest Parliamentary Assembly\nConflict of interest\nI am not aware of having a conflict of interest in relation to my resp",
@@ -101,6 +102,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FERENC\nFirst name Viktória\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nMission or delegation: ENVI delegation to European Food Safety Authorit",
@@ -114,6 +116,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FERENC\nFirst name Viktória\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DLAT - Delegation to the Euro-Latin American\nParliamentary Assembly\nparliamentary procedure or negotiations: XVI Ordinary Plenary Se",
@@ -127,6 +130,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FERENC\nFirst name Viktória\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DLAT - Delegation to the Euro-Latin American\nParliamentary Assembly\nparliamentary procedure or negotiations: Article 15 of the Imple",
@@ -140,6 +144,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0102",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0102"
       ],
@@ -155,6 +160,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0102",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0102"
       ],
@@ -169,7 +175,8 @@
       "title": "Declaration on awareness of conflicts of interest - Viktória FERENC - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 08-12-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
-      "procedure": null,
+      "procedure": "2025/0571",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FERENC\nFirst name Viktória\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on th",
@@ -183,6 +190,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0400",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0400"
       ],
@@ -198,6 +206,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2132",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2132"
       ],
@@ -223,5 +232,130 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256857",
     "parltrack": "https://parltrack.eu/meps/256857"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/49e35c5e-3c6c-44e0-bea4-46536773e90d_1728553200505.pdf",
+    "declared_on": "2024-10-09",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Researcher - Bethlen Gábor Alapkezelö Zrt",
+          "source_line": "1. Researcher - Bethlen Gábor Alapkezelö Zrt 779718 HUF Monthly",
+          "amount": 779718.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Teacher - Ferenc Rakoczi II Transcarpathian 16176 UAH Monthly Hungarian College of Higher Education",
+          "source_line": "2. Teacher - Ferenc Rakoczi II Transcarpathian 16176 UAH Monthly Hungarian College of Higher Education",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0571",
+      "reference": "2025/0571R(APP)",
+      "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
+      "declared_on": "2025-12-08",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256857-2025-12-08-515820_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
+          "url": "https://howtheyvote.eu/votes/190026",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0400",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256857-2026-03-16-541406_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0102",
+      "reference": "2025/0102(COD)",
+      "title": "Critical Medicines Act",
+      "declared_on": "2025-06-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256857-2025-06-18-472898_en.pdf",
+      "votes": [
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183050",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183244",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0102",
+      "reference": "2025/0102(COD)",
+      "title": "Critical Medicines Act",
+      "declared_on": "2025-06-24",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256857-2025-06-24-473216_en.pdf",
+      "votes": [
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183050",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183244",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2132",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-25",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256857-2026-03-25-544692_en.pdf",
+      "votes": []
+    }
+  ]
 }

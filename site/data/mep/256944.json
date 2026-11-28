@@ -106,6 +106,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEUHOFF\nFirst name Hans\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: I participate in writing a report\nConflict of interest\nI am not aware of havin",
@@ -118,7 +119,8 @@
       "title": "Declaration on awareness of conflicts of interest - Hans NEUHOFF - Shadow rapporteur for report - Committee on Foreign Affairs - 10-12-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2025/2022",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEUHOFF\nFirst name Hans\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Report on the 2023 - 2024 Commission Reports on Serbia\nConflict of interest\nI ",
@@ -131,7 +133,8 @@
       "title": "Declaration on awareness of conflicts of interest - Hans NEUHOFF - Shadow rapporteur for report - Committee on Foreign Affairs - 12-02-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2025/2024",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEUHOFF\nFirst name Hans\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Report on 2023-2024 Commission Reports on Georgia\nConflict of interest\nI am no",
@@ -145,6 +148,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2090",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2090"
       ],
@@ -160,6 +164,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2088",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2088"
       ],
@@ -175,6 +180,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2119",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2119"
       ],
@@ -190,6 +196,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2088",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2088"
       ],
@@ -205,6 +212,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2144",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2144"
       ],
@@ -220,6 +228,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2257",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2257"
       ],
@@ -235,6 +244,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/2060",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2060"
       ],
@@ -260,5 +270,212 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256944",
     "parltrack": "https://parltrack.eu/meps/256944"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/970eaad7-6b59-41df-a115-566eaed9dd1b_1721085705942.pdf",
+    "declared_on": "2024-06-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Professor Psychologie Musiktheorie Kunsthochschule Köln",
+          "source_line": "1. Professor Psychologie Musiktheorie 8700 EUR monatlich Kunsthochschule Köln",
+          "amount": 8700.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Beisitzer Landesvorstand AfD NRW",
+          "source_line": "2. Beisitzer Landesvorstand AfD NRW X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Beisitzer Landesvorstand AfD NRW",
+          "source_line": "1. Beisitzer Landesvorstand AfD NRW X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/998f9e78-1d48-420e-ac17-0aa439493333_1764061921021.pdf",
+        "attended_from": "2025-11-13",
+        "attended_to": "2025-11-16",
+        "declared_on": "2025-11-24",
+        "attendance_source_line": "13/11/2025 - 16/11/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/e12a75ab-3937-4028-b785-36704ac0e63f_1764061921712.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2090",
+      "reference": "2025/2090(INI)",
+      "title": "Military mobility",
+      "declared_on": "2025-05-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2025-05-14-462407_en.pdf",
+      "votes": [
+        {
+          "date": "2025-12-17",
+          "title": "Military Mobility",
+          "url": "https://howtheyvote.eu/votes/182511",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2022",
+      "reference": "2025/2022(INI)",
+      "title": "2023 and 2024 Commission reports on Serbia",
+      "declared_on": "2024-12-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2024-12-10-422976_en.pdf",
+      "votes": [
+        {
+          "date": "2025-05-07",
+          "title": "2023 and 2024 reports on Serbia",
+          "url": "https://howtheyvote.eu/votes/175563",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2088",
+      "reference": "2025/2088(INI)",
+      "title": "Drones and new systems of warfare – the EU‘s need to adapt to be fit for today‘s security challenges",
+      "declared_on": "2025-05-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2025-05-14-462408_en.pdf",
+      "votes": [
+        {
+          "date": "2026-01-22",
+          "title": "Drones and new systems of warfare – the EU’s need to adapt to be fit for today’s security challenges",
+          "url": "https://howtheyvote.eu/votes/183021",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2088",
+      "reference": "2025/2088(INI)",
+      "title": "Drones and new systems of warfare – the EU‘s need to adapt to be fit for today‘s security challenges",
+      "declared_on": "2025-09-04",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2025-09-04-489721_en.pdf",
+      "votes": [
+        {
+          "date": "2026-01-22",
+          "title": "Drones and new systems of warfare – the EU’s need to adapt to be fit for today’s security challenges",
+          "url": "https://howtheyvote.eu/votes/183021",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2119",
+      "reference": "2025/2119(INI)",
+      "title": "EU strategic defence and security partnerships",
+      "declared_on": "2025-09-04",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2025-09-04-489718_en.pdf",
+      "votes": [
+        {
+          "date": "2026-02-11",
+          "title": "EU strategic defence and security partnerships",
+          "url": "https://howtheyvote.eu/votes/184426",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2144",
+      "reference": "2025/2144(INI)",
+      "title": "Flagship European defence projects of common interest",
+      "declared_on": "2025-09-04",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2025-09-04-489832_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Flagship European defence projects of common interest",
+          "url": "https://howtheyvote.eu/votes/186092",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2024",
+      "reference": "2025/2024(INI)",
+      "title": "2023 and 2024 Commission reports on Georgia",
+      "declared_on": "2025-02-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2025-02-12-438419_en.pdf",
+      "votes": [
+        {
+          "date": "2025-07-09",
+          "title": "2023 and 2024 reports on Georgia",
+          "url": "https://howtheyvote.eu/votes/177786",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/2060",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2026-05-19-558932_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2257",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-06",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256944-2026-02-06-532108_en.pdf",
+      "votes": []
+    }
+  ]
 }

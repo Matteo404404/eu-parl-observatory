@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ASENS LLODRÀ\nFirst name Jaume\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a regulation of the European Parl",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ASENS LLODRÀ\nFirst name Jaume\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Detailed arrangements for the exer",
@@ -113,6 +115,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ASENS LLODRÀ\nFirst name Jaume\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: I am a Member of the Delegation for relations with Palestine\nConflict of interest\nI am not aware of having a conflict of interest in relation to my",
@@ -126,6 +129,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2078",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2078"
       ],
@@ -141,6 +145,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0101",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0101"
       ],
@@ -156,6 +161,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0145",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0145"
       ],
@@ -171,6 +177,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0255",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0255"
       ],
@@ -186,6 +193,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2239",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2239"
       ],
@@ -211,5 +219,123 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257015",
     "parltrack": "https://parltrack.eu/meps/257015"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/d845bb07-a3ce-47ad-8759-f2b2902092d0_1721896800325.pdf",
+    "declared_on": "2024-07-15",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Diputado Congreso",
+          "source_line": "1. Diputado Congreso 51172 EUR Anual",
+          "amount": 51172.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0101",
+      "reference": "2025/0101(COD)",
+      "title": "Establishment of a list of safe countries of origin at Union level",
+      "declared_on": "2025-09-05",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257015-2025-09-05-490149_en.pdf",
+      "votes": [
+        {
+          "date": "2025-12-17",
+          "title": "Establishment of a list of safe countries of origin at Union level",
+          "url": "https://howtheyvote.eu/votes/182895",
+          "position": "DID_NOT_VOTE"
+        },
+        {
+          "date": "2026-02-10",
+          "title": "Establishment of a list of safe countries of origin at Union level",
+          "url": "https://howtheyvote.eu/votes/184172",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0255",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-13",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257015-2026-01-13-524001_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2239",
+      "reference": "2025/2239(INI)",
+      "title": "The Commission’s 2025 Rule of Law report",
+      "declared_on": "2026-01-26",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257015-2026-01-26-528027_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "The Commission’s 2025 Rule of Law report",
+          "url": "https://howtheyvote.eu/votes/190564",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/2078",
+      "reference": "2024/2078(INI)",
+      "title": "The Commission’s 2024 Rule of Law report",
+      "declared_on": "2025-01-30",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257015-2025-01-30-434485_en.pdf",
+      "votes": [
+        {
+          "date": "2025-06-18",
+          "title": "The Commission’s 2024 Rule of Law report",
+          "url": "https://howtheyvote.eu/votes/177229",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0145",
+      "reference": "2025/0145(NLE)",
+      "title": "EU–Norway Agreement on transfer of passenger name record (PNR) data for the prevention, detection, investigation and prosecution of terrorist offences and serious crime",
+      "declared_on": "2026-01-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257015-2026-01-12-523641_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "EU-Norway Agreement on transfer of passenger name record (PNR) data for the prevention, detection, investigation and prosecution of terrorist offences and serious crime",
+          "url": "https://howtheyvote.eu/votes/190098",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    }
+  ]
 }

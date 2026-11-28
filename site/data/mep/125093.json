@@ -76,6 +76,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PAPADAKIS\nFirst name Kostas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: EP Delegation to the Inter-Parliamentary Conference for the Common Forei",
@@ -99,5 +100,38 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/125093",
     "parltrack": "https://parltrack.eu/meps/125093"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/21db2f52-2de9-4bce-bc24-a0fd4c9529b0_1719313247833.pdf",
+    "declared_on": "2024-06-25",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Μέλος του Ευρωπαϊκού Κοινοβουλίου Δημόσια Μηνιαίως πληροφορία",
+          "source_line": "1. Μέλος του Ευρωπαϊκού Κοινοβουλίου Δημόσια Μηνιαίως πληροφορία",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

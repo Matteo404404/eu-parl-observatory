@@ -106,6 +106,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname BLOSS\nVorname Michael\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: Delegation to the UN Climate Conference in Baku\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen P",
@@ -118,7 +119,8 @@
       "title": "Declaration on awareness of conflicts of interest - Michael BLOSS - Shadow rapporteur for report - Committee on Industry, Research and Energy - 28-11-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/0148",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname BLOSS\nVorname Michael\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ITRE - Ausschuss für Industrie, Forschung und Energie\nParlamentarisches Verfahren: Agreement on the interpretation and application of",
@@ -132,6 +134,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0524",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0524"
       ],
@@ -147,6 +150,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0162",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0162"
       ],
@@ -161,7 +165,8 @@
       "title": "Declaration on awareness of conflicts of interest - Michael BLOSS - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - - 23-01-2026",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
-      "procedure": null,
+      "procedure": "2025/0571",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BLOSS\nFirst name Michael\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal fo",
@@ -175,6 +180,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0399",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0399"
       ],
@@ -190,6 +196,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0400",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0400"
       ],
@@ -205,6 +212,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0420",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0420"
       ],
@@ -220,6 +228,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0422",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0422"
       ],
@@ -235,6 +244,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BLOSS\nFirst name Michael\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: D-CN - Delegation for relations with the People's Republic of\nChina\nparliamentary procedure or negotiations: EU-China Interparliamenta",
@@ -248,6 +258,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0420",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0420"
       ],
@@ -263,6 +274,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0085",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0085"
       ],
@@ -288,5 +300,195 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197449",
     "parltrack": "https://parltrack.eu/meps/197449"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/4e6bc4d5-1c4a-494c-bb52-031453fc8b0e_1719837647669.pdf",
+    "declared_on": "2024-07-01",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments Allgemein monatlich zugängliche Information",
+          "source_line": "1. Mitglied des Europäischen Parlaments Allgemein monatlich zugängliche Information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied im Landesvorstand von Bündnis 90/ Die Grünen Baden-Württemberg",
+          "source_line": "2. Mitglied im Landesvorstand von Bündnis 90/ X Die Grünen Baden-Württemberg",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Mitglied im Landesvorstand von Bündnis 90/ Die Grünen Baden-Württemberg",
+          "source_line": "1. Mitglied im Landesvorstand von Bündnis 90/ X Die Grünen Baden-Württemberg",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0571",
+      "reference": "2025/0571R(APP)",
+      "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
+      "declared_on": "2026-01-23",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2026-01-23-527609_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
+          "url": "https://howtheyvote.eu/votes/190026",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0524",
+      "reference": "2025/0524(COD)",
+      "title": "Framework for achieving climate neutrality",
+      "declared_on": "2025-08-27",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2025-08-27-484980_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Framework for achieving climate neutrality",
+          "url": "https://howtheyvote.eu/votes/181375",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-13",
+          "title": "Framework for achieving climate neutrality",
+          "url": "https://howtheyvote.eu/votes/181393",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2026-02-10",
+          "title": "Framework for achieving climate neutrality",
+          "url": "https://howtheyvote.eu/votes/184178",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-02-10",
+          "title": "Framework for achieving climate neutrality",
+          "url": "https://howtheyvote.eu/votes/184394",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0400",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2026-03-19-542987_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0162",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-23",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2025-10-23-501523_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0420",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2026-03-19-542990_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0420",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-27",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2026-05-27-560346_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0422",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-19",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2026-03-19-542992_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0399",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2026-03-19-542985_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0148",
+      "reference": "2024/0148(COD)",
+      "title": "EU/Euratom Agreement on the interpretation and application of the Energy Charter Treaty: adoption by the Union",
+      "declared_on": "2024-11-28",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2024-11-28-418773_de.pdf",
+      "votes": [
+        {
+          "date": "2025-06-18",
+          "title": "Adoption by the Union of the Agreement on the interpretation and application of the Energy Charter Treaty",
+          "url": "https://howtheyvote.eu/votes/177061",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0085",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-03",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197449-2026-06-03-563889_en.pdf",
+      "votes": []
+    }
+  ]
 }

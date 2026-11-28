@@ -135,5 +135,63 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256954",
     "parltrack": "https://parltrack.eu/meps/256954"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/6ecf0a3e-3b95-4995-bc22-e60e3f3ed057_1721085621000.pdf",
+    "declared_on": "2024-06-24",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Δικηγόρος στην Ανώνυμη Εταιρεία Συμβούλων \"Φινέας\" (από Μάιο 2024)",
+          "source_line": "1. Δικηγόρος στην Ανώνυμη Εταιρεία 1250 EUR Μηνιαίως Συμβούλων \"Φινέας\" (από Μάιο 2024)",
+          "amount": 1250.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Δικηγόρος στη \"Δυαδική Ενημέρωση\" Ε.Ε. (από Μάιο 2024)",
+          "source_line": "2. Δικηγόρος στη \"Δυαδική Ενημέρωση\" Ε.Ε. 1000 EUR Μηνιαίως (από Μάιο 2024)",
+          "amount": 1000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Δικηγόρος - Ανώνυμη Εταιρεία Συμβούλων \"Φινέας\"",
+          "source_line": "1. Δικηγόρος - Ανώνυμη Εταιρεία Συμβούλων \"Φινέας\" 1250 EUR Μηνιαίως",
+          "amount": 1250.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Δικηγόρος - \"Δυαδική Ενημέρωση\" Ε.Ε.",
+          "source_line": "2. Δικηγόρος - \"Δυαδική Ενημέρωση\" Ε.Ε. 1000 EUR Μηνιαίως",
+          "amount": 1000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 27000,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

@@ -88,6 +88,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WALSH\nFirst name Maria\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a Council Directive on implementing the ",
@@ -101,6 +102,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WALSH\nFirst name Maria\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Ireland, 24-26 February 2025\nConflict of interest\nI am n",
@@ -114,6 +116,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2074",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2074"
       ],
@@ -129,6 +132,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2124",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2124"
       ],
@@ -144,6 +148,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2240",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2240"
       ],
@@ -159,6 +164,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -174,6 +180,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WALSH\nFirst name Maria\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nMission or delegation: FEMM Mission to NYC, USA - CSW 70\nConflict of interest\nI a",
@@ -187,6 +194,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0543",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0543"
       ],
@@ -202,6 +210,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -217,6 +226,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2026/2041",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2041"
       ],
@@ -242,5 +252,128 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197863",
     "parltrack": "https://parltrack.eu/meps/197863"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/c5846086-c280-4693-ad04-abf21f504722_1718701237281.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of the European Parliament Public information Monthly",
+          "source_line": "1. Member of the European Parliament Public information Monthly",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [
+        {
+          "text": "1. Transfer of family farm holding, of approx 50 acres prior to 35th birthday on June 11th 2022. I undertook the Teagasc Green Certificate from September 2019 to April 2021. I identify such as a representative working on behalf of young farmers in my constituency. No undue influence however as a young trained farmer, it is important to identify such interest.",
+          "source_line": "1. Transfer of family farm holding, of approx 50 acres prior to 35th birthday on June 11th 2022. I undertook the Teagasc Green Certificate from September 2019 to April 2021. I identify such as a representative working on behalf of young farmers in my constituency. No undue influence however as a young trained farmer, it is important to identify such interest."
+        }
+      ],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2026-01-16-525689_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-28",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2026-01-28-528702_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0543",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-28",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2026-01-28-528700_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2074",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2025-06-23-474028_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2124",
+      "reference": "2024/2124(INI)",
+      "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+      "declared_on": "2025-06-24",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2025-06-24-474587_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-30",
+          "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+          "url": "https://howtheyvote.eu/votes/190658",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2240",
+      "reference": "2025/2240(INI)",
+      "title": "Recommendation to the Council on EU priorities for the 70th session of the UN Commission on the Status of Women",
+      "declared_on": "2025-11-26",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2025-11-26-510968_en.pdf",
+      "votes": [
+        {
+          "date": "2026-02-12",
+          "title": "Recommendation to the Council on EU priorities for the 70th session of the UN Commission on the Status of Women",
+          "url": "https://howtheyvote.eu/votes/184379",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/2041",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-20",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197863-2026-05-20-559164_en.pdf",
+      "votes": []
+    }
+  ]
 }

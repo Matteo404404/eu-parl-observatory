@@ -94,6 +94,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ROTH NEVEĎALOVÁ\nFirst name Katarína\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Slovakia, 26-28 May 2026\nConflict of intere",
@@ -117,5 +118,93 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/96653",
     "parltrack": "https://parltrack.eu/meps/96653"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/e34a0d1e-b552-41bd-a438-dcc70f460cfe_1718790038575.pdf",
+    "declared_on": "2024-06-19",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "networking a twinning expert - Slovak Business Agency",
+          "source_line": "1. networking a twinning expert - Slovak 2000 EUR mesačne Business Agency",
+          "amount": 2000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "SMER - sociálna demokracia - vedúca Medzinárodného oddelenia",
+          "source_line": "2. SMER - sociálna demokracia - vedúca 300 EUR mesačne Medzinárodného oddelenia",
+          "amount": 300.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "viceprezidentka - Strana európskych socialistov",
+          "source_line": "3. viceprezidentka - Strana európskych X socialistov",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "viceprezidentka - Socialistická internacionála",
+          "source_line": "4. viceprezidentka - Socialistická internacionála X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "viceprezidentka - Socialistická internacionála",
+          "source_line": "1. viceprezidentka - Socialistická internacionála X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. materiálna: pouzivanie kancelarie a mobilneho telefonu (*) Podporu poskytol/-a SMER - socialna demokracia",
+          "source_line": "1. materiálna: pouzivanie kancelarie a mobilneho telefonu (*) Podporu poskytol/-a SMER - socialna demokracia"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/46c0448b-689b-461e-b392-7bf70c2906d2_1736778031963.pdf",
+        "attended_from": "2024-11-19",
+        "attended_to": "2024-11-20",
+        "declared_on": "2024-11-26",
+        "attendance_source_line": "19/11/2024 - 20/11/2024",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/eb5248be-a199-4d47-924b-3903d51b84e3_1736778032083.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": []
 }

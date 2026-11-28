@@ -70,6 +70,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HANSEN\nFirst name Christophe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DAND - Delegation for relations with the countries of the\nAndean Community\nConflict of interest\nI am not aware of having a conflict of interest in",
@@ -93,5 +94,110 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/193419",
     "parltrack": "https://parltrack.eu/meps/193419"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/bb6e1c28-a06f-4ac2-9966-e3a41960ec28_1718271608609.pdf",
+    "declared_on": "2024-06-13",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of the European Parliament Public Information Monthly (2019-10/2023)",
+          "source_line": "1. Member of the European Parliament Public Information Monthly (2019-10/2023)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Member of the Chambre des Députés du Luxembourg (10/2023-07/2024)",
+          "source_line": "2. Member of the Chambre des Députés du 10729 EUR Monthly Luxembourg (10/2023-07/2024)",
+          "amount": 10729.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Secretary General of the CSV Luxembourg",
+          "source_line": "3. Secretary General of the CSV Luxembourg X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "President of the Union des Sociétés Avicole du Grand-Duché du Luxembourg (USAL)",
+          "source_line": "4. President of the Union des Sociétés Avicole 400 EUR Yearly du Grand-Duché du Luxembourg (USAL)",
+          "amount": 400.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Vice-President Coopération Société Cooperative (Wiltz)",
+          "source_line": "5. Vice-President Coopération Société X Cooperative (Wiltz)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "President of the Union des Sociétés Avicole du Grand-Duché du Luxembourg (USAL)",
+          "source_line": "1. President of the Union des Sociétés Avicole 400 EUR Yearly du Grand-Duché du Luxembourg (USAL)",
+          "amount": 400.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Vice-President Coopération Société Cooperative (Wiltz)",
+          "source_line": "2. Vice-President Coopération Société X Cooperative (Wiltz)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 400,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/75c56af1-99cf-4669-92bc-41a39036e2fb_1736778021437.pdf",
+        "attended_from": "2024-11-08",
+        "attended_to": "2024-11-09",
+        "declared_on": "2024-11-24",
+        "attendance_source_line": "08/11/2024 - 09/11/2024",
+        "third_parties": [
+          {
+            "register_id": "510151427278-94",
+            "name": "Konrad-Adenauer-Stiftung",
+            "source_line": "KAS, 510151427278-94"
+          }
+        ]
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/c1a53575-a4be-496b-8068-5b9ebc8f0b66_1736778021597.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": []
 }

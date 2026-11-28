@@ -124,7 +124,8 @@
       "title": "Declaration on awareness of conflicts of interest - Nadine MORANO - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 08-10-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2018/0329",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom MORANO\nPrénom Nadine\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: LIBE - Commission des libertés civiles, de la justice et\ndes affaires intérieures\nprocédure parlementaire: 2018/0329 (COD)\nConf",
@@ -148,5 +149,82 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/72779",
     "parltrack": "https://parltrack.eu/meps/72779"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/f4161a38-019d-47a4-a4bf-c893af05a4eb_1719247212649.pdf",
+    "declared_on": "2024-06-24",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Députée européenne information Mensuelle publique",
+          "source_line": "1. Députée européenne information Mensuelle publique",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Présidente du Rassemblement pour le Peuple de France",
+          "source_line": "2. Présidente du Rassemblement pour le Peuple X de France",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Présidente Les Républicains 54 Vice- Présidente Les Républicains Présidente Rassemblement Pour le Peuple de France",
+          "source_line": "3. Présidente Les Républicains 54 Vice- X Présidente Les Républicains Présidente Rassemblement Pour le Peuple de France",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Présidente du Rassemblement pour le Peuple de France",
+          "source_line": "1. Présidente du Rassemblement pour le Peuple X de France",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Présidente Les Républicains 54 Vice- Présidente Les Républicains Présidente Rassemblement Pour le Peuple de France",
+          "source_line": "2. Présidente Les Républicains 54 Vice- X Présidente Les Républicains Présidente Rassemblement Pour le Peuple de France",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2018/0329",
+      "reference": null,
+      "title": null,
+      "declared_on": "2024-10-08",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-72779-2024-10-08-404958_fr.pdf",
+      "votes": []
+    }
+  ]
 }

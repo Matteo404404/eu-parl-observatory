@@ -127,6 +127,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BOTENGA\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: AFET report on the \"Implementation of the common foreign and\nsecurity policy -",
@@ -139,7 +140,8 @@
       "title": "Declaration on awareness of conflicts of interest - Marc BOTENGA - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 17-10-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2023/0288",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BOTENGA\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Labour Market Statistics for Businesses file\nConflict of interes",
@@ -152,7 +154,8 @@
       "title": "Declaration on awareness of conflicts of interest - Marc BOTENGA - Shadow rapporteur for report - Committee on Industry, Research and Energy - 05-02-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/0061",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BOTENGA\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: European Defence Industry Programme and a framework of\nmeasures ",
@@ -166,6 +169,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/0061",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0061"
       ],
@@ -181,6 +185,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/2053",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2053"
       ],
@@ -196,6 +201,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2084"
       ],
@@ -211,6 +217,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0085",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0085"
       ],
@@ -226,6 +233,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0084"
       ],
@@ -241,6 +249,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2084"
       ],
@@ -256,6 +265,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2119",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2119"
       ],
@@ -271,6 +281,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2164",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2164"
       ],
@@ -286,6 +297,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2168",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2168"
       ],
@@ -301,6 +313,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2143",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2143"
       ],
@@ -316,6 +329,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2142",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2142"
       ],
@@ -331,6 +345,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0176",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0176"
       ],
@@ -346,6 +361,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0172",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0172"
       ],
@@ -361,6 +377,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2144",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2144"
       ],
@@ -376,6 +393,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0555",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0555"
       ],
@@ -391,6 +409,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0543",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0543"
       ],
@@ -406,6 +425,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -421,6 +441,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0011",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0011"
       ],
@@ -436,6 +457,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0012",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0012"
       ],
@@ -451,6 +473,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0240",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0240"
       ],
@@ -466,6 +489,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/2024",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2024"
       ],
@@ -481,6 +505,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BOTENGA\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: AFET Standing rapporteur/ shadow rapporteurs - Canada\nConflict of interest\nI a",
@@ -494,6 +519,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0078",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0078"
       ],
@@ -509,6 +535,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0078",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0078"
       ],
@@ -534,5 +561,420 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/187917",
     "parltrack": "https://parltrack.eu/meps/187917"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/a54802aa-cb6c-4bf4-8c11-b82977a48d86_1718617223931.pdf",
+    "declared_on": "2024-06-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Député européen information Mensuelle publique",
+          "source_line": "1. Député européen information Mensuelle publique",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Fondateur associé, CVBA De Toekomstbouwers",
+          "source_line": "2. Fondateur associé, CVBA De X Toekomstbouwers",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Président du Conseil d'Administration, Viva Salud asbl",
+          "source_line": "3. Président du Conseil d'Administration, Viva X Salud asbl",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Président du Conseil d'Administration, Viva Salud asbl",
+          "source_line": "1. Président du Conseil d'Administration, Viva X Salud asbl",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Fondateur associé, CVBA De Toekomstbouwers",
+          "source_line": "2. Fondateur associé, CVBA De X Toekomstbouwers",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Fondateur X associé, CVBA De Toekomstbouwers",
+          "source_line": "1. Fondateur X associé, CVBA De Toekomstbouwers",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0085",
+      "reference": "2025/0085(COD)",
+      "title": "European Social Fund (ESF+): specific measures to address strategic challenges",
+      "declared_on": "2025-05-21",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-05-21-464468_en.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "European Social Fund (ESF+): specific measures to address strategic challenges",
+          "url": "https://howtheyvote.eu/votes/178702",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2143",
+      "reference": "2025/2143(INI)",
+      "title": "Tackling barriers to the single market for defence",
+      "declared_on": "2025-09-29",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-09-29-495920_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Tackling barriers to the single market for defence",
+          "url": "https://howtheyvote.eu/votes/186401",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0240",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-17",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2026-03-17-542501_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0084",
+      "reference": "2025/0084(COD)",
+      "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+      "declared_on": "2025-06-04",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-06-04-468516_en.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+          "url": "https://howtheyvote.eu/votes/178767",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-10",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2026-03-10-540434_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0061",
+      "reference": "2024/0061(COD)",
+      "title": "European Defence Industry Programme and framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+      "declared_on": "2025-02-05",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-02-05-436402_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-25",
+          "title": "European Defence Industry Programme and a framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+          "url": "https://howtheyvote.eu/votes/181587",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-11-25",
+          "title": "European Defence Industry Programme and a framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+          "url": "https://howtheyvote.eu/votes/181879",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/0061",
+      "reference": "2024/0061(COD)",
+      "title": "European Defence Industry Programme and framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+      "declared_on": "2025-04-09",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-04-09-454949_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-25",
+          "title": "European Defence Industry Programme and a framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+          "url": "https://howtheyvote.eu/votes/181587",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-11-25",
+          "title": "European Defence Industry Programme and a framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
+          "url": "https://howtheyvote.eu/votes/181879",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2084",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-05-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-05-19-463884_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2084",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-07-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-07-14-481238_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2164",
+      "reference": "2025/2164(INI)",
+      "title": "Implementation of the common foreign and security policy – annual report 2025",
+      "declared_on": "2025-09-22",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-09-22-494008_en.pdf",
+      "votes": [
+        {
+          "date": "2026-01-21",
+          "title": "Implementation of the common foreign and security policy – annual report 2025",
+          "url": "https://howtheyvote.eu/votes/183397",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0543",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-26",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2026-01-26-528164_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0555",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-11-19-509268_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2053",
+      "reference": "2024/2053(INI)",
+      "title": "Financial activities of the European Investment Bank – annual report 2024",
+      "declared_on": "2025-05-13",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-05-13-461905_en.pdf",
+      "votes": [
+        {
+          "date": "2025-07-08",
+          "title": "Financial activities of the European Investment Bank – annual report 2024",
+          "url": "https://howtheyvote.eu/votes/177664",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2168",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-09-22",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-09-22-494010_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2142",
+      "reference": "2025/2142(INI)",
+      "title": "European Defence Readiness 2030: assessment of needs",
+      "declared_on": "2025-09-29",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-09-29-495921_en.pdf",
+      "votes": [
+        {
+          "date": "2025-12-17",
+          "title": "European Defence Readiness 2030: assessment of needs",
+          "url": "https://howtheyvote.eu/votes/182510",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0172",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-10-09-498270_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/0012",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2026-03-10-540436_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/0011",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2026-03-10-540435_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0288",
+      "reference": "2023/0288(COD)",
+      "title": "Labour market statistics on businesses",
+      "declared_on": "2024-10-17",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2024-10-17-407837_en.pdf",
+      "votes": [
+        {
+          "date": "2024-04-24",
+          "title": "European Union labour market statistics on businesses",
+          "url": "https://howtheyvote.eu/votes/168320",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0176",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-01",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-10-01-496616_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/2024",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2026-03-23-543360_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2119",
+      "reference": "2025/2119(INI)",
+      "title": "EU strategic defence and security partnerships",
+      "declared_on": "2025-08-25",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-08-25-487657_en.pdf",
+      "votes": [
+        {
+          "date": "2026-02-11",
+          "title": "EU strategic defence and security partnerships",
+          "url": "https://howtheyvote.eu/votes/184426",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0078",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-07",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2026-05-07-556026_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/0078",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2026-05-19-558961_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2144",
+      "reference": "2025/2144(INI)",
+      "title": "Flagship European defence projects of common interest",
+      "declared_on": "2025-10-20",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-187917-2025-10-20-498396_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Flagship European defence projects of common interest",
+          "url": "https://howtheyvote.eu/votes/186092",
+          "position": "AGAINST"
+        }
+      ]
+    }
+  ]
 }

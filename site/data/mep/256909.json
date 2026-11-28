@@ -125,6 +125,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0163",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0163"
       ],
@@ -140,6 +141,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KRIŠTOPANS\nFirst name Vilis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Amending Regulations (EC) No 261/2004, (EC) No 1107/2006,\n(EU) No 11",
@@ -152,7 +154,8 @@
       "title": "Declaration on awareness of conflicts of interest - Vilis KRIŠTOPANS - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 13-11-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2023/0447",
+      "procedure_method": "title_exact",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KRIŠTOPANS\nFirst name Vilis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Welfare of dogs and cats and their traceability\nConflict",
@@ -166,6 +169,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0447",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0447"
       ],
@@ -181,6 +185,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0437",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0437"
       ],
@@ -196,6 +201,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0163",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0163"
       ],
@@ -211,6 +217,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2013/0072",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2013-0072"
       ],
@@ -236,5 +243,188 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256909",
     "parltrack": "https://parltrack.eu/meps/256909"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/408d0ac4-b295-42e1-86e8-9285a49d5397_1721227200301.pdf",
+    "declared_on": "2024-07-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Saeimas deputāts",
+          "source_line": "1. Saeimas deputāts 62917 EUR Reizi gadā",
+          "amount": 62917.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Valdes loceklis, 2022. gada 15.11 amats atstāts Sabiedrība ar ierobežotu atbildību \"Upes- Plostiņi\"",
+          "source_line": "2. Valdes loceklis, 2022. gada 15.11 amats X atstāts Sabiedrība ar ierobežotu atbildību \"Upes- Plostiņi\"",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Valdes loceklis, 16.11.22 amats atstāts Sabiedrība ar ierobežotu atbildību \"Krievupes golfa klubs\"",
+          "source_line": "3. Valdes loceklis, 16.11.22 amats atstāts X Sabiedrība ar ierobežotu atbildību \"Krievupes golfa klubs\"",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Valdes loceklis LATVIJA PIRMAJĀ VIETĀ",
+          "source_line": "4. Valdes loceklis LATVIJA PIRMAJĀ VIETĀ X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Prezidents \"Sudrabkalni\"",
+          "source_line": "5. Prezidents \"Sudrabkalni\" X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Valdes loceklis LATVIJA PIRMAJĀ VIETĀ",
+          "source_line": "1. Valdes loceklis LATVIJA PIRMAJĀ VIETĀ X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Prezidents \"Sudrabkalni\"",
+          "source_line": "2. Prezidents \"Sudrabkalni\" X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2013/0072",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-05",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2025-06-05-470138_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0163",
+      "reference": "2023/0163(COD)",
+      "title": "European Maritime Safety Agency",
+      "declared_on": "2024-10-07",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2024-10-07-404629_en.pdf",
+      "votes": [
+        {
+          "date": "2024-03-12",
+          "title": "European Maritime Safety Agency and repealing Regulation (EC) No 1406/2002",
+          "url": "https://howtheyvote.eu/votes/166146",
+          "position": null
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0163",
+      "reference": "2023/0163(COD)",
+      "title": "European Maritime Safety Agency",
+      "declared_on": "2025-04-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2025-04-29-459530_en.pdf",
+      "votes": [
+        {
+          "date": "2024-03-12",
+          "title": "European Maritime Safety Agency and repealing Regulation (EC) No 1406/2002",
+          "url": "https://howtheyvote.eu/votes/166146",
+          "position": null
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0437",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-04-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2025-04-29-459527_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0447",
+      "reference": "2023/0447(COD)",
+      "title": "Welfare of dogs and cats and their traceability",
+      "declared_on": "2024-11-13",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2024-11-13-414643_en.pdf",
+      "votes": [
+        {
+          "date": "2025-06-19",
+          "title": "Welfare of dogs and cats and their traceability",
+          "url": "https://howtheyvote.eu/votes/177408",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2026-04-28",
+          "title": "Welfare of dogs and cats and their traceability",
+          "url": "https://howtheyvote.eu/votes/189922",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0447",
+      "reference": "2023/0447(COD)",
+      "title": "Welfare of dogs and cats and their traceability",
+      "declared_on": "2025-04-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256909-2025-04-29-459526_en.pdf",
+      "votes": [
+        {
+          "date": "2025-06-19",
+          "title": "Welfare of dogs and cats and their traceability",
+          "url": "https://howtheyvote.eu/votes/177408",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2026-04-28",
+          "title": "Welfare of dogs and cats and their traceability",
+          "url": "https://howtheyvote.eu/votes/189922",
+          "position": "ABSTENTION"
+        }
+      ]
+    }
+  ]
 }

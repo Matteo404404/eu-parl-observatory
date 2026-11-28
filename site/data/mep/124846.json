@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "president vice",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICIERNO\nCognome Pina\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nVicepresidente\nConflitti di interessi\nNon sono a conoscenza di un conflitto di interessi in relazione alle mie responsabilità in quanto titolare di una\ncarica o in connessione alla relazione, al parer",
@@ -130,5 +131,55 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124846",
     "parltrack": "https://parltrack.eu/meps/124846"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/f401e32a-dea8-47b1-837f-aa0cd431699a_1719244813018.pdf",
+    "declared_on": "2024-06-24",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Deputata al Parlamento Europeo Informazione Mensile Pubblica",
+          "source_line": "1. Deputata al Parlamento Europeo Informazione Mensile Pubblica",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Socia fondatrice della società senza scopo di lucro \"REA Reagire alla violenza\", con sede a Milano, Italia. L'associazione e' costituita per il perseguimento senza scopo di lucro di finalita' civiche, solidaristiche e di utilita' sociale mediante lo svolgimento, in via esclusiva o principale, di attivita' di interesse generale. L'Associazione svolge pa propria attivita' nei settori riguardanti la prevenzione della violenza contro le donne e i minori, attraverso l'attivazione di servizi e progetti volti al contrasto della violenza di genere in tutte le sue forme, in rete con altre istituzioni o associazioni presenti sul territorio nazionale e internazional",
+          "source_line": "2. Socia fondatrice della società senza scopo X di lucro \"REA Reagire alla violenza\", con sede a Milano, Italia. L'associazione e' costituita per il perseguimento senza scopo di lucro di finalita' civiche, solidaristiche e di utilita' sociale mediante lo svolgimento, in via esclusiva o principale, di attivita' di interesse generale. L'Associazione svolge pa propria attivita' nei settori riguardanti la prevenzione della violenza contro le donne e i minori, attraverso l'attivazione di servizi e progetti volti al contrasto della violenza di genere in tutte le sue forme, in rete con altre istituzioni o associazioni presenti sul territorio nazionale e internazional",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Socia fondatrice della società senza scopo di lucro \"REA Reagire alla violenza\", con sede a Milano, Italia. L'associazione e' costituita per il perseguimento senza scopo di lucro di finalita' civiche, solidaristiche e di utilita' sociale mediante lo svolgimento, in via esclusiva o principale, di attivita' di interesse generale. L'Associazione svolge pa propria attivita' nei settori riguardanti la prevenzione della violenza contro le donne e i minori, attraverso l'attivazione di servizi e progetti volti al contrasto della violenza di genere in tutte le sue forme, in rete con altre istituzioni o associazioni presenti sul territorio nazionale e internazionale.",
+          "source_line": "1. Socia fondatrice della società senza scopo X di lucro \"REA Reagire alla violenza\", con sede a Milano, Italia. L'associazione e' costituita per il perseguimento senza scopo di lucro di finalita' civiche, solidaristiche e di utilita' sociale mediante lo svolgimento, in via esclusiva o principale, di attivita' di interesse generale. L'Associazione svolge pa propria attivita' nei settori riguardanti la prevenzione della violenza contro le donne e i minori, attraverso l'attivazione di servizi e progetti volti al contrasto della violenza di genere in tutte le sue forme, in rete con altre istituzioni o associazioni presenti sul territorio nazionale e internazionale.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

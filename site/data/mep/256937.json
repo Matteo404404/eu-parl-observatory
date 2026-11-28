@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname COSTANZO\nFirst name Vivien\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: Marseille TRAN Delegation\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder or ",
@@ -120,6 +121,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname COSTANZO\nFirst name Vivien\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Combined Transport Directive\nConflict of interest\nI am not aware of h",
@@ -133,6 +135,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/0290",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0290"
       ],
@@ -148,6 +151,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname COSTANZO\nVorname Vivien\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmerin an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: EMPL - Ausschuss für Beschäftigung und soziale\nAngelegenheiten\nDienstreise oder Delegation: Reise einer Delegat",
@@ -161,6 +165,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0359",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0359"
       ],
@@ -176,6 +181,7 @@
       "awareness_of_conflict": false,
       "role": "member negotiation interinstitutional",
       "procedure": "2013/0072",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2013-0072"
       ],
@@ -191,6 +197,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0424",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0424"
       ],
@@ -206,6 +213,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0422",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0422"
       ],
@@ -221,6 +229,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0420",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0420"
       ],
@@ -246,5 +255,138 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256937",
     "parltrack": "https://parltrack.eu/meps/256937"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/c2189dd1-75dc-44b2-a434-aaab849b2875_1721143200596.pdf",
+    "declared_on": "2024-07-16",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitarbeiterin im Deutschen Bundestag",
+          "source_line": "1. Mitarbeiterin im Deutschen Bundestag 67000 EUR jährlich",
+          "amount": 67000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Mitarbeiterin im Regierungspräsidium Kassel (09/2022-06/2023)",
+          "source_line": "2. Mitarbeiterin im Regierungspräsidium Kassel 1500 EUR monatlich (09/2022-06/2023)",
+          "amount": 1500.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Gründerin und Koordinatorin von EuropeTalks",
+          "source_line": "3. Gründerin und Koordinatorin von X EuropeTalks",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Gründerin und Koordinatorin von EuropeTalks",
+          "source_line": "1. Gründerin und Koordinatorin von X EuropeTalks",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2013/0072",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-13",
+      "role": "member negotiation interinstitutional",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-02-13-533899_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0420",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-10",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-04-10-548338_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0422",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-03-18-542827_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0290",
+      "reference": "2024/0290(NLE)",
+      "title": "Amending EU/Ukraine Agreement on the carriage of freight by road",
+      "declared_on": "2025-03-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2025-03-19-446651_de.pdf",
+      "votes": [
+        {
+          "date": "2025-06-17",
+          "title": "Agreement between the European Union and Ukraine amending the Agreement between the European Union and Ukraine on the carriage of freight by road of 29 June 2022",
+          "url": "https://howtheyvote.eu/votes/177335",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0359",
+      "reference": "2025/0359(COD)",
+      "title": "Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)",
+      "declared_on": "2026-01-21",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-01-21-527175_de.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)",
+          "url": "https://howtheyvote.eu/votes/189384",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0424",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256937-2026-03-18-527173_de.pdf",
+      "votes": []
+    }
+  ]
 }

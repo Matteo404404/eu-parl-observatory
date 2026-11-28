@@ -143,7 +143,8 @@
       "title": "Declaration on awareness of conflicts of interest - Ciaran MULLOOLY - Shadow rapporteur for report - Committee on Regional Development - 04-11-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/2077",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MULLOOLY\nFirst name Ciaran\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: REGI Opinion on The European Social Fund Plus post-2027\nConflict of in",
@@ -157,6 +158,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MULLOOLY\nFirst name Ciaran\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: REGI own initiative report on Just Transition\nConflict of interest\nI am not a",
@@ -170,6 +172,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MULLOOLY\nFirst name Ciaran\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: HOUS - Special committee on the Housing Crisis in the\nEuropean Union\nConflict of interest\nI am not aware of having a conflict of interest in relation",
@@ -183,6 +186,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MULLOOLY\nFirst name Ciaran\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Ireland, 24-26 February 2025\nConflict of interest\nI ",
@@ -196,6 +200,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MULLOOLY\nFirst name Ciaran\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: HOUS - Special committee on the Housing Crisis in the\nEuropean Union\nMission or delegation: HOUS mission to Vienna - AUSTRIA\nConflic",
@@ -209,6 +214,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2089",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2089"
       ],
@@ -224,6 +230,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0261",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0261"
       ],
@@ -239,6 +246,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0239",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0239"
       ],
@@ -254,6 +262,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0241",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0241"
       ],
@@ -269,6 +278,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0417",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0417"
       ],
@@ -294,5 +304,177 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257298",
     "parltrack": "https://parltrack.eu/meps/257298"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/5918f3c3-6cd8-4ac5-acc6-a8cbabe027ef_1721085637516.pdf",
+    "declared_on": "2024-06-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Tourism activator for EUJTF",
+          "source_line": "1. Tourism activator for EUJTF 55000 EUR Yearly",
+          "amount": 55000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Director and company secretary of Lough Ree Access For All CLG",
+          "source_line": "2. Director and company secretary of Lough X Ree Access For All CLG",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Director Marconi LTD",
+          "source_line": "3. Director Marconi LTD X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Freelance Journalist income",
+          "source_line": "4. Freelance Journalist 5000 EUR Estimation of yearly income",
+          "amount": 5000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Social Inclusion Officer in Roscommon Integrated Development Company",
+          "source_line": "5. Social Inclusion Officer in Roscommon 38000 EUR Yearly Integrated Development Company",
+          "amount": 38000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Journalist - Freelance income",
+          "source_line": "1. Journalist - Freelance 5000 EUR Estimation of yearly income",
+          "amount": 5000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Director Marconi LTD",
+          "source_line": "1. Director Marconi LTD X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Director and company secretary of Lough Ree Access For All CLG",
+          "source_line": "2. Director and company secretary of Lough X Ree Access For All CLG",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 5000,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0239",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2026-01-16-525786_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0261",
+      "reference": "2025/0261(COD)",
+      "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+      "declared_on": "2025-11-10",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2025-11-10-505814_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+          "url": "https://howtheyvote.eu/votes/189333",
+          "position": "DID_NOT_VOTE"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+          "url": "https://howtheyvote.eu/votes/189581",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0241",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2026-01-16-525787_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2077",
+      "reference": "2024/2077(INI)",
+      "title": "The European Social Fund Plus post-2027",
+      "declared_on": "2024-11-04",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2024-11-04-411557_en.pdf",
+      "votes": [
+        {
+          "date": "2025-03-11",
+          "title": "European Social Fund Plus post-2027",
+          "url": "https://howtheyvote.eu/votes/172158",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0417",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2026-02-11-533324_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2089",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-07-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257298-2025-07-10-480170_en.pdf",
+      "votes": []
+    }
+  ]
 }

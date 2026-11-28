@@ -78,5 +78,55 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257042",
     "parltrack": "https://parltrack.eu/meps/257042"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/58f2ddac-5424-4946-8abd-22041e0fdf04_1721085628877.pdf",
+    "declared_on": "2024-07-02",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Posel na Sejm RP (2011-2024) i Minister MSWiA (13.12.2023 -13.05.2024) około 182 000 PLN (uposazenie poselskie + około 48 000 PLN dieta parlamentarna) oraz około 10 000 PLN (uposazenie z MSWiA) 2022 rocznie około 193 000 PLN (uposazenie poselskie + około 46 000 PLN dieta parlamentarna) 2021 rocznie około 150 000 PLN (uposazenie poselskie + około 38 000 PLN dieta parlamentarna)",
+          "source_line": "1. Posel na Sejm RP (2011-2024) i Minister 240000 PLN 2023 rocznie MSWiA (13.12.2023 -13.05.2024) około 182 000 PLN (uposazenie poselskie + około 48 000 PLN dieta parlamentarna) oraz około 10 000 PLN (uposazenie z MSWiA) 2022 rocznie około 193 000 PLN (uposazenie poselskie + około 46 000 PLN dieta parlamentarna) 2021 rocznie około 150 000 PLN (uposazenie poselskie + około 38 000 PLN dieta parlamentarna)",
+          "amount": 240000.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Sekretarz Generalny Platformy Obywatelskiej",
+          "source_line": "2. Sekretarz Generalny Platformy Obywatelskiej X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Sekretarz Generalny Platformy Obywatelskiej",
+          "source_line": "1. Sekretarz Generalny Platformy Obywatelskiej X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

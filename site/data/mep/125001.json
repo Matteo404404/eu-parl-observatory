@@ -127,6 +127,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VILIMSKY\nVorname Harald\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nParlamentarisches Verfahren: Ständiger Berichterstatter / Schattenberichterstatter ",
@@ -140,6 +141,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VILIMSKY\nVorname Harald\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Auss",
@@ -163,5 +165,134 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/125001",
     "parltrack": "https://parltrack.eu/meps/125001"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/c709a0c6-b475-4b98-9148-48fb8d5d0852_1733308800677.pdf",
+    "declared_on": "2024-11-26",
+    "is_latest_filed": false,
+    "dpi_count": 3,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments öffentliche monatlich Information",
+          "source_line": "1. Mitglied des Europäischen Parlaments öffentliche monatlich Information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Medienberatung - FPOE-Wien",
+          "source_line": "2. Medienberatung - FPOE-Wien 1000 EUR monatlich",
+          "amount": 1000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied Bundespräsidium, Bundesvorstand, Bundesleitung FPOE Mitglied, Landespräsidium, Landesvorstand, Landesleitung FPOE Wien",
+          "source_line": "3. Mitglied Bundespräsidium, Bundesvorstand, X Bundesleitung FPOE Mitglied, Landespräsidium, Landesvorstand, Landesleitung FPOE Wien",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Medienberatung - FPOE-Wien",
+          "source_line": "1. Medienberatung - FPOE-Wien 1000 EUR monatlich",
+          "amount": 1000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Mitglied Bundespräsidium, Bundesvorstand, Bundesleitung FPOE Mitglied, Landespräsidium, Landesvorstand, Landesleitung FPOE Wien",
+          "source_line": "1. Mitglied Bundespräsidium, Bundesvorstand, X Bundesleitung FPOE Mitglied, Landespräsidium, Landesvorstand, Landesleitung FPOE Wien",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Member of Enlarged Bureau of PATRIOTS.EU - European political party",
+          "source_line": "2. Member of Enlarged Bureau of X PATRIOTS.EU - European political party",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. personelle Unterstützung: allgemeine personelle Unterstützung durch Migliedschaft als MEP im FPOE Parlamentsklub (*) bereitgestellt von FPOE Parlamentsklub",
+          "source_line": "1. personelle Unterstützung: allgemeine personelle Unterstützung durch Migliedschaft als MEP im FPOE Parlamentsklub (*) bereitgestellt von FPOE Parlamentsklub"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 12000,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/f29263e6-895b-46a3-8889-2809ed18c30e_1756198860627.pdf",
+        "attended_from": "2025-07-11",
+        "attended_to": "2025-07-13",
+        "declared_on": "2025-08-26",
+        "attendance_source_line": "11/07/2025 - 13/07/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/2d0c37dc-f9f8-4046-9166-4be5196363a0_1755074880608.pdf",
+        "attended_from": "2025-05-28",
+        "attended_to": "2025-05-31",
+        "declared_on": "2025-08-08",
+        "attendance_source_line": "28/05/2025 - 31/05/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/79ba1745-f3a6-4a53-8d64-c1c6dc6fbabf_1746621602133.pdf",
+        "attended_from": "2025-04-15",
+        "attended_to": "2025-04-15",
+        "declared_on": "2025-05-06",
+        "attendance_source_line": "15/04/2025 - 15/04/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/5622d028-e98d-44a3-b1b8-9b0d94328ba6_1756198860990.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/4e83c8b0-5c0e-4160-9d82-841dd2b93cb7_1755074880903.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/c751f0c7-c028-47a3-9290-55e77d7acd88_1746621602415.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 6
+  },
+  "declared_file_votes": []
 }

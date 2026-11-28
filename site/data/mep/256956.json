@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0238",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0238"
       ],
@@ -112,5 +113,49 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256956",
     "parltrack": "https://parltrack.eu/meps/256956"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/eda39aef-41c7-4ad8-815a-59570e6add02_1721085742254.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Συνταξιούχος",
+          "source_line": "1. Συνταξιούχος 750 EUR Μηνιαίως",
+          "amount": 750.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0238",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-23",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256956-2026-01-23-527401_en.pdf",
+      "votes": []
+    }
+  ]
 }

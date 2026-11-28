@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MERTENS\nVorname Verena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Opening of negotiations in view of an",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MERTENS\nVorname Verena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Agreement between Mexico and the Euro",
@@ -113,6 +115,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MERTENS\nVorname Verena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nStellvertretende Vorsitzende der Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: D-CL - Delegation im Gemischten Parlamentarischen\nAusschuss EU-Chile\nInteressenkonflikt\nMir ist kein Interessenko",
@@ -126,6 +129,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/0035",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0035"
       ],
@@ -141,6 +145,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2040",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2040"
       ],
@@ -156,6 +161,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0059",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0059"
       ],
@@ -181,5 +187,83 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256974",
     "parltrack": "https://parltrack.eu/meps/256974"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/29ad6b84-c5c5-4c38-a9fb-b831315ce084_1721085690345.pdf",
+    "declared_on": "2024-06-12",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Polizeibeamtin",
+          "source_line": "1. Polizeibeamtin 6368 EUR monatlich",
+          "amount": 6368.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2024/0035",
+      "reference": "2024/0035(COD)",
+      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
+      "declared_on": "2025-01-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256974-2025-01-14-430121_de.pdf",
+      "votes": [
+        {
+          "date": "2025-06-17",
+          "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast)",
+          "url": "https://howtheyvote.eu/votes/177025",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0059",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-05",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256974-2026-05-05-555413_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2040",
+      "reference": "2025/2040(INI)",
+      "title": "Importance of consent-based rape legislation in the EU",
+      "declared_on": "2025-03-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256974-2025-03-11-446571_de.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Importance of consent-based rape legislation in the EU",
+          "url": "https://howtheyvote.eu/votes/189914",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

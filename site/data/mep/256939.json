@@ -102,5 +102,137 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256939",
     "parltrack": "https://parltrack.eu/meps/256939"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/313ddb15-0a37-4bee-a990-060d2884ed5b_1721085658788.pdf",
+    "declared_on": "2024-06-26",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Rechtsanwaltskanzlei VCvF",
+          "source_line": "1. Rechtsanwaltskanzlei VCvF 11473 EUR jährlich",
+          "amount": 11473.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Freie Beratertätigkeit",
+          "source_line": "2. Freie Beratertätigkeit 3933 EUR jährlich",
+          "amount": 3933.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Buchvorstellung",
+          "source_line": "3. Buchvorstellung 750 EUR Einmalig",
+          "amount": 750.0,
+          "currency": "EUR",
+          "period": "one_off",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied des Kuratoriums Duesseldorf Festival!",
+          "source_line": "4. Mitglied des Kuratoriums Duesseldorf X Festival!",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Mitglied des Kuratoriums Duesseldorf Festival!",
+          "source_line": "1. Mitglied des Kuratoriums Duesseldorf X Festival!",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Thomas Geisel X Beratung GmbH",
+          "source_line": "1. Thomas Geisel X Beratung GmbH",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/f2af9764-a832-4a52-9e6d-7a3e39e0440c_1777278241219.pdf",
+        "attended_from": "2026-04-07",
+        "attended_to": "2026-04-08",
+        "declared_on": "2026-04-24",
+        "attendance_source_line": "07/04/2026 - 08/04/2026",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/bef5cb5c-a7a4-48bb-aae5-35fd3caf69ec_1747819201503.pdf",
+        "attended_from": "2025-05-15",
+        "attended_to": "2025-05-16",
+        "declared_on": "2025-05-20",
+        "attendance_source_line": "15/05/2025 - 16/05/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/350add4f-6ae1-4446-be8e-5d40edd7912f_1736778034018.pdf",
+        "attended_from": "2024-11-11",
+        "attended_to": "2024-11-13",
+        "declared_on": "2024-12-13",
+        "attendance_source_line": "11/11/2024 - 13/11/2024",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/03b489cc-5090-431b-83cc-f807b2c1a896_1777278243741.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/100d2028-d93d-43a8-a8a3-1986bda166f7_1747819201713.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/a4ed74ef-8a98-4bc5-a657-d55561e4befe_1747819201927.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/e4844ce7-fd44-451d-b4d4-0389fa78e18c_1736778034158.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 7
+  },
+  "declared_file_votes": []
 }

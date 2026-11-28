@@ -145,6 +145,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JERKOVIĆ\nFirst name Romana\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Subcommittee on Public Health\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as offic",
@@ -158,6 +159,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JERKOVIĆ\nFirst name Romana\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office h",
@@ -171,6 +173,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/2132",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2132"
       ],
@@ -186,6 +189,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0405",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0405"
       ],
@@ -201,6 +205,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2115",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2115"
       ],
@@ -216,6 +221,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JERKOVIĆ\nFirst name Romana\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: Boosting skills in the Union – opportunities for vocational e",
@@ -239,5 +245,134 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/112747",
     "parltrack": "https://parltrack.eu/meps/112747"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/2db8bf09-57a8-4931-9d3c-4a438672f658_1751548680488.pdf",
+    "declared_on": "2025-06-23",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of the European Parliament public information Monthly",
+          "source_line": "1. Member of the European Parliament public information Monthly",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "University professor at the Faculty of Medecine in Rijeka",
+          "source_line": "2. University professor at the Faculty of 577 EUR Monthly Medecine in Rijeka",
+          "amount": 577.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Member of the Presidency of SDP Croatia",
+          "source_line": "3. Member of the Presidency of SDP Croatia X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "University professor at the Faculty of Medicine in Rijeka - Faculty of Medicine-University of Rijeka",
+          "source_line": "1. University professor at the Faculty of Medicine in Rijeka - Faculty 516 EUR Monthly of Medicine-University of Rijeka",
+          "amount": 516.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Member of the Presidency of SDP Croatia",
+          "source_line": "1. Member of the Presidency of SDP Croatia X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Co-chair of MEP interest group on lung health",
+          "source_line": "2. Co-chair of MEP interest group on lung X health",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 6192,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/02fc79b8-38e5-4847-8d6a-4913b8a13cf7_1768986360769.pdf",
+        "attended_from": "2025-11-21",
+        "attended_to": "2025-11-23",
+        "declared_on": "2025-11-12",
+        "attendance_source_line": "21/11/2025 - 23/11/2025",
+        "third_parties": [
+          {
+            "register_id": "13080161140-33",
+            "name": "EUROPA DONNA-The European Breast Cancer Coalition",
+            "source_line": "Italy, 13080161140-33"
+          }
+        ]
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/3bb02111-4bb3-4a2b-a3af-5ab8b46616f5_1768986361712.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2132",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-01",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-112747-2026-04-01-546319_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0405",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-01",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-112747-2026-04-01-546320_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2115",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-01",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-112747-2026-04-01-546322_en.pdf",
+      "votes": []
+    }
+  ]
 }

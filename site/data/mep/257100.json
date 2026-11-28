@@ -143,6 +143,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CÂRCIU\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DEEA - Delegation for Northern cooperation and for\nrelations with Switzerland and Norway and to the EU-Iceland Joint Parliamentary Committee and the",
@@ -156,6 +157,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CÂRCIU\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: I would be shadow rapporteur for AGRI decision ”Granting\n",
@@ -169,6 +171,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CÂRCIU\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nMission or delegation: Mission - Italy\nConflict of interest\nI am not aware of ",
@@ -182,6 +185,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0409",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0409"
       ],
@@ -197,6 +201,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0410",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0410"
       ],
@@ -222,5 +227,123 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257100",
     "parltrack": "https://parltrack.eu/meps/257100"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/6a4904f8-2c94-473a-862e-3db78386be8c_1721085676879.pdf",
+    "declared_on": "2024-06-25",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Președinte SAS lion48",
+          "source_line": "1. Președinte SAS lion48 60000 EUR Anual",
+          "amount": 60000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Secretar de stat departamentul pentru romanii de pretutindeni",
+          "source_line": "2. Secretar de stat departamentul pentru romanii 115835 RON Anual de pretutindeni",
+          "amount": 115835.0,
+          "currency": "RON",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Președinte PSD diaspora",
+          "source_line": "3. Președinte PSD diaspora X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Președinte PSD Organizatia Bixad Judetul Satu Mare",
+          "source_line": "4. Președinte PSD Organizatia Bixad Judetul X Satu Mare",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Președinte - SAS lion48",
+          "source_line": "1. Președinte - SAS lion48 60000 EUR Anual",
+          "amount": 60000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Președinte PSD diaspora",
+          "source_line": "1. Președinte PSD diaspora X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Președinte PSD Organizatia Bixad Judetul Satu Mare",
+          "source_line": "2. Președinte PSD Organizatia Bixad Judetul X Satu Mare",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Acționar - SC Lion X de Bucovina SRL",
+          "source_line": "1. Acționar - SC Lion X de Bucovina SRL",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [
+        {
+          "text": "1. sub formă de materiale: Telefon corporativ (*) acordată de SARL Lion",
+          "source_line": "1. sub formă de materiale: Telefon corporativ (*) acordată de SARL Lion"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 60000,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0410",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-17",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257100-2026-04-17-550379_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0409",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-17",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257100-2026-04-17-550378_en.pdf",
+      "votes": []
+    }
+  ]
 }

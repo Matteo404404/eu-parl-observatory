@@ -162,7 +162,8 @@
       "title": "Declaration on awareness of conflicts of interest - Pilar DEL CASTILLO VERA - Shadow rapporteur for report - Committee on Industry, Research and Energy - 14-02-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2025/2575",
+      "procedure_method": "title_exact",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DEL CASTILLO VERA\nFirst name Pilar\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: Security of energy supply in the EU\nConflict of inter",
@@ -176,6 +177,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/0013",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0013"
       ],
@@ -201,5 +203,136 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/28390",
     "parltrack": "https://parltrack.eu/meps/28390"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/7a82292f-896f-47b9-8a6e-5b0e22aed5f5_1762426442350.pdf",
+    "declared_on": "2025-11-05",
+    "is_latest_filed": true,
+    "dpi_count": 4,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Diputada al Parlamento Europeo información pública Mensual",
+          "source_line": "1. Diputada al Parlamento Europeo información pública Mensual",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Patronato Fundación Museo del Prado",
+          "source_line": "2. Patronato Fundación Museo del Prado X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Patronato Fundación BOTIN",
+          "source_line": "3. Patronato Fundación BOTIN 3500 EUR Anual",
+          "amount": 3500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Chair of EIF ( European Internet Forum)",
+          "source_line": "4. Chair of EIF ( European Internet Forum) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vice-Chair of European Energy Forum",
+          "source_line": "5. Vice-Chair of European Energy Forum X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Patronato Fundación Museo del Prado",
+          "source_line": "1. Patronato Fundación Museo del Prado X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Patronato Fundacion Botin",
+          "source_line": "2. Patronato Fundacion Botin 3500 EUR Anual",
+          "amount": 3500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Chair of TPN (Transatlantic Policy Network)",
+          "source_line": "3. Chair of TPN (Transatlantic Policy Network) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vice-chair of European Energy Forum",
+          "source_line": "4. Vice-chair of European Energy Forum X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. de personal: Human resources support: One staff member to provide secretarial and organisational support for the unofficial grouping \"Transatlantic Policy Network European Parliament Group\", provided by the Transatlantic Policy Network (a US non-profit NGO) Material support: Organisation of various events each year for the unofficial grouping \"Transatlantic Policy Network European Parliament Group\", provided by the Transatlantic Policy Network (a US non- profit NGO) (*) concedido por TPN-Transatlantic Policy Network",
+          "source_line": "1. de personal: Human resources support: One staff member to provide secretarial and organisational support for the unofficial grouping \"Transatlantic Policy Network European Parliament Group\", provided by the Transatlantic Policy Network (a US non-profit NGO) Material support: Organisation of various events each year for the unofficial grouping \"Transatlantic Policy Network European Parliament Group\", provided by the Transatlantic Policy Network (a US non- profit NGO) (*) concedido por TPN-Transatlantic Policy Network"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 4,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 3500,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2575",
+      "reference": "2025/2575(RSP)",
+      "title": "Security of energy supply in the EU",
+      "declared_on": "2025-02-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28390-2025-02-14-440003_en.pdf",
+      "votes": [
+        {
+          "date": "2025-07-08",
+          "title": "Security of energy supply in the EU",
+          "url": "https://howtheyvote.eu/votes/177733",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/0013",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-04",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28390-2026-03-04-539247_en.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -83,5 +83,54 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256969",
     "parltrack": "https://parltrack.eu/meps/256969"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/c7e3debd-9e2f-42b8-a302-0467cd0a6137_1721085683755.pdf",
+    "declared_on": "2024-06-26",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Medizinaldirektor im Freistaat Bayern",
+          "source_line": "1. Medizinaldirektor im Freistaat Bayern 7058 EUR monatlich",
+          "amount": 7058.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Schriftstellertätigkeit (2021)",
+          "source_line": "2. Schriftstellertätigkeit (2021) 21400 EUR jährlich",
+          "amount": 21400.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Schriftstellertätigkeit (2022)",
+          "source_line": "3. Schriftstellertätigkeit (2022) 187 EUR jährlich",
+          "amount": 187.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

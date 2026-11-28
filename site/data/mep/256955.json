@@ -160,5 +160,103 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256955",
     "parltrack": "https://parltrack.eu/meps/256955"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/45ce29dc-73bd-46a0-a7e1-1335c02b66e0_1721085641044.pdf",
+    "declared_on": "2024-07-11",
+    "is_latest_filed": false,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Υπεύθυνη λογιστηρίου στον Όμιλο Εταιρειών \"SpiritWorld\"",
+          "source_line": "1. Υπεύθυνη λογιστηρίου στον Όμιλο 2200 EUR Μηνιαίως Εταιρειών \"SpiritWorld\"",
+          "amount": 2200.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Εκλεγμένη συνδικαλίστρια στο Γενικό Συμβούλιο της ΓΣΕΕ",
+          "source_line": "2. Εκλεγμένη συνδικαλίστρια στο Γενικό 75 EUR Μηνιαίως Συμβούλιο της ΓΣΕΕ",
+          "amount": 75.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Ιδιοκτήτρια επαγγελματικού τουριστικού γιωτ",
+          "source_line": "3. Ιδιοκτήτρια επαγγελματικού τουριστικού γιωτ X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Γενική Γραμματέας του Εργατοϋπαλληλικού Κέντρου Πειραιά",
+          "source_line": "4. Γενική Γραμματέας του Εργατοϋπαλληλικού X Κέντρου Πειραιά",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Γενική γραμματέας του Πανελλήνιου Συνδέσμου Εργαζομένων στη Ναυτιλία και τον Τουρισμό (υπάλληλοι γραφείων σε ναυτιλιακές εταιρείες και τουριστικά πρακτορεία)",
+          "source_line": "5. Γενική γραμματέας του Πανελλήνιου X Συνδέσμου Εργαζομένων στη Ναυτιλία και τον Τουρισμό (υπάλληλοι γραφείων σε ναυτιλιακές εταιρείες και τουριστικά πρακτορεία)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Εκλεγμένη συνδικαλίστρια στο Γενικό Συμβούλιο της ΓΣΕΕ",
+          "source_line": "1. Εκλεγμένη συνδικαλίστρια στο Γενικό 75 EUR Μηνιαίως Συμβούλιο της ΓΣΕΕ",
+          "amount": 75.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Ιδιοκτήτρια επαγγελματικού τουριστικού γιωτ",
+          "source_line": "2. Ιδιοκτήτρια επαγγελματικού τουριστικού γιωτ X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Γενική Γραμματέας του Εργατοϋπαλληλικού Κέντρου Πειραιά",
+          "source_line": "3. Γενική Γραμματέας του Εργατοϋπαλληλικού X Κέντρου Πειραιά",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Γενική γραμματέας του Πανελλήνιου Συνδέσμου Εργαζομένων στη Ναυτιλία και τον Τουρισμό (υπάλληλοι γραφείων σε ναυτιλιακές εταιρείες και τουριστικά πρακτορεία)",
+          "source_line": "4. Γενική γραμματέας του Πανελλήνιου X Συνδέσμου Εργαζομένων στη Ναυτιλία και τον Τουρισμό (υπάλληλοι γραφείων σε ναυτιλιακές εταιρείες και τουριστικά πρακτορεία)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 4,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 900,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

@@ -128,6 +128,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0045",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0045"
       ],
@@ -143,6 +144,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0545",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0545"
       ],
@@ -168,5 +170,119 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/40224",
     "parltrack": "https://parltrack.eu/meps/40224"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/bb8632b7-3415-4368-bd25-5a5d48375e12_1768404960472.pdf",
+    "declared_on": "2026-01-13",
+    "is_latest_filed": true,
+    "dpi_count": 4,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Membru al Parlamentului Romaniei (Deputat in Camera Deputatilor)",
+          "source_line": "1. Membru al Parlamentului Romaniei (Deputat 152508 RON Anual in Camera Deputatilor)",
+          "amount": 152508.0,
+          "currency": "RON",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Membru onorific in Board of Trustees / Scoala Laude Reut Bucuresti",
+          "source_line": "2. Membru onorific in Board of Trustees / X Scoala Laude Reut Bucuresti",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Membru onorific in Board of Trustees / Scoala Laude Reut Bucuresti",
+          "source_line": "1. Membru onorific in Board of Trustees / X Scoala Laude Reut Bucuresti",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Member of the Mastercard Strive EU Small Business Council (SBC)",
+          "source_line": "2. Member of the Mastercard Strive EU Small X Business Council (SBC)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. sub formă de materiale: Catering for the event ''The Future of Urban Mobility in Europe: Towards a single market for ride-hailing services'' - 01.10.2025, organised with Move EU, Uber and Bolt. (*) acordată de EU Strategy",
+          "source_line": "1. sub formă de materiale: Catering for the event ''The Future of Urban Mobility in Europe: Towards a single market for ride-hailing services'' - 01.10.2025, organised with Move EU, Uber and Bolt. (*) acordată de EU Strategy"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Informatii detaliate se regasesc in declaratiile de avere si interese pe care le depun conform legislatiei nationale pe portalul Agentiei Nationale pentru Integritate - integritate.eu.",
+          "source_line": "Informatii detaliate se regasesc in declaratiile de avere si interese pe care le depun conform legislatiei nationale pe portalul Agentiei Nationale pentru Integritate - integritate.eu."
+        }
+      ]
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0545",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-21",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40224-2026-01-21-527055_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0045",
+      "reference": "2025/0045(COD)",
+      "title": "Certain corporate sustainability reporting and due diligence requirements",
+      "declared_on": "2025-04-08",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40224-2025-04-08-454623_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Certain corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/180948",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-13",
+          "title": "Certain corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/180983",
+          "position": "AGAINST"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/182518",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Corporate sustainability reporting and due diligence requirements",
+          "url": "https://howtheyvote.eu/votes/182614",
+          "position": "AGAINST"
+        }
+      ]
+    }
+  ]
 }

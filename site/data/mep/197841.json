@@ -234,6 +234,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DEKLARACIJA DĖL ŽINOJIMO APIE INTERESŲ KONFLIKTUS\nPAGAL EUROPOS PARLAMENTO DARBO TVARKOS TAISYKLIŲ I PRIEDO 3 STRAIPSNĮ\nPavardė MAŽYLIS\nVardas Liudas\nPatvirtinu, kad įsipareigoju laikytis Su Europos Parlamento narių sąžiningumu ir skaidrumu susijusio elgesio kodekso\n3 straipsnio.\nPareigos, kurias eidamas (-a) teikiu deklaraciją:\noficialios delegacijos dalyvis\nJei taikoma,\natitinkamas Parlamento komitetas arba delegacija: DEPA - Delegacija EURONEST parlamentinėje\nasamblėjoje\nParlamento procedūra: Mission to Yerevan, Armenia in connection with the 12th Ordinary Session of the\nEuronest PA, 28-30 ",
@@ -247,6 +248,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2050",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2050"
       ],
@@ -272,5 +274,202 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197841",
     "parltrack": "https://parltrack.eu/meps/197841"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ab2711bb-61ea-4e7d-9043-57c98e8a3937_1737463200447.pdf",
+    "declared_on": "2025-01-14",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Europos Parlamento narys EP nario Kas mėnesį atlyginimas yra vieša informacija.",
+          "source_line": "1. Europos Parlamento narys EP nario Kas mėnesį atlyginimas yra vieša informacija.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Lietuvos Respublikos Seimo narys",
+          "source_line": "2. Lietuvos Respublikos Seimo narys 6249 EUR Kas mėnesį",
+          "amount": 6249.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Honorarai laikotarpiu (per 3 metus iki pradedant eiti EP nario pareigas) gautas vienas honoraras, kurio suma yra ši.",
+          "source_line": "3. Honorarai 62 EUR Deklaruojamuoju laikotarpiu (per 3 metus iki pradedant eiti EP nario pareigas) gautas vienas honoraras, kurio suma yra ši.",
+          "amount": 62.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Kauno Deputatų klubas",
+          "source_line": "4. Kauno Deputatų klubas X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lietuvos Žurnalistų draugija",
+          "source_line": "5. Lietuvos Žurnalistų draugija X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lietuvos politologų asociacija",
+          "source_line": "6. Lietuvos politologų asociacija X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lietuvos Filatelistų sąjunga",
+          "source_line": "7. Lietuvos Filatelistų sąjunga X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vytauto Didžiojo universiteto Garbės profesorius",
+          "source_line": "8. Vytauto Didžiojo universiteto Garbės X profesorius",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "27 knygos mėgėjų draugija",
+          "source_line": "9. 27 knygos mėgėjų draugija X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Jurgio Šaulio draugija",
+          "source_line": "10. Jurgio Šaulio draugija X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lietuvos - Taivano forumas",
+          "source_line": "11. Lietuvos - Taivano forumas X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Sąjūdis prieš Astravo AE",
+          "source_line": "12. Sąjūdis prieš Astravo AE X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Lietuvos Filatelistų sąjunga",
+          "source_line": "1. Lietuvos Filatelistų sąjunga X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Kauno Deputatų klubas",
+          "source_line": "2. Kauno Deputatų klubas X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lietuvos Žurnalistų draugija",
+          "source_line": "3. Lietuvos Žurnalistų draugija X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lietuvos politologų asociacija",
+          "source_line": "4. Lietuvos politologų asociacija X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "XXVII Knygos mėgėjų draugija",
+          "source_line": "5. XXVII Knygos mėgėjų draugija X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Jurgio Šaulio draugija",
+          "source_line": "6. Jurgio Šaulio draugija X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lietuvos-Taivano forumas",
+          "source_line": "7. Lietuvos-Taivano forumas X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Sąjūdis prieš Astravo AE",
+          "source_line": "8. Sąjūdis prieš Astravo AE X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 8,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2050",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-12",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197841-2025-12-12-517073_lt.pdf",
+      "votes": []
+    }
+  ]
 }

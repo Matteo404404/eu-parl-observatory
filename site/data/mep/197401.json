@@ -143,6 +143,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as off",
@@ -156,6 +157,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: INTA committee mission to Geneva in September 2024\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilit",
@@ -169,6 +171,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Trilogue negotiations on Directive on Prevent",
@@ -181,7 +184,8 @@
       "title": "Declaration on awareness of conflicts of interest - Karin KARLSBRO - Rapporteur - Committee on International Trade - 24-10-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur",
-      "procedure": null,
+      "procedure": "2024/0245",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: Proposal for a Council Decision on the termination of the Voluntary\nPartnership",
@@ -194,7 +198,8 @@
       "title": "Declaration on awareness of conflicts of interest - Karin KARLSBRO - Shadow rapporteur for report - Committee on Fisheries - 13-01-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2025/2054",
+      "procedure_method": "title_prefix",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: The role of ocean diplomacy for the competitiveness of EU fisheries\nand aquacultur",
@@ -208,6 +213,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/0263",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0263"
       ],
@@ -222,7 +228,8 @@
       "title": "Declaration on awareness of conflicts of interest - Karin KARLSBRO - Shadow rapporteur for report - Committee on International Trade - 23-01-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/0052",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: • Agreement between the EU, Iceland, Liechtenstein and Norway\non an EEA ",
@@ -236,6 +243,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2021/0297",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2021-0297"
       ],
@@ -251,6 +259,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0056",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0056"
       ],
@@ -266,6 +275,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0039",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0039"
       ],
@@ -281,6 +291,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nMission or delegation: Ad hoc delegation to Washington D.C., United States, 26-30 May 2025\nCo",
@@ -294,6 +305,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0129",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0129"
       ],
@@ -309,6 +321,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0130",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0130"
       ],
@@ -324,6 +337,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0134",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0134"
       ],
@@ -339,6 +353,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/2766",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2766"
       ],
@@ -354,6 +369,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nMission or delegation: Mission of the Committee on Fisheries to Greenland, 15-19 September 2025\nConflic",
@@ -367,6 +383,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0130",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0130"
       ],
@@ -382,6 +399,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0726",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0726"
       ],
@@ -397,6 +415,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0261",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0261"
       ],
@@ -411,7 +430,8 @@
       "title": "Declaration on awareness of conflicts of interest - Karin KARLSBRO - Shadow rapporteur for opinion - Committee on International Trade - 12-11-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
-      "procedure": null,
+      "procedure": "2025/0162",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0162R(NLE) - Interim report in view of the consent proc",
@@ -425,6 +445,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KARLSBRO\nFirst name Karin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA Standing rapporteur/shadow rapporteurs - Ukraine\nConflict of interest\nI am",
@@ -438,6 +459,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0259",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0259"
       ],
@@ -453,6 +475,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0419",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0419"
       ],
@@ -468,6 +491,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0259",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0259"
       ],
@@ -483,6 +507,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0260",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0260"
       ],
@@ -508,5 +533,412 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197401",
     "parltrack": "https://parltrack.eu/meps/197401"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/024a77a9-69e6-4600-a963-1b24412ce7a0_1719325235723.pdf",
+    "declared_on": "2024-06-25",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Karin Karlsbro AB Se också övriga upplysningar.",
+          "source_line": "1. Karin Karlsbro AB Se också övriga X upplysningar.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "SILC Swedish International Liberal Centre, tom 2023",
+          "source_line": "2. SILC Swedish International Liberal Centre, X tom 2023",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Nätverket Gröna Liberaler",
+          "source_line": "3. Nätverket Gröna Liberaler X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "ledamot av Europaparlamentet offentlig Månadsvis information",
+          "source_line": "4. ledamot av Europaparlamentet offentlig Månadsvis information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Liberalerans partistyrelse och riksdagsgrupp, adjungerad",
+          "source_line": "5. Liberalerans partistyrelse och riksdagsgrupp, X adjungerad",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Frisinnade landsföreningen tom dec 2023",
+          "source_line": "6. Frisinnade landsföreningen tom dec 2023 X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Liberalerans partistyrelse och riksdagsgrupp, adjungerad",
+          "source_line": "1. Liberalerans partistyrelse och riksdagsgrupp, X adjungerad",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Nätverket Gröna Liberaler",
+          "source_line": "2. Nätverket Gröna Liberaler X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Karin Karlsbro AB Se övriga upplysningar. Punkten G",
+          "source_line": "3. Karin Karlsbro AB Se övriga upplysningar. X Punkten G",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Karin Karlsbro AB - Företaget ej aktivt. År 2022: Familjen hade en inneboede student, 29 000 kronor. År 2023: Familjen hade en inneboende student, 16 500 kronor.",
+          "source_line": "Karin Karlsbro AB - Företaget ej aktivt. År 2022: Familjen hade en inneboede student, 29 000 kronor. År 2023: Familjen hade en inneboende student, 16 500 kronor."
+        }
+      ]
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0039",
+      "reference": "2025/0039(COD)",
+      "title": "Carbon Border Adjustment Mechanism: simplification and strengthening",
+      "declared_on": "2025-03-25",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-03-25-450392_en.pdf",
+      "votes": [
+        {
+          "date": "2025-05-22",
+          "title": "Amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism",
+          "url": "https://howtheyvote.eu/votes/176873",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-09-10",
+          "title": "Carbon Border Adjustment Mechanism: simplification and strengthening",
+          "url": "https://howtheyvote.eu/votes/178285",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0162",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-12",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-11-12-506661_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0056",
+      "reference": "2025/0056(COD)",
+      "title": "Common rules for imports: suspension of certain parts of Regulation (EU) 2015/478 as regards imports of Ukrainian products into the European Union",
+      "declared_on": "2025-03-19",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-03-19-449186_en.pdf",
+      "votes": [
+        {
+          "date": "2025-05-08",
+          "title": "Suspending certain parts of Regulation (EU) 2015/478 as regards imports of Ukrainian products into the European Union",
+          "url": "https://howtheyvote.eu/votes/175398",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0130",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-06-18-472739_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0130",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-07",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-10-07-497644_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0419",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-27",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2026-02-27-538190_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0245",
+      "reference": "2024/0245(NLE)",
+      "title": "EU/Cameroon Voluntary Partnership Agreement on forest law enforcement, governance and trade in timber and derived products to the EU (FLEGT): termination",
+      "declared_on": "2024-10-24",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2024-10-24-409604_en.pdf",
+      "votes": [
+        {
+          "date": "2025-06-17",
+          "title": "Termination of the Voluntary Partnership Agreement between the European Union and the Republic of Cameroon on forest law enforcement governance and trade in timber and derived products to the Union",
+          "url": "https://howtheyvote.eu/votes/177333",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-06-17",
+          "title": "Termination of the Voluntary Partnership Agreement between the European Union and the Republic of Cameroon on forest law enforcement governance and trade in timber and derived products to the Union.",
+          "url": "https://howtheyvote.eu/votes/177334",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0259",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-19",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-12-19-519851_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0259",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-27",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2026-02-27-538241_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0134",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-18",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-06-18-472740_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0052",
+      "reference": "2024/0052(NLE)",
+      "title": "EU/Iceland/Liechtenstein/Norway Agreement: EEA financial mechanism 2021-2028; EU/Norway Agreement: Norwegian financial mechanism 2021-2028; additional Protocol to EEC/Norway Agreement; additional Protocol to EEC/Iceland Agreement",
+      "declared_on": "2025-01-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-01-23-432660_en.pdf",
+      "votes": [
+        {
+          "date": "2025-04-02",
+          "title": "Agreements on Financial Mechanisms for the period May 2021 - April 2028 (EEA: EU-Iceland-Liechtenstein-Norway; Norwegian: EU-Norway); Additional Protocols to EEC-Norway Agreement and to EEC-Iceland Agreement",
+          "url": "https://howtheyvote.eu/votes/173688",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0261",
+      "reference": "2025/0261(COD)",
+      "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+      "declared_on": "2025-11-05",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-11-05-503933_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+          "url": "https://howtheyvote.eu/votes/189333",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
+          "url": "https://howtheyvote.eu/votes/189581",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0260",
+      "reference": "2025/0260(COD)",
+      "title": "Non-application of customs duties on imports of certain goods",
+      "declared_on": "2026-04-15",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2026-04-15-549655_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Non-application of customs duties on imports of certain goods",
+          "url": "https://howtheyvote.eu/votes/189313",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Non-application of customs duties on imports of certain goods",
+          "url": "https://howtheyvote.eu/votes/189596",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2021/0297",
+      "reference": "2021/0297(COD)",
+      "title": "Generalised scheme of tariff preferences",
+      "declared_on": "2025-02-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-02-18-441268_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Generalised scheme of tariff preferences",
+          "url": "https://howtheyvote.eu/votes/190095",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-04-28",
+          "title": "Generalised scheme of tariff preferences",
+          "url": "https://howtheyvote.eu/votes/190403",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0726",
+      "reference": "2025/0726(COD)",
+      "title": "Negative trade-related effects of global overcapacity on the Union steel market",
+      "declared_on": "2025-11-05",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-11-05-503928_en.pdf",
+      "votes": [
+        {
+          "date": "2026-05-19",
+          "title": "Negative trade-related effects of global overcapacity on the Union steel market",
+          "url": "https://howtheyvote.eu/votes/192430",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2054",
+      "reference": "2025/2054(INI)",
+      "title": "The role of ocean diplomacy for the competitiveness of EU fisheries and aquaculture",
+      "declared_on": "2025-01-13",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-01-13-429876_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "The role of ocean diplomacy for the competitiveness of EU fisheries and aquaculture",
+          "url": "https://howtheyvote.eu/votes/189928",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/0263",
+      "reference": "2024/0263(NLE)",
+      "title": "EU/Greenland/Denmark Sustainable Fisheries Partnership Agreement. Implementing Protocol (2025-2030)",
+      "declared_on": "2025-01-13",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-01-13-429993_en.pdf",
+      "votes": [
+        {
+          "date": "2025-07-08",
+          "title": "EU-Greenland and Denmark Sustainable Fisheries Partnership Agreement: Implementing Protocol 2025-2030 (Resolution)",
+          "url": "https://howtheyvote.eu/votes/177648",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-07-08",
+          "title": "EU-Greenland and Denmark Sustainable Fisheries Partnership Agreement: Implementing Protocol 2025-2030",
+          "url": "https://howtheyvote.eu/votes/177691",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0129",
+      "reference": "2025/0129(COD)",
+      "title": "Amending Regulation as regards obligations of economic operators concerning battery due diligence policies",
+      "declared_on": "2025-06-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-06-18-472736_en.pdf",
+      "votes": [
+        {
+          "date": "2025-07-10",
+          "title": "Amending Regulation (EU) 2023/1542 as regards obligations of economic operators concerning battery due diligence policies",
+          "url": "https://howtheyvote.eu/votes/178147",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2766",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-18",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197401-2025-06-18-472742_en.pdf",
+      "votes": []
+    }
+  ]
 }

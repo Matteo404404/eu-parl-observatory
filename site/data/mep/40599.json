@@ -217,6 +217,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2095",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2095"
       ],
@@ -232,6 +233,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2074",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2074"
       ],
@@ -247,6 +249,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0806",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0806"
       ],
@@ -262,6 +265,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0335",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0335"
       ],
@@ -277,6 +281,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -302,5 +307,292 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/40599",
     "parltrack": "https://parltrack.eu/meps/40599"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/c5cfc552-8bee-4875-921c-47ddfc12c5c1_1752590881121.pdf",
+    "declared_on": "2025-07-14",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "MEP",
+          "source_line": "1. MEP 8617 EUR Monthly",
+          "amount": 8617.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Lammin säästöpankin hallitus",
+          "source_line": "2. Lammin säästöpankin hallitus 12450 EUR Yearly",
+          "amount": 12450.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Saaren kartanon johtokunta",
+          "source_line": "3. Saaren kartanon johtokunta 1900 EUR Yearly",
+          "amount": 1900.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Kehitysvammaisten taiteilijoiden tuki ry, hallitus",
+          "source_line": "4. Kehitysvammaisten taiteilijoiden tuki ry, X hallitus",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Alzheimer Europe, hallitus",
+          "source_line": "5. Alzheimer Europe, hallitus X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Marttaliitto, pj",
+          "source_line": "6. Marttaliitto, pj 5910 EUR Yearly",
+          "amount": 5910.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Mieli ry, pj",
+          "source_line": "7. Mieli ry, pj X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Kansanvalistusseura, liittovaltuusto, puheenjohtaja",
+          "source_line": "8. Kansanvalistusseura, liittovaltuusto, X puheenjohtaja",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Fortum Oyj, sidosryhmien neuvottelukunta",
+          "source_line": "9. Fortum Oyj, sidosryhmien neuvottelukunta 4000 EUR Yearly",
+          "amount": 4000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Banking, vice-president - Lammin Säästöpankki",
+          "source_line": "1. Banking, vice-president - Lammin Säästöpankki 12450 EUR Yearly",
+          "amount": 12450.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "NGO for women's and households empowerment and sustainable food, president - Marttaliitto",
+          "source_line": "2. NGO for women's and households empowerment and sustainable 5910 EUR Yearly food, president - Marttaliitto",
+          "amount": 5910.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Mieli ry, hallituksen puheenjohtaja",
+          "source_line": "1. Mieli ry, hallituksen puheenjohtaja X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lammin säästöpankki, hallituksen jäsen see above see above",
+          "source_line": "2. Lammin säästöpankki, hallituksen jäsen see above see above",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Saaren kartano, johtokunnan jäsen",
+          "source_line": "3. Saaren kartano, johtokunnan jäsen X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Marttaliitto, hallituksen puheenjohtaja see above see above",
+          "source_line": "4. Marttaliitto, hallituksen puheenjohtaja see above see above",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Membership in the Steering Committee of the European Parliamentary Financial Services Forum",
+          "source_line": "5. Membership in the Steering Committee of X the European Parliamentary Financial Services Forum",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 7,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 18360,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/c4654813-2aeb-4af9-af4e-a6e6a2c5e84c_1780584482411.pdf",
+        "attended_from": "2026-05-12",
+        "attended_to": "2026-05-13",
+        "declared_on": "2026-06-03",
+        "attendance_source_line": "12/05/2026 - 13/05/2026",
+        "third_parties": [
+          {
+            "register_id": "644561136470-84",
+            "name": "SOSTE Suomen sosiaali ja terveys ry",
+            "source_line": "or paid the expenses of the Member2 00100 Helsinki Finland, 644561136470-84"
+          }
+        ]
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/2565f65e-a337-4d64-af9d-483507363543_1768903200719.pdf",
+        "attended_from": "2025-09-16",
+        "attended_to": "2025-09-19",
+        "declared_on": "2026-01-14",
+        "attendance_source_line": "16/09/2025 - 19/09/2025",
+        "third_parties": [
+          {
+            "register_id": "288119192442-46",
+            "name": "EUROFI",
+            "source_line": "288119192442-46"
+          }
+        ]
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/7d1001e6-93da-42a3-baa5-061b4567035d_1758201601652.pdf",
+        "attended_from": "2025-04-09",
+        "attended_to": "2025-04-10",
+        "declared_on": "2025-09-12",
+        "attendance_source_line": "09/04/2025 - 10/04/2025",
+        "third_parties": [
+          {
+            "register_id": "288119192442-46",
+            "name": "EUROFI",
+            "source_line": "797 Warsaw Poland, 288119192442-46"
+          }
+        ]
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/566895a6-04f2-4f4e-a824-097c12e592cc_1780584482770.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/2a300428-5468-40a1-93b6-29b9646f2b81_1768903202501.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/9e0f7b85-5ff3-4e5f-aaea-d18f8595d654_1758201602598.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 6
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0806",
+      "reference": "2025/0806(CNS)",
+      "title": "Collection of statistical information by the European Central Bank",
+      "declared_on": "2025-09-24",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40599-2025-09-24-494704_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-26",
+          "title": "Collection of statistical information by the European Central Bank",
+          "url": "https://howtheyvote.eu/votes/181563",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-23",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40599-2026-04-23-528895_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0335",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-03",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40599-2025-11-03-503423_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2095",
+      "reference": "2025/2095(INI)",
+      "title": "Developing a new EU anti-poverty strategy",
+      "declared_on": "2025-06-25",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40599-2025-06-25-475465_en.pdf",
+      "votes": [
+        {
+          "date": "2026-02-12",
+          "title": "Developing a new EU anti-poverty strategy",
+          "url": "https://howtheyvote.eu/votes/184393",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2074",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-06-25",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40599-2025-06-25-475467_en.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -103,5 +103,84 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257007",
     "parltrack": "https://parltrack.eu/meps/257007"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/1243f650-5435-4a05-ae4d-b6787c67697b_1721085642056.pdf",
+    "declared_on": "2024-07-15",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Communication manager for the political party SMER-SD",
+          "source_line": "1. Communication manager for the political 3000 EUR Monthly party SMER-SD",
+          "amount": 3000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Vice-chairman of the political party SMER-",
+          "source_line": "2. Vice-chairman of the political party SMER- X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Member of the Slovak Parliament",
+          "source_line": "3. Member of the Slovak Parliament 6260 EUR Monthly",
+          "amount": 6260.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Chairman of the board of advisors for the Prime Minister of Slovakia",
+          "source_line": "4. Chairman of the board of advisors for the 500 EUR Monthly Prime Minister of Slovakia",
+          "amount": 500.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Executive manager and owner of Four-K s.r.o.",
+          "source_line": "5. Executive manager and owner of Four-K X s.r.o.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Chairman of the board of advisors for the Prime Minister of Slovakia",
+          "source_line": "1. Chairman of the board of advisors for the 500 EUR Monthly Prime Minister of Slovakia",
+          "amount": 500.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. in terms of material: Car and office in premises of the Government (*) granted by Government office of the Slovak Republic",
+          "source_line": "1. in terms of material: Car and office in premises of the Government (*) granted by Government office of the Slovak Republic"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 6000,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

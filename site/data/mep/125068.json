@@ -89,6 +89,7 @@
       "awareness_of_conflict": false,
       "role": "chair delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ΔΗΛΩΣΗ ΕΠΙΓΝΩΣΗΣ ΣΧΕΤΙΚΑ ΜΕ ΣΥΓΚΡΟΥΣΕΙΣ ΣΥΜΦΕΡΟΝΤΩΝ\nΣΥΜΦΩΝΑ ΜΕ ΤΟ ΑΡΘΡΟ 3 ΤΟΥ ΠΑΡΑΡΤΗΜΑΤΟΣ Ι ΤΟΥ ΚΑΝΟΝΙΣΜΟΥ ΤΟΥ ΕΥΡΩΠΑΪΚΟΥ ΚΟΙΝΟΒΟΥΛΙΟΥ\nΕπώνυμο KEFALOGIANNIS\nΌνομα Emmanouil\nΒεβαιώνω τη δέσμευσή μου να συμμορφώνομαι με το άρθρο 3 του κώδικα δεοντολογίας για τους βουλευτές του\nΕυρωπαϊκού Κοινοβουλίου σχετικά με την ακεραιότητα και τη διαφάνεια.\nΙδιότητα υπό την οποία υποβάλλω τη δήλωση:\nΠρόεδρος αντιπροσωπείας\nκαι, κατά περίπτωση, σε\nσχετική κοινοβουλευτική επιτροπή ή αντιπροσωπεία: D-TR - Αντιπροσωπεία στη Μικτή Κοινοβουλευτική\nΕπιτροπή ΕΕ-Τουρκίας\nΣύγκρουση συμφερόντων\nΕξ όσων γνωρίζω, δεν υπ",
@@ -102,6 +103,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ΔΗΛΩΣΗ ΕΠΙΓΝΩΣΗΣ ΣΧΕΤΙΚΑ ΜΕ ΣΥΓΚΡΟΥΣΕΙΣ ΣΥΜΦΕΡΟΝΤΩΝ\nΣΥΜΦΩΝΑ ΜΕ ΤΟ ΑΡΘΡΟ 3 ΤΟΥ ΠΑΡΑΡΤΗΜΑΤΟΣ Ι ΤΟΥ ΚΑΝΟΝΙΣΜΟΥ ΤΟΥ ΕΥΡΩΠΑΪΚΟΥ ΚΟΙΝΟΒΟΥΛΙΟΥ\nΕπώνυμο KEFALOGIANNIS\nΌνομα Emmanouil\nΒεβαιώνω τη δέσμευσή μου να συμμορφώνομαι με το άρθρο 3 του κώδικα δεοντολογίας για τους βουλευτές του\nΕυρωπαϊκού Κοινοβουλίου σχετικά με την ακεραιότητα και τη διαφάνεια.\nΙδιότητα υπό την οποία υποβάλλω τη δήλωση:\nΣυμμετέχουσα σε επίσημη αντιπροσωπεία\nκαι, κατά περίπτωση, σε\nσχετική κοινοβουλευτική επιτροπή ή αντιπροσωπεία: D-TR - Αντιπροσωπεία στη Μικτή Κοινοβουλευτική\nΕπιτροπή ΕΕ-Τουρκίας\nκοινοβουλευτική διαδικασία: DRO",
@@ -115,6 +117,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/2118",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2118"
       ],
@@ -140,5 +143,58 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/125068",
     "parltrack": "https://parltrack.eu/meps/125068"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/c7ce32f6-f62e-4210-8b13-8b0732631858_1718643626471.pdf",
+    "declared_on": "2024-06-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Μέλος του Ευρωπαϊκού Κοινοβουλίου Δημόσια Μηνιαίως πληροφορία",
+          "source_line": "1. Μέλος του Ευρωπαϊκού Κοινοβουλίου Δημόσια Μηνιαίως πληροφορία",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. υποστήριξη σε προσωπικό: 4 άτομα αποσπασμένοι υπάλληλοι Δημοσίου (*) που χορηγήθηκε από την Ελληνική Κυβέρνηση",
+          "source_line": "1. υποστήριξη σε προσωπικό: 4 άτομα αποσπασμένοι υπάλληλοι Δημοσίου (*) που χορηγήθηκε από την Ελληνική Κυβέρνηση"
+        },
+        {
+          "text": "2. υποστήριξη σε υλικούς πόρους: Αυτοκίνητο leasing (*) που χορηγήθηκε από Ελληνικό Κοινοβούλιο",
+          "source_line": "2. υποστήριξη σε υλικούς πόρους: Αυτοκίνητο leasing (*) που χορηγήθηκε από Ελληνικό Κοινοβούλιο"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 2,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2118",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-11",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125068-2026-02-11-533253_el.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -102,5 +102,69 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256966",
     "parltrack": "https://parltrack.eu/meps/256966"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/5326c025-133a-4fe9-8cdc-2860a4d4c2a4_1721085742452.pdf",
+    "declared_on": "2024-06-24",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Contribution to publishing political articles",
+          "source_line": "1. Contribution to publishing political articles X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Contribution to publishing political articles",
+          "source_line": "1. Contribution to publishing political articles X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "All articles published with my contribution are available on my website: https://michael-von-der-schulenburg.com/",
+          "source_line": "All articles published with my contribution are available on my website: https://michael-von-der-schulenburg.com/"
+        }
+      ]
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/aa5c80a3-2693-4e27-ba07-6e0543c9aafd_1747393200982.pdf",
+        "attended_from": "2025-05-09",
+        "attended_to": "2025-05-10",
+        "declared_on": "2025-05-15",
+        "attendance_source_line": "09/05/2025 - 10/05/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/100319d3-cba3-4cb2-95e8-8a954c9057f2_1747393201205.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": []
 }

@@ -88,6 +88,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BYSTRON\nFirst name Petr\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET delegation to Belgrade, Serbia, from 22 to 24 January 2026\nConflict of ",
@@ -111,5 +112,80 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256928",
     "parltrack": "https://parltrack.eu/meps/256928"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/6d4a7176-c8f0-408c-879a-e48affd20973_1721085609605.pdf",
+    "declared_on": "2024-06-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Deutschen Bundestags",
+          "source_line": "1. Mitglied des Deutschen Bundestags 10592 EUR monatlich",
+          "amount": 10592.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [
+        {
+          "text": "Lendvay GmbH Firmenfahrzeug jährlich",
+          "source_line": "1. Lendvay GmbH Firmenfahrzeug jährlich",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/45c2f5e4-410a-4cc8-bb0f-d5848feca75d_1765792200564.pdf",
+        "attended_from": "2025-11-17",
+        "attended_to": "2025-11-18",
+        "declared_on": "2025-12-08",
+        "attendance_source_line": "17/11/2025 - 18/11/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/58d65e74-8cd6-4e56-9390-987bf313283a_1765376880494.pdf",
+        "attended_from": "2025-07-27",
+        "attended_to": "2025-07-29",
+        "declared_on": "2025-12-08",
+        "attendance_source_line": "27/07/2025 - 29/07/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/9c2763a4-1309-4071-8de3-9fb6afeef6e4_1765792201039.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/ef1d84b4-e5b3-4ad7-b6a1-08f2836756b4_1765376880698.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 4
+  },
+  "declared_file_votes": []
 }

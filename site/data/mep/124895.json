@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HETMAN\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nConflict of interest\nI am not aware of having a conflict of interest in relation to my respons",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0021",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0021"
       ],
@@ -115,6 +117,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0084"
       ],
@@ -130,6 +133,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2021/0213",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2021-0213"
       ],
@@ -145,6 +149,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HETMAN\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Corfu, Greece, 15-17 September 2025\nConflict of int",
@@ -158,6 +163,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HETMAN\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Corfu, Greece, 15-17 September 2025\nConflict of int",
@@ -171,6 +177,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HETMAN\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Poland, 27-29 October 2025\nConflict of interest\nI a",
@@ -184,6 +191,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0555",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0555"
       ],
@@ -199,6 +207,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0543",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0543"
       ],
@@ -224,5 +233,159 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124895",
     "parltrack": "https://parltrack.eu/meps/124895"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/0e44a47d-06cb-4153-8743-afd23a5dfaa8_1766057520667.pdf",
+    "declared_on": "2025-12-17",
+    "is_latest_filed": true,
+    "dpi_count": 3,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł do Parlamentu Europejskiego informacja miesięcznie publiczna",
+          "source_line": "1. Poseł do Parlamentu Europejskiego informacja miesięcznie publiczna",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Poseł na Sejm netto na przelomie listopada i grudnia 2023 r.",
+          "source_line": "2. Poseł na Sejm 12900 PLN dochód miesięczny netto na przelomie listopada i grudnia 2023 r.",
+          "amount": 12900.0,
+          "currency": "PLN",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Minister Rozwoju i Technologii netto od połowy grudnia 2023 r. do połowy maja 2024 r.",
+          "source_line": "3. Minister Rozwoju i Technologii 14074 PLN dochód miesięczny netto od połowy grudnia 2023 r. do połowy maja 2024 r.",
+          "amount": 14074.0,
+          "currency": "PLN",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. w postaci udostępnienia sprzętu: Payment for the Polish- English interpretation during conference \"Biopaliwa i rolnictwo na drodze ku dekarbonizacji transportu UE\", wich took place on the 28th January 2025 (*) udzielone przez: Krajowa Izba Biopaliw, Transparency Register 839988520536-91",
+          "source_line": "1. w postaci udostępnienia sprzętu: Payment for the Polish- English interpretation during conference \"Biopaliwa i rolnictwo na drodze ku dekarbonizacji transportu UE\", wich took place on the 28th January 2025 (*) udzielone przez: Krajowa Izba Biopaliw, Transparency Register 839988520536-91"
+        },
+        {
+          "text": "2. w postaci udostępnienia sprzętu: Payment for coffee break during the meeting \"Energy Policy during Polish Presidency, which took place on the 15th January 2025 (*) udzielone przez: PGE Polska Grupa Energetyczna SA, transparency register: 818300434979-49",
+          "source_line": "2. w postaci udostępnienia sprzętu: Payment for coffee break during the meeting \"Energy Policy during Polish Presidency, which took place on the 15th January 2025 (*) udzielone przez: PGE Polska Grupa Energetyczna SA, transparency register: 818300434979-49"
+        },
+        {
+          "text": "3. w postaci udostępnienia sprzętu: Payment for Polish-English interpretation and coffee break during the conference \"How the EU cohesion policy contributes to greater resilience and security of the EU citizens and economy?\" which took place on the 2nd July 2025 in the European Parliament (*) udzielone przez: PGE Polska Grupa Energetyczna SA, transparency register: 818300434979-49",
+          "source_line": "3. w postaci udostępnienia sprzętu: Payment for Polish-English interpretation and coffee break during the conference \"How the EU cohesion policy contributes to greater resilience and security of the EU citizens and economy?\" which took place on the 2nd July 2025 in the European Parliament (*) udzielone przez: PGE Polska Grupa Energetyczna SA, transparency register: 818300434979-49"
+        },
+        {
+          "text": "4. w postaci udostępnienia sprzętu: Payment for Polish-English interpretation and coffee break during the conference \" Simplifying EU Rules – What Businesses Need to Thrive?\" which took place on the 12 November 2025 in the European Parliament (*) udzielone przez: Polish Confederation Lewiatan, transparency register: 819446791825-58",
+          "source_line": "4. w postaci udostępnienia sprzętu: Payment for Polish-English interpretation and coffee break during the conference \" Simplifying EU Rules – What Businesses Need to Thrive?\" which took place on the 12 November 2025 in the European Parliament (*) udzielone przez: Polish Confederation Lewiatan, transparency register: 819446791825-58"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 4,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/6b95fece-fd10-4940-87ea-870398b32667_1739782801182.pdf",
+        "attended_from": "2024-10-17",
+        "attended_to": "2024-10-17",
+        "declared_on": "2025-02-14",
+        "attendance_source_line": "17/10/2024 - 17/10/2024",
+        "third_parties": [
+          {
+            "register_id": "819446791825-58",
+            "name": "Polish Confederation Lewiatan",
+            "source_line": "Polish Confederation Lewiatan, 819446791825-58"
+          }
+        ]
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/9a435efe-eb6b-4ece-b122-89adf1e133bf_1739782801960.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0084",
+      "reference": "2025/0084(COD)",
+      "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+      "declared_on": "2025-06-20",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124895-2025-06-20-473290_en.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+          "url": "https://howtheyvote.eu/votes/178767",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0543",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-27",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124895-2026-01-27-528263_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0555",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-08",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124895-2026-01-08-522378_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0021",
+      "reference": "2025/0021(COD)",
+      "title": "Modification of customs duties applicable to imports of certain goods originating in or exported directly or indirectly from Russia and Belarus",
+      "declared_on": "2025-03-13",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124895-2025-03-13-447408_en.pdf",
+      "votes": [
+        {
+          "date": "2025-05-22",
+          "title": "Modification of customs duties applicable to imports of certain goods originating in or exported from the Russian Federation and the Republic of Belarus",
+          "url": "https://howtheyvote.eu/votes/176844",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2021/0213",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-07-09",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124895-2025-07-09-479924_en.pdf",
+      "votes": []
+    }
+  ]
 }

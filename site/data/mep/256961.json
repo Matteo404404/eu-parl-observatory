@@ -128,6 +128,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nStellvertretender Vorsitzender der Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: D-AL - Delegation im Parlamentarischen Stabilitäts- und\nAssoziationsausschuss EU-Albanien\nInteressenkonflik",
@@ -141,6 +142,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: EU-Albania SAPC, 29-31 October 2024 in Tirana, Albania\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang ",
@@ -153,7 +155,8 @@
       "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Fisheries - 12-11-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2021/0248",
+      "procedure_method": "title_prefix",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: PECH - Fischereiausschuss\nParlamentarisches Verfahren: General Fisheries Commission for the Mediterranean (GFCM)\nInteressenkonfl",
@@ -167,6 +170,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0021",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0021"
       ],
@@ -182,6 +186,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2124",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2124"
       ],
@@ -197,6 +202,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2086",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2086"
       ],
@@ -212,6 +218,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2011",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2011"
       ],
@@ -227,6 +234,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2053",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2053"
       ],
@@ -242,6 +250,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0335",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0335"
       ],
@@ -257,6 +266,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2132",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2132"
       ],
@@ -272,6 +282,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2139",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2139"
       ],
@@ -287,6 +298,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0349",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0349"
       ],
@@ -302,6 +314,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0349",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0349"
       ],
@@ -317,6 +330,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0543",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0543"
       ],
@@ -332,6 +346,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0349",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0349"
       ],
@@ -347,6 +362,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2139",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2139"
       ],
@@ -362,6 +378,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/2029",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2029"
       ],
@@ -377,6 +394,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/2074",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2074"
       ],
@@ -402,5 +420,280 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256961",
     "parltrack": "https://parltrack.eu/meps/256961"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/f3a71b19-5a66-4d05-b6a1-d8f09200f779_1742920800558.pdf",
+    "declared_on": "2025-03-04",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Head of HR & Marketing bei Etgeton Automationstechnik GmbH & Co. KG in Gelsenkirchen (Teilzeit)",
+          "source_line": "1. Head of HR & Marketing bei Etgeton 600 EUR monatlich Automationstechnik GmbH & Co. KG in Gelsenkirchen (Teilzeit)",
+          "amount": 600.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Inhaber Einzelunternehmen Better World Machines",
+          "source_line": "2. Inhaber Einzelunternehmen Better World 52000 EUR jährlich Machines",
+          "amount": 52000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Inhaber Einzelunternehmen Biobilie - Ökol. Immobilienverwaltung",
+          "source_line": "3. Inhaber Einzelunternehmen Biobilie - Ökol. 16000 EUR jährlich Immobilienverwaltung",
+          "amount": 16000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Selbstständigkeit als Inhaber - Einzelunternehmen Better World Machines & Biobilie - Ökologische Immobilienverwaltung",
+          "source_line": "1. Selbstständigkeit als Inhaber - Einzelunternehmen Better World 6000 EUR jährlich Machines & Biobilie - Ökologische Immobilienverwaltung",
+          "amount": 6000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Membership to the MEP Group on \"Climate Keine finanzielle jährlich Change, Biodiversity and Sustainable Unterstützung, Development\" ausschließlich durch Mitarbeitende",
+          "source_line": "1. Membership to the MEP Group on \"Climate Keine finanzielle jährlich Change, Biodiversity and Sustainable Unterstützung, Development\" ausschließlich durch Mitarbeitende",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. personelle Unterstützung: In MEP Group on \"Climate Change, Biodiversity and Sustainable Development\" (*) bereitgestellt von Die personelle Unterstützung wird durch EBCD bereitgestellt",
+          "source_line": "1. personelle Unterstützung: In MEP Group on \"Climate Change, Biodiversity and Sustainable Development\" (*) bereitgestellt von Die personelle Unterstützung wird durch EBCD bereitgestellt"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 6000,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0335",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-09-11",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-09-11-491346_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0543",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-23",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-01-23-526982_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0021",
+      "reference": "2025/0021(COD)",
+      "title": "Modification of customs duties applicable to imports of certain goods originating in or exported directly or indirectly from Russia and Belarus",
+      "declared_on": "2025-03-11",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-03-11-446669_de.pdf",
+      "votes": [
+        {
+          "date": "2025-05-22",
+          "title": "Modification of customs duties applicable to imports of certain goods originating in or exported from the Russian Federation and the Republic of Belarus",
+          "url": "https://howtheyvote.eu/votes/176844",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/2124",
+      "reference": "2024/2124(INI)",
+      "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+      "declared_on": "2025-05-08",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-05-08-461177_de.pdf",
+      "votes": [
+        {
+          "date": "2026-04-30",
+          "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+          "url": "https://howtheyvote.eu/votes/190658",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0349",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-12-11-516566_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0349",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-12-11-516567_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0349",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-30",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-01-30-529526_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2132",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-10-09-498380_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2053",
+      "reference": "2025/2053(INI)",
+      "title": "How to secure a sustainable future for the EU livestock sector in light of the need to ensure food security, farmers’ resilience and the challenges posed by animal diseases?",
+      "declared_on": "2025-06-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-06-16-472312_de.pdf",
+      "votes": [
+        {
+          "date": "2026-04-30",
+          "title": "How to secure a sustainable future for the EU livestock sector in light of the need to ensure food security, farmers’ resilience and the challenges posed by animal diseases?",
+          "url": "https://howtheyvote.eu/votes/190668",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2139",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-09",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-10-09-498381_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2139",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-25",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-03-25-544731_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2086",
+      "reference": "2025/2086(INI)",
+      "title": "Ensuring faster registration and uptake of biological control agents",
+      "declared_on": "2025-05-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-05-14-462346_de.pdf",
+      "votes": [
+        {
+          "date": "2025-11-25",
+          "title": "Ensuring faster registration and uptake of biological control agents",
+          "url": "https://howtheyvote.eu/votes/181564",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2011",
+      "reference": "2025/2011(INI)",
+      "title": "Fisheries management approaches for safeguarding sensitive species, tackling invasive species and benefiting local economies",
+      "declared_on": "2025-05-27",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-05-27-466797_de.pdf",
+      "votes": [
+        {
+          "date": "2026-03-10",
+          "title": "Fisheries management approaches for safeguarding sensitive species, tackling invasive species and benefiting local economies",
+          "url": "https://howtheyvote.eu/votes/186407",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2026/2074",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-06-12-566134_de.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2021/0248",
+      "reference": "2021/0248(COD)",
+      "title": "General Fisheries Commission for the Mediterranean (GFCM): fishing in the GFCM Agreement area. Recast",
+      "declared_on": "2024-11-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2024-11-12-414421_de.pdf",
+      "votes": [
+        {
+          "date": "2023-07-12",
+          "title": "General Fisheries Commission for the Mediterranean (GFCM): fishing in the GFCM Agreement area. Recast",
+          "url": "https://howtheyvote.eu/votes/157064",
+          "position": null
+        }
+      ]
+    },
+    {
+      "procedure": "2026/2029",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-06-12-566133_de.pdf",
+      "votes": []
+    }
+  ]
 }

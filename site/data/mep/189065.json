@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom JAMET\nPrénom France\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-présidente de délégation\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: DMAG - Délégation pour les relations avec les pays\ndu Maghreb et l’Union du Maghreb arabe, y compris les commissions p",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom JAMET\nPrénom France\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: Le rôle de la diplomatie des océans pour la compétitivité des p",
@@ -113,6 +115,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2011",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2011"
       ],
@@ -128,6 +131,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/2126",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2126"
       ],
@@ -143,6 +147,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2010",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2010"
       ],
@@ -158,6 +163,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom JAMET\nPrénom France\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nMission ou délégation: Mission dans le golfe de Gascogne (France)\nConflit d’i",
@@ -181,5 +187,83 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/189065",
     "parltrack": "https://parltrack.eu/meps/189065"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/46fae870-e2ea-451d-bc47-e51ead2afcc9_1719313261185.pdf",
+    "declared_on": "2024-06-25",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Député européen à partir de juillet 2017 Information Mensuelle publique",
+          "source_line": "1. Député européen à partir de juillet 2017 Information Mensuelle publique",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2010",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-03-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-189065-2025-03-12-447093_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2126",
+      "reference": "2024/2126(INI)",
+      "title": "The impact of the implementation of the Maritime Spatial Planning Directive 2014/89/EU on fisheries in selected fishing areas and sea basins",
+      "declared_on": "2025-03-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-189065-2025-03-12-447064_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-05-20",
+          "title": "The impact of the implementation of the Maritime Spatial Planning Directive 2014/89/EU on fisheries in selected fishing areas and sea basins",
+          "url": "https://howtheyvote.eu/votes/192483",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2011",
+      "reference": "2025/2011(INI)",
+      "title": "Fisheries management approaches for safeguarding sensitive species, tackling invasive species and benefiting local economies",
+      "declared_on": "2025-03-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-189065-2025-03-12-447062_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-03-10",
+          "title": "Fisheries management approaches for safeguarding sensitive species, tackling invasive species and benefiting local economies",
+          "url": "https://howtheyvote.eu/votes/186407",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    }
+  ]
 }

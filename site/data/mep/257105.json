@@ -78,5 +78,79 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257105",
     "parltrack": "https://parltrack.eu/meps/257105"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/a48d3246-957b-4920-84a5-324b86b52839_1721085695617.pdf",
+    "declared_on": "2024-06-24",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Secretar de stat - Guvernul Romaniei",
+          "source_line": "1. Secretar de stat - Guvernul Romaniei 120000 RON Anual",
+          "amount": 120000.0,
+          "currency": "RON",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Administrator - SC OPCOM SA Romania",
+          "source_line": "2. Administrator - SC OPCOM SA Romania 4639 RON Lunar",
+          "amount": 4639.0,
+          "currency": "RON",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Expert - Fundatia Didactica Sibiu (2021)",
+          "source_line": "3. Expert - Fundatia Didactica Sibiu (2021) 16800 RON Anual",
+          "amount": 16800.0,
+          "currency": "RON",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Vicepresedinte organizatia judeteana Brasov a Partidului Social Democrat",
+          "source_line": "4. Vicepresedinte organizatia judeteana Brasov a X Partidului Social Democrat",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Asociat unic si administrator - SC RO AGORA SRL Brasov (2021)",
+          "source_line": "5. Asociat unic si administrator - SC RO X AGORA SRL Brasov (2021)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Vicepresedinte organizatia judeteana Brasov a Partidului Social Democrat",
+          "source_line": "1. Vicepresedinte organizatia judeteana Brasov a X Partidului Social Democrat",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

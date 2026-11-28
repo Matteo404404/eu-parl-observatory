@@ -180,6 +180,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POPESCU\nFirst name Virgil-Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nMission or delegation: Mission to Canada (Ontario), 15-19 September 2025\nCon",
@@ -193,6 +194,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0399",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0399"
       ],
@@ -208,6 +210,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0400",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0400"
       ],
@@ -223,6 +226,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POPESCU\nFirst name Virgil-Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nMission or delegation: Mission to United States (Houston, Austin (TX)), 26 -",
@@ -246,5 +250,174 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257107",
     "parltrack": "https://parltrack.eu/meps/257107"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/78f65d2c-b0da-4d84-b767-a9b5756b5c3d_1721145600536.pdf",
+    "declared_on": "2024-07-16",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "deputat in Pralamentul Romaniei 31.12.2023",
+          "source_line": "1. deputat in Pralamentul Romaniei 77559 RON 15.06.2023 - 31.12.2023",
+          "amount": 77559.0,
+          "currency": "RON",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Ministrul Energiei",
+          "source_line": "2. Ministrul Energiei 68990 RON 01.01.2023-15.06.2023",
+          "amount": 68990.0,
+          "currency": "RON",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "conferentiar univiersitar Universitatea din Craiova",
+          "source_line": "3. conferentiar univiersitar Universitatea din 23175 RON 01.10.2023-31.12.2023 Craiova",
+          "amount": 23175.0,
+          "currency": "RON",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "vicepresedinte Partidul National Liberal",
+          "source_line": "4. vicepresedinte Partidul National Liberal X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "presedinte Camera de Diplomatie Comerciala cu Iran",
+          "source_line": "5. presedinte Camera de Diplomatie Comerciala X cu Iran",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "presedinte patronatul IMM MH",
+          "source_line": "6. presedinte patronatul IMM MH X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "presedinte PNL MH",
+          "source_line": "7. presedinte PNL MH X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Conferentiar univiersitar - Universitatea din Craiova",
+          "source_line": "1. Conferentiar univiersitar - Universitatea din Craiova 8500 RON Lunar",
+          "amount": 8500.0,
+          "currency": "RON",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "vicepresedinte Partidul National Liberal",
+          "source_line": "1. vicepresedinte Partidul National Liberal X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "presedinte Camera de Diplomatie Comerciala cu Iran",
+          "source_line": "2. presedinte Camera de Diplomatie Comerciala X cu Iran",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "presedinte patronatul IMM MH",
+          "source_line": "3. presedinte patronatul IMM MH X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "presedinte PNL MH",
+          "source_line": "4. presedinte PNL MH X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "asociat S.C. Auto X Motors SRL",
+          "source_line": "1. asociat S.C. Auto X Motors SRL",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "asociat S.C. Rolavist X SRL",
+          "source_line": "2. asociat S.C. Rolavist X SRL",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "asociat Vilaro X Design Srl",
+          "source_line": "3. asociat Vilaro X Design Srl",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 5,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 1,
+    "holdings": 3,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0400",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-10",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257107-2026-03-10-540501_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0399",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257107-2026-02-16-533487_en.pdf",
+      "votes": []
+    }
+  ]
 }

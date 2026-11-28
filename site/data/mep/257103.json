@@ -126,6 +126,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume MUŞOIU\nPrenume Ştefan\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nParticipant la o delegație oficială\ninclusiv, dacă este cazul,\ntipul și destinația misiunii: Full Member of the Delegation - Delegation for the countries with Southeast Asia\nand the ASEAN (DASE)\nConflict de interese\nNu",
@@ -139,6 +140,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0108",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0108"
       ],
@@ -154,6 +156,7 @@
       "awareness_of_conflict": false,
       "role": "member negotiation interinstitutional",
       "procedure": "2013/0072",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2013-0072"
       ],
@@ -169,6 +172,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2026/2003",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-2003"
       ],
@@ -194,5 +198,118 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257103",
     "parltrack": "https://parltrack.eu/meps/257103"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/a815841f-25b7-4323-90dd-ce51914dd1dd_1721085659739.pdf",
+    "declared_on": "2024-06-26",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Deputat în Parlamentul României",
+          "source_line": "1. Deputat în Parlamentul României 141636 RON Anual",
+          "amount": 141636.0,
+          "currency": "RON",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Prim vicepresedinte PSD Ialomita",
+          "source_line": "2. Prim vicepresedinte PSD Ialomita X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte Consiliul National PES",
+          "source_line": "3. Presedinte Consiliul National PES X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Prim vicepresedinte PSD Ialomita",
+          "source_line": "1. Prim vicepresedinte PSD Ialomita X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Presedinte Consiliul National PES",
+          "source_line": "2. Presedinte Consiliul National PES X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "SC SAM GPL SRL Slobozia",
+          "source_line": "1. SC SAM GPL SRL 300000 RON in 2023 Slobozia",
+          "amount": 300000.0,
+          "currency": "RON",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2013/0072",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-05",
+      "role": "member negotiation interinstitutional",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2026-02-05-531742_ro.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2026/2003",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2026-03-10-540378_ro.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0108",
+      "reference": "2025/0108(COD)",
+      "title": "Exceptional trade measures for countries and territories participating in or linked to the Stabilisation and Association Process",
+      "declared_on": "2025-09-22",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2025-09-22-494051_ro.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Exceptional trade measures for countries and territories participating in or linked to the Stabilisation and Association Process",
+          "url": "https://howtheyvote.eu/votes/180979",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

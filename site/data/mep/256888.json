@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TOLASSY\nFirst name Rody\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: DEVE Committee ad hoc delegation to Mauritania, 26-28 May 2025\nConflict of inter",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom TOLASSY\nPrénom Rody\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: DEVE - Commission du développement\nMission ou délégation: Délégation de la commission DEVE en République dém",
@@ -113,6 +115,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom TOLASSY\nPrénom Rody\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: DCAB - Délégation à l'Assemblée parlementaire\nCaraïbes-UE\nprocédure parlementaire: the 1st Caribbean-EU Parl",
@@ -136,5 +139,80 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256888",
     "parltrack": "https://parltrack.eu/meps/256888"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/1f21a028-ea31-46d9-a58c-828fc7beec40_1721295600456.pdf",
+    "declared_on": "2024-07-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Conseiller en entreprise en gestion et stratégie",
+          "source_line": "1. Conseiller en entreprise en gestion et stratégie 28581 EUR 2021",
+          "amount": 28581.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Conseiller en entreprise en gestion et stratégie",
+          "source_line": "2. Conseiller en entreprise en gestion et stratégie 43500 EUR 2022",
+          "amount": 43500.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Conseiller en entreprise en gestion et stratégie",
+          "source_line": "3. Conseiller en entreprise en gestion et stratégie 19500 EUR 2023",
+          "amount": 19500.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Président Directeur Général SASU Brico Flex",
+          "source_line": "4. Président Directeur Général SASU Brico Flex X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Conseiller en entreprise en gestion et stratégie - TOLASSY Rody",
+          "source_line": "1. Conseiller en entreprise en gestion et stratégie - TOLASSY Rody 30000 EUR Annuelle",
+          "amount": 30000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [],
+      "holdings": [
+        {
+          "text": "100% de parts X sociales SASU Brico Flex",
+          "source_line": "1. 100% de parts X sociales SASU Brico Flex",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 30000,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

@@ -197,6 +197,7 @@
       "awareness_of_conflict": false,
       "role": "president vice",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome SBERNA\nCognome Antonella\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nVicepresidente\nConflitti di interessi\nNon sono a conoscenza di un conflitto di interessi in relazione alle mie responsabilità in quanto titolare di una\ncarica o in connessione alla relazione, al pa",
@@ -209,7 +210,8 @@
       "title": "Declaration on awareness of conflicts of interest - Antonella SBERNA - Shadow rapporteur for opinion - Committee on Regional Development - 31-10-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
-      "procedure": null,
+      "procedure": "2024/2077",
+      "procedure_method": "title_exact",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome SBERNA\nCognome Antonella\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: REGI - Commissione per lo sviluppo regionale\nprocedura parlamentare: The European Social Fund Plus p",
@@ -222,7 +224,8 @@
       "title": "Declaration on awareness of conflicts of interest - Antonella SBERNA - Shadow rapporteur for report - Committee on Regional Development - 28-01-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/2120",
+      "procedure_method": "title_exact",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome SBERNA\nCognome Antonella\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: REGI - Commissione per lo sviluppo regionale\nprocedura parlamentare: \"The role of cohesion policy investment in",
@@ -236,6 +239,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2110",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2110"
       ],
@@ -251,6 +255,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0236",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0236"
       ],
@@ -266,6 +271,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0084",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0084"
       ],
@@ -281,6 +287,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -296,6 +303,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0238",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0238"
       ],
@@ -311,6 +319,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -326,6 +335,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0555",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0555"
       ],
@@ -341,6 +351,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0221",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0221"
       ],
@@ -366,5 +377,339 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257113",
     "parltrack": "https://parltrack.eu/meps/257113"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/5f218858-aedc-4c18-9219-078d67b3cd4e_1747232401118.pdf",
+    "declared_on": "2025-05-13",
+    "is_latest_filed": true,
+    "dpi_count": 3,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Comune di Viterbo Assessore Servizi Sociali mensile anno 2021",
+          "source_line": "1. Comune di Viterbo Assessore Servizi Sociali 2705 EUR Remunerazione mensile anno 2021",
+          "amount": 2705.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Comune di Viterbo Consigliere Comunale media annua 2022-2023-2024 (primo semestre)",
+          "source_line": "2. Comune di Viterbo Consigliere Comunale 1800 EUR Remunerazione media annua 2022-2023-2024 (primo semestre)",
+          "amount": 1800.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Dipendente in maternità \"Inrete\" media annua 2021-2022",
+          "source_line": "3. Dipendente in maternità \"Inrete\" 4790 EUR Remunerazione media annua 2021-2022",
+          "amount": 4790.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Collaborazione Camera dei Deputati Italia media mensile 2022-2023-2024",
+          "source_line": "4. Collaborazione Camera dei Deputati Italia 1750 EUR Remunerazione media mensile 2022-2023-2024",
+          "amount": 1750.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Collaborazione DIGIT Consulting media annua 2022-2023",
+          "source_line": "5. Collaborazione DIGIT Consulting 4971 EUR Remunerazione media annua 2022-2023",
+          "amount": 4971.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Dipendente DIGIT Consulting media annua 2023-2024",
+          "source_line": "6. Dipendente DIGIT Consulting 6563 EUR Remunerazione media annua 2023-2024",
+          "amount": 6563.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Dipendente in aspettativa \"Inrete\" anno 2023",
+          "source_line": "7. Dipendente in aspettativa \"Inrete\" anno 2023 X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Segretaria FIDAPA Sezione di Viterbo",
+          "source_line": "8. Segretaria FIDAPA Sezione di Viterbo X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vice delegata SOROPTIMIST INTERNATIONAL D'ITALIA Club di VITERBO",
+          "source_line": "9. Vice delegata SOROPTIMIST X INTERNATIONAL D'ITALIA Club di VITERBO",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Socio fondatore Associazione Il Profferlo Viterbo",
+          "source_line": "10. Socio fondatore Associazione Il Profferlo X Viterbo",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Socio associazione Inner Wheel club di Viterbo",
+          "source_line": "11. Socio associazione Inner Wheel club di X Viterbo",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Socio Associazione \"Fare Verde Viterbo\"",
+          "source_line": "12. Socio Associazione \"Fare Verde Viterbo\" X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Segretaria FIDAPA Sezione di Viterbo",
+          "source_line": "1. Segretaria FIDAPA Sezione di Viterbo X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vice delegata SOROPTIMIST INTERNATIONAL D'ITALIA Club di VITERBO",
+          "source_line": "2. Vice delegata SOROPTIMIST X INTERNATIONAL D'ITALIA Club di VITERBO",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Socio fondatore Associazione Il Profferlo Viterbo",
+          "source_line": "3. Socio fondatore Associazione Il Profferlo X Viterbo",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Socio associazione Inner Wheel club di Viterbo",
+          "source_line": "4. Socio associazione Inner Wheel club di X Viterbo",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Socio Associazione \"Fare Verde Viterbo\"",
+          "source_line": "5. Socio Associazione \"Fare Verde Viterbo\" X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Dipendente in aspettativa dal 2025 presso la Camera di Commercio Rieti - Viterbo.",
+          "source_line": "6. Dipendente in aspettativa dal 2025 presso la X Camera di Commercio Rieti - Viterbo.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Dipendente in aspettativa \"Digit\" Luglio 2024 - Aprile 2025",
+          "source_line": "Dipendente in aspettativa \"Digit\" Luglio 2024 - Aprile 2025"
+        }
+      ]
+    },
+    "outside_roles": 6,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/b6851472-0b4c-4122-8d1d-2f6c066eb8fa_1736778011192.pdf",
+        "attended_from": "2024-08-24",
+        "attended_to": "2024-08-24",
+        "declared_on": "2024-09-12",
+        "attendance_source_line": "24/08/2024 - 24/08/2024",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/8e5edad6-e6c5-45a6-8e4b-2387d0ea1278_1736778011330.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 2
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0221",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-16",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2026-01-16-525832_it.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0084",
+      "reference": "2025/0084(COD)",
+      "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+      "declared_on": "2025-07-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2025-07-14-481246_it.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Amending ERDF, Cohesion Fund and Just Transition Fund as regards specific measures to address strategic challenges in the context of the mid-term review",
+          "url": "https://howtheyvote.eu/votes/178767",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2025-11-11-506524_it.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2026-01-16-525829_it.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0238",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-15",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2025-12-15-517810_it.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0555",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2026-01-16-525830_it.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2110",
+      "reference": "2024/2110(BUI)",
+      "title": "Guidelines for the 2026 budget - Section III",
+      "declared_on": "2025-02-06",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2025-02-06-436461_it.pdf",
+      "votes": [
+        {
+          "date": "2025-04-02",
+          "title": "Guidelines for the 2026 budget – Section III",
+          "url": "https://howtheyvote.eu/votes/173801",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/2077",
+      "reference": "2024/2077(INI)",
+      "title": "The European Social Fund Plus post-2027",
+      "declared_on": "2024-10-31",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2024-10-31-411187_it.pdf",
+      "votes": [
+        {
+          "date": "2025-03-11",
+          "title": "European Social Fund Plus post-2027",
+          "url": "https://howtheyvote.eu/votes/172158",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0236",
+      "reference": "2025/0236(COD)",
+      "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+      "declared_on": "2025-06-25",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2025-06-25-475260_it.pdf",
+      "votes": [
+        {
+          "date": "2025-10-08",
+          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+          "url": "https://howtheyvote.eu/votes/179558",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+          "url": "https://howtheyvote.eu/votes/182509",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/2120",
+      "reference": "2024/2120(INI)",
+      "title": "The role of cohesion policy investment in resolving the current housing crisis",
+      "declared_on": "2025-01-28",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257113-2025-01-28-433900_it.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Role of cohesion policy investment in resolving the current housing crisis",
+          "url": "https://howtheyvote.eu/votes/178281",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

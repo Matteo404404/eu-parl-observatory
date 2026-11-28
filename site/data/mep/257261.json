@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0108",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0108"
       ],
@@ -132,5 +133,90 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257261",
     "parltrack": "https://parltrack.eu/meps/257261"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/0ab1b3f4-8dbb-4777-8587-bd6a7faf1535_1721085610784.pdf",
+    "declared_on": "2024-06-17",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "главен секретар на СДС",
+          "source_line": "1. главен секретар на СДС X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Член на съвета на директорите на Companie Nationale de Zones Industrielles ЕАД (До август 2022 г)",
+          "source_line": "2. Член на съвета на директорите на 8000 BGN месечна Companie Nationale de Zones Industrielles ЕАД (До август 2022 г)",
+          "amount": 8000.0,
+          "currency": "BGN",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Член на съвета на директорите на ТТЗ АД",
+          "source_line": "3. Член на съвета на директорите на ТТЗ АД 1000 BGN месечна",
+          "amount": 1000.0,
+          "currency": "BGN",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "главен секретар на СДС",
+          "source_line": "1. главен секретар на СДС X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Собственик на Фирмата няма Фирмата няма Лазарис ЕАД, 100% дейност дейност дялове",
+          "source_line": "1. Собственик на Фирмата няма Фирмата няма Лазарис ЕАД, 100% дейност дейност дялове",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0108",
+      "reference": "2025/0108(COD)",
+      "title": "Exceptional trade measures for countries and territories participating in or linked to the Stabilisation and Association Process",
+      "declared_on": "2025-07-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257261-2025-07-10-480053_bg.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Exceptional trade measures for countries and territories participating in or linked to the Stabilisation and Association Process",
+          "url": "https://howtheyvote.eu/votes/180979",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    }
+  ]
 }

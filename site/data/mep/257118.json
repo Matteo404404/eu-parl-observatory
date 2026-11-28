@@ -102,5 +102,55 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257118",
     "parltrack": "https://parltrack.eu/meps/257118"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/fc684852-1be0-47f7-8a55-3ac193a0f010_1721085719536.pdf",
+    "declared_on": "2024-07-12",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Jurnalist independent online",
+          "source_line": "1. Jurnalist independent online 63645 EUR Anual",
+          "amount": 63645.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Presedinte -Asociatia Patria, Romania",
+          "source_line": "2. Presedinte -Asociatia Patria, Romania X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Presedinte - Asociatia Patria, Romania",
+          "source_line": "1. Presedinte - Asociatia Patria, Romania X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

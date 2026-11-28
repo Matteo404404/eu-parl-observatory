@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0177",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0177"
       ],
@@ -102,6 +103,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0387",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0387"
       ],
@@ -127,5 +129,85 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/275087",
     "parltrack": "https://parltrack.eu/meps/275087"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/964aaa9d-a09a-475e-a945-e8050657e087_1772460240996.pdf",
+    "declared_on": "2026-02-26",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "operatore culturale, socio della cooperativa Koreja soc. coop. arl",
+          "source_line": "1. operatore culturale, socio della cooperativa 1550 EUR Mensile Koreja soc. coop. arl",
+          "amount": 1550.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "vice sindaco comune di Aradeo",
+          "source_line": "2. vice sindaco comune di Aradeo 709 EUR Mensile",
+          "amount": 709.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "ambito amministrativo/politico - Comune di Aradeo (vice sindaco)",
+          "source_line": "1. ambito amministrativo/politico - Comune di Aradeo (vice sindaco) 709 EUR Mensile",
+          "amount": 709.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "socia della cooperativa Koreja",
+          "source_line": "1. socia della cooperativa Koreja X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 8508,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0387",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-275087-2026-05-12-557262_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0177",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-275087-2026-03-02-538775_en.pdf",
+      "votes": []
+    }
+  ]
 }

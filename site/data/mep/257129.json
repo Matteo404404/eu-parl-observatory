@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUCANO\nFirst name Mimmo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: Implementing Protocol (2024-2029) to the Fisheries Partnership\nAgreeme",
@@ -120,6 +121,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0262",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0262"
       ],
@@ -145,5 +147,73 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257129",
     "parltrack": "https://parltrack.eu/meps/257129"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/bea315e6-eeea-4c0e-bfd2-6d87a9bddf52_1771936201547.pdf",
+    "declared_on": "2026-02-24",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Autore del libro \"Il Fuori Legge\" edito da dal 2021 al 2023: specificato sezione",
+          "source_line": "1. Autore del libro \"Il Fuori Legge\" edito da dal 2021 al 2023: specificato sezione Feltrinelli 20.000 EUR precedente",
+          "amount": 20000.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Attivita' con casa di produzione dal 2021 a Giugno Specificato sezione",
+          "source_line": "2. Attivita' con casa di produzione dal 2021 a Giugno Specificato sezione cinematografica di Ruggero Di Maggio 2024: 10.000 EUR precedente",
+          "amount": 10000.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Sindaco del Comune di Riace - Comune di Riace",
+          "source_line": "1. Sindaco del Comune di Riace - Comune di Riace 2200 EUR Mensile",
+          "amount": 2200.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 26400,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0262",
+      "reference": "2025/0262(COD)",
+      "title": "Increased efficiency of the External Action Guarantee",
+      "declared_on": "2025-09-22",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257129-2025-09-22-494134_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-10",
+          "title": "Increased efficiency of the External Action Guarantee",
+          "url": "https://howtheyvote.eu/votes/186522",
+          "position": "AGAINST"
+        }
+      ]
+    }
+  ]
 }

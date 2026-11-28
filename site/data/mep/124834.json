@@ -139,5 +139,97 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/124834",
     "parltrack": "https://parltrack.eu/meps/124834"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/6b6cb1cf-b321-40bc-8a6d-c6cbdeb33c89_1724158804799.pdf",
+    "declared_on": "2024-07-22",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments Public Information monatlich",
+          "source_line": "1. Mitglied des Europäischen Parlaments Public Information monatlich",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Selbstständig-gewerbliche Tätigkeit (Lesungen, Vorträge, Autorentätigkeit) Jahresdurchschnitt",
+          "source_line": "2. Selbstständig-gewerbliche Tätigkeit 65000 EUR Ungefährer (Lesungen, Vorträge, Autorentätigkeit) Jahresdurchschnitt",
+          "amount": 65000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Bundesvorsitzender Die PARTEI",
+          "source_line": "3. Bundesvorsitzender Die PARTEI X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitherausgeber Titanic Magazin",
+          "source_line": "4. Mitherausgeber Titanic Magazin X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Selbstständig-gewerbliche Tätigkeit (Lesungen, Vorträge, Autorentätigkeit) - Martin Sonneborn Jahresdurchschnitt",
+          "source_line": "1. Selbstständig-gewerbliche Tätigkeit (Lesungen, Vorträge, 65000 EUR ungefährer Autorentätigkeit) - Martin Sonneborn Jahresdurchschnitt",
+          "amount": 65000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Bundesvorsitzender Die PARTEI",
+          "source_line": "1. Bundesvorsitzender Die PARTEI X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitherausgeber Titanic Magazin",
+          "source_line": "2. Mitherausgeber Titanic Magazin X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Gesellschafter X Titanic GmbH (8,4%)",
+          "source_line": "1. Gesellschafter X Titanic GmbH (8,4%)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 65000,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

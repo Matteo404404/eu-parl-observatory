@@ -234,6 +234,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SIDL\nVorname Günther\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nStellvertretender Vorsitzender der Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: DEPA - Delegation in der Parlamentarischen Versammlung\nEuronest\nInteressenkonflikt\nMir ist kein Interessenkonflik",
@@ -257,5 +258,151 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197677",
     "parltrack": "https://parltrack.eu/meps/197677"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/4ee1820b-2fdb-40c6-91df-0e3ac8fd3180_1773221881261.pdf",
+    "declared_on": "2026-03-04",
+    "is_latest_filed": true,
+    "dpi_count": 4,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mitglied des Europäischen Parlaments Öffentliche monatlich Information",
+          "source_line": "1. Mitglied des Europäischen Parlaments Öffentliche monatlich Information",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Vorsitzender der SPÖ Bezirksorganisation Melk",
+          "source_line": "2. Vorsitzender der SPÖ Bezirksorganisation X Melk",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Landesgeschäftsführer der Sozialdemokratischen Partei Niederösterreichs",
+          "source_line": "3. Landesgeschäftsführer der X Sozialdemokratischen Partei Niederösterreichs",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "PES Local Schatzmeister",
+          "source_line": "4. PES Local Schatzmeister X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Präsident Niederösterreichische Bildungsakademie (bis 01.05.2024)",
+          "source_line": "5. Präsident Niederösterreichische X Bildungsakademie (bis 01.05.2024)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Nachhaltigkeitsbeirat der EVN AG",
+          "source_line": "6. Nachhaltigkeitsbeirat der EVN AG 5000 EUR jährlich",
+          "amount": 5000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Mitglied des Landesparteivorstandes SPÖ- NÖ",
+          "source_line": "7. Mitglied des Landesparteivorstandes SPÖ- X NÖ",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Stellvertretender Vorsitzender der Volkshilfe Bezirk Melk",
+          "source_line": "8. Stellvertretender Vorsitzender der Volkshilfe X Bezirk Melk",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Bundesbildungspräsidium der SPÖ",
+          "source_line": "9. Mitglied im Bundesbildungspräsidium der X SPÖ",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Vorsitzender des Bundes Sozialdemokratischer AkademikerInnen NÖ",
+          "source_line": "10. Vorsitzender des Bundes X Sozialdemokratischer AkademikerInnen NÖ",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Bürgermeister der Marktgemeinde Petzenkirchen",
+          "source_line": "1. Bürgermeister der Marktgemeinde 4707 EUR monatlich Petzenkirchen",
+          "amount": 4707.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Vorsitzender des SPÖ Bezirksorganisation Melk",
+          "source_line": "2. Vorsitzender des SPÖ Bezirksorganisation X Melk",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied des Landesparteivorstandes SPÖ- NÖ",
+          "source_line": "3. Mitglied des Landesparteivorstandes SPÖ- X NÖ",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Mitglied im Bundesbildungspräsidium der SPÖ",
+          "source_line": "4. Mitglied im Bundesbildungspräsidium der X SPÖ",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Obmann Zukunftsforum Österreich",
+          "source_line": "5. Obmann Zukunftsforum Österreich X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 5,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 56484,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

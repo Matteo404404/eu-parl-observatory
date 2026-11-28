@@ -108,6 +108,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice delegation",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) HOMS GINEL\nNombre de pila Alicia\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nVicepresidenta de delegación\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: D-CL - Delegación en la Comisión Parlamentaria\nMixta UE-Chile\nConflicto de intereses\nNo",
@@ -121,6 +122,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) HOMS GINEL\nNombre de pila Alicia\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: EMPL - Comisión de Empleo y Asuntos Sociales\nel procedimiento parlamentario: Traineeships Directive (COD)\nCo",
@@ -134,6 +136,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) HOMS GINEL\nNombre de pila Alicia\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nel proced",
@@ -157,5 +160,71 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/122978",
     "parltrack": "https://parltrack.eu/meps/122978"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ed2d05e1-e648-4e87-a0b1-a218dffebeda_1729156800320.pdf",
+    "declared_on": "2024-07-12",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Desde 2 de julio de 2019: Diputada al Información Mensual Parlamento Europeo Pública",
+          "source_line": "1. Desde 2 de julio de 2019: Diputada al Información Mensual Parlamento Europeo Pública",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Desde 11/2021 - Vocal Ejecutiva Partido Socialista de las Islas Baleares (PSIB-PSOE)",
+          "source_line": "2. Desde 11/2021 - Vocal Ejecutiva Partido X Socialista de las Islas Baleares (PSIB-PSOE)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "07/2017 - 12/2021 Secretaria de Formación de la Federación Socialista de Mallorca (PSOE)",
+          "source_line": "3. 07/2017 - 12/2021 Secretaria de Formación X de la Federación Socialista de Mallorca (PSOE)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "08/2019 - 10/2023 Presidenta de las Juventudes Socialistas Europeas (YES)",
+          "source_line": "4. 08/2019 - 10/2023 Presidenta de las X Juventudes Socialistas Europeas (YES)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "11/2021 - Actualidad - Vocal Ejecutiva Partido Socialista de las Islas Baleares (PSIB- PSOE)",
+          "source_line": "1. 11/2021 - Actualidad - Vocal Ejecutiva X Partido Socialista de las Islas Baleares (PSIB- PSOE)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

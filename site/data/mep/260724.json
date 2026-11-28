@@ -111,6 +111,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/0319",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0319"
       ],
@@ -136,5 +137,78 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/260724",
     "parltrack": "https://parltrack.eu/meps/260724"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/fde7f44f-8890-4f1d-95a4-a791d530d5eb_1741166400839.pdf",
+    "declared_on": "2025-02-18",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "parlamenti államtitkár, Magyarország Kormánya",
+          "source_line": "1. parlamenti államtitkár, Magyarország 2651010 HUF Havonta Kormánya",
+          "amount": 2651010.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "képviselő, Magyar Országgyűlés",
+          "source_line": "2. képviselő, Magyar Országgyűlés 1767342 HUF Havonta",
+          "amount": 1767342.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "kuratóriumi tag, Szövetség a Polgári Magyarországért Alapítvány",
+          "source_line": "1. kuratóriumi tag, Szövetség a Polgári X Magyarországért Alapítvány",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "-",
+          "source_line": "-"
+        }
+      ]
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2024/0319",
+      "reference": "2024/0319(COD)",
+      "title": "Strengthening of the position of farmers in the food supply chain",
+      "declared_on": "2025-02-20",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-260724-2025-02-20-442053_en.pdf",
+      "votes": [
+        {
+          "date": "2025-10-08",
+          "title": "Strengthening of the position of farmers in the food supply chain",
+          "url": "https://howtheyvote.eu/votes/179275",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

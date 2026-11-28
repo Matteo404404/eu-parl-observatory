@@ -89,6 +89,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0135",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0135"
       ],
@@ -104,6 +105,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0239",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0239"
       ],
@@ -129,5 +131,66 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/28122",
     "parltrack": "https://parltrack.eu/meps/28122"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/daae2d47-fb95-4ffa-8636-c6c68c6876e9_1718871610674.pdf",
+    "declared_on": "2024-06-20",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Membru tal-Parlament Ewropew Informazzjoni kull xahar pubblika",
+          "source_line": "1. Membru tal-Parlament Ewropew Informazzjoni kull xahar pubblika",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0239",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-19",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28122-2026-01-19-526629_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0135",
+      "reference": "2023/0135(COD)",
+      "title": "Combating corruption",
+      "declared_on": "2024-09-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28122-2024-09-12-396704_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Combating corruption",
+          "url": "https://howtheyvote.eu/votes/189232",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

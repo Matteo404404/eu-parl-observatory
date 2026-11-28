@@ -96,5 +96,104 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/276060",
     "parltrack": "https://parltrack.eu/meps/276060"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/00dbc6ed-8bb0-4588-bdbe-18d9cf7b192d_1774546200504.pdf",
+    "declared_on": "2026-03-26",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Mede-eigenaar Firma Koning-Hoeve",
+          "source_line": "1. Mede-eigenaar Firma Koning-Hoeve 30000 EUR per jaar",
+          "amount": 30000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Lid van Provinciale Staten Noord-Holland",
+          "source_line": "2. Lid van Provinciale Staten Noord-Holland 2256 EUR per maand",
+          "amount": 2256.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Lid RvC Rabobank Alkmaar e.o.",
+          "source_line": "3. Lid RvC Rabobank Alkmaar e.o. 1499 EUR per maand",
+          "amount": 1499.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Bestuurslid CDAV en CDAV Internationaal",
+          "source_line": "4. Bestuurslid CDAV en CDAV Internationaal X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Lid Algemene Vergadering van het Interprovinciaal Overleg (IPO)",
+          "source_line": "5. Lid Algemene Vergadering van het X Interprovinciaal Overleg (IPO)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Lid van Provinciale Staten Noord-Holland (tot 30 maart 2026)",
+          "source_line": "1. Lid van Provinciale Staten Noord-Holland 2256 EUR per maand (tot 30 maart 2026)",
+          "amount": 2256.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Lid RvC Rabobank Alkmaar e.o. (tot 1 mei 2026)",
+          "source_line": "2. Lid RvC Rabobank Alkmaar e.o. (tot 1 mei 1499 EUR per maand 2026)",
+          "amount": 1499.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Lid Algemene Vergadering van het Interprovinciaal Overleg (IPO) (tot 30 maart 2026)",
+          "source_line": "3. Lid Algemene Vergadering van het X Interprovinciaal Overleg (IPO) (tot 30 maart 2026)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Mede-eigenaar Firma Koning-Hoeve",
+          "source_line": "1. Mede-eigenaar 10000 EUR per jaar Firma Koning-Hoeve",
+          "amount": 10000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 45060,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

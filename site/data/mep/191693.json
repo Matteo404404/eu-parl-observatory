@@ -161,6 +161,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KATAINEN\nFirst name Elsi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Amendment of Council Decision 89/367/EEC setting up a Stand",
@@ -173,7 +174,8 @@
       "title": "Declaration on awareness of conflicts of interest - Elsi KATAINEN - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 08-10-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2023/0413",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KATAINEN\nFirst name Elsi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Proposal for a REGULATION OF THE EUROPEAN\nPARLIAMENT AND OF",
@@ -187,6 +189,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KATAINEN\nFirst name Elsi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: Own-initiative report on \"Strengthening rural areas in the EU\nthrough co",
@@ -199,7 +202,8 @@
       "title": "Declaration on awareness of conflicts of interest - Elsi KATAINEN - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 15-11-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/0027",
+      "procedure_method": "title_exact",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KATAINEN\nFirst name Elsi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Granting equivalence with EU requirements to Moldova and Uk",
@@ -212,7 +216,8 @@
       "title": "Declaration on awareness of conflicts of interest - Elsi KATAINEN - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 04-12-2024",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2024/0214",
+      "procedure_method": "title_tokens",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KATAINEN\nFirst name Elsi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Forest reproductive material of the ‘tested’ category, its ",
@@ -226,6 +231,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0021",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0021"
       ],
@@ -241,6 +247,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KATAINEN\nFirst name Elsi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nMission or delegation: Mission - Mercosur countries\nConflict of interest\nI am no",
@@ -254,6 +261,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0240",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0240"
       ],
@@ -269,6 +277,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0221",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0221"
       ],
@@ -284,6 +293,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0237",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0237"
       ],
@@ -309,5 +319,206 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/191693",
     "parltrack": "https://parltrack.eu/meps/191693"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/eee7cc10-5562-4357-b851-81b39a3a0543_1740058800613.pdf",
+    "declared_on": "2025-02-19",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Euroopan parlamentin jäsen, 1.3.2018 alkaen Julkinen tieto Vuosittain",
+          "source_line": "1. Euroopan parlamentin jäsen, 1.3.2018 alkaen Julkinen tieto Vuosittain",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Kuopion kaupunginvaltuuston jäsen, 06/2021 alkaen kokous",
+          "source_line": "2. Kuopion kaupunginvaltuuston jäsen, 06/2021 175 EUR Kokouspalkkio/ alkaen kokous",
+          "amount": 175.0,
+          "currency": "EUR",
+          "period": "per_session",
+          "unpaid": false
+        },
+        {
+          "text": "Lepikkosäätiön hallituksen puheenjohtaja",
+          "source_line": "3. Lepikkosäätiön hallituksen puheenjohtaja X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Kunnallisalan kehittämissäätiö, hallituksen varajäsen",
+          "source_line": "4. Kunnallisalan kehittämissäätiö, hallituksen X varajäsen",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Kuopion kaupunginvaltuuston jäsen, 06/2021 alkaen - Kuopion kaupunki kokous",
+          "source_line": "1. Kuopion kaupunginvaltuuston jäsen, 06/2021 alkaen - Kuopion 175 EUR Kokouspalkkio/ kaupunki kokous",
+          "amount": 175.0,
+          "currency": "EUR",
+          "period": "per_session",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Lepikkosäätiön hallituksen puheenjohtaja",
+          "source_line": "1. Lepikkosäätiön hallituksen puheenjohtaja X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Kunnallisalan kehittämissäätiö, hallituksen varajäsen",
+          "source_line": "2. Kunnallisalan kehittämissäätiö, hallituksen X varajäsen",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Epävirallisen MEP ryhmittymän \"Climate Työntekijät ja Vuosittain Change, Biodiversity and Sustainable työtunnit Development\" Yhteispuheenjohtajuus.",
+          "source_line": "3. Epävirallisen MEP ryhmittymän \"Climate Työntekijät ja Vuosittain Change, Biodiversity and Sustainable työtunnit Development\" Yhteispuheenjohtajuus.",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. Työvoiman muodossa annettu tuki: Työntekijät ja työtunnit, ei tuloja (*) Tuen myöntäjä European Bureau for Conservation and Development (EBCD) Secretariat of the MEP Group on ‘Climate Change, Biodiversity and Sustainable Development’",
+          "source_line": "1. Työvoiman muodossa annettu tuki: Työntekijät ja työtunnit, ei tuloja (*) Tuen myöntäjä European Bureau for Conservation and Development (EBCD) Secretariat of the MEP Group on ‘Climate Change, Biodiversity and Sustainable Development’"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 4,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 1,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0221",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-21",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2026-01-21-526942_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0240",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-17",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2025-12-17-518059_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0021",
+      "reference": "2025/0021(COD)",
+      "title": "Modification of customs duties applicable to imports of certain goods originating in or exported directly or indirectly from Russia and Belarus",
+      "declared_on": "2025-03-13",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2025-03-13-447340_en.pdf",
+      "votes": [
+        {
+          "date": "2025-05-22",
+          "title": "Modification of customs duties applicable to imports of certain goods originating in or exported from the Russian Federation and the Republic of Belarus",
+          "url": "https://howtheyvote.eu/votes/176844",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/0214",
+      "reference": "2024/0214(COD)",
+      "title": "Forest reproductive material produced in third countries: ‘tested’ category, its labelling and the names of the authorities responsible for the approval and control of the production",
+      "declared_on": "2024-12-04",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2024-12-04-420923_en.pdf",
+      "votes": [
+        {
+          "date": "2024-12-17",
+          "title": "Forest reproductive material of the ‘tested’ category",
+          "url": "https://howtheyvote.eu/votes/171138",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2024/0027",
+      "reference": "2024/0027(COD)",
+      "title": "Granting equivalence with EU requirements to Moldova and Ukraine as regards field inspections and production of seed",
+      "declared_on": "2024-11-15",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2024-11-15-415209_en.pdf",
+      "votes": [
+        {
+          "date": "2025-04-03",
+          "title": "Granting equivalence with EU requirements to Moldova and Ukraine as regards field inspections and production of seed",
+          "url": "https://howtheyvote.eu/votes/174880",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-05-22",
+          "title": "Granting equivalence to Moldova and Ukraine for field inspections and seed production",
+          "url": "https://howtheyvote.eu/votes/176688",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0237",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-21",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2026-01-21-527122_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0413",
+      "reference": "2023/0413(COD)",
+      "title": "Monitoring framework for resilient European forests",
+      "declared_on": "2024-10-08",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-191693-2024-10-08-404806_en.pdf",
+      "votes": [
+        {
+          "date": "2025-10-21",
+          "title": "Monitoring framework for resilient European forests",
+          "url": "https://howtheyvote.eu/votes/179804",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

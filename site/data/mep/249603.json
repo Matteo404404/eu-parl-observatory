@@ -109,6 +109,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2037",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2037"
       ],
@@ -124,6 +125,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom KEMP\nPrénom Martine\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EMPL - Commission de l'emploi et des affaires sociales\nprocédure parlementaire: Élaborer une nouvelle stratégie européenne de lu",
@@ -137,6 +139,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0009",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0009"
       ],
@@ -152,6 +155,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0221",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0221"
       ],
@@ -167,6 +171,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0283",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0283"
       ],
@@ -182,6 +187,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom KEMP\nPrénom Martine\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: INTA - Commission du commerce international\nprocédure parlementaire: Rapporteur permanent/rapporteurs fictifs de la commission I",
@@ -195,6 +201,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0267",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0267"
       ],
@@ -209,7 +216,8 @@
       "title": "Declaration on awareness of conflicts of interest - Martine KEMP - Shadow rapporteur for report - Committee on International Trade - 16-10-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
-      "procedure": null,
+      "procedure": "2025/0009",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom KEMP\nPrénom Martine\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: INTA - Commission du commerce international\nprocédure parlementaire: 2025/0009M(NLE) - Accord entre l’Union européenne et la Rép",
@@ -223,6 +231,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom KEMP\nPrénom Martine\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: INTA - Commission du commerce international\nprocédure parlementaire: Rapporteur permanent/rapporteurs fictifs de la commission I",
@@ -236,6 +245,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0726",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0726"
       ],
@@ -251,6 +261,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0349",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0349"
       ],
@@ -266,6 +277,7 @@
       "awareness_of_conflict": false,
       "role": "member negotiation interinstitutional",
       "procedure": "2013/0072",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2013-0072"
       ],
@@ -291,5 +303,214 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/249603",
     "parltrack": "https://parltrack.eu/meps/249603"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/ac218b98-2091-4731-8f81-8a70f36930f4_1779961561505.pdf",
+    "declared_on": "2026-05-27",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Ingénieur diplômé en planification du trafic - ville de Luxembourg (à partir du 15 février 2021 jusqu'à octobre 2023 et de mi-juillet 2024 - fin novembre 2024)",
+          "source_line": "1. Ingénieur diplômé en planification du trafic - 7762 EUR Mensuelle ville de Luxembourg (à partir du 15 février 2021 jusqu'à octobre 2023 et de mi-juillet 2024 - fin novembre 2024)",
+          "amount": 7762.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Conseil d'administration Caritas (CAS)",
+          "source_line": "2. Conseil d'administration Caritas (CAS) X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Députée européenne (octobre 2023 - mi- informations Mensuelle juillet 2024) publiques",
+          "source_line": "3. Députée européenne (octobre 2023 - mi- informations Mensuelle juillet 2024) publiques",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Conseil d'administration Lëtzebuerger Guiden a Scouten",
+          "source_line": "4. Conseil d'administration Lëtzebuerger Guiden X a Scouten",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Formatiounskommissär - LGS ASBL",
+          "source_line": "1. Formatiounskommissär - LGS ASBL X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. soutien en matériel: Panel Discussion: Connecting Talent with Opportunities -Retail and wholesale initiatives supporting workers in times of change (date: 08/04/2026): 427,50 Catering incl. VAT (*) fourni par EuroCommerce number: 84973761187-60",
+          "source_line": "1. soutien en matériel: Panel Discussion: Connecting Talent with Opportunities -Retail and wholesale initiatives supporting workers in times of change (date: 08/04/2026): 427,50 Catering incl. VAT (*) fourni par EuroCommerce number: 84973761187-60"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2013/0072",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-05",
+      "role": "member negotiation interinstitutional",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2026-02-05-531718_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0221",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-10-16-499971_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0283",
+      "reference": "2025/0283(NLE)",
+      "title": "International Cocoa Agreement",
+      "declared_on": "2025-10-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-10-16-499972_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "International Cocoa Agreement",
+          "url": "https://howtheyvote.eu/votes/190097",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0349",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-04",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2026-02-04-531594_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2037",
+      "reference": "2025/2037(INI)",
+      "title": "Product safety and regulatory compliance in e-commerce and non-EU imports",
+      "declared_on": "2025-03-20",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-03-20-449029_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-07-09",
+          "title": "Product safety and regulatory compliance in e-commerce and non-EU imports",
+          "url": "https://howtheyvote.eu/votes/177742",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0726",
+      "reference": "2025/0726(COD)",
+      "title": "Negative trade-related effects of global overcapacity on the Union steel market",
+      "declared_on": "2025-12-08",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-12-08-515805_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-05-19",
+          "title": "Negative trade-related effects of global overcapacity on the Union steel market",
+          "url": "https://howtheyvote.eu/votes/192430",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0009",
+      "reference": "2025/0009(NLE)",
+      "title": "Digital Trade Agreement between the European Union and the Republic of Singapore",
+      "declared_on": "2025-05-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-05-16-463495_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Digital Trade Agreement between the European Union and the Republic of Singapore",
+          "url": "https://howtheyvote.eu/votes/180621",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-13",
+          "title": "Digital Trade Agreement between the European Union and the Republic of Singapore (Resolution)",
+          "url": "https://howtheyvote.eu/votes/180622",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0009",
+      "reference": "2025/0009(NLE)",
+      "title": "Digital Trade Agreement between the European Union and the Republic of Singapore",
+      "declared_on": "2025-10-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-10-16-499983_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Digital Trade Agreement between the European Union and the Republic of Singapore",
+          "url": "https://howtheyvote.eu/votes/180621",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-13",
+          "title": "Digital Trade Agreement between the European Union and the Republic of Singapore (Resolution)",
+          "url": "https://howtheyvote.eu/votes/180622",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0267",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-249603-2025-10-16-499978_fr.pdf",
+      "votes": []
+    }
+  ]
 }

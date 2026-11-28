@@ -86,6 +86,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MEIMARAKIS\nFirst name Vangelis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Report on EU-Canada Agreement: Participation of Canada to the\nUnion Pro",
@@ -99,6 +100,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2168",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2168"
       ],
@@ -124,5 +126,62 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197662",
     "parltrack": "https://parltrack.eu/meps/197662"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/790f8824-a9f9-4858-a0e2-799ef4342f94_1718120405121.pdf",
+    "declared_on": "2024-06-11",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Μέλος του Ευρωπαϊκού Κοινοβουλίου δημόσια Μηνιαίως πληροφορία",
+          "source_line": "1. Μέλος του Ευρωπαϊκού Κοινοβουλίου δημόσια Μηνιαίως πληροφορία",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Δικηγόρος παρ' Αρειω Παγω-Μέλος του Δικηγορικού Συλλόγου Αθηνών",
+          "source_line": "2. Δικηγόρος παρ' Αρειω Παγω-Μέλος του X Δικηγορικού Συλλόγου Αθηνών",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Δικηγόρος παρ' Αρειω Παγω-Μέλος του Δικηγορικού Συλλόγου Αθηνών",
+          "source_line": "Δικηγόρος παρ' Αρειω Παγω-Μέλος του Δικηγορικού Συλλόγου Αθηνών"
+        }
+      ]
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/2168",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-29",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197662-2025-10-29-502494_en.pdf",
+      "votes": []
+    }
+  ]
 }

@@ -107,6 +107,7 @@
       "awareness_of_conflict": false,
       "role": "president vice",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DEKLARACIJA DĖL ŽINOJIMO APIE INTERESŲ KONFLIKTUS\nPAGAL EUROPOS PARLAMENTO DARBO TVARKOS TAISYKLIŲ I PRIEDO 3 STRAIPSNĮ\nPavardė GRAŽULIS\nVardas Petras\nPatvirtinu, kad įsipareigoju laikytis Su Europos Parlamento narių sąžiningumu ir skaidrumu susijusio elgesio kodekso\n3 straipsnio.\nPareigos, kurias eidamas (-a) teikiu deklaraciją:\nParlamento pirmininko pavaduotojo,\nInteresų konfliktas\nMan nėra žinoma apie interesų konfliktą, susijusį su mano, kaip einančio atitinkamas pareigas Parlamente\nasmens, funkcijomis arba su pranešimu, nuomone, delegacija ar derybomis, nurodomais deklaracijoje\nMan yra ži",
@@ -130,5 +131,55 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256808",
     "parltrack": "https://parltrack.eu/meps/256808"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/a1c608a9-ced3-45a5-b13d-1f56bf965eb8_1726664401289.pdf",
+    "declared_on": "2024-09-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Lietuvos Seimo narys",
+          "source_line": "1. Lietuvos Seimo narys 2000 EUR Kas mėnesį",
+          "amount": 2000.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Politines partijos Tauta ir teisingumas (centristai, tautininkai) pirmininkas",
+          "source_line": "2. Politines partijos Tauta ir teisingumas X (centristai, tautininkai) pirmininkas",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Politines partijos Tauta ir teisingumas (centristai, tautininkai) pirmininkas",
+          "source_line": "1. Politines partijos Tauta ir teisingumas X (centristai, tautininkai) pirmininkas",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 1,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

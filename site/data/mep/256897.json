@@ -78,5 +78,71 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256897",
     "parltrack": "https://parltrack.eu/meps/256897"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/13deb1ff-7f1a-4c20-aa8d-c77bc5fc3f16_1721085648743.pdf",
+    "declared_on": "2024-06-19",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Chargé de communication du parti politique Rassemblement National",
+          "source_line": "1. Chargé de communication du parti politique 26666 EUR Annuelle Rassemblement National",
+          "amount": 26666.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Conseiller régional Ile de France",
+          "source_line": "2. Conseiller régional Ile de France 22577 EUR Annuelle",
+          "amount": 22577.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Auto-entrepreneur (graphisme)",
+          "source_line": "3. Auto-entrepreneur (graphisme) 200 EUR une prestation",
+          "amount": 200.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Conseiller régional Ile de France",
+          "source_line": "1. Conseiller régional Ile de France X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Auto-entrepreneur (graphisme) activité suspendue",
+          "source_line": "2. Auto-entrepreneur (graphisme) activité X suspendue",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": []
 }

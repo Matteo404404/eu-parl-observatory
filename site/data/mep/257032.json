@@ -87,6 +87,7 @@
       "awareness_of_conflict": false,
       "role": "chair vice committee",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GASIUK-PIHOWICZ\nFirst name Kamila\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nConflict of interest\nI am not aware of having a conflict of interest in relati",
@@ -100,6 +101,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GASIUK-PIHOWICZ\nFirst name Kamila\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Rapporteur for the IMCO Opinion on ",
@@ -113,6 +115,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2013",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2013"
       ],
@@ -128,6 +131,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GASIUK-PIHOWICZ\nFirst name Kamila\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: General budget of the Europe",
@@ -141,6 +145,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GASIUK-PIHOWICZ\nFirst name Kamila\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nMission or delegation: IMCO mission to Copenhagen, Denmark an",
@@ -154,6 +159,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2143",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2143"
       ],
@@ -169,6 +175,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2144",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2144"
       ],
@@ -184,6 +191,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0177",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0177"
       ],
@@ -199,6 +207,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/0221",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0221"
       ],
@@ -224,5 +233,118 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257032",
     "parltrack": "https://parltrack.eu/meps/257032"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/dbbc9e1b-236c-4268-9df7-34cdb70674ed_1721085707252.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł na Sejm",
+          "source_line": "1. Poseł na Sejm 161466 PLN rocznie",
+          "amount": 161466.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Czlonek Krajowej Rady Sądownictwa listopada 2023 r. do maja 2024 r.",
+          "source_line": "2. Czlonek Krajowej Rady Sądownictwa 78741 PLN dieta netto od listopada 2023 r. do maja 2024 r.",
+          "amount": 78741.0,
+          "currency": "PLN",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0221",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-07",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257032-2025-11-07-504800_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2143",
+      "reference": "2025/2143(INI)",
+      "title": "Tackling barriers to the single market for defence",
+      "declared_on": "2025-09-10",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257032-2025-09-10-490974_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Tackling barriers to the single market for defence",
+          "url": "https://howtheyvote.eu/votes/186401",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2013",
+      "reference": "2025/2013(INI)",
+      "title": "Institutional aspects of the Report on the future of European Competitiveness (Draghi Report)",
+      "declared_on": "2025-03-24",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257032-2025-03-24-450298_en.pdf",
+      "votes": [
+        {
+          "date": "2025-11-25",
+          "title": "Institutional aspects of the report on the future of European competitiveness (Draghi Report)",
+          "url": "https://howtheyvote.eu/votes/181542",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2144",
+      "reference": "2025/2144(INI)",
+      "title": "Flagship European defence projects of common interest",
+      "declared_on": "2025-09-10",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257032-2025-09-10-490976_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Flagship European defence projects of common interest",
+          "url": "https://howtheyvote.eu/votes/186092",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0177",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-09-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257032-2025-09-10-490978_en.pdf",
+      "votes": []
+    }
+  ]
 }

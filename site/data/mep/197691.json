@@ -125,6 +125,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom ANDROUËT\nPrénom Mathilde\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: Directive : relative ",
@@ -138,6 +139,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2014",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2014"
       ],
@@ -153,6 +155,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2024/2125",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2125"
       ],
@@ -168,6 +171,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2052",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2052"
       ],
@@ -183,6 +187,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2666",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2666"
       ],
@@ -198,6 +203,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2040",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2040"
       ],
@@ -213,6 +219,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0236",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0236"
       ],
@@ -228,6 +235,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2074",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2074"
       ],
@@ -243,6 +251,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0236",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0236"
       ],
@@ -258,6 +267,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0172",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0172"
       ],
@@ -273,6 +283,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0335",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0335"
       ],
@@ -288,6 +299,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0235",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0235"
       ],
@@ -303,6 +315,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -318,6 +331,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0227",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0227"
       ],
@@ -333,6 +347,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0391",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0391"
       ],
@@ -348,6 +363,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0421",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0421"
       ],
@@ -363,6 +379,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0393",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0393"
       ],
@@ -378,6 +395,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0335",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0335"
       ],
@@ -393,6 +411,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0399",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0399"
       ],
@@ -408,6 +427,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2026/0068",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0068"
       ],
@@ -433,5 +453,316 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197691",
     "parltrack": "https://parltrack.eu/meps/197691"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/64575992-ae83-49ee-8947-10e11be2bafa_1719480066815.pdf",
+    "declared_on": "2024-06-27",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Députée européenne information Mensuelle publique",
+          "source_line": "1. Députée européenne information Mensuelle publique",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Présidente de la Fondation européenne ID",
+          "source_line": "2. Présidente de la Fondation européenne ID X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Déléguée nationale à l'événementiel - Rassemblement National",
+          "source_line": "3. Déléguée nationale à l'événementiel - X Rassemblement National",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Présidente de la Fondation européenne ID",
+          "source_line": "1. Présidente de la Fondation européenne ID X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Déléguée nationale à l'événementiel - Rassemblement National",
+          "source_line": "2. Déléguée nationale à l'événementiel - X Rassemblement National",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2026/0068",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-05-29",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-05-29-560462_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-11",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-12-11-516784_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0227",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-02",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-02-538666_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0335",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-18",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-11-18-508630_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0335",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-20",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-20-543012_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0172",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-30",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-10-30-502756_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2074",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-22",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-10-22-501485_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0235",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-08",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-12-08-515800_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2052",
+      "reference": "2025/2052(INI)",
+      "title": "The future of agriculture and the post-2027 common agricultural policy",
+      "declared_on": "2025-04-01",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-04-01-452694_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-09-10",
+          "title": "Future of agriculture and the post-2027 common agricultural policy",
+          "url": "https://howtheyvote.eu/votes/178500",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0236",
+      "reference": "2025/0236(COD)",
+      "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+      "declared_on": "2025-09-03",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-09-03-489593_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-10-08",
+          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+          "url": "https://howtheyvote.eu/votes/179558",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+          "url": "https://howtheyvote.eu/votes/182509",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0236",
+      "reference": "2025/0236(COD)",
+      "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+      "declared_on": "2025-10-30",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-10-30-475816_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-10-08",
+          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+          "url": "https://howtheyvote.eu/votes/179558",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-16",
+          "title": "Amending certain CAP Regulations as regards the conditionality system, types of intervention in the form of direct payment, types of intervention in certain sectors and rural development and annual performance reports, data and interoperability governance, suspensions of payments annual performance clearance and controls and penalties",
+          "url": "https://howtheyvote.eu/votes/182509",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0399",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-04-30",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-04-30-553552_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0421",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-16-541475_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2014",
+      "reference": "2025/2014(INI)",
+      "title": "Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum",
+      "declared_on": "2025-03-12",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-03-12-447132_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-07-09",
+          "title": "Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum",
+          "url": "https://howtheyvote.eu/votes/177739",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2040",
+      "reference": "2025/2040(INI)",
+      "title": "Importance of consent-based rape legislation in the EU",
+      "declared_on": "2025-07-03",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-07-03-478671_fr.pdf",
+      "votes": [
+        {
+          "date": "2026-04-28",
+          "title": "Importance of consent-based rape legislation in the EU",
+          "url": "https://howtheyvote.eu/votes/189914",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2666",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-04-14",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-04-14-456064_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/2125",
+      "reference": "2024/2125(INI)",
+      "title": "Gender Equality Strategy 2025",
+      "declared_on": "2025-03-19",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2025-03-19-449344_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Gender Equality Strategy 2025",
+          "url": "https://howtheyvote.eu/votes/181339",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0391",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-16-541473_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0393",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-17",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197691-2026-03-17-542625_fr.pdf",
+      "votes": []
+    }
+  ]
 }

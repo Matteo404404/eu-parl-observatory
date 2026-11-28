@@ -89,6 +89,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/0035",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-0035"
       ],
@@ -104,6 +105,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2038",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2038"
       ],
@@ -119,6 +121,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2062",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2062"
       ],
@@ -134,6 +137,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2081",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2081"
       ],
@@ -149,6 +153,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/2137",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2137"
       ],
@@ -164,6 +169,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0210",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0210"
       ],
@@ -179,6 +185,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0210",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0210"
       ],
@@ -194,6 +201,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2081",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2081"
       ],
@@ -209,6 +217,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0102",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0102"
       ],
@@ -224,6 +233,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/2081",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2081"
       ],
@@ -239,6 +249,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2025/2215",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2215"
       ],
@@ -254,6 +265,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0550",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0550"
       ],
@@ -269,6 +281,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0550",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0550"
       ],
@@ -284,6 +297,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0358",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0358"
       ],
@@ -299,6 +313,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2132",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2132"
       ],
@@ -324,5 +339,281 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257014",
     "parltrack": "https://parltrack.eu/meps/257014"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/1c4c6727-635b-4942-93e1-c9f0da02397d_1721737201212.pdf",
+    "declared_on": "2024-07-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "moderovanie",
+          "source_line": "1. moderovanie 1200 EUR rok 2021",
+          "amount": 1200.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Pracovná činnosť Versaj Production s.r.o.",
+          "source_line": "2. Pracovná činnosť Versaj Production s.r.o. 2140 EUR júl-december 2021",
+          "amount": 2140.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Pracovná činnosť Versaj Production s.r.o.",
+          "source_line": "3. Pracovná činnosť Versaj Production s.r.o. 2360 EUR rok 2022",
+          "amount": 2360.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Pracovná činnosť Versaj Production s.r.o.",
+          "source_line": "4. Pracovná činnosť Versaj Production s.r.o. 2320 EUR rok 2023",
+          "amount": 2320.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Pracovná činnosť Versaj Production s.r.o.",
+          "source_line": "5. Pracovná činnosť Versaj Production s.r.o. 1940 EUR január-jún 2024",
+          "amount": 1940.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0210",
+      "reference": "2025/0210(BUD)",
+      "title": "General budget of the European Union for the financial year 2026 - all sections",
+      "declared_on": "2025-07-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-07-16-482087_en.pdf",
+      "votes": [
+        {
+          "date": "2025-10-22",
+          "title": "General budget of the European Union for the financial year 2026 – all sections",
+          "url": "https://howtheyvote.eu/votes/180153",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-26",
+          "title": "2026 budgetary procedure: joint text",
+          "url": "https://howtheyvote.eu/votes/181633",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0210",
+      "reference": "2025/0210(BUD)",
+      "title": "General budget of the European Union for the financial year 2026 - all sections",
+      "declared_on": "2025-07-16",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-07-16-482088_en.pdf",
+      "votes": [
+        {
+          "date": "2025-10-22",
+          "title": "General budget of the European Union for the financial year 2026 – all sections",
+          "url": "https://howtheyvote.eu/votes/180153",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-11-26",
+          "title": "2026 budgetary procedure: joint text",
+          "url": "https://howtheyvote.eu/votes/181633",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0102",
+      "reference": "2025/0102(COD)",
+      "title": "Critical Medicines Act",
+      "declared_on": "2025-10-15",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-10-15-499523_en.pdf",
+      "votes": [
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183050",
+          "position": "FOR"
+        },
+        {
+          "date": "2026-01-20",
+          "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
+          "url": "https://howtheyvote.eu/votes/183244",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0358",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-16",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2026-02-16-534088_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2024/0035",
+      "reference": "2024/0035(COD)",
+      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
+      "declared_on": "2025-01-07",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-01-07-428124_en.pdf",
+      "votes": [
+        {
+          "date": "2025-06-17",
+          "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast)",
+          "url": "https://howtheyvote.eu/votes/177025",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2038",
+      "reference": "2025/2038(INI)",
+      "title": "Gender pay and pension gap in the EU: state of play, challenges and the way forward, and developing guidelines for the better evaluation and fairer remuneration of work in female-dominated sectors",
+      "declared_on": "2025-02-18",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-02-18-441404_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-11",
+          "title": "Gender pay and pension gap in the EU: state of play, challenges and the way forward, and developing guidelines for the better evaluation and fairer remuneration of work in female-dominated sectors",
+          "url": "https://howtheyvote.eu/votes/186909",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0550",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-12-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-12-16-518820_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0550",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-15",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2026-01-15-525428_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2132",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-25",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2026-03-25-544685_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2081",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-04-22",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-04-22-457303_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2081",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-07",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-10-07-497643_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2081",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-24",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-10-24-501798_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2137",
+      "reference": "2025/2137(INI)",
+      "title": "Public access to documents – report covering the years 2022 - 2024",
+      "declared_on": "2025-07-07",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-07-07-479369_en.pdf",
+      "votes": [
+        {
+          "date": "2026-03-10",
+          "title": "Public access to documents - report 2022 - 2024",
+          "url": "https://howtheyvote.eu/votes/186375",
+          "position": "DID_NOT_VOTE"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2062",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-04-01",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-04-01-452743_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2215",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-26",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257014-2025-11-26-511107_en.pdf",
+      "votes": []
+    }
+  ]
 }

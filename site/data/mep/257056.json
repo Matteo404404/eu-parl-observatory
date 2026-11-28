@@ -88,6 +88,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0135",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0135"
       ],
@@ -103,6 +104,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur",
       "procedure": "2021/0427",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2021-0427"
       ],
@@ -118,6 +120,7 @@
       "awareness_of_conflict": false,
       "role": "member negotiation interinstitutional",
       "procedure": "2025/2048",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2048"
       ],
@@ -133,6 +136,7 @@
       "awareness_of_conflict": false,
       "role": "member negotiation interinstitutional",
       "procedure": "2025/2049",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2049"
       ],
@@ -148,6 +152,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0156",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0156"
       ],
@@ -163,6 +168,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0223",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0223"
       ],
@@ -188,5 +194,127 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/257056",
     "parltrack": "https://parltrack.eu/meps/257056"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/b964a6d0-47b6-47dc-b0d9-b9d2f96d3cb5_1721085606234.pdf",
+    "declared_on": "2024-06-18",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Poseł na Sejm, Minister Spraw Wewnętrznych i Administracji, Minister Koordynator Służb Specjalnych",
+          "source_line": "1. Poseł na Sejm, Minister Spraw 293392 PLN rocznie Wewnętrznych i Administracji, Minister Koordynator Służb Specjalnych",
+          "amount": 293392.0,
+          "currency": "PLN",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 0,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2021/0427",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-01-27",
+      "role": "rapporteur",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257056-2025-01-27-433456_pl.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0223",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-06",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257056-2026-03-06-539890_pl.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0135",
+      "reference": "2023/0135(COD)",
+      "title": "Combating corruption",
+      "declared_on": "2024-10-01",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257056-2024-10-01-402457_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-03-26",
+          "title": "Combating corruption",
+          "url": "https://howtheyvote.eu/votes/189232",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2048",
+      "reference": "2025/2048(INI)",
+      "title": "Addressing transnational repression of human rights defenders",
+      "declared_on": "2025-07-14",
+      "role": "member negotiation interinstitutional",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257056-2025-07-14-481468_pl.pdf",
+      "votes": [
+        {
+          "date": "2025-11-13",
+          "title": "Addressing transnational repression of human rights defenders",
+          "url": "https://howtheyvote.eu/votes/180953",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/2049",
+      "reference": "2025/2049(INI)",
+      "title": "Addressing impunity through EU sanctions, including the EU Global Human Rights sanctions regime (so called “EU Magnitsky Act”)",
+      "declared_on": "2025-10-17",
+      "role": "member negotiation interinstitutional",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257056-2025-10-17-500195_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-01-21",
+          "title": "Addressing impunity through EU sanctions, including the EU Global Human Rights sanctions regime (so-called “EU Magnitsky Act”)",
+          "url": "https://howtheyvote.eu/votes/183108",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0156",
+      "reference": "2025/0156(NLE)",
+      "title": "EU-Iceland agreement on transfer of passenger name record (PNR) data to prevent, detect, investigate and prosecute terrorist offences and serious crime",
+      "declared_on": "2026-01-12",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257056-2026-01-12-523656_pl.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "EU-Iceland agreement on transfer of passenger name record (PNR) data to prevent, detect, investigate and prosecute terrorist offences and serious crime",
+          "url": "https://howtheyvote.eu/votes/189930",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

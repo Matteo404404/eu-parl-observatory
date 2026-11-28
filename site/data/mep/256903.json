@@ -126,6 +126,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom PELLERIN-CARLIN\nPrénom Thomas\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: Mr. Thomas Pellerin-Carlin as",
@@ -139,6 +140,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0180",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0180"
       ],
@@ -154,6 +156,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0222",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0222"
       ],
@@ -169,6 +172,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0545",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0545"
       ],
@@ -184,6 +188,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0420",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0420"
       ],
@@ -209,5 +214,180 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/256903",
     "parltrack": "https://parltrack.eu/meps/256903"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/be847588-81a2-4766-9c3e-2fa625c4a8d4_1742382000170.pdf",
+    "declared_on": "2025-03-03",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Directeur du Centre énergie, Institut Jacques Delors (jusqu'en Septembre 2022)",
+          "source_line": "1. Directeur du Centre énergie, Institut Jacques 3400 EUR Mensuelle Delors (jusqu'en Septembre 2022)",
+          "amount": 3400.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Directeur du programme Europe, Institut de l'Économie pour le Climat (I4CE) - (octobre 2022 - juin 2024)",
+          "source_line": "2. Directeur du programme Europe, Institut de 3900 EUR Mensuelle l'Économie pour le Climat (I4CE) - (octobre 2022 - juin 2024)",
+          "amount": 3900.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Officier de la réserve opérationnelle de l'Armée de Terre (jusqu'en Novembre 2021) juin à novembre 2021",
+          "source_line": "3. Officier de la réserve opérationnelle de 400 EUR sur la période de l'Armée de Terre (jusqu'en Novembre 2021) juin à novembre 2021",
+          "amount": 400.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Teacher and course director - Professional training course on energy at the College of Europe",
+          "source_line": "4. Teacher and course director - Professional 500 EUR Annuelle training course on energy at the College of Europe",
+          "amount": 500.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Enseignant vacataire - SciencesPo",
+          "source_line": "5. Enseignant vacataire - SciencesPo 150 EUR Mensuelle",
+          "amount": 150.0,
+          "currency": "EUR",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Enseignant - IFP Energies Nouvelles",
+          "source_line": "6. Enseignant - IFP Energies Nouvelles 250 EUR Annuelle",
+          "amount": 250.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Enseignant - Institut de Relations Internationales et Stratégiques (IRIS)",
+          "source_line": "7. Enseignant - Institut de Relations 224 EUR Annuelle Internationales et Stratégiques (IRIS)",
+          "amount": 224.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Co-Président du Groupe d'amitié sur les Cleantech",
+          "source_line": "1. Co-Président du Groupe d'amitié sur les X Cleantech",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Membre du Groupe d'amitié \"Changement Climatique, Biodiversité et Développement Durable\"",
+          "source_line": "2. Membre du Groupe d'amitié \"Changement X Climatique, Biodiversité et Développement Durable\"",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [
+        {
+          "text": "Sociétaire X",
+          "source_line": "1. Sociétaire X d’Enercoop à hauteur d’une part de 100 EUR",
+          "amount": 100.0,
+          "currency": "EUR",
+          "period": null,
+          "unpaid": false
+        }
+      ],
+      "third_party_support": [
+        {
+          "text": "1. soutien en personnel: Soutien en moyens humains et en coordination: deux personnes consacrent une partie de leur temps pour faire la coordination, organiser des réunions (*) fourni par Cleantech For Europe et Sustainable Public Affairs",
+          "source_line": "1. soutien en personnel: Soutien en moyens humains et en coordination: deux personnes consacrent une partie de leur temps pour faire la coordination, organiser des réunions (*) fourni par Cleantech For Europe et Sustainable Public Affairs"
+        },
+        {
+          "text": "2. soutien en personnel: Soutien en personnel fourni par le European Bureau For Conservation and Development pour coordination et organisation de réunions (*) fourni par EBCD",
+          "source_line": "2. soutien en personnel: Soutien en personnel fourni par le European Bureau For Conservation and Development pour coordination et organisation de réunions (*) fourni par EBCD"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Je vais continuer avec les activités d'Enseignant vacataire à SciencesPo et \"Teacher and course director - Professional training course on energy at the College of Europe\" avec une rémunération bien inférieure à 5 000 EUR par an.",
+          "source_line": "Je vais continuer avec les activités d'Enseignant vacataire à SciencesPo et \"Teacher and course director - Professional training course on energy at the College of Europe\" avec une rémunération bien inférieure à 5 000 EUR par an."
+        }
+      ]
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 1,
+    "third_party_support": 2,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0545",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-26",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256903-2026-01-26-528116_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0420",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-24",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256903-2026-03-24-544401_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0222",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-19",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256903-2026-01-19-526633_fr.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0180",
+      "reference": "2025/0180(COD)",
+      "title": "Phasing out Russian natural gas imports and improving monitoring of potential energy dependencies",
+      "declared_on": "2025-07-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256903-2025-07-02-477690_fr.pdf",
+      "votes": [
+        {
+          "date": "2025-12-17",
+          "title": "Phasing out Russian natural gas imports, improving monitoring of potential energy dependencies",
+          "url": "https://howtheyvote.eu/votes/182807",
+          "position": "FOR"
+        },
+        {
+          "date": "2025-12-17",
+          "title": "Phasing out Russian natural gas imports, improving monitoring of potential energy dependencies",
+          "url": "https://howtheyvote.eu/votes/182887",
+          "position": "AGAINST"
+        }
+      ]
+    }
+  ]
 }

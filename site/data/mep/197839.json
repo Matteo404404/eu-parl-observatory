@@ -126,6 +126,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KANEV\nFirst name Radan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: DSCA Delegation to the EU-Armenia Parliamentary Partnership Committee,\nthe EU-Azerbaijan Parliamentary Cooperation Committee and the EU-Georgia Parliament",
@@ -139,6 +140,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KANEV\nFirst name Radan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: 2023 opinion in ENVI for the Europea",
@@ -152,6 +154,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KANEV\nFirst name Radan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: ENVI opinion to RRF implementation report ",
@@ -165,6 +168,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0176",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0176"
       ],
@@ -180,6 +184,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/2145",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2145"
       ],
@@ -195,6 +200,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur opinion",
       "procedure": "2025/0555",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0555"
       ],
@@ -210,6 +216,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0176",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0176"
       ],
@@ -225,6 +232,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0391",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0391"
       ],
@@ -240,6 +248,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/0393",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0393"
       ],
@@ -255,6 +264,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2026/0068",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2026-0068"
       ],
@@ -280,5 +290,164 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/197839",
     "parltrack": "https://parltrack.eu/meps/197839"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/4087e31d-5d2e-458c-8b00-476a7a5bf03f_1729153201622.pdf",
+    "declared_on": "2024-09-12",
+    "is_latest_filed": true,
+    "dpi_count": 2,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Member of the European Parliament public information Monthly",
+          "source_line": "1. Member of the European Parliament public information Monthly",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Lawyer civil matters AS Radan Kanev",
+          "source_line": "2. Lawyer civil matters AS Radan Kanev 5000 EUR Yearly",
+          "amount": 5000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        },
+        {
+          "text": "Vice-chairman of the National Board of Democrats for strong Bulgaria (until June 2022)",
+          "source_line": "3. Vice-chairman of the National Board of X Democrats for strong Bulgaria (until June 2022)",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Lawyer Civil law - AS Radan Kanev",
+          "source_line": "1. Lawyer Civil law - AS Radan Kanev 5000 EUR Yearly",
+          "amount": 5000.0,
+          "currency": "EUR",
+          "period": "yearly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "European Energy Forum, Director on the Board of Directors",
+          "source_line": "1. European Energy Forum, Director on the X Board of Directors",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "As a practicing lawyer at AS Radan Kanev, there is a possibility for my legislative activity in EP to interfere with interest of my clients",
+          "source_line": "As a practicing lawyer at AS Radan Kanev, there is a possibility for my legislative activity in EP to interfere with interest of my clients"
+        }
+      ]
+    },
+    "outside_roles": 2,
+    "paid_outside_roles": 1,
+    "annual_outside_income_eur": 5000,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/d8c45866-f34d-4161-a094-9b65912b74b3_1752222660919.pdf",
+        "attended_from": "2025-05-07",
+        "attended_to": "2025-05-09",
+        "declared_on": "2025-07-10",
+        "attendance_source_line": "07/05/2025 - 09/05/2025",
+        "third_parties": []
+      }
+    ],
+    "paid_events": 1
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2026/0068",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-06-12",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-06-12-566147_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2145",
+      "reference": "2025/2145(DEC)",
+      "title": "Discharge 2024: EU general budget - Commission",
+      "declared_on": "2025-11-18",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2025-11-18-508628_en.pdf",
+      "votes": [
+        {
+          "date": "2026-04-29",
+          "title": "Discharge 2024: EU general budget – Commission",
+          "url": "https://howtheyvote.eu/votes/190729",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2025/0555",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-01-22",
+      "role": "rapporteur opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-01-22-527459_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0176",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-10-20",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2025-10-20-501048_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0176",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-02-10-515633_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0391",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-03-16-541514_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0393",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-03-16",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197839-2026-03-16-541515_en.pdf",
+      "votes": []
+    }
+  ]
 }

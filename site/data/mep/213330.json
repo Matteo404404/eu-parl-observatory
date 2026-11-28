@@ -182,6 +182,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0290",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0290"
       ],
@@ -197,6 +198,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2023/0463",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0463"
       ],
@@ -212,6 +214,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0314",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0314"
       ],
@@ -227,6 +230,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2023/0462",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2023-0462"
       ],
@@ -242,6 +246,7 @@
       "awareness_of_conflict": false,
       "role": "member delegation official",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHALLER-BAROSS\nFirst name Ernő\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nMission or delegation: AFCO MISSION TO TAORMINA, ITALY - 18 TO 20 JUNE 2025\nConflict",
@@ -255,6 +260,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2025/0162",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-0162"
       ],
@@ -269,7 +275,8 @@
       "title": "Declaration on awareness of conflicts of interest - Ernő SCHALLER-BAROSS - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 11-11-2025",
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
-      "procedure": null,
+      "procedure": "2025/0162",
+      "procedure_method": "text_code",
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHALLER-BAROSS\nFirst name Ernő\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/0162R(NLE) - Interim repo",
@@ -283,6 +290,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": "2025/2118",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2025-2118"
       ],
@@ -308,5 +316,327 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/213330",
     "parltrack": "https://parltrack.eu/meps/213330"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/34c1055a-cd3c-4a18-9d6e-fdec6889d4f8_1764842400675.pdf",
+    "declared_on": "2025-12-02",
+    "is_latest_filed": true,
+    "dpi_count": 3,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Az Európai Parlament tagja Nyilvános Havonta információk",
+          "source_line": "1. Az Európai Parlament tagja Nyilvános Havonta információk",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Miniszterelnökség – miniszteri biztos",
+          "source_line": "2. Miniszterelnökség – miniszteri biztos X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Magyar Golf Szövetség – elnökségi tag",
+          "source_line": "3. Magyar Golf Szövetség – elnökségi tag X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Habsburg Ottó Alapítvány – felügyelőbizottsági tag",
+          "source_line": "4. Habsburg Ottó Alapítvány – 400000 HUF Havonta felügyelőbizottsági tag",
+          "amount": 400000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Kuratóriumi tag - Millenáris Alapítvány",
+          "source_line": "5. Kuratóriumi tag - Millenáris Alapítvány 600000 HUF Havonta",
+          "amount": 600000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Kereszténydemokrata Intézet Alapítvány - kuratóriumi tag",
+          "source_line": "6. Kereszténydemokrata Intézet Alapítvány - X kuratóriumi tag",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Magyar-Brit Társaság - alelnök",
+          "source_line": "7. Magyar-Brit Társaság - alelnök X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [
+        {
+          "text": "Felügyelőbizottsági tag - Habsburg Ottó Alapítvány",
+          "source_line": "1. Felügyelőbizottsági tag - Habsburg Ottó Alapítvány 400000 HUF Havonta",
+          "amount": 400000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        },
+        {
+          "text": "Kuratóriumi tag - Millenáris Alapítvány",
+          "source_line": "2. Kuratóriumi tag - Millenáris Alapítvány 750000 HUF Havonta",
+          "amount": 750000.0,
+          "currency": "HUF",
+          "period": "monthly",
+          "unpaid": false
+        }
+      ],
+      "memberships_and_other_activities": [
+        {
+          "text": "Magyar Golf Szövetség - elnökségi tag",
+          "source_line": "1. Magyar Golf Szövetség - elnökségi tag X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Kereszténydemokrata Intézet Alapítvány - kuratóriumi tag",
+          "source_line": "2. Kereszténydemokrata Intézet Alapítvány - X kuratóriumi tag",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Miniszterelnökség - miniszteri biztos",
+          "source_line": "3. Miniszterelnökség - miniszteri biztos X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [],
+      "other_interests": [],
+      "additional_information": [
+        {
+          "text": "Ezúton nyilatkozom, hogy a budapesti Nemzeti Közszolgálati Egyetem felkérésére vendégelőadóként képzést tartok az egyetemen. Az előadás témája: Politikai diplomácia. A Külgazdasági és Külügyminisztérium irányítása alatt működő Magyar Diplomáciai Akadémia képzése egy Diplomataképző Program, amely az egyetemmel közösen valósul meg. Nyilatkozom továbbá, hogy a megtartott képzésért díjazásban nem részesülök.",
+          "source_line": "Ezúton nyilatkozom, hogy a budapesti Nemzeti Közszolgálati Egyetem felkérésére vendégelőadóként képzést tartok az egyetemen. Az előadás témája: Politikai diplomácia. A Külgazdasági és Külügyminisztérium irányítása alatt működő Magyar Diplomáciai Akadémia képzése egy Diplomataképző Program, amely az egyetemmel közösen valósul meg. Nyilatkozom továbbá, hogy a megtartott képzésért díjazásban nem részesülök."
+        }
+      ]
+    },
+    "outside_roles": 5,
+    "paid_outside_roles": 2,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 2,
+    "holdings": 0,
+    "third_party_support": 0,
+    "attendance": [
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/b535b047-382f-421a-83e8-5e424c8514fe_1770199920860.pdf",
+        "attended_from": "2026-01-28",
+        "attended_to": "2026-01-28",
+        "declared_on": "2026-02-03",
+        "attendance_source_line": "28/01/2026 - 28/01/2026",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/d16ff4a3-bf43-4c20-b385-f1e17a88b364_1763113080997.pdf",
+        "attended_from": "2025-10-28",
+        "attended_to": "2025-10-28",
+        "declared_on": "2025-11-13",
+        "attendance_source_line": "28/10/2025 - 28/10/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/e57f2ee6-42a3-433d-88e9-d5474b9d9821_1756283460989.pdf",
+        "attended_from": "2025-08-22",
+        "attended_to": "2025-08-24",
+        "declared_on": "2025-08-26",
+        "attendance_source_line": "22/08/2025 - 24/08/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/34fcf41b-2ea3-4176-af6d-8f52eb1fb594_1747206000816.pdf",
+        "attended_from": "2025-05-09",
+        "attended_to": "2025-05-10",
+        "declared_on": "2025-05-13",
+        "attendance_source_line": "09/05/2025 - 10/05/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/ad1a83d4-1925-49ff-8cc6-1d8a6dafdd45_1745998800786.pdf",
+        "attended_from": "2025-04-15",
+        "attended_to": "2025-04-15",
+        "declared_on": "2025-04-29",
+        "attendance_source_line": "15/04/2025 - 15/04/2025",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/e9f8417d-2fa8-4c7c-bbd2-11cb86e03a05_1736967600627.pdf",
+        "attended_from": "2024-12-12",
+        "attended_to": "2024-12-13",
+        "declared_on": "2025-01-13",
+        "attendance_source_line": "12/12/2024 - 13/12/2024",
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/10/c03ad02b-ac32-401d-a195-3ba2742bddb7_1736778004061.pdf",
+        "attended_from": "2024-11-05",
+        "attended_to": "2024-11-07",
+        "declared_on": "2024-11-07",
+        "attendance_source_line": "05/11/2024 - 07/11/2024",
+        "third_parties": [
+          {
+            "register_id": "444713544475-78",
+            "name": "Szövetség a Polgári Magyarországért Alapítvány",
+            "source_line": "Institut, 444713544475-78"
+          }
+        ]
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/0cb09724-4085-4551-b52d-b4422bc972cd_1770199921624.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/263cfc27-5f13-44ba-9dd7-fd6fcdc977a8_1747206000970.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/db117348-e60a-429e-a2a1-995d6380ec76_1745998801159.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      },
+      {
+        "pdf_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DAT/attachments/10/eb0654f7-761e-4f85-8b8b-3aa59d17e51e_1736778004199.pdf",
+        "attended_from": null,
+        "attended_to": null,
+        "declared_on": null,
+        "attendance_source_line": null,
+        "third_parties": []
+      }
+    ],
+    "paid_events": 11
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2025/0162",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-06",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2025-11-06-503980_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/0162",
+      "reference": null,
+      "title": null,
+      "declared_on": "2025-11-11",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2025-11-11-506649_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2025/2118",
+      "reference": null,
+      "title": null,
+      "declared_on": "2026-02-10",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2026-02-10-533222_en.pdf",
+      "votes": []
+    },
+    {
+      "procedure": "2023/0463",
+      "reference": "2023/0463(COD)",
+      "title": "Establishing harmonised requirements in the internal market on transparency of interest representation carried out on behalf of third countries",
+      "declared_on": "2025-03-12",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2025-03-12-447086_hu.pdf",
+      "votes": [
+        {
+          "date": "2025-11-27",
+          "title": "Harmonised requirements in the internal market on transparency of third countries interest representation",
+          "url": "https://howtheyvote.eu/votes/181559",
+          "position": "AGAINST"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0290",
+      "reference": "2023/0290(COD)",
+      "title": "Safety of toys",
+      "declared_on": "2024-10-02",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2024-10-02-403026_hu.pdf",
+      "votes": [
+        {
+          "date": "2024-03-13",
+          "title": "Safety of toys and repealing Directive 2009/48/EC",
+          "url": "https://howtheyvote.eu/votes/166171",
+          "position": "FOR"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0462",
+      "reference": "2023/0462(COD)",
+      "title": "Amending Regulations on the Internal Market Information System (IMI) and on the Single digital gateway as regards certain harmonisation requirements on transparency",
+      "declared_on": "2025-04-01",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2025-04-01-452750_hu.pdf",
+      "votes": [
+        {
+          "date": "2025-11-27",
+          "title": "Amending Regulations on the Internal Market Information System (IMI) and on the single digital gateway as regards certain harmonisation requirements on transparency",
+          "url": "https://howtheyvote.eu/votes/181561",
+          "position": "ABSTENTION"
+        }
+      ]
+    },
+    {
+      "procedure": "2023/0314",
+      "reference": "2023/0314(COD)",
+      "title": "Use of the Internal Market Information System and the Single Digital Gateway for the purposes of certain requirements laid down by Directive on European cross-border associations",
+      "declared_on": "2025-04-01",
+      "role": "rapporteur shadow report",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-213330-2025-04-01-452749_hu.pdf",
+      "votes": [
+        {
+          "date": "2024-03-13",
+          "title": "Use of the Internal Market Information System and the Single Digital Gateway for the purposes of certain requirements laid down by the Directive on European cross-border associations",
+          "url": "https://howtheyvote.eu/votes/166260",
+          "position": "FOR"
+        }
+      ]
+    }
+  ]
 }

@@ -141,6 +141,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow report",
       "procedure": null,
+      "procedure_method": null,
       "refers_to": [],
       "has_pdf_text": true,
       "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome BERLATO\nCognome Sergio\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: AGRI - Commissione per l'agricoltura e lo sviluppo\nrurale\nprocedura parlamentare: INI report - The future of agric",
@@ -154,6 +155,7 @@
       "awareness_of_conflict": false,
       "role": "rapporteur shadow opinion",
       "procedure": "2024/2124",
+      "procedure_method": "reference",
       "refers_to": [
         "eli/dl/proc/2024-2124"
       ],
@@ -179,5 +181,110 @@
   "external_links": {
     "howtheyvote": "https://howtheyvote.eu/meps/4746",
     "parltrack": "https://parltrack.eu/meps/4746"
-  }
+  },
+  "interests": {
+    "dpi_url": "https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/32ea81c6-2761-4a2d-9a20-9ec029d35702_1720710106638.pdf",
+    "declared_on": "2024-07-10",
+    "is_latest_filed": true,
+    "dpi_count": 1,
+    "sections": {
+      "previous_occupations": [
+        {
+          "text": "Deputato al Parlamento Europeo Informazione Annuale Pubblica",
+          "source_line": "1. Deputato al Parlamento Europeo Informazione Annuale Pubblica",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": false
+        },
+        {
+          "text": "Presidente Nazionale per l'associazione per la Cultura Rurale",
+          "source_line": "2. Presidente Nazionale per l'associazione per la X Cultura Rurale",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Segretario Generale della Confederazione delle Associazioni Venatorie Italiane",
+          "source_line": "3. Segretario Generale della Confederazione X delle Associazioni Venatorie Italiane",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Segretario Generale dell'Associazione Cacciatori Veneti",
+          "source_line": "4. Segretario Generale dell'Associazione X Cacciatori Veneti",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "paid_outside_activities": [],
+      "memberships_and_other_activities": [
+        {
+          "text": "Presidente Associazione per la Cultura Rurale",
+          "source_line": "1. Presidente Associazione per la Cultura Rurale X",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Segretario Generale dell'Associazione Cacciatori Veneti",
+          "source_line": "2. Segretario Generale dell'Associazione X Cacciatori Veneti",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        },
+        {
+          "text": "Segretario Generale della Confederazione delle Associazioni Venatorie Italiane",
+          "source_line": "3. Segretario Generale della Confederazione X delle Associazioni Venatorie Italiane",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "unpaid": true
+        }
+      ],
+      "holdings": [],
+      "third_party_support": [
+        {
+          "text": "1. in materiale: L'associazione mi mettera' a disposizione un ufficio all'interno della sede. (*) conferito/i: da Associazione per la Cultura Rurale",
+          "source_line": "1. in materiale: L'associazione mi mettera' a disposizione un ufficio all'interno della sede. (*) conferito/i: da Associazione per la Cultura Rurale"
+        }
+      ],
+      "other_interests": [],
+      "additional_information": []
+    },
+    "outside_roles": 3,
+    "paid_outside_roles": 0,
+    "annual_outside_income_eur": 0,
+    "amounts_not_summed": 0,
+    "holdings": 0,
+    "third_party_support": 1,
+    "attendance": [],
+    "paid_events": 0
+  },
+  "declared_file_votes": [
+    {
+      "procedure": "2024/2124",
+      "reference": "2024/2124(INI)",
+      "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+      "declared_on": "2025-10-20",
+      "role": "rapporteur shadow opinion",
+      "aware": false,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-4746-2025-10-20-500925_it.pdf",
+      "votes": [
+        {
+          "date": "2026-04-30",
+          "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
+          "url": "https://howtheyvote.eu/votes/190658",
+          "position": "ABSTENTION"
+        }
+      ]
+    }
+  ]
 }
