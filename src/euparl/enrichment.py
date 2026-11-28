@@ -45,7 +45,7 @@ def parltrack_for_mep(mep_id: str, parltrack_payload: dict[str, Any] | None) -> 
 def external_links_for_mep(mep_id: str, parltrack_row: dict[str, Any] | None) -> dict[str, str]:
     links: dict[str, str] = {}
     mid = str(mep_id)
-    links["howtheyvote"] = f"https://howtheyvote.eu/meps/{mid}"
+    links["howtheyvote"] = f"https://howtheyvote.eu/members/{mid}"  # /meps/ answers 404
     if parltrack_row and parltrack_row.get("profile_url"):
         links["parltrack"] = str(parltrack_row["profile_url"])
     else:
