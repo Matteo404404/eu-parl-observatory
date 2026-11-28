@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:29:42.862328+00:00",
+ "generated_at": "2026-11-28T15:36:52.386814+00:00",
  "entries": [
   {
    "path": "data/analytics.json",
@@ -178,14 +178,14 @@
   },
   {
    "path": "data/trackers/",
-   "bytes": 3402774,
+   "bytes": 3402704,
    "files": 11,
    "title": "Topic trackers: organisations, money, meetings, member ties",
    "source": "EU Transparency Register (self-declared, reuse with attribution); European Commission transparency log; European Parliament (MEP declarations, Open Data)"
   },
   {
    "path": "data/mep/",
-   "bytes": 23483402,
+   "bytes": 23484142,
    "files": 747,
    "title": "One profile per MEP",
    "source": "European Parliament (MEP declarations, Open Data); HowTheyVote.eu, ODbL 1.0; Parltrack, ODbL 1.0"
