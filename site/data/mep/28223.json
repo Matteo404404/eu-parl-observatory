@@ -1,0 +1,407 @@
+{
+  "id": "28223",
+  "name": "Andreas SCHWAB",
+  "country": "DE",
+  "political_group": "PPE",
+  "national_party": "CDU",
+  "status": "published",
+  "initials": "AS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/28223",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/28223/ANDREAS_SCHWAB/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 32 financial PDF(s), 16 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €110.400–121.440/yr (WMM)",
+    "Receives €86.400/yr — CMS Hasche Sigle.…",
+    "32 financial declaration PDF(s) on EP profile",
+    "16 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "CMS Hasche Sigle,…",
+      "flow": "advisory_paid",
+      "link_type": "network",
+      "amount": 86400,
+      "currency": "EUR",
+      "income_band_eur": "86400",
+      "date": null,
+      "plain_label": "Legal advice in civil law and public law, Lawyer, Of Counsel - CMS Hasche Sigle,… — €86,400/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28223",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Solaria S.A., Calle de la princesa 2, 28008 Madrid (pre-…",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 24000,
+      "currency": "EUR",
+      "income_band_eur": "24000",
+      "date": null,
+      "plain_label": "Advisory board member - Solaria S.A., Calle de la princesa 2, 28008 Madrid (pre-… — €24,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28223",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairman of CDU Südbaden",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairman of CDU Südbaden — —",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28223",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board member of the German-French Institute",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member of the German-French Institute — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28223",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board member of CDU Wirtschaftsrats e.V., Brussels",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member of CDU Wirtschaftsrats e.V., Brussels — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28223",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Legal advice in civil law and public law, Lawyer, Of Counsel - CMS Hasche Sigle,…",
+      "income_eur": 86400,
+      "flow": "advisory_paid"
+    },
+    {
+      "role": "Advisory board member - Solaria S.A., Calle de la princesa 2, 28008 Madrid (pre-…",
+      "income_eur": 24000,
+      "flow": "receives"
+    },
+    {
+      "role": "Chairman of CDU Südbaden",
+      "income_eur": null,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board member of the German-French Institute",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board member of CDU Wirtschaftsrats e.V., Brussels",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "CONT",
+    "IMCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 110400,
+    "declared_outside_income_eur_max": 121440,
+    "financial_pdf_count": 32,
+    "conflict_declaration_count": 16
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q78194",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/28223",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/28223",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 16,
+  "conflict_pdf_count": 16,
+  "conflicts": [
+    {
+      "doc_id": "DCI-28223-2024-09-30-401068",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Parliamentary delegation chair - Delegation for Northern cooperation and for relations with Switzerland and Norway and to the EU-Iceland Joint Parliamentary Committee and the European Economic Area (EEA) Joint P",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVorsitzender der Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: DEEA - Delegation für die Zusammenarbeit im Norden und\nfür die Beziehungen zur Schweiz und zu Norwegen, im Gemischten Parlamentar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2024-09-30-401068_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2024-12-09-422679",
+      "date": "2024-12-09",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Member participating in an official delegation - 09-12-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: IMCO Delegations Reise nach Indien vom 06.01.2025 zum 10.01.2025\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusamme",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2024-12-09-422679_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-02-03-435443",
+      "date": "2025-02-03",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Rapporteur - Committee on the Internal Market and Consumer Protection - 03-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nParlamentarisches Verfahren: Proposal for a Regulation on a public interface connecte",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-02-03-435443_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-02-03-435661",
+      "date": "2025-02-03",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Member participating in an official delegation - 03-02-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: IMCO ad hoc delegation to Washington D.C. (USA), 25-27 February 2025\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-02-03-435661_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-02-18-441254",
+      "date": "2025-02-18",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2024/2079(INI) - 18-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2079",
+      "refers_to": [
+        "eli/dl/proc/2024-2079"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ECON - Ausschuss für Wirtschaft und Währung\nParlamentarisches Verfahren: 2024/2079(INI) - Wettbewerbspolitik – Jahresbericht 2024\nIn",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-02-18-441254_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-03-13-447382",
+      "date": "2025-03-13",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 13-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: DLAT - Delegation in der Parlamentarischen Versammlung\nEuropa-Lateinamerika\nParlamentarisches Verfahren: 28th meet",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-03-13-447382_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-03-31-451819",
+      "date": "2025-03-31",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 31-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nDienstreise oder Delegation: Reise einer Delegation des IMC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-03-31-451819_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-05-21-464506",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-05-21-464506_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-09-30-496279",
+      "date": "2025-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 30-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nDienstreise oder Delegation: Reise einer Delegation des IMC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-09-30-496279_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-10-09-498375",
+      "date": "2025-10-09",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0133(COD) - 09-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0133",
+      "refers_to": [
+        "eli/dl/proc/2025-0133"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nParlamentarisches Verfahren: 2025/0133(COD) - Änderung der Richtlinien 2000/1",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-10-09-498375_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2025-10-09-498377",
+      "date": "2025-10-09",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0134(COD) - 09-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0134",
+      "refers_to": [
+        "eli/dl/proc/2025-0134"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nParlamentarisches Verfahren: 2025/0134(COD) - Änderung der Verordnungen (EU) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2025-10-09-498377_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2026-01-19-526557",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/0162(NLE) - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0162",
+      "refers_to": [
+        "eli/dl/proc/2025-0162"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nParlamentarisches Verfahren: 2025/0162(NLE) - Abschluss eines umfa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2026-01-19-526557_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2026-01-19-526559",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Rapporteur for the opinion - Committee on the Internal Market and Consumer Protection - - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nParlamentarisches Verfahren: 2025/0162R(NLE) - Zwischenbericht über das Zu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2026-01-19-526559_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2026-02-11-533378",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Committee Chair - Committee on Budgetary Control - - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "chair committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nAusschussvorsitzender\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Amtsträge",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2026-02-11-533378_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2026-03-09-540121",
+      "date": "2026-03-09",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Rapporteur - Committee on the Internal Market and Consumer Protection - 2025/0422(COD) - 09-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0422",
+      "refers_to": [
+        "eli/dl/proc/2025-0422"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nParlamentarisches Verfahren: 2025/0422(COD) - Änderung der Verordnungen (EG) Nr. 561/",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2026-03-09-540121_de.pdf"
+    },
+    {
+      "doc_id": "DCI-28223-2026-05-19-558999",
+      "date": "2026-05-19",
+      "title": "Declaration on awareness of conflicts of interest - Andreas SCHWAB - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 19-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHWAB\nVorname Andreas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: IMCO - Ausschuss für Binnenmarkt und Verbraucherschutz\nDienstreise oder Delegation: Reise einer Delegation des IMC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28223-2026-05-19-558999_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 32,
+    "conflict_declaration_count": 16
+  },
+  "voting": {
+    "rcv_participated": 23015,
+    "rebel_votes": 904,
+    "group_code": "EPP",
+    "rebel_rate": 0.0393
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/28223",
+    "parltrack": "https://parltrack.eu/meps/28223"
+  }
+}

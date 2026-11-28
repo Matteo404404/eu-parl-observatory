@@ -1,0 +1,524 @@
+{
+  "id": "233862",
+  "name": "Matjaž NEMEC",
+  "country": "SL",
+  "political_group": "S&D",
+  "national_party": "SD",
+  "status": "published",
+  "initials": "MN",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/233862",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/233862/MATJAZ_NEMEC/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 32 financial PDF(s), 29 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "32 financial declaration PDF(s) on EP profile",
+    "29 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "VICE-PRESIDENT OF THE SOCIAL DEMOCRATIC PARTY",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "VICE-PRESIDENT OF THE SOCIAL DEMOCRATIC PARTY — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/233862",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "VICE-PRESIDENT OF THE SOCIAL DEMOCRATIC PARTY",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "BUDG",
+    "D-RS",
+    "D-MK",
+    "LIBE",
+    "D-ME"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 32,
+    "conflict_declaration_count": 29
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q27929326",
+    "citizenship": [
+      "si"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/233862",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/233862",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 29,
+  "conflict_pdf_count": 29,
+  "conflicts": [
+    {
+      "doc_id": "DCI-233862-2024-09-02-394280",
+      "date": "2024-09-02",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for report - Committee on Budgets - 2024/0212(BUD) - 02-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0212",
+      "refers_to": [
+        "eli/dl/proc/2024-0212"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Mobilisation of the European Union Solidarity Fund to provide\nassistance to Italy, Slo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-09-02-394280_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-09-10-396272",
+      "date": "2024-09-10",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 10-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a REGULATION OF THE EUROPEAN\nPARLIAMENT AND OF",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-09-10-396272_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-09-10-396288",
+      "date": "2024-09-10",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0128(COD) - 10-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0128",
+      "refers_to": [
+        "eli/dl/proc/2024-0128"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a REGULATION OF THE EUROPEAN\nPARLIAMENT",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-09-10-396288_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-09-30-400346",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Parliamentary delegation vice-chair - Delegation for relations with Palestine - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DPAL - Delegation for relations with Palestine\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-09-30-400346_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-10-23-409223",
+      "date": "2024-10-23",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Rapporteur - Committee on Budgets - 23-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Commission proposal for Mobilisation of the European\nGlobalisation Adjustment Fund (EGF) for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-10-23-409223_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-10-24-409549",
+      "date": "2024-10-24",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Rapporteur - Committee on Budgets - 24-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Proposal for a DECISION OF THE EUROPEAN PARLIAMENT\nAND OF THE COUNCIL on providing macro-fina",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-10-24-409549_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-10-24-409551",
+      "date": "2024-10-24",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Member participating in interinstitutional negotiations - Committee on Budgets - 24-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Budget 2025 Conciliation - EP Delegation to the Conciliat",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-10-24-409551_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-11-12-414453",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2024/2051(INI) - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: LIBE opinion to BUDG own-initiative repo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-11-12-414453_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-11-25-417539",
+      "date": "2024-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Rapporteur - Committee on Foreign Affairs - 25-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: AFET standing rapporteur for Libya\nConflict of interest\nI am not aware of having a co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-11-25-417539_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-11-25-417540",
+      "date": "2024-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for report - Committee on Foreign Affairs - 25-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: AFET standing shadow rapporteur for Bosnia and Herzegovina\nConflict of interes",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-11-25-417540_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2024-11-25-417543",
+      "date": "2024-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Rapporteur - Committee on Budgets - 25-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Rapporteur for the annual budgetary procedure - Budget 2026 –\nOther section\nConflict of inter",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2024-11-25-417543_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-04-08-454644",
+      "date": "2025-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Member participating in an official delegation - Committee on Budgets - 08-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG-ECON RRF mission to Greece - April 2025\nConflict of interest\nI am not aware of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-04-08-454644_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-06-04-468960",
+      "date": "2025-06-04",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for report - Committee on Budgets - 2025/0138(BUD) - 04-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0138",
+      "refers_to": [
+        "eli/dl/proc/2025-0138"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0138(BUD) - Mobilisation of the European Union Solidarity\nFund to provide assista",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-06-04-468960_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-07-09-479982",
+      "date": "2025-07-09",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Member participating in an official delegation - Committee on Foreign Affairs - 09-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET ad hoc mission to Bosnia and Herzegovina (Sarajevo, Mostar and Banja Lu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-07-09-479982_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-07-17-482530",
+      "date": "2025-07-17",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0305(NLE) - 17-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0305",
+      "refers_to": [
+        "eli/dl/proc/2024-0305"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2024/0305(NLE) - Agreement between the European Unio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-07-17-482530_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-09-04-489777",
+      "date": "2025-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Member participating in an official delegation - Committee on Foreign Affairs - 04-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET ad hoc mission to Bosnia and Herzegovina (Sarajevo, Mostar and Banja Lu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-09-04-489777_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-10-27-502033",
+      "date": "2025-10-27",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Member participating in interinstitutional negotiations - 27-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: General budget of the European Union for the financial year 2026\n- The Conciliation Committee of 4 November 2025 - and as BUDG Rappor",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-10-27-502033_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-10-27-502038",
+      "date": "2025-10-27",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Member participating in an official delegation - 27-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nparliamentary procedure or negotiations: Committee on Culture and Education mission to mission to Nova\nGorica - Gorizia from 27th – 29th October 2025 - as accompanying Member ‘out of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-10-27-502038_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-12-04-514383",
+      "date": "2025-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/0227(COD) - 04-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0227(COD) - Establishing Global Eur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-12-04-514383_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-12-04-514384",
+      "date": "2025-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/0240(COD) - 04-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the Europe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-12-04-514384_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-12-19-519817",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Rapporteur for the opinion - Committee on Foreign Affairs - 2025/2246(BUI) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2246",
+      "refers_to": [
+        "eli/dl/proc/2025-2246"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2246(BUI) - Guidelines for the 2027 Budget - Section III\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-12-19-519817_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-12-19-519819",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Rapporteur for the opinion - Committee on Budgets - 2025/0540(COD) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0540",
+      "refers_to": [
+        "eli/dl/proc/2025-0540"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0540(COD) - Establishing the Union support for asylum,\nmigration and integra",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-12-19-519819_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-12-19-519821",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for opinion - Committee on Budgets - 2025/0541(COD) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0541",
+      "refers_to": [
+        "eli/dl/proc/2025-0541"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0541(COD) - Establishing the Union support for the Schengen\narea, for",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-12-19-519821_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-12-19-519822",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for opinion - Committee on Budgets - 2025/0255(COD) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0255",
+      "refers_to": [
+        "eli/dl/proc/2025-0255"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0255(COD) - Establishing the Justice programme for the\nperiod 2028-20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-12-19-519822_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2025-12-22-519970",
+      "date": "2025-12-22",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2251(INI) - 22-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2251",
+      "refers_to": [
+        "eli/dl/proc/2025-2251"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2251(INI) - 2025 Commission report on Bosnia and\nHerzegovina\nConflict of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2025-12-22-519970_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2026-01-28-528577",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Member participating in an official delegation - Committee on Budgets - - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG mission to United Kingdom - March-April 2026\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2026-01-28-528577_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2026-01-30-529522",
+      "date": "2026-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/0227(COD) - 30-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0227(COD) - Establishing Global Eur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2026-01-30-529522_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2026-02-11-533460",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Shadow rapporteur for report - Committee on Budgets - 2026/0037(BUD) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0037",
+      "refers_to": [
+        "eli/dl/proc/2026-0037"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0037(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Displa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2026-02-11-533460_en.pdf"
+    },
+    {
+      "doc_id": "DCI-233862-2026-04-09-548295",
+      "date": "2026-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Matjaž NEMEC - Member participating in an official delegation - Committee on Budgets - - 09-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NEMEC\nFirst name Matjaž\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG mission to Poland - May 2026\nConflict of interest\nI am not aware of having a co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-233862-2026-04-09-548295_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 32,
+    "conflict_declaration_count": 29
+  },
+  "voting": {
+    "rcv_participated": 10100,
+    "rebel_votes": 615,
+    "group_code": "SD",
+    "rebel_rate": 0.0609
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/233862",
+    "parltrack": "https://parltrack.eu/meps/233862"
+  }
+}

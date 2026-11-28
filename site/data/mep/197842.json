@@ -1,0 +1,98 @@
+{
+  "id": "197842",
+  "name": "Elena YONCHEVA",
+  "country": "BU",
+  "political_group": "NI",
+  "national_party": "DPS",
+  "status": "published",
+  "initials": "EY",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197842",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197842/ELENA_YONCHEVA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 5 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "5 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 5,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q3740539",
+    "citizenship": [
+      "bg"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197842",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197842",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197842-2024-09-18-398155",
+      "date": "2024-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Elena YONCHEVA - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2023/0438(COD) - 18-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0438",
+      "refers_to": [
+        "eli/dl/proc/2023-0438"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname YONCHEVA\nFirst name Elena\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a Regulation of the European Parliame",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197842-2024-09-18-398155_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 5,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 18025,
+    "rebel_votes": 1694,
+    "group_code": "NI",
+    "rebel_rate": 0.094
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197842",
+    "parltrack": "https://parltrack.eu/meps/197842"
+  }
+}

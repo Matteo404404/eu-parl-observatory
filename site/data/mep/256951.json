@@ -1,0 +1,486 @@
+{
+  "id": "256951",
+  "name": "Anja ARNDT",
+  "country": "DE",
+  "political_group": "ESN",
+  "national_party": "AfD",
+  "status": "published",
+  "initials": "AA",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256951",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256951/ANJA_ARNDT/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 27 financial PDF(s), 24 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "27 financial declaration PDF(s) on EP profile",
+    "24 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Chairwoman of the AfD District Association Ostfriesland",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairwoman of the AfD District Association Ostfriesland — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256951",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Arno Arndt Unternehmensberatung",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Assisting family member - Arno Arndt Unternehmensberatung — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256951",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Chairwoman of the AfD District Association Ostfriesland",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Assisting family member - Arno Arndt Unternehmensberatung",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 27,
+    "conflict_declaration_count": 24
+  },
+  "europarty_funding": {
+    "party": "Europe of Sovereign Nations",
+    "abbreviation": "ESN",
+    "contributions_legal_persons_eur": 0.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q126716046",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256951",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256951",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 24,
+  "conflict_pdf_count": 24,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256951-2024-09-09-395850",
+      "date": "2024-09-09",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2024/0176(BUD) - 09-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0176",
+      "refers_to": [
+        "eli/dl/proc/2024-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umweltfragen, öffentliche Gesundheit\nund Lebensmittelsicherheit\nParlamentarisches Verfahren: General budget of th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2024-09-09-395850_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2024-10-22-408939",
+      "date": "2024-10-22",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2023/0232(COD) - 22-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0232",
+      "refers_to": [
+        "eli/dl/proc/2023-0232"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umweltfragen, öffentliche Gesundheit\nund Lebensmittelsicherheit\nParlamentarisches Verfahren: Soil Monitoring and ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2024-10-22-408939_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2024-11-22-416591",
+      "date": "2024-11-22",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 22-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umweltfragen, öffentliche Gesundheit\nund Lebensmittelsicherheit\nParlamentarisches Verfahren: Deforestation regula",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2024-11-22-416591_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2025-01-21-432040",
+      "date": "2025-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 21-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: Circularity requirements for vehicle design",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2025-01-21-432040_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2025-02-05-432866",
+      "date": "2025-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 05-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: Guidelines for the 2026 Budget - Section II",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2025-02-05-432866_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2025-04-08-454085",
+      "date": "2025-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0039(COD) - 08-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0039",
+      "refers_to": [
+        "eli/dl/proc/2025-0039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0039(COD) - Änderung der Verordnung (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2025-04-08-454085_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2025-06-27-470864",
+      "date": "2025-06-27",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/2052(INI) - 27-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2052",
+      "refers_to": [
+        "eli/dl/proc/2025-2052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasserin der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/2052(INI) - Die Zukunft der",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2025-06-27-470864_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2025-07-03-478778",
+      "date": "2025-07-03",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/2086(INI) - 03-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2086",
+      "refers_to": [
+        "eli/dl/proc/2025-2086"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/2086(INI) - Schnellere Registrierung u",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2025-07-03-478778_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2025-07-17-482938",
+      "date": "2025-07-17",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0524(COD) - 17-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0524",
+      "refers_to": [
+        "eli/dl/proc/2025-0524"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0524(COD) - Änderung der Verordnung (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2025-07-17-482938_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-01-14-516181",
+      "date": "2026-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0329(COD) - 14-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0329",
+      "refers_to": [
+        "eli/dl/proc/2025-0329"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0329(COD) - Vorschlag für eine Verordn",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-01-14-516181_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-01-22-527158",
+      "date": "2026-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - - 22-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasserin der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0571R(APP) - Zwischenberich",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-01-22-527158_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-01-22-527162",
+      "date": "2026-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/2246(BUI) - 22-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2246",
+      "refers_to": [
+        "eli/dl/proc/2025-2246"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasserin der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/2246(BUI) - Leitlinien für ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-01-22-527162_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-03-05-539139",
+      "date": "2026-03-05",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0380(COD) - 05-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0380",
+      "refers_to": [
+        "eli/dl/proc/2025-0380"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname ARNDT\nVorname Anja\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0380(COD) - Änderung des Beschlusses (",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-03-05-539139_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-03-19-542874",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0418(COD) - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0418",
+      "refers_to": [
+        "eli/dl/proc/2025-0418"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0418(COD) - Establishing the Temporary Decarbonisa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-03-19-542874_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-03-19-542877",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0419(COD) - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0419",
+      "refers_to": [
+        "eli/dl/proc/2025-0419"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0419(COD) - Amending Regulation (EU) 2023/956 as r",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-03-19-542877_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-04-09-548046",
+      "date": "2026-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0393(COD) - 09-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0393",
+      "refers_to": [
+        "eli/dl/proc/2025-0393"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0393(COD) - Amending Directive 2007/2/EC as regard",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-04-09-548046_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-04-16-548405",
+      "date": "2026-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0421(COD) - 16-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0421",
+      "refers_to": [
+        "eli/dl/proc/2025-0421"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0421(COD) - Clean corporate vehicles\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-04-16-548405_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-04-21-542823",
+      "date": "2026-04-21",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0420(COD) - 21-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0420",
+      "refers_to": [
+        "eli/dl/proc/2025-0420"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0420(COD) - Amending Regulation (EU) 2019/631 as r",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-04-21-542823_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-05-06-553858",
+      "date": "2026-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0400(COD) - 06-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0400",
+      "refers_to": [
+        "eli/dl/proc/2025-0400"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0400(COD) - Amending Directives (EU) 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-05-06-553858_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-05-06-554144",
+      "date": "2026-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0391(COD) - 06-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0391",
+      "refers_to": [
+        "eli/dl/proc/2025-0391"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0391(COD) - Speeding-up environmental assessments\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-05-06-554144_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-05-06-554174",
+      "date": "2026-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0571(APP) - 06-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0571",
+      "refers_to": [
+        "eli/dl/proc/2025-0571"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0571(APP) - Laying down the multiannua",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-05-06-554174_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-06-01-559883",
+      "date": "2026-06-01",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0394(COD) - 01-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0394",
+      "refers_to": [
+        "eli/dl/proc/2025-0394"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0394(COD) - Amending Directives 2008/98/EC, 2010/7",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-06-01-559883_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-06-01-559884",
+      "date": "2026-06-01",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0397(COD) - 01-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0397",
+      "refers_to": [
+        "eli/dl/proc/2025-0397"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0397(COD) - Amending Regulation (EU) 2023/1542 and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-06-01-559884_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256951-2026-06-04-564165",
+      "date": "2026-06-04",
+      "title": "Declaration on awareness of conflicts of interest - Anja ARNDT - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2026/0085(COD) - 04-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0085",
+      "refers_to": [
+        "eli/dl/proc/2026-0085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ARNDT\nFirst name Anja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2026/0085(COD) - Amending Decision (EU) 2015/1814 as re",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256951-2026-06-04-564165_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 27,
+    "conflict_declaration_count": 24
+  },
+  "voting": {
+    "rcv_participated": 4308,
+    "rebel_votes": 40,
+    "group_code": "ESN",
+    "rebel_rate": 0.0093
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256951",
+    "parltrack": "https://parltrack.eu/meps/256951"
+  }
+}

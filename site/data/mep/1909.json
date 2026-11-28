@@ -1,0 +1,611 @@
+{
+  "id": "1909",
+  "name": "Bernd LANGE",
+  "country": "DE",
+  "political_group": "S&D",
+  "national_party": "SPD",
+  "status": "published",
+  "initials": "BL",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/1909",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/1909/BERND_LANGE/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 38 financial PDF(s), 34 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €2.400–2.640/yr (WMM)",
+    "Receives €2.400/yr — Universität Hamburg",
+    "38 financial declaration PDF(s) on EP profile",
+    "34 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Universität Hamburg",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 2400,
+      "currency": "EUR",
+      "income_band_eur": "2400",
+      "date": null,
+      "plain_label": "University, Lecture - Universität Hamburg — €2,400/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/1909",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Förderverein Mobile Welten, Chairman",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Förderverein Mobile Welten, Chairman — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/1909",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chair of the Fair Trade Working Group",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chair of the Fair Trade Working Group — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/1909",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "University, Lecture - Universität Hamburg",
+      "income_eur": 2400,
+      "flow": "receives"
+    },
+    {
+      "role": "Förderverein Mobile Welten, Chairman",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chair of the Fair Trade Working Group",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "INTA"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 2400,
+    "declared_outside_income_eur_max": 2640,
+    "financial_pdf_count": 38,
+    "conflict_declaration_count": 34
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q65437",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/1909",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/1909",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 34,
+  "conflict_pdf_count": 34,
+  "conflicts": [
+    {
+      "doc_id": "DCI-1909-2024-07-22-387610",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Committee Chair - Committee on International Trade - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nAusschussvorsitzender\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Am",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2024-07-22-387610_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2024-09-06-395542",
+      "date": "2024-09-06",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - 06-09-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: WTO public forum\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Amtsträger oder im\nZ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2024-09-06-395542_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2024-10-16-407533",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: Delegationsreise nach UK, London\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Amts",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2024-10-16-407533_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-01-21-432112",
+      "date": "2025-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Shadow rapporteur for report - Committee on International Trade - 21-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: shadow rapporteurs for COD on ECT Inter se Agreement+ INTA opi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-01-21-432112_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-03-18-449027",
+      "date": "2025-03-18",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Rapporteur - Committee on International Trade - 2025/0012(COD) - 18-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0012",
+      "refers_to": [
+        "eli/dl/proc/2025-0012"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2025/0012(COD) - Zusätzliche Zölle auf die Einfuhren bestimmter Waren ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-03-18-449027_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-03-26-451033",
+      "date": "2025-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Shadow rapporteur for report - Committee on International Trade - 2025/0056(COD) - 26-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0056",
+      "refers_to": [
+        "eli/dl/proc/2025-0056"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2025/0056(COD) - Aussetzung bestimmter Teile der Verordnung (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-03-26-451033_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-03-27-451257",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Shadow rapporteur for opinion - Committee on International Trade - 2024/2103(INI) - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2103",
+      "refers_to": [
+        "eli/dl/proc/2024-2103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2024/2103(INI) - Vergabe öffentlicher Aufträge\nInte",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-03-27-451257_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-04-07-454483",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation nach Jakarta u",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-04-07-454483_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-06-10-447022",
+      "date": "2025-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 10-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation nach Jakarta u",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-06-10-447022_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-04-07-454484",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarisches Verfahren: TLD Washington 9. -11.04. 2025\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Amtsträger",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-04-07-454484_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-04-08-454533",
+      "date": "2025-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 08-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation nach Jakarta u",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-04-08-454533_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-04-29-459576",
+      "date": "2025-04-29",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 29-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation nach Washingto",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-04-29-459576_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-06-10-471247",
+      "date": "2025-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 10-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Dienstreise nach Gent (Belgien) am 26. Juni ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-06-10-471247_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-06-10-471249",
+      "date": "2025-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 10-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Ad‑hoc-Delegationsreise nach Brasília und Sã",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-06-10-471249_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-06-12-471673",
+      "date": "2025-06-12",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - 12-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarisches Verfahren: Teilnahme an 90th EU-US inter-parliamentary meeting in the framework of\nthe Transatlantic Legislators’ Dialogue in Warsaw from 14-15 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-06-12-471673_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-07-01-477511",
+      "date": "2025-07-01",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 01-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Delegationsreise vom 20. bis 24. Juli 2025 n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-07-01-477511_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-07-15-482023",
+      "date": "2025-07-15",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 15-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Delegationsreise vom 20. bis 24. Juli 2025 n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-07-15-482023_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-07-25-484939",
+      "date": "2025-07-25",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 25-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation zum Öffentlich",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-07-25-484939_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-09-25-494976",
+      "date": "2025-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Rapporteur - Committee on International Trade - 2017/0159(NLE) - 25-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2017/0159",
+      "refers_to": [
+        "eli/dl/proc/2017-0159"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2017/0159(NLE) - Austritt der Europäischen Union aus der International",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-09-25-494976_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-10-08-497653",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Rapporteur for the opinion - Committee on International Trade - 2025/0130(COD) - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0130",
+      "refers_to": [
+        "eli/dl/proc/2025-0130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2025/0130(COD) - Änderung der Verordnungen (EU) 2016/679,\n(",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497653_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-10-08-497933",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Rapporteur for the opinion - Committee on International Trade - 2022/0084(COD) - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2022/0084",
+      "refers_to": [
+        "eli/dl/proc/2022-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2022/0084(COD) - Informationssicherheit in den Organen, Ein",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497933_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-10-08-497949",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Rapporteur for the opinion - Committee on International Trade - 2025/0130(COD) - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0130",
+      "refers_to": [
+        "eli/dl/proc/2025-0130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2025/0130(COD) - Änderung der Verordnungen (EU) 2016/679,\n(",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497949_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-10-08-497950",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Rapporteur for the opinion - Committee on International Trade - 2022/0084(COD) - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2022/0084",
+      "refers_to": [
+        "eli/dl/proc/2022-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2022/0084(COD) - Informationssicherheit in den Organen, Ein",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497950_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-10-08-497951",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Rapporteur - Committee on International Trade - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: Ständiger Berichterstatter / Schattenberichterstatter des INTA-Ausschu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-10-08-497951_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-12-11-516652",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation zur 14. Minist",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-12-11-516652_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-12-11-516653",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Delegation vom 31. März bis 1. A",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-12-11-516653_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2025-12-15-517897",
+      "date": "2025-12-15",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Rapporteur - Committee on International Trade - 2025/0283(NLE) - 15-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0283",
+      "refers_to": [
+        "eli/dl/proc/2025-0283"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2025/0283(NLE) - Genehmigung der Änderungen des Internationalen Kakao-",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2025-12-15-517897_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2026-01-19-526732",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation zum Öffentlich",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2026-01-19-526732_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2026-01-19-526733",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Informationsreise vom 16. bis 18. Febuar 202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2026-01-19-526733_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2026-01-19-526734",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation zur 14. Minist",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2026-01-19-526734_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2026-01-19-526735",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Informationsreise vom 26. bis 28. Mai 2026 n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2026-01-19-526735_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2026-01-19-526736",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Delegation vom 31. März bis 1. A",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2026-01-19-526736_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2026-03-11-540654",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Reise einer Ad-hoc-Delegation vom 24. bis 27",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2026-03-11-540654_de.pdf"
+    },
+    {
+      "doc_id": "DCI-1909-2026-04-27-552853",
+      "date": "2026-04-27",
+      "title": "Declaration on awareness of conflicts of interest - Bernd LANGE - Member participating in an official delegation - Committee on International Trade - 27-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LANGE\nVorname Bernd\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nDienstreise oder Delegation: Delegationsreise vom 25. bis 27. Mai 2026 na",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-1909-2026-04-27-552853_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 38,
+    "conflict_declaration_count": 34
+  },
+  "voting": {
+    "rcv_participated": 21473,
+    "rebel_votes": 692,
+    "group_code": "SD",
+    "rebel_rate": 0.0322
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/1909",
+    "parltrack": "https://parltrack.eu/meps/1909"
+  }
+}

@@ -1,0 +1,536 @@
+{
+  "id": "197432",
+  "name": "Jan-Christoph OETJEN",
+  "country": "DE",
+  "political_group": "Renew",
+  "national_party": "FDP",
+  "status": "published",
+  "initials": "JO",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197432",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197432/JAN-CHRISTOPH_OETJEN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 29 financial PDF(s), 26 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "29 financial declaration PDF(s) on EP profile",
+    "26 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "First vice-president of the European Liberal Forum",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "First vice-president of the European Liberal Forum — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197432",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Deputy State Chairman of the FDP Niedersachsen",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy State Chairman of the FDP Niedersachsen — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197432",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairman of the FDP in District Association Rotenburg",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairman of the FDP in District Association Rotenburg — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197432",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "First vice-president of the European Liberal Forum",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Deputy State Chairman of the FDP Niedersachsen",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chairman of the FDP in District Association Rotenburg",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "DROI",
+    "TRAN"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 29,
+    "conflict_declaration_count": 26
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q111435",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197432",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197432",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 26,
+  "conflict_pdf_count": 26,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197432-2024-10-09-405245",
+      "date": "2024-10-09",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0074(NLE) - 09-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0074",
+      "refers_to": [
+        "eli/dl/proc/2024-0074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2024/0074(NLE) Agreement between Frontex and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-10-09-405245_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-11-13-414570",
+      "date": "2024-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0670(COD) - 13-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0670",
+      "refers_to": [
+        "eli/dl/proc/2024-0670"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2024/0670(COD). Application for the electron",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-11-13-414570_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-11-18-415875",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2013/0072(COD) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2013/0072(COD) - Air transport: enforcement of passenger rights;",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-11-18-415875_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-11-18-415877",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0436(COD) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0436",
+      "refers_to": [
+        "eli/dl/proc/2023-0436"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023/0436(COD) - Passenger rights in the context of multimodal\nj",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-11-18-415877_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-11-18-415881",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Rapporteur for the opinion - Committee on Transport and Tourism - 2023/0435(COD) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2023/0435",
+      "refers_to": [
+        "eli/dl/proc/2023-0435"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023/0435(COD) - Amending Directive (EU) 2015/2302 to make ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-11-18-415881_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-11-18-415964",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0437(COD) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0437",
+      "refers_to": [
+        "eli/dl/proc/2023-0437"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023/0437(COD) - Transport enforcement of passenger rights in th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-11-18-415964_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-11-18-415966",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2013/0186(COD) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2013/0186",
+      "refers_to": [
+        "eli/dl/proc/2013-0186"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2013/0186(COD) - Implementation of the Single European Sky\nConfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-11-18-415966_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-11-18-415971",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0134(COD) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0134",
+      "refers_to": [
+        "eli/dl/proc/2023-0134"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023/0134(COD) - CO2 emission class of heavy-duty vehicles with\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-11-18-415971_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-11-18-415973",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0265(COD) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0265",
+      "refers_to": [
+        "eli/dl/proc/2023-0265"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023/0265(COD) - Road vehicles - maximum weights and\ndimensions\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-11-18-415973_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-12-05-421336",
+      "date": "2024-12-05",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2021/0387(COD) - 05-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2021/0387",
+      "refers_to": [
+        "eli/dl/proc/2021-0387"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a Regulation on measures agains",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-12-05-421336_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2024-12-05-421338",
+      "date": "2024-12-05",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0248(CNS) - 05-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0248",
+      "refers_to": [
+        "eli/dl/proc/2024-0248"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a Council regulation on the iss",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2024-12-05-421338_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-01-30-434515",
+      "date": "2025-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2011/0391(COD) - 30-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2011/0391",
+      "refers_to": [
+        "eli/dl/proc/2011-0391"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Common rules for the allocation of slots at EU airports -\n2011/0",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-01-30-434515_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-02-11-438667",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0315(COD) - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0315",
+      "refers_to": [
+        "eli/dl/proc/2024-0315"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Temporary derogation from certain provisions",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-02-11-438667_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-04-14-455974",
+      "date": "2025-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0040(COD) - 14-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0040(COD) - Amending Regulations (EU) 2015/1017",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-04-14-455974_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-05-07-460933",
+      "date": "2025-05-07",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Member participating in interinstitutional negotiations - 2025/2048(INI) - 07-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2025/2048",
+      "refers_to": [
+        "eli/dl/proc/2025-2048"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: Shadow Rapporteur for the DROI INI report (2025/2048(INI)) on\nAddressing Transnational Repression of human rights defenders\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-05-07-460933_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-06-02-468286",
+      "date": "2025-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0084(COD) - 02-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0084(COD) - Amending Regulations (EU) 2021/1058",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-06-02-468286_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-07-15-481933",
+      "date": "2025-07-15",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Member participating in interinstitutional negotiations - 2025/0101(COD) - 15-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2025/0101",
+      "refers_to": [
+        "eli/dl/proc/2025-0101"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: Shadow Rapporteur in DROI on the \"Opinion to Commission\nProposal for a Regulation amending Regulation (EU) 2024/1348 as regar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-07-15-481933_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-09-09-490786",
+      "date": "2025-09-09",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Member participating in an official delegation - Committee on Transport and Tourism - 09-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nMission or delegation: TRAN Mission to South Korea (week 44, 2025)\nConflict of intere",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-09-09-490786_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-09-11-491222",
+      "date": "2025-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0524(COD) - 11-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0524",
+      "refers_to": [
+        "eli/dl/proc/2025-0524"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0524(COD) - Amending Regulation (EU) 2021/1119\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-09-11-491222_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2025-10-01-496715",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Member participating in an official delegation - Committee on Transport and Tourism - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nMission or delegation: TRAN Mission to South Korea (week 44, 2025)\nConflict of intere",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2025-10-01-496715_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2026-01-08-522238",
+      "date": "2026-01-08",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0541(COD) - 08-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0541",
+      "refers_to": [
+        "eli/dl/proc/2025-0541"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0541(COD) - Establishing the Union supp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2026-01-08-522238_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2026-04-10-548393",
+      "date": "2026-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0421(COD) - 10-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0421",
+      "refers_to": [
+        "eli/dl/proc/2025-0421"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0421(COD) - Clean corporate vehicles\nConflict of interest\nI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2026-04-10-548393_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2026-04-10-548426",
+      "date": "2026-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0420(COD) - 10-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0420",
+      "refers_to": [
+        "eli/dl/proc/2025-0420"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0420(COD) - Amending Regulation (EU) 2019/631 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2026-04-10-548426_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2026-04-13-548789",
+      "date": "2026-04-13",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0420(COD) - 13-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0420",
+      "refers_to": [
+        "eli/dl/proc/2025-0420"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0420(COD) - Amending Regulation (EU) 2019/631 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2026-04-13-548789_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2026-04-13-548790",
+      "date": "2026-04-13",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0421(COD) - 13-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0421",
+      "refers_to": [
+        "eli/dl/proc/2025-0421"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0421(COD) - Clean corporate vehicles\nConflict of interest\nI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2026-04-13-548790_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197432-2026-04-17-550414",
+      "date": "2026-04-17",
+      "title": "Declaration on awareness of conflicts of interest - Jan-Christoph OETJEN - Member participating in an official delegation - Committee on Transport and Tourism - - 17-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname OETJEN\nFirst name Jan-Christoph\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nMission or delegation: TRAN Mission to European Union Aviation Safety Agency (EASA)\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197432-2026-04-17-550414_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 29,
+    "conflict_declaration_count": 26
+  },
+  "voting": {
+    "rcv_participated": 24067,
+    "rebel_votes": 2660,
+    "group_code": "RENEW",
+    "rebel_rate": 0.1105
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197432",
+    "parltrack": "https://parltrack.eu/meps/197432"
+  }
+}

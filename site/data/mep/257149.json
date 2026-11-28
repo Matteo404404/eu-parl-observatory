@@ -1,0 +1,511 @@
+{
+  "id": "257149",
+  "name": "Lara MAGONI",
+  "country": "IT",
+  "political_group": "ECR",
+  "national_party": "FdL",
+  "status": "published",
+  "initials": "LM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257149",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257149/LARA_MAGONI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 31 financial PDF(s), 28 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "31 financial declaration PDF(s) on EP profile",
+    "28 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "49.67% partner Hotel Ristorante Marcellino SRL",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "49.67% partner Hotel Ristorante Marcellino SRL — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257149",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "49.67% partner Hotel Ristorante Marcellino SRL",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "CULT",
+    "HOUS",
+    "ITRE",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 31,
+    "conflict_declaration_count": 28
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q450027",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257149",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257149",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 28,
+  "conflict_pdf_count": 28,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257149-2024-12-02-419934",
+      "date": "2024-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 02-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: discharge for the Commission CULT/10/00534\nConflict of interest\nI am not ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2024-12-02-419934_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2024-12-02-419936",
+      "date": "2024-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 02-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: discharge of the decentralised agencies CULT/10/00685\nConflict of interes",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2024-12-02-419936_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2024-12-05-421286",
+      "date": "2024-12-05",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 05-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: BUDG own-initiative report \"A revamped long-term budget for the\nUnion in ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2024-12-05-421286_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2024-12-19-425941",
+      "date": "2024-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 19-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 'Establishing an EU Talent Pool' (2023/0404 (COD))\nConflict of interest\nI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2024-12-19-425941_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-01-15-430652",
+      "date": "2025-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Culture and Education - 15-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: CULT opinion on budget guidelines for annual budgetary proced",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-01-15-430652_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-01-29-434209",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Culture and Education - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Priorities for the 2026 annual budgetary procedure\nConflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-01-29-434209_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-02-11-438552",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: The role of EU policies in shaping the European Sport Model\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-02-11-438552_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-02-14-440105",
+      "date": "2025-02-14",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 14-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Standing rapporteur - European Solidarity Corps programme (2021\nto 2027)\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-02-14-440105_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-02-20-442092",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Standing rapporteur - European Media Freedom Act (EMFA)\nConflict of inter",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-02-20-442092_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-02-20-442103",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Standing rapporteur - Erasmus+ (2021 to 2027)\nConflict of interest\nI am n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-02-20-442103_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-02-20-442106",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Standing rapporteur - Budget and discharge\nConflict of interest\nI am not ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-02-20-442106_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-02-20-442107",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Standing rapporteur - CERV programme (2021 to 2027)\nConflict of interest\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-02-20-442107_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-03-03-444195",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/2038(INI) - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2038",
+      "refers_to": [
+        "eli/dl/proc/2025-2038"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/2038(INI) - Gender pay and pension gap in the EU: state of\np",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-03-03-444195_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-05-22-465287",
+      "date": "2025-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 2025/2035(INI) - 22-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2035",
+      "refers_to": [
+        "eli/dl/proc/2025-2035"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2035(INI) - Role of EU policies in shaping the European Sport\nModel\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-05-22-465287_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-05-22-465330",
+      "date": "2025-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 2025/2081(INI) - 22-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2081",
+      "refers_to": [
+        "eli/dl/proc/2025-2081"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2081(INI) - Impact of social media and the online environment\non you",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-05-22-465330_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-06-13-471933",
+      "date": "2025-06-13",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Rapporteur for the opinion - Committee on Culture and Education - 2025/2120(INI) - 13-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2120",
+      "refers_to": [
+        "eli/dl/proc/2025-2120"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2120(INI) - Enhancing connectivity, preserving cultural\nheritag",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-06-13-471933_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-10-17-500082",
+      "date": "2025-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 2025/0222(COD) - 17-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0222",
+      "refers_to": [
+        "eli/dl/proc/2025-0222"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/0222(COD) - Establishing the Erasmus+ programme for the\nperiod 2028-",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-10-17-500082_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-10-17-500085",
+      "date": "2025-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/0239(COD) - 17-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0239",
+      "refers_to": [
+        "eli/dl/proc/2025-0239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/0239(COD) - Establishing the European Social Fund as par",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-10-17-500085_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-10-17-500086",
+      "date": "2025-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/2184(INI) - 17-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2184",
+      "refers_to": [
+        "eli/dl/proc/2025-2184"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2184(INI) - Implementation of the Council Recommendation",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-10-17-500086_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-10-17-500089",
+      "date": "2025-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Culture and Education - 2025/2180(INI) - 17-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2180",
+      "refers_to": [
+        "eli/dl/proc/2025-2180"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2180(INI) - Cultural and creative sectors in the age of AI\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-10-17-500089_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-11-03-503401",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/2184(INI) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2184",
+      "refers_to": [
+        "eli/dl/proc/2025-2184"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/2184(INI) - Implementation of the Council Recommendation\nof ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-11-03-503401_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-12-10-516459",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/0222(COD) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0222",
+      "refers_to": [
+        "eli/dl/proc/2025-0222"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0222(COD) - Establishing the Erasmus+ programme ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-12-10-516459_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2025-12-16-517987",
+      "date": "2025-12-16",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 16-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2025-12-16-517987_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2026-01-20-526836",
+      "date": "2026-01-20",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/2115(INI) - 20-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2115",
+      "refers_to": [
+        "eli/dl/proc/2025-2115"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/2115(INI) - The EU Youth Strategy 2019-2027\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2026-01-20-526836_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2026-02-25-537830",
+      "date": "2026-02-25",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/0359(COD) - 25-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0359",
+      "refers_to": [
+        "eli/dl/proc/2025-0359"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/0359(COD) - Amending Regulations (EU) 2024/1689 and\n(EU)",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2026-02-25-537830_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2026-03-24-544182",
+      "date": "2026-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/0239(COD) - 24-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0239",
+      "refers_to": [
+        "eli/dl/proc/2025-0239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/0239(COD) - Establishing the European Social Fund as par",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2026-03-24-544182_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2026-03-24-544184",
+      "date": "2026-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/0240(COD) - 24-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the European Fund for economic,",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2026-03-24-544184_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257149-2026-06-11-565964",
+      "date": "2026-06-11",
+      "title": "Declaration on awareness of conflicts of interest - Lara MAGONI - Shadow rapporteur for opinion - Committee on Culture and Education - 2026/2070(INI) - 11-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2026/2070",
+      "refers_to": [
+        "eli/dl/proc/2026-2070"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MAGONI\nFirst name Lara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2026/2070(INI) - Boosting skills in the Union – opportunities",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257149-2026-06-11-565964_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 31,
+    "conflict_declaration_count": 28
+  },
+  "voting": {
+    "rcv_participated": 4822,
+    "rebel_votes": 360,
+    "group_code": "ECR",
+    "rebel_rate": 0.0747
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257149",
+    "parltrack": "https://parltrack.eu/meps/257149"
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": "256882",
+  "name": "Julie RECHAGNEUX",
+  "country": "FR",
+  "political_group": "PfE",
+  "national_party": "RN",
+  "status": "published",
+  "initials": "JR",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256882",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256882/JULIE_RECHAGNEUX/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 12 financial PDF(s), 9 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "12 financial declaration PDF(s) on EP profile",
+    "9 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Municipal Councillor LORMONT",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Municipal Councillor LORMONT — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256882",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Municipal Councillor LORMONT",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "HOUS",
+    "AFET",
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 12,
+    "conflict_declaration_count": 9
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q125735465",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256882",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256882",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 9,
+  "conflict_pdf_count": 9,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256882-2025-01-30-434283",
+      "date": "2025-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Parliamentary committee vice-chair - Special committee on the Housing Crisis in the European Union - 30-01-2025",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-présidente de commission\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: HOUS - Commission spéciale sur la crise du logement\ndans l'Union européenne\nConflit d’intérêts\nJe n’ai pas connais",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2025-01-30-434283_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256882-2025-04-08-454910",
+      "date": "2025-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0040(COD) - 08-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0040(COD) - Propos",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2025-04-08-454910_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256882-2025-11-13-507118",
+      "date": "2025-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0544(CNS) - 13-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0544",
+      "refers_to": [
+        "eli/dl/proc/2025-0544"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0544(CNS) - Etablissement du",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2025-11-13-507118_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256882-2025-11-19-509047",
+      "date": "2025-11-19",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0543(COD) - 19-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0543(COD) - Établissement du",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2025-11-19-509047_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256882-2026-01-20-526794",
+      "date": "2026-01-20",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0594(NLE) - 20-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0594",
+      "refers_to": [
+        "eli/dl/proc/2025-0594"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0594(NLE) - Programme de rec",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2026-01-20-526794_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256882-2026-02-25-537585",
+      "date": "2026-02-25",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0360(COD) - 25-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0360",
+      "refers_to": [
+        "eli/dl/proc/2025-0360"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0360(COD) - Modification des",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2026-02-25-537585_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256882-2026-04-13-548639",
+      "date": "2026-04-13",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0418(COD) - 13-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0418",
+      "refers_to": [
+        "eli/dl/proc/2025-0418"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0418(COD) - Établi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2026-04-13-548639_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256882-2026-04-13-548640",
+      "date": "2026-04-13",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0419(COD) - 13-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0419",
+      "refers_to": [
+        "eli/dl/proc/2025-0419"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0419(COD) - Modifi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2026-04-13-548640_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256882-2026-05-05-555408",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Julie RECHAGNEUX - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2026/0078(COD) - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0078",
+      "refers_to": [
+        "eli/dl/proc/2026-0078"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom RECHAGNEUX\nPrénom Julie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2026/0078(COD) - Établissement du",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256882-2026-05-05-555408_fr.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 12,
+    "conflict_declaration_count": 9
+  },
+  "voting": {
+    "rcv_participated": 4673,
+    "rebel_votes": 356,
+    "group_code": "PFE",
+    "rebel_rate": 0.0762
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256882",
+    "parltrack": "https://parltrack.eu/meps/256882"
+  }
+}

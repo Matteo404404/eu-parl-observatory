@@ -1,0 +1,306 @@
+{
+  "id": "197395",
+  "name": "Alice KUHNKE",
+  "country": "SW",
+  "political_group": "Verts/ALE",
+  "national_party": "MP",
+  "status": "published",
+  "initials": "AK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197395",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197395/ALICE_KUHNKE/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 18 financial PDF(s), 14 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "18 financial declaration PDF(s) on EP profile",
+    "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [
+    {
+      "line": "1. Europaparlamentariker Offentliga uppgifter Monthly",
+      "amount_eur": null
+    },
+    {
+      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
+      "amount_eur": null
+    }
+  ],
+  "committees": [
+    "FEMM",
+    "LIBE",
+    "IMCO",
+    "D-UK"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 18,
+    "conflict_declaration_count": 14
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q4725739",
+    "citizenship": [
+      "se"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197395",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197395",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 14,
+  "conflict_pdf_count": 14,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197395-2024-09-26-400999",
+      "date": "2024-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0074(NLE) - 26-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0074",
+      "refers_to": [
+        "eli/dl/proc/2024-0074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2024/0074(NLE) - Agreement between Frontex and Serbi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2024-09-26-400999_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2024-09-27-401299",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 2008/0140(APP) - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2008/0140",
+      "refers_to": [
+        "eli/dl/proc/2008-0140"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2008/0140(APP) - Equal treatment of persons irrespective of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2024-09-27-401299_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2024-10-11-405286",
+      "date": "2024-10-11",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 11-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Ordinary legislative procedure, currently in trial",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2024-10-11-405286_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2024-10-15-406994",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Substantiation and communication of explicit envir",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2024-10-15-406994_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2024-10-15-407002",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Transport: enforcement of passenger ri",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2024-10-15-407002_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2025-01-08-428273",
+      "date": "2025-01-08",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 08-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: Opinion FEMM/10/00340 Combating the sexual abus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2025-01-08-428273_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2025-01-23-430818",
+      "date": "2025-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 23-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: INI on Implementation and streamlining of the EU i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2025-01-23-430818_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2025-03-17-448510",
+      "date": "2025-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2024/2108(INI) - 17-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2024/2108(INI) - Implementation of the E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2025-03-17-448510_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2025-03-20-447031",
+      "date": "2025-03-20",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/2009(INI) - 20-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2009",
+      "refers_to": [
+        "eli/dl/proc/2025-2009"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/2009(INI) - Implementation and streamlining o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2025-03-20-447031_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2025-06-17-472538",
+      "date": "2025-06-17",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Rapporteur for the opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/2075(INI) - 17-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2075",
+      "refers_to": [
+        "eli/dl/proc/2025-2075"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/2075(INI) - Implementation of the Charter ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2025-06-17-472538_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2025-11-17-508271",
+      "date": "2025-11-17",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Rapporteur - Committee on Women’s Rights and Gender Equality - 2025/2215(INI) - 17-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2215",
+      "refers_to": [
+        "eli/dl/proc/2025-2215"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: 2025/2215(INI) - Gender mainstreaming in the European Parliament\n–",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2025-11-17-508271_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2025-11-27-511162",
+      "date": "2025-11-27",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 2025/0550(COD) - 27-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0550(COD) - Establishing the 'AgoraEU' programme for t",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2025-11-27-511162_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2026-03-24-544382",
+      "date": "2026-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 2025/0227(COD) - 24-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: 2025/0227(COD) - Establishing Global Europe\nCon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2026-03-24-544382_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197395-2026-04-27-551713",
+      "date": "2026-04-27",
+      "title": "Declaration on awareness of conflicts of interest - Alice KUHNKE - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0422(COD) - 27-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0422",
+      "refers_to": [
+        "eli/dl/proc/2025-0422"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUHNKE\nFirst name Alice\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/0422(COD) - Amending Regulations (EC) No 561/",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197395-2026-04-27-551713_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 18,
+    "conflict_declaration_count": 14
+  },
+  "voting": {
+    "rcv_participated": 23678,
+    "rebel_votes": 728,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0307
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197395",
+    "parltrack": "https://parltrack.eu/meps/197395"
+  }
+}

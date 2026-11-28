@@ -1,0 +1,406 @@
+{
+  "id": "256949",
+  "name": "Siegbert Frank DROESE",
+  "country": "DE",
+  "political_group": "ESN",
+  "national_party": "AfD",
+  "status": "published",
+  "initials": "SF",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256949",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256949/SIEGBERT_FRANK_DROESE/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 4 paid role(s), 0 meeting(s), 19 financial PDF(s), 14 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €14.904–16.394/yr (WMM)",
+    "Receives €2.500/yr — Member of the Supervisory Board of the LVV LEIPZIG",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "19 financial declaration PDF(s) on EP profile",
+    "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the Supervisory Board of the LVV LEIPZIG",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 2500,
+      "currency": "EUR",
+      "income_band_eur": "2500",
+      "date": null,
+      "plain_label": "Member of the Supervisory Board of the LVV LEIPZIG — €2,500/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256949",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the City Council of Leipzig",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 12000,
+      "currency": "EUR",
+      "income_band_eur": "12000",
+      "date": null,
+      "plain_label": "Member of the City Council of Leipzig — €12,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256949",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairman of the District Executive Board of AfD Leipzig",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairman of the District Executive Board of AfD Leipzig — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256949",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board Member of the State Executive Board of AfD Sachsen",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board Member of the State Executive Board of AfD Sachsen — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256949",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Supervisory Board of Städtische Bestattungswesen Leipzig GmbH",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 200,
+      "currency": "EUR",
+      "income_band_eur": "200",
+      "date": null,
+      "plain_label": "Supervisory Board of Städtische Bestattungswesen Leipzig GmbH — €200/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256949",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board of Trustees",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 204,
+      "currency": "EUR",
+      "income_band_eur": "204",
+      "date": null,
+      "plain_label": "Leipzig Foundation for Innovation and Technology Transfer - Board of Trustees — €204/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256949",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the Supervisory Board of the LVV LEIPZIG",
+      "income_eur": 2500,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of the City Council of Leipzig",
+      "income_eur": 12000,
+      "flow": "receives"
+    },
+    {
+      "role": "Chairman of the District Executive Board of AfD Leipzig",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board Member of the State Executive Board of AfD Sachsen",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Supervisory Board of Städtische Bestattungswesen Leipzig GmbH",
+      "income_eur": 200,
+      "flow": "receives"
+    },
+    {
+      "role": "Leipzig Foundation for Innovation and Technology Transfer - Board of Trustees",
+      "income_eur": 204,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "PECH",
+    "TRAN",
+    "FISC",
+    "D-TR"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 14904,
+    "declared_outside_income_eur_max": 16394,
+    "financial_pdf_count": 19,
+    "conflict_declaration_count": 14
+  },
+  "europarty_funding": {
+    "party": "Europe of Sovereign Nations",
+    "abbreviation": "ESN",
+    "contributions_legal_persons_eur": 0.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q40428300",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256949",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256949",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 14,
+  "conflict_pdf_count": 14,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256949-2024-10-16-407261",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Shadow rapporteur for report - Committee on Transport and Tourism - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: Directive on Driving Licenses\nInteressenkonflikt\nMir ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2024-10-16-407261_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2024-12-05-421376",
+      "date": "2024-12-05",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0055(COD) - 05-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0055",
+      "refers_to": [
+        "eli/dl/proc/2023-0055"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: Driving Disqualification File (DDD - 2023/0055(COD)\nI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2024-12-05-421376_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2025-02-22-443011",
+      "date": "2025-02-22",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Rapporteur - Committee on Transport and Tourism - 2024/0290(NLE) - 22-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2024/0290",
+      "refers_to": [
+        "eli/dl/proc/2024-0290"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2024/0290(NLE) - Abkommen zwischen der Europäischen Union und",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2025-02-22-443011_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2025-03-04-444798",
+      "date": "2025-03-04",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Shadow rapporteur for report - Committee on Transport and Tourism - 2021/0387(COD) - 04-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2021/0387",
+      "refers_to": [
+        "eli/dl/proc/2021-0387"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2021/0387(COD) - Maßnahmen gegen Verkehrsunternehmen,",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2025-03-04-444798_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2025-07-09-479920",
+      "date": "2025-07-09",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Member participating in an official delegation - Committee on Transport and Tourism - 09-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nDienstreise oder Delegation: Reise einer Delegation des TRAN-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2025-07-09-479920_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2025-07-09-479922",
+      "date": "2025-07-09",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Member participating in an official delegation - Committee on Transport and Tourism - 09-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nDienstreise oder Delegation: Reise einer Delegation des TRAN-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2025-07-09-479922_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2025-10-21-501184",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Member participating in an official delegation - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarisches Verfahren: FISC Mission to Washington DC and New York (26-29.10.2025)\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenha",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2025-10-21-501184_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2026-01-28-529002",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Member participating in an official delegation - Committee on Fisheries - - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: PECH - Fischereiausschuss\nDienstreise oder Delegation: Reise einer Delegation des PECH-Ausschusses auf die ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-01-28-529002_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2026-02-05-531847",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0130(COD) - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0130",
+      "refers_to": [
+        "eli/dl/proc/2025-0130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ECON - Ausschuss für Wirtschaft und Währung\nParlamentarisches Verfahren: 2025/0130(COD) - Änderung der Verordnungen (EU) 2016",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-02-05-531847_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2026-02-05-531849",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Member participating in interinstitutional negotiations - - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an interinstitutionellen Verhandlungen\neinschließlich, falls zutreffend,\nParlamentarisches Verfahren: EP delegation to the Conciliation Committee on Air Passenger Rights\n2013/0072 (COD)\nInteressenkonflikt\nMir ist kein ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-02-05-531849_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2026-03-19-543102",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0348(CNS) - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0348",
+      "refers_to": [
+        "eli/dl/proc/2025-0348"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ECON - Ausschuss für Wirtschaft und Währung\nParlamentarisches Verfahren: 2025/0348(CNS) - Änderung der Verordnung (EU) Nr. 90",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-03-19-543102_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2026-03-19-543104",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/2261(INI) - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2261",
+      "refers_to": [
+        "eli/dl/proc/2025-2261"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ECON - Ausschuss für Wirtschaft und Währung\nParlamentarisches Verfahren: 2025/2261(INI) - Umkehrung der Steuerschuldnerschaft",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-03-19-543104_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2026-04-23-552107",
+      "date": "2026-04-23",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Member participating in an official delegation - Committee on Fisheries - 23-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DROESE\nVorname Siegbert Frank\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: PECH - Fischereiausschuss\nDienstreise oder Delegation: 30. Tagung der IOCT, Malé (Malediven)\nInteressenkonf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-04-23-552107_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256949-2026-06-04-564119",
+      "date": "2026-06-04",
+      "title": "Declaration on awareness of conflicts of interest - Siegbert Frank DROESE - Shadow rapporteur for report - Committee on Fisheries - 2025/0235(COD) - 04-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0235",
+      "refers_to": [
+        "eli/dl/proc/2025-0235"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DROESE\nFirst name Siegbert Frank\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: 2025/0235(COD) - Establishing the conditions for the\nimplementation of the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256949-2026-06-04-564119_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 19,
+    "conflict_declaration_count": 14
+  },
+  "voting": {
+    "rcv_participated": 4536,
+    "rebel_votes": 124,
+    "group_code": "ESN",
+    "rebel_rate": 0.0273
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256949",
+    "parltrack": "https://parltrack.eu/meps/256949"
+  }
+}

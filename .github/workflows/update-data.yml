@@ -1,0 +1,59 @@
+name: Update official data
+
+on:
+  # Manual only: a hosted runner cannot rebuild the conflict, WMM and voting layers,
+  # so a scheduled run would always stop at the degraded-build guard below.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout transparent-scrape
+        uses: actions/checkout@v4
+        with:
+          repository: Matteo404404/transparent-scrape
+          path: transparent-scrape
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install packages
+        run: |
+          pip install -e ./transparent-scrape
+          pip install -e . --no-deps
+          pip install httpx lxml openpyxl pyyaml python-dateutil pdfplumber
+
+      - name: Fetch and build
+        run: |
+          python -m euparl.cli fetch || true
+          python -m euparl.cli build
+
+      # The runner has no conflict PDFs, Where's My MEP or HowTheyVote data, so a build
+      # here empties those sections. Keep the committed data rather than overwrite it.
+      - name: Refuse a build that lost data
+        run: |
+          python - <<'EOF'
+          import json, subprocess, sys
+          old = json.loads(subprocess.check_output(["git", "show", "HEAD:site/data/stats.json"]))
+          new = json.load(open("site/data/stats.json"))
+          keys = ["conflict_declarations", "mep_profiles_wmm", "curated_meps", "vote_count"]
+          lost = [k for k in keys if new.get(k, 0) < old.get(k, 0)]
+          if lost:
+              print(f"::error::build lost data for {', '.join(lost)}; not committing")
+              sys.exit(1)
+          EOF
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --staged --quiet || git commit -m "chore: refresh site data from register fetch"
+          git push

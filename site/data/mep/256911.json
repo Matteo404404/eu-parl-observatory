@@ -1,0 +1,758 @@
+{
+  "id": "256911",
+  "name": "Arash SAEIDI",
+  "country": "FR",
+  "political_group": "The Left",
+  "national_party": "LFI",
+  "status": "published",
+  "initials": "AS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256911",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256911/ARASH_SAEIDI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 46 financial PDF(s), 42 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €24.000–26.400/yr (WMM)",
+    "Receives €24.000/yr — SARL suds and soda. SARL H…",
+    "46 financial declaration PDF(s) on EP profile",
+    "42 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "SARL suds and soda, SARL H…",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 24000,
+      "currency": "EUR",
+      "income_band_eur": "24000",
+      "date": null,
+      "plain_label": "business owner (associate-manager), café-restaurant - SARL suds and soda, SARL H… — €24,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256911",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "steering commit…",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "appointments as representative of the Pays de la Loire region: - steering commit… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256911",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "manager SCI Ordak",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "- manager SCI AKB - manager SCI AMMMA - manager SCI Ordak — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256911",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Regional councilor of the Pays de la Loire",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Regional councilor of the Pays de la Loire — —",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256911",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "business owner (associate-manager), café-restaurant - SARL suds and soda, SARL H…",
+      "income_eur": 24000,
+      "flow": "receives"
+    },
+    {
+      "role": "appointments as representative of the Pays de la Loire region: - steering commit…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "- manager SCI AKB - manager SCI AMMMA - manager SCI Ordak",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Regional councilor of the Pays de la Loire",
+      "income_eur": null,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "JURI",
+    "D-ME",
+    "TRAN",
+    "AGRI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 24000,
+    "declared_outside_income_eur_max": 26400,
+    "financial_pdf_count": 46,
+    "conflict_declaration_count": 42
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": {
+    "id": "Q126372940",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256911",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256911",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 42,
+  "conflict_pdf_count": 42,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256911-2024-09-19-398468",
+      "date": "2024-09-19",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Parliamentary delegation vice-chair - Delegation for relations with Canada - 19-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-président de délégation\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: D-CA - Délégation pour les relations avec le Canada\nConflit d’intérêts\nJe n’ai pas connaissance d’un conflit d’intérêts",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-09-19-398468_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-09-30-400905",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: tran/10/00858\nConflit d’intérêts\nJe n’ai pas connaissance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-09-30-400905_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-09-30-400913",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: tran/10/00265\nConflit d’intérêts\nJe n’ai pas connaissance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-09-30-400913_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-09-30-400914",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: tran/10/00285\nConflit d’intérêts\nJe n’ai pas connaissance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-09-30-400914_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-09-30-402431",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: CJ48/10/00305\nConflit d’intérêts\nJe n’ai pas connaissance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-09-30-402431_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-09-30-402432",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: TRAN/10/00336\nConflit d’intérêts\nJe n’ai pas connaissance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-09-30-402432_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-09-30-402433",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: TRAN/10/00298\nConflit d’intérêts\nJe n’ai pas connaissance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-09-30-402433_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-08-413474",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: JURI/10/00086\nConflit d’intérêts\nJe n’ai pas connaissance d’un ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-08-413474_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-08-413475",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: JURI/10/00210\nConflit d’intérêts\nJe n’ai pas connaissance d’un ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-08-413475_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-08-413476",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: JURI/10/01041\nConflit d’intérêts\nJe n’ai pas connaissance d’un ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-08-413476_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-08-413478",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: JURI/10/01156\nConflit d’intérêts\nJe n’ai pas connaissance d’un ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-08-413478_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-08-413480",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: JURI/10/01157\nConflit d’intérêts\nJe n’ai pas connaissance d’un ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-08-413480_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-08-413481",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: JURI/10/01158\nConflit d’intérêts\nJe n’ai pas connaissance d’un ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-08-413481_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-08-413482",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: JURI/10/01160\nConflit d’intérêts\nJe n’ai pas connaissance d’un ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-08-413482_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-08-413484",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2023/0413(COD) - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0413",
+      "refers_to": [
+        "eli/dl/proc/2023-0413"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: 2023/0413(COD)\nConflit d’intérêts\nJe n’ai pa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-08-413484_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2024-11-18-415972",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: Passenger rights in the context of multimodal journeys TR",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2024-11-18-415972_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-01-29-434245",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 2024/2078(INI) - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2078",
+      "refers_to": [
+        "eli/dl/proc/2024-2078"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: Rapport sur l’état de droit 2024/2078(INI)\nConflit d’intérêts\nJ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-01-29-434245_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-01-30-434396",
+      "date": "2025-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 30-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: Strengthening rural areas in the E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-01-30-434396_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-03-19-449191",
+      "date": "2025-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 2022/0408(COD) - 19-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2022/0408",
+      "refers_to": [
+        "eli/dl/proc/2022-0408"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2022/0408(COD) - Harmonisation de certains aspects de la législ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-03-19-449191_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-03-27-451276",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0045(COD) - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/0045(COD) - Modification des directives 2006/43/CE, 2013/3",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-03-27-451276_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-03-27-451312",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Member participating in an official delegation - Committee on Transport and Tourism - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nMission ou délégation: Mission de la commission TRAN à Malte",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-03-27-451312_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-04-07-454352",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Member participating in an official delegation - Committee on Legal Affairs - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nMission ou délégation: Mission à la CJUE (Luxembourg)\nConflit d’in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-04-07-454352_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-04-10-455426",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0071(COD) - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0071",
+      "refers_to": [
+        "eli/dl/proc/2025-0071"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: 2025/0071(COD) - Modification des règlements",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-04-10-455426_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-04-22-457314",
+      "date": "2025-04-22",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 2025/2079(INL) - 22-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2079",
+      "refers_to": [
+        "eli/dl/proc/2025-2079"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/2079(INL) - Le 28e régime: un nouveau cadre juridique pour",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-04-22-457314_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-04-30-459773",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0437(COD) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0437",
+      "refers_to": [
+        "eli/dl/proc/2023-0437"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: 2023/0437(COD) - Modification des règlements (CE) nº 261/",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-04-30-459773_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-06-04-469926",
+      "date": "2025-06-04",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0023(COD) - 04-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0023",
+      "refers_to": [
+        "eli/dl/proc/2025-0023"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/0023(COD) - Modification du règlement (UE) 2015/848 relati",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-06-04-469926_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-06-06-470791",
+      "date": "2025-06-06",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 2013/0072(COD) - 06-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: 2013/0072(COD) - Modification du règlement (CE) n° 261/20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-06-06-470791_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-07-14-481491",
+      "date": "2025-07-14",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Member participating in an official delegation - Committee on Legal Affairs - 14-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nMission ou délégation: Mission JURI en Allemagne (OEB)\nConflit d’i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-07-14-481491_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-10-15-499566",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Member participating in an official delegation - Committee on Agriculture and Rural Development - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nMission ou délégation: Mission - Pays du Mercos",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-10-15-499566_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-12-10-516387",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for opinion - Committee on Legal Affairs - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/0571R(APP) - Rapport intérimaire sur la proposit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-12-10-516387_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-12-10-516389",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for opinion - Committee on Legal Affairs - 2025/0571(APP) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0571",
+      "refers_to": [
+        "eli/dl/proc/2025-0571"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/0571(APP) - Fixation du cadre financier pluriann",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-12-10-516389_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2025-12-14-517722",
+      "date": "2025-12-14",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0261(COD) - 14-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0261",
+      "refers_to": [
+        "eli/dl/proc/2025-0261"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: 2025/0261(COD) - Ajustement des dr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2025-12-14-517722_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-01-27-528590",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0555(COD) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: 2025/0555(COD) - Établissement du ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-01-27-528590_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-02-10-533239",
+      "date": "2026-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Member participating in interinstitutional negotiations - Committee on Transport and Tourism - 2023/0437(COD) - 10-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2023/0437",
+      "refers_to": [
+        "eli/dl/proc/2023-0437"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à des négociations interinstitutionnelles\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: 2023/0437(COD) - Modi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-02-10-533239_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-02-10-533242",
+      "date": "2026-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Member participating in an official delegation - Committee on Legal Affairs - - 10-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nMission ou délégation: Mission auprès de la Cour de justice de l'U",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-02-10-533242_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-03-17-542534",
+      "date": "2026-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0417(COD) - 17-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0417",
+      "refers_to": [
+        "eli/dl/proc/2025-0417"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: 2025/0417(COD) - Modification du règlement (",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-03-17-542534_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-03-23-543480",
+      "date": "2026-03-23",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Transport and Tourism - 2026/2003(INI) - 23-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2003",
+      "refers_to": [
+        "eli/dl/proc/2026-2003"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: TRAN - Commission des transports et du tourisme\nprocédure parlementaire: 2026/2003(INI) - Interconnecter l’Europe par le transport",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-03-23-543480_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-04-07-547578",
+      "date": "2026-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Rapporteur for the opinion - Committee on Legal Affairs - 2025/0360(COD) - 07-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0360",
+      "refers_to": [
+        "eli/dl/proc/2025-0360"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/0360(COD) - Modification des règlements (UE) 2016/679, ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-04-07-547578_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-04-08-547845",
+      "date": "2026-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Rapporteur for the opinion - Committee on Agriculture and Rural Development - 2025/0545(COD) - 08-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: 2025/0545(COD) - Etablissement d'un cadre",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-04-08-547845_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-04-09-548194",
+      "date": "2026-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for opinion - Committee on Legal Affairs - 2025/0360(COD) - 09-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0360",
+      "refers_to": [
+        "eli/dl/proc/2025-0360"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/0360(COD) - Modification des règlements (UE) 201",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-04-09-548194_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-04-28-553183",
+      "date": "2026-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Legal Affairs - 2026/0074(COD) - 28-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0074",
+      "refers_to": [
+        "eli/dl/proc/2026-0074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2026/0074(COD) - Cadre juridique du 28e régime pour les entrepr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-04-28-553183_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256911-2026-05-27-560394",
+      "date": "2026-05-27",
+      "title": "Declaration on awareness of conflicts of interest - Arash SAEIDI - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2026/2041(INI) - 27-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2041",
+      "refers_to": [
+        "eli/dl/proc/2026-2041"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SAEIDI\nPrénom Arash\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: 2026/2041(INI) - Renouvellement des générati",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256911-2026-05-27-560394_fr.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 46,
+    "conflict_declaration_count": 42
+  },
+  "voting": {
+    "rcv_participated": 3713,
+    "rebel_votes": 224,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.0603
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256911",
+    "parltrack": "https://parltrack.eu/meps/256911"
+  }
+}

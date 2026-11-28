@@ -1,0 +1,450 @@
+{
+  "id": "256847",
+  "name": "Danuše NERUDOVÁ",
+  "country": "CZ",
+  "political_group": "PPE",
+  "national_party": "STAN",
+  "status": "published",
+  "initials": "DN",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256847",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256847/DANUSE_NERUDOVA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 26 financial PDF(s), 22 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €28.455–31.301/yr (WMM)",
+    "Receives €12.195/yr — Mendel university Brno",
+    "26 financial declaration PDF(s) on EP profile",
+    "22 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Mendel university Brno",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 12195,
+      "currency": "EUR",
+      "income_band_eur": "12195",
+      "date": null,
+      "plain_label": "Academic - Mendel university Brno — €12,195.12/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256847",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Danuse Nerudova",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 16260,
+      "currency": "EUR",
+      "income_band_eur": "16260",
+      "date": null,
+      "plain_label": "Self-employed - Danuse Nerudova — €16,260.16/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256847",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Academic - Mendel university Brno",
+      "income_eur": 12195,
+      "flow": "receives"
+    },
+    {
+      "role": "Self-employed - Danuse Nerudova",
+      "income_eur": 16260,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "BUDG",
+    "ECON",
+    "FISC",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 28455,
+    "declared_outside_income_eur_max": 31301,
+    "financial_pdf_count": 26,
+    "conflict_declaration_count": 22
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q42307539",
+    "citizenship": [
+      "cz"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256847",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256847",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 22,
+  "conflict_pdf_count": 22,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256847-2024-08-19-393484",
+      "date": "2024-08-19",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2023/0085(COD) - 19-08-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0085",
+      "refers_to": [
+        "eli/dl/proc/2023-0085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: EPP ENVI Shadow Rapporteur on Green Claims D",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2024-08-19-393484_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2024-09-30-402196",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Parliamentary delegation vice-chair - Delegation for relations with the Korean Peninsula - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DKOR - Delegation for relations with the Korean Peninsula\nConflict of interest\nI am not aware of having a conflict of interest in relation to my res",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2024-09-30-402196_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2024-11-04-409034",
+      "date": "2024-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 04-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: BEFIT\nConflict of interest\nI am not aware of having a conflic",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2024-11-04-409034_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2024-11-04-411406",
+      "date": "2024-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Member participating in interinstitutional negotiations - Committee on Budgets - 04-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: EPP replacement: Budgetary Conciliation on 5 November ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2024-11-04-411406_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2024-11-20-416632",
+      "date": "2024-11-20",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur - Committee on Budgets - 20-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Standing Rapporteur for Own Resources and other revenue\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2024-11-20-416632_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-03-25-450572",
+      "date": "2025-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur - Committee on Budgets - 2022/0071(NLE) - 25-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2022/0071",
+      "refers_to": [
+        "eli/dl/proc/2022-0071"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2022/0071(NLE) - Methods and procedure for making available own\nresources based on the Emi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-03-25-450572_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-03-26-450775",
+      "date": "2025-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Shadow rapporteur for opinion - Committee on Budgets - 2025/0039(COD) - 26-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0039",
+      "refers_to": [
+        "eli/dl/proc/2025-0039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0039(COD) - Amending Regulation (EU) 2023/956 as regards\nsimplifyi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-03-26-450775_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-04-28-459089",
+      "date": "2025-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur for the opinion - Committee on Budgets - 2023/0321(CNS) - 28-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2023/0321",
+      "refers_to": [
+        "eli/dl/proc/2023-0321"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2023/0321(CNS) - Business in Europe: Framework for Income\nTaxation (BEFIT)\nCon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-04-28-459089_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-04-28-459091",
+      "date": "2025-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur for the opinion - Committee on Budgets - 2025/0084(COD) - 28-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0084(COD) - Amending Regulations (EU) 2021/1058 and\n(EU) 2021/1056 as reg",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-04-28-459091_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-05-12-461538",
+      "date": "2025-05-12",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur for the opinion - Committee on Budgets - 2025/0084(COD) - 12-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0084(COD) - Amending Regulations (EU) 2021/1058 and\n(EU) 2021/1056 as reg",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-05-12-461538_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-07-22-483639",
+      "date": "2025-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Member participating in an official delegation - Committee on Budgets - 22-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG Committee ad-hoc delegation to United States, Washington D.C., 21-25 July\n20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-07-22-483639_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-11-05-501406",
+      "date": "2025-11-05",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Member participating in interinstitutional negotiations - Committee on Budgets - 05-11-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: General budget of the European Union for the financial",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-11-05-501406_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-11-05-501407",
+      "date": "2025-11-05",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur for the opinion - Committee on Budgets - 2025/0261(COD) - 05-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0261",
+      "refers_to": [
+        "eli/dl/proc/2025-0261"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0261(COD) - Adjustment of customs duties on the import\nof certain goods o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-11-05-501407_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-11-21-509650",
+      "date": "2025-11-21",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur for the opinion - Committee on Economic and Monetary Affairs - 2025/0555(COD) - 21-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competitivene",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-11-21-509650_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-12-03-512730",
+      "date": "2025-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur for the opinion - Committee on Economic and Monetary Affairs - 2025/0555(COD) - 03-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competitivene",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-12-03-512730_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2025-12-19-518164",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0380(COD) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0380",
+      "refers_to": [
+        "eli/dl/proc/2025-0380"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0380(COD) - Amending Decision (EU) 2015/1814 as rega",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2025-12-19-518164_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2026-01-16-523550",
+      "date": "2026-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Shadow rapporteur for opinion - Committee on Budgets - 2025/0222(COD) - 16-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0222",
+      "refers_to": [
+        "eli/dl/proc/2025-0222"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0222(COD) - Establishing the Erasmus+ programme for the\nperiod 202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2026-01-16-523550_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2026-01-16-523552",
+      "date": "2026-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur for the opinion - Committee on Budgets - 2025/0590(COD) - 16-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0590(COD) - Establishing the Single Market and Customs\nProgramme for the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2026-01-16-523552_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2026-05-22-556292",
+      "date": "2026-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Member participating in an official delegation - Delegation for relations with the Korean Peninsula - 22-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DKOR - Delegation for relations with the Korean Peninsula\nparliamentary procedure or negotiations: delegation to Seoul\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2026-05-22-556292_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2026-05-22-556294",
+      "date": "2026-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Rapporteur for the opinion - Committee on Budgets - 2025/0418(COD) - 22-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0418",
+      "refers_to": [
+        "eli/dl/proc/2025-0418"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0418(COD) - Establishing the Temporary Decarbonisation\nFund\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2026-05-22-556294_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2026-05-22-556300",
+      "date": "2026-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Shadow rapporteur for opinion - Committee on Budgets - 2025/0419(COD) - 22-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0419",
+      "refers_to": [
+        "eli/dl/proc/2025-0419"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0419(COD) - Amending Regulation (EU) 2023/956 as regards\nthe exten",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2026-05-22-556300_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256847-2026-06-05-549935",
+      "date": "2026-06-05",
+      "title": "Declaration on awareness of conflicts of interest - Danuše NERUDOVÁ - Member participating in interinstitutional negotiations - Delegation for relations with the Korean Peninsula - 05-06-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname NERUDOVÁ\nFirst name Danuše\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: DKOR - Delegation for relations with the Korean Peninsula\nparliamentary procedure or negotiations: Parliamentary mission to",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256847-2026-06-05-549935_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 26,
+    "conflict_declaration_count": 22
+  },
+  "voting": {
+    "rcv_participated": 4768,
+    "rebel_votes": 459,
+    "group_code": "EPP",
+    "rebel_rate": 0.0963
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256847",
+    "parltrack": "https://parltrack.eu/meps/256847"
+  }
+}

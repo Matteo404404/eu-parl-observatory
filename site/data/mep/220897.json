@@ -1,0 +1,179 @@
+{
+  "id": "220897",
+  "name": "Petra STEGER",
+  "country": "AU",
+  "political_group": "PfE",
+  "national_party": "FPÖ",
+  "status": "published",
+  "initials": "PS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/220897",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/220897/PETRA_STEGER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 6 financial PDF(s), 3 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "6 financial declaration PDF(s) on EP profile",
+    "3 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Chairwoman of FPÖ Meidling",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairwoman of FPÖ Meidling — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/220897",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of FPÖ Federal Party Leadership",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of FPÖ Federal Party Leadership — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/220897",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Chairwoman of FPÖ Meidling",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of FPÖ Federal Party Leadership",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "SEDE",
+    "LIBE",
+    "D-TR",
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 3
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q15618404",
+    "citizenship": [
+      "at"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/220897",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/220897",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 3,
+  "conflict_pdf_count": 3,
+  "conflicts": [
+    {
+      "doc_id": "DCI-220897-2025-10-21-501243",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Petra STEGER - Shadow rapporteur for report - Committee on Security and Defence - 2025/0176(COD) - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0176",
+      "refers_to": [
+        "eli/dl/proc/2025-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname STEGER\nVorname Petra\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SEDE - Ausschuss für Sicherheit und Verteidigung\nParlamentarisches Verfahren: 2025/0176(COD) - Änderung der Verordnungen (EG) Nr. 19",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220897-2025-10-21-501243_de.pdf"
+    },
+    {
+      "doc_id": "DCI-220897-2025-11-10-505849",
+      "date": "2025-11-10",
+      "title": "Declaration on awareness of conflicts of interest - Petra STEGER - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 10-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname STEGER\nVorname Petra\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Der Bericht der Kommission über die Rec",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220897-2025-11-10-505849_de.pdf"
+    },
+    {
+      "doc_id": "DCI-220897-2025-12-09-516151",
+      "date": "2025-12-09",
+      "title": "Declaration on awareness of conflicts of interest - Petra STEGER - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0542(COD) - 09-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0542",
+      "refers_to": [
+        "eli/dl/proc/2025-0542"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname STEGER\nVorname Petra\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: 2025/0542(COD) - Unionsunterstützung im",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-220897-2025-12-09-516151_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 3
+  },
+  "voting": {
+    "rcv_participated": 4869,
+    "rebel_votes": 1169,
+    "group_code": "PFE",
+    "rebel_rate": 0.2401
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/220897",
+    "parltrack": "https://parltrack.eu/meps/220897"
+  }
+}

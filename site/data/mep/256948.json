@@ -1,0 +1,241 @@
+{
+  "id": "256948",
+  "name": "Arno BAUSEMER",
+  "country": "DE",
+  "political_group": "ESN",
+  "national_party": "AfD",
+  "status": "published",
+  "initials": "AB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256948",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256948/ARNO_BAUSEMER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 9 financial PDF(s), 6 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €5.040–5.544/yr (WMM)",
+    "Receives €4.080/yr — Chairman of the AfD faction in the City Council Stendal",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "9 financial declaration PDF(s) on EP profile",
+    "6 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Chairman of the AfD faction in the City Council Stendal",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 4080,
+      "currency": "EUR",
+      "income_band_eur": "4080",
+      "date": null,
+      "plain_label": "Chairman of the AfD faction in the City Council Stendal — €4,080/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256948",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Supervisory Board of the Stendaler Wohnungsbaugesellschaft",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 960,
+      "currency": "EUR",
+      "income_band_eur": "960",
+      "date": null,
+      "plain_label": "Member of the Supervisory Board of the Stendaler Wohnungsbaugesellschaft — €960/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256948",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Deputy Chairman of the AfD District Association Stendal",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Chairman of the AfD District Association Stendal — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256948",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Chairman of the AfD faction in the City Council Stendal",
+      "income_eur": 4080,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of the Supervisory Board of the Stendaler Wohnungsbaugesellschaft",
+      "income_eur": 960,
+      "flow": "receives"
+    },
+    {
+      "role": "Deputy Chairman of the AfD District Association Stendal",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AGRI",
+    "IMCO",
+    "TRAN",
+    "CONT"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 5040,
+    "declared_outside_income_eur_max": 5544,
+    "financial_pdf_count": 9,
+    "conflict_declaration_count": 6
+  },
+  "europarty_funding": {
+    "party": "Europe of Sovereign Nations",
+    "abbreviation": "ESN",
+    "contributions_legal_persons_eur": 0.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q126680565",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256948",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256948",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 6,
+  "conflict_pdf_count": 6,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256948-2025-04-30-459805",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Arno BAUSEMER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0284(COD) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0284",
+      "refers_to": [
+        "eli/dl/proc/2023-0284"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BAUSEMER\nFirst name Arno\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2023/0284(COD) - Circularity requirements for veh",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2025-04-30-459805_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256948-2025-05-19-464134",
+      "date": "2025-05-19",
+      "title": "Declaration on awareness of conflicts of interest - Arno BAUSEMER - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 19-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BAUSEMER\nFirst name Arno\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nMission or delegation: IMCO ad hoc delegation to Buenos Aires, Argenti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2025-05-19-464134_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256948-2026-01-15-525417",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Arno BAUSEMER - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0240(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BAUSEMER\nFirst name Arno\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the European Fund for economi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2026-01-15-525417_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256948-2026-01-21-527241",
+      "date": "2026-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Arno BAUSEMER - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0240(COD) - 21-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BAUSEMER\nFirst name Arno\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the European Fund for economi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2026-01-21-527241_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256948-2026-02-11-531613",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Arno BAUSEMER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0156(COD) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0156",
+      "refers_to": [
+        "eli/dl/proc/2023-0156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BAUSEMER\nFirst name Arno\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2023/0156(COD) - Establishing the Union Customs C",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2026-02-11-531613_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256948-2026-03-03-539188",
+      "date": "2026-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Arno BAUSEMER - Member participating in an official delegation - Committee on Transport and Tourism - - 03-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BAUSEMER\nFirst name Arno\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nMission or delegation: TRAN Mission to Poland (week 14, 2026)\nConflict of interest\nI am not ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256948-2026-03-03-539188_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 9,
+    "conflict_declaration_count": 6
+  },
+  "voting": {
+    "rcv_participated": 4231,
+    "rebel_votes": 51,
+    "group_code": "ESN",
+    "rebel_rate": 0.0121
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256948",
+    "parltrack": "https://parltrack.eu/meps/256948"
+  }
+}

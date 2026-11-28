@@ -1,0 +1,315 @@
+{
+  "id": "257140",
+  "name": "Carolina MORACE",
+  "country": "IT",
+  "political_group": "The Left",
+  "national_party": "M5S",
+  "status": "published",
+  "initials": "CM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257140",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257140/CAROLINA_MORACE/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 24 financial PDF(s), 14 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €12.000–13.200/yr (WMM)",
+    "Receives €12.000/yr — Self-employed",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "24 financial declaration PDF(s) on EP profile",
+    "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Self-employed",
+      "flow": "advisory_paid",
+      "link_type": "network",
+      "amount": 12000,
+      "currency": "EUR",
+      "income_band_eur": "12000",
+      "date": null,
+      "plain_label": "Civil law lawyer activity - Self-employed — €12,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257140",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Civil law lawyer activity - Self-employed",
+      "income_eur": 12000,
+      "flow": "advisory_paid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "FEMM",
+    "DEVE",
+    "CULT",
+    "DCAR"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 12000,
+    "declared_outside_income_eur_max": 13200,
+    "financial_pdf_count": 24,
+    "conflict_declaration_count": 14
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": {
+    "id": "Q460330",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257140",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257140",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 14,
+  "conflict_pdf_count": 14,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257140-2024-09-24-399685",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Parliamentary delegation vice-chair - Delegation for relations with Australia and New Zealand - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DANZ - Delegation for relations with Australia and New\nZealand\nConflict of interest\nI am not aware of having a conflict of interest in relation to m",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2024-09-24-399685_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-02-04-436166",
+      "date": "2025-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 04-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: FEMM INI \"Gender Equality Strategy 2025\"\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-02-04-436166_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-02-11-438640",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for report - Committee on Culture and Education - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: A new vision for the European Universities Alliances\nConflict of inte",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-02-11-438640_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-03-27-450850",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 2024/2125(INI) - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2125",
+      "refers_to": [
+        "eli/dl/proc/2024-2125"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: 2024/2125(INI) - Gender Equality Strategy 2025\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-03-27-450850_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-05-15-462752",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for report - Committee on Development - 2025/2085(INI) - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2085",
+      "refers_to": [
+        "eli/dl/proc/2025-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/2085(INI) - Humanitarian aid in a time of polycrisis –\nreaffirming our pri",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-05-15-462752_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-06-25-475253",
+      "date": "2025-06-25",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for report - Committee on Culture and Education - 2025/2081(INI) - 25-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2081",
+      "refers_to": [
+        "eli/dl/proc/2025-2081"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2081(INI) - Impact of social media and the online environment\non",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-06-25-475253_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-09-10-491074",
+      "date": "2025-09-10",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for report - Committee on Development - 2025/2085(INI) - 10-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2085",
+      "refers_to": [
+        "eli/dl/proc/2025-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/2085(INI) - Humanitarian aid in a time of polycrisis –\nreaffirming our pri",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-09-10-491074_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-09-22-494115",
+      "date": "2025-09-22",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for report - Committee on Culture and Education - 22-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Standing rapporteur - CERV programme (2021 to 2027)\nConflict of inter",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-09-22-494115_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-11-25-510841",
+      "date": "2025-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for report - Committee on Culture and Education - 2025/2180(INI) - 25-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2180",
+      "refers_to": [
+        "eli/dl/proc/2025-2180"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2180(INI) - Cultural and creative sectors in the age of AI\nConfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-11-25-510841_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2025-12-19-519835",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Rapporteur for the opinion - Committee on Development - 2025/0222(COD) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0222",
+      "refers_to": [
+        "eli/dl/proc/2025-0222"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/0222(COD) - Establishing the Erasmus+ programme for the\nperiod 2028-2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2025-12-19-519835_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2026-01-15-525344",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 2025/0550(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: 2025/0550(COD) - Establishing the 'AgoraEU' ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2026-01-15-525344_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2026-03-17-542500",
+      "date": "2026-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Member participating in an official delegation - Committee on Women’s Rights and Gender Equality - - 17-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nMission or delegation: FEMM Mission to Tbilisi, Georgia - 26-27 May 2026\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2026-03-17-542500_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2026-05-11-556822",
+      "date": "2026-05-11",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Member participating in an official delegation - Committee on Women’s Rights and Gender Equality - 11-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nMission or delegation: FEMM Mission to Tbilisi, Georgia - 26-27 May 2026\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2026-05-11-556822_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257140-2026-05-11-557004",
+      "date": "2026-05-11",
+      "title": "Declaration on awareness of conflicts of interest - Carolina MORACE - Member participating in an official delegation - Committee on Development - 11-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MORACE\nFirst name Carolina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: DEVE/ENVI Delegation to the 2026 HLPF on Sustainable Development, New-York,\n1",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257140-2026-05-11-557004_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 24,
+    "conflict_declaration_count": 14
+  },
+  "voting": {
+    "rcv_participated": 4861,
+    "rebel_votes": 502,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.1033
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257140",
+    "parltrack": "https://parltrack.eu/meps/257140"
+  }
+}

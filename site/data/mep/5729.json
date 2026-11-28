@@ -1,0 +1,271 @@
+{
+  "id": "5729",
+  "name": "Kathleen VAN BREMPT",
+  "country": "BE",
+  "political_group": "S&D",
+  "national_party": "Vooruit",
+  "status": "published",
+  "initials": "KV",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/5729",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/5729/KATHLEEN_VAN_BREMPT/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 11 financial PDF(s), 7 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €3.000–3.300/yr (WMM)",
+    "Receives €1.500/yr — Member of the Board of the port Antwerp ZeeBrugge",
+    "11 financial declaration PDF(s) on EP profile",
+    "7 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the Board of the port Antwerp ZeeBrugge",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1500,
+      "currency": "EUR",
+      "income_band_eur": "1500",
+      "date": null,
+      "plain_label": "Member of the Board of the port Antwerp ZeeBrugge — €1,500/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/5729",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member City Council Antwerp (since March 2024)",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1500,
+      "currency": "EUR",
+      "income_band_eur": "1500",
+      "date": null,
+      "plain_label": "Member City Council Antwerp (since March 2024) — €1,500/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/5729",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member Board of Directors OSP vzw",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member Board of Directors OSP vzw — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/5729",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Silent partner De Washond CommV",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Silent partner De Washond CommV — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/5729",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the Board of the port Antwerp ZeeBrugge",
+      "income_eur": 1500,
+      "flow": "receives"
+    },
+    {
+      "role": "Member City Council Antwerp (since March 2024)",
+      "income_eur": 1500,
+      "flow": "receives"
+    },
+    {
+      "role": "Member Board of Directors OSP vzw",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Silent partner De Washond CommV",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "TRAN",
+    "EUDS",
+    "INTA"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 3000,
+    "declared_outside_income_eur_max": 3300,
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 7
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q15995",
+    "citizenship": [
+      "be"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/5729",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/5729",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 7,
+  "conflict_pdf_count": 7,
+  "conflicts": [
+    {
+      "doc_id": "DCI-5729-2024-07-22-387702",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Kathleen VAN BREMPT - Parliamentary committee vice-chair - Committee on International Trade - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN BREMPT\nFirst name Kathleen\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2024-07-22-387702_en.pdf"
+    },
+    {
+      "doc_id": "DCI-5729-2025-01-30-434352",
+      "date": "2025-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Kathleen VAN BREMPT - Shadow rapporteur for report - Committee on International Trade - 30-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN BREMPT\nFirst name Kathleen\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: I am the shadow rapporteur for S&D on Indonesia. I will participate",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2025-01-30-434352_en.pdf"
+    },
+    {
+      "doc_id": "DCI-5729-2025-07-08-479683",
+      "date": "2025-07-08",
+      "title": "Declaration on awareness of conflicts of interest - Kathleen VAN BREMPT - Member participating in an official delegation - Special committee on the European Democracy Shield - 08-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN BREMPT\nFirst name Kathleen\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special committee on the European Democracy\nShield\nMission or delegation: EUDS mission to Taiwan (Taipei) - 21-23 June 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2025-07-08-479683_en.pdf"
+    },
+    {
+      "doc_id": "DCI-5729-2026-01-23-527535",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Kathleen VAN BREMPT - Shadow rapporteur for report - Committee on International Trade - 2023/0183(NLE) - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0183",
+      "refers_to": [
+        "eli/dl/proc/2023-0183"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN BREMPT\nFirst name Kathleen\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2023/0183(NLE) - Agreement in the form of an Exchange of Letters\nbe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2026-01-23-527535_en.pdf"
+    },
+    {
+      "doc_id": "DCI-5729-2026-01-23-527537",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Kathleen VAN BREMPT - Shadow rapporteur for opinion - Committee on International Trade - 2025/2169(INI) - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2169",
+      "refers_to": [
+        "eli/dl/proc/2025-2169"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN BREMPT\nFirst name Kathleen\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/2169(INI) - Recommendation for the Council, for th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2026-01-23-527537_en.pdf"
+    },
+    {
+      "doc_id": "DCI-5729-2026-04-15-549979",
+      "date": "2026-04-15",
+      "title": "Declaration on awareness of conflicts of interest - Kathleen VAN BREMPT - Shadow rapporteur for report - Committee on International Trade - 2025/2113(INI) - 15-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2113",
+      "refers_to": [
+        "eli/dl/proc/2025-2113"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN BREMPT\nFirst name Kathleen\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/2113(INI) - Role of trade in strengthening the EU's economic\ns",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2026-04-15-549979_en.pdf"
+    },
+    {
+      "doc_id": "DCI-5729-2026-05-20-553608",
+      "date": "2026-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Kathleen VAN BREMPT - Shadow rapporteur for report - Committee on International Trade - 2026/0068(COD) - 20-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0068",
+      "refers_to": [
+        "eli/dl/proc/2026-0068"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN BREMPT\nFirst name Kathleen\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2026/0068(COD) - Establishing a framework of measures for the\naccel",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-5729-2026-05-20-553608_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 7
+  },
+  "voting": {
+    "rcv_participated": 23067,
+    "rebel_votes": 703,
+    "group_code": "SD",
+    "rebel_rate": 0.0305
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/5729",
+    "parltrack": "https://parltrack.eu/meps/5729"
+  }
+}

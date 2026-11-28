@@ -1,0 +1,200 @@
+{
+  "id": "125325",
+  "name": "Sander SMIT",
+  "country": "NE",
+  "political_group": "ECR",
+  "national_party": "BBB",
+  "status": "published",
+  "initials": "SS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/125325",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/125325/SANDER_SMIT/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 9 financial PDF(s), 6 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "9 financial declaration PDF(s) on EP profile",
+    "6 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Core Group Member",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "BBB Europe - Core Group Member — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/125325",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "BBB Europe - Core Group Member",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ENVI",
+    "PECH",
+    "AFCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 9,
+    "conflict_declaration_count": 6
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q124024336",
+    "citizenship": [
+      "nl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/125325",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/125325",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 6,
+  "conflict_pdf_count": 6,
+  "conflicts": [
+    {
+      "doc_id": "DCI-125325-2024-07-19-386862",
+      "date": "2024-07-19",
+      "title": "Declaration on awareness of conflicts of interest - Sander SMIT - Parliamentary committee vice-chair - Committee on Fisheries - 19-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SMIT\nFirst name Sander\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder or",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125325-2024-07-19-386862_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125325-2024-10-16-407518",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Sander SMIT - Shadow rapporteur for report - Committee on Fisheries - 2024/0224(COD) - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0224",
+      "refers_to": [
+        "eli/dl/proc/2024-0224"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SMIT\nFirst name Sander\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Proposal for a regulation of the European Parliament and of the\nCouncil amending Regu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125325-2024-10-16-407518_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125325-2025-02-05-436314",
+      "date": "2025-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Sander SMIT - Rapporteur for the opinion - Committee on the Environment, Climate and Food Safety - 05-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SMIT\nFirst name Sander\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: Rapporteur for the ENVI opinion on the AFET-INTA\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125325-2025-02-05-436314_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125325-2025-09-11-491184",
+      "date": "2025-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Sander SMIT - Member participating in an official delegation - Committee on Fisheries - 11-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SMIT\nFirst name Sander\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nMission or delegation: Mission of the Committee on Fisheries to Greenland, 15-19 September 2025\nConflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125325-2025-09-11-491184_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125325-2025-09-22-494157",
+      "date": "2025-09-22",
+      "title": "Declaration on awareness of conflicts of interest - Sander SMIT - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 2025/0131(COD) - 22-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0131",
+      "refers_to": [
+        "eli/dl/proc/2025-0131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SMIT\nFirst name Sander\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0131(COD) - Amending Directives 2014/65/EU and (EU)\n202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125325-2025-09-22-494157_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125325-2026-01-07-520078",
+      "date": "2026-01-07",
+      "title": "Declaration on awareness of conflicts of interest - Sander SMIT - Rapporteur - Committee on Fisheries - 2025/0235(COD) - 07-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0235",
+      "refers_to": [
+        "eli/dl/proc/2025-0235"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SMIT\nFirst name Sander\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: 2025/0235(COD) - Establishing the conditions for the\nimplementation of the Union support to ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125325-2026-01-07-520078_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 9,
+    "conflict_declaration_count": 6
+  },
+  "voting": {
+    "rcv_participated": 4458,
+    "rebel_votes": 1185,
+    "group_code": "ECR",
+    "rebel_rate": 0.2658
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/125325",
+    "parltrack": "https://parltrack.eu/meps/125325"
+  }
+}

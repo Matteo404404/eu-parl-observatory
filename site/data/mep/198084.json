@@ -1,0 +1,488 @@
+{
+  "id": "198084",
+  "name": "Katri KULMUNI",
+  "country": "FI",
+  "political_group": "Renew",
+  "national_party": "KESK",
+  "status": "published",
+  "initials": "KK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/198084",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/198084/KATRI_KULMUNI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 25 financial PDF(s), 20 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "25 financial declaration PDF(s) on EP profile",
+    "20 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Tornio city council",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "membership - Tornio city council — —",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198084",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Suomen 4H-liitto",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "delegation membership - Suomen 4H-liitto — —",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198084",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Lapland welfare area",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "regional councilor - Lapland welfare area — —",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198084",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Oulun Diakonissalaitoksen Säätiö sr.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "administrative board - Oulun Diakonissalaitoksen Säätiö sr. — —",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198084",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Secretary of Selkosen Keskitie ry",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Secretary of Selkosen Keskitie ry — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198084",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "membership - Tornio city council",
+      "income_eur": null,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "delegation membership - Suomen 4H-liitto",
+      "income_eur": null,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "regional councilor - Lapland welfare area",
+      "income_eur": null,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "administrative board - Oulun Diakonissalaitoksen Säätiö sr.",
+      "income_eur": null,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Secretary of Selkosen Keskitie ry",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "D-UK",
+    "ITRE",
+    "FISC",
+    "ENVI",
+    "ECON"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 25,
+    "conflict_declaration_count": 20
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q20253947",
+    "citizenship": [
+      "fi"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/198084",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/198084",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 20,
+  "conflict_pdf_count": 20,
+  "conflicts": [
+    {
+      "doc_id": "DCI-198084-2024-11-18-415864",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2024/2051(INI) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nLausunnon varjovalmistelija\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ECON - Talous- ja raha-asioiden valiokunta\nparlamentin menettely: 2024/2051(INI) A revamped long-term budget for the Union in a changing world\nEturist",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2024-11-18-415864_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2024-11-18-416104",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2021/0213(CNS) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2021/0213",
+      "refers_to": [
+        "eli/dl/proc/2021-0213"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nMietinnön varjoesittelijä\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ECON - Talous- ja raha-asioiden valiokunta\nparlamentin menettely: 2021/0213(CNS) Energy Tax Directive\nEturistiriita\nTiedossani ei ole eturistiriitaa, jo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2024-11-18-416104_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-04-02-452833",
+      "date": "2025-04-02",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0039(COD) - 02-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0039",
+      "refers_to": [
+        "eli/dl/proc/2025-0039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nLausunnon varjovalmistelija\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ITRE - Teollisuus-, tutkimus- ja energiavaliokunta\nparlamentin menettely: 2025/0039(COD) - Asetuksen (EU) 2023/956 muuttaminen rajalle perustetun\nhiil",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-04-02-452833_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-05-06-460621",
+      "date": "2025-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2024/2108(INI) - 06-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nLausunnon varjovalmistelija\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ECON - Talous- ja raha-asioiden valiokunta\nparlamentin menettely: 2024/2108(INI) - EU:n ja Yhdistyneen kuningaskunnan kauppa- ja\nyhteistyösopimuksen t",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-05-06-460621_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-05-06-460624",
+      "date": "2025-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0058(COD) - 06-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0058",
+      "refers_to": [
+        "eli/dl/proc/2025-0058"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nMietinnön varjoesittelijä\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ENVI - Ympäristön, ilmaston ja elintarvikkeiden turvallisuuden\nvaliokunta\nparlamentin menettely: 2025/0058(COD) - Neuvoston direktiivin 92/43/ETY muutta",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-05-06-460624_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-07-10-480140",
+      "date": "2025-07-10",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0180(COD) - 10-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0180",
+      "refers_to": [
+        "eli/dl/proc/2025-0180"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nMietinnön varjoesittelijä\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ITRE - Teollisuus-, tutkimus- ja energiavaliokunta\nparlamentin menettely: 2025/0180(COD) - Venäläisen maakaasun tuonnin vaiheittainen lopettaminen,\nmahd",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-07-10-480140_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-09-01-488425",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0524(COD) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0524",
+      "refers_to": [
+        "eli/dl/proc/2025-0524"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nLausunnon varjovalmistelija\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ITRE - Teollisuus-, tutkimus- ja energiavaliokunta\nparlamentin menettely: 2025/0524(COD) - Puitteiden vahvistamisesta ilmastoneutraaliuden saavuttamis",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-09-01-488425_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-09-19-493209",
+      "date": "2025-09-19",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Rapporteur for the opinion - Committee on Economic and Monetary Affairs - 2025/2142(INI) - 19-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2142",
+      "refers_to": [
+        "eli/dl/proc/2025-2142"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KULMUNI\nFirst name Katri\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/2142(INI) - European Defence Readiness 2030: assessme",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-09-19-493209_en.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-09-19-493232",
+      "date": "2025-09-19",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0199(NLE) - 19-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0199",
+      "refers_to": [
+        "eli/dl/proc/2025-0199"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KULMUNI\nFirst name Katri\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0199(NLE) - Amending Protocol to the Agreement between\nthe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-09-19-493232_en.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-11-12-506796",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/2210(INI) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2210",
+      "refers_to": [
+        "eli/dl/proc/2025-2210"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KULMUNI\nFirst name Katri\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/2210(INI) - The EU’s approach to corporate tax policy in a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-11-12-506796_en.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-11-12-506799",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0335(COD) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0335",
+      "refers_to": [
+        "eli/dl/proc/2025-0335"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KULMUNI\nFirst name Katri\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0335(COD) - Safety, resilience and ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-11-12-506799_en.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-11-12-506802",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0571(APP) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0571",
+      "refers_to": [
+        "eli/dl/proc/2025-0571"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KULMUNI\nFirst name Katri\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0571(APP) - Laying down the multian",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-11-12-506802_en.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-11-12-506804",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KULMUNI\nFirst name Katri\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0192R(NLE) - Interim report in view",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-11-12-506804_en.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-11-12-506813",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0544(CNS) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0544",
+      "refers_to": [
+        "eli/dl/proc/2025-0544"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KULMUNI\nFirst name Katri\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0544(CNS) - Establishing the Specific Programme\nimplementi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-11-12-506813_en.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-12-01-512138",
+      "date": "2025-12-01",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0571(APP) - 01-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0571",
+      "refers_to": [
+        "eli/dl/proc/2025-0571"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nLausunnon varjovalmistelija\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ENVI - Ympäristön, ilmaston ja elintarvikkeiden turvallisuuden\nvaliokunta\nparlamentin menettely: 2025/0571(APP) - Vuosia 2028–2034 koskevan monivuotis",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-12-01-512138_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2025-12-10-516274",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0268(NLE) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0268",
+      "refers_to": [
+        "eli/dl/proc/2025-0268"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nMietinnön varjoesittelijä\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ITRE - Teollisuus-, tutkimus- ja energiavaliokunta\nparlamentin menettely: 2025/0268(NLE) - Liettuassa sijaitsevan Ignalinan ydinvoimalaitoksen\nkäytöstäp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2025-12-10-516274_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2026-02-10-533128",
+      "date": "2026-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0240(COD) - 10-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nLausunnon varjovalmistelija\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ITRE - Teollisuus-, tutkimus- ja energiavaliokunta\nparlamentin menettely: 2025/0240(COD) - Euroopan taloudellisen, sosiaalisen ja alueellisen\nyhteenku",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2026-02-10-533128_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2026-02-26-537893",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0422(COD) - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0422",
+      "refers_to": [
+        "eli/dl/proc/2025-0422"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nMietinnön varjoesittelijä\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ENVI - Ympäristön, ilmaston ja elintarvikkeiden turvallisuuden\nvaliokunta\nparlamentin menettely: 2025/0422(COD) - Euroopan parlamentin ja neuvoston aset",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2026-02-26-537893_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2026-02-26-537896",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0385(COD) - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0385",
+      "refers_to": [
+        "eli/dl/proc/2025-0385"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nLausunnon varjovalmistelija\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ENVI - Ympäristön, ilmaston ja elintarvikkeiden turvallisuuden\nvaliokunta\nparlamentin menettely: 2025/0385(COD) - Asetuksen (EU) 2024/1252 muuttaminen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2026-02-26-537896_fi.pdf"
+    },
+    {
+      "doc_id": "DCI-198084-2026-02-26-537901",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Katri KULMUNI - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0406(COD) - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0406",
+      "refers_to": [
+        "eli/dl/proc/2025-0406"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ILMOITUS TIEDOSSA OLEVISTA ETURISTIRIIDOISTA\nANNETTU EUROOPAN PARLAMENTIN TYÖJÄRJESTYKSEN LIITTEESSÄ I OLEVAN 3 ARTIKLAN MUKAISESTI\nSukunimi KULMUNI\nEtunimi Katri\nVahvistan täten sitoutuvani noudattamaan nuhteettomuutta ja avoimuutta koskevien Euroopan parlamentin jäsenten\nmenettelysääntöjen 3 artiklaa.\nOminaisuus, jossa teen tämän ilmoituksen:\nMietinnön varjoesittelijä\nIlmoitan tarvittaessa seuraavat:\nasianomainen valiokunta tai valtuuskunta: ITRE - Teollisuus-, tutkimus- ja energiavaliokunta\nparlamentin menettely: 2025/0406(COD) - Establishing a framework of measures for strengthening Union’",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198084-2026-02-26-537901_fi.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 25,
+    "conflict_declaration_count": 20
+  },
+  "voting": {
+    "rcv_participated": 3810,
+    "rebel_votes": 164,
+    "group_code": "RENEW",
+    "rebel_rate": 0.043
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/198084",
+    "parltrack": "https://parltrack.eu/meps/198084"
+  }
+}

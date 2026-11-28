@@ -1,0 +1,565 @@
+{
+  "id": "256942",
+  "name": "Marc JONGEN",
+  "country": "DE",
+  "political_group": "ESN",
+  "national_party": "AfD",
+  "status": "published",
+  "initials": "MJ",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256942",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256942/MARC_JONGEN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 32 financial PDF(s), 29 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "32 financial declaration PDF(s) on EP profile",
+    "29 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the Federal Board of the AfD",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Federal Board of the AfD — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256942",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Board of Trustees of the Desiderius-Erasmus-Stiftung e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Board of Trustees of the Desiderius-Erasmus-Stiftung e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256942",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Board of the Johann-Gottfried-Herder-Vereins für Demokratie, Bonn",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Board of the Johann-Gottfried-Herder-Vereins für Demokratie, Bonn — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256942",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the Federal Board of the AfD",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Board of Trustees of the Desiderius-Erasmus-Stiftung e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Board of the Johann-Gottfried-Herder-Vereins für Demokratie, Bonn",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "DCAR",
+    "DROI",
+    "DEVE",
+    "ENVI",
+    "CULT",
+    "D-UK"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 32,
+    "conflict_declaration_count": 29
+  },
+  "europarty_funding": {
+    "party": "Europe of Sovereign Nations",
+    "abbreviation": "ESN",
+    "contributions_legal_persons_eur": 0.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q1774046",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256942",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256942",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 29,
+  "conflict_pdf_count": 29,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256942-2024-09-10-396312",
+      "date": "2024-09-10",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Member participating in an official delegation - 10-09-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: European Parliament ad-hoc Delegation to the UN Summit of the Future UN,\nNEW YORK, 20.-23. September 2024\nConflict of interest\nI am not aware of having a ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2024-09-10-396312_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2024-12-05-421257",
+      "date": "2024-12-05",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on Development - 05-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: Opinion on fishery agreement with Guinea Bissau\nConflict of interest\nI ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2024-12-05-421257_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-01-13-429795",
+      "date": "2025-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on Development - 2024/2019(DEC) - 13-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2019",
+      "refers_to": [
+        "eli/dl/proc/2024-2019"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2024/2019(DEC): 2023 discharge: General budget of the EU -\nCommission\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-01-13-429795_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-01-22-432669",
+      "date": "2025-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on Development - 22-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: DEVE opinion to the MFF INI report\nConflict of interest\nI am not aware ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-01-22-432669_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-01-29-434196",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2024/2104(INI) - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2104",
+      "refers_to": [
+        "eli/dl/proc/2024-2104"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: European Water Resilience Strategy - (2024/2104(INI))\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-01-29-434196_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-02-05-436570",
+      "date": "2025-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on Development - 05-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: Financing for development - ahead of the Fourth International\nConference on Financi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-02-05-436570_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-02-05-436572",
+      "date": "2025-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on Development - 05-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: DEVE-ENVI own-initiative report on the Implementation and\nDelivery of the Sustainab",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-02-05-436572_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-03-26-451089",
+      "date": "2025-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on Development - 26-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: Termination of the Voluntary Partnership Agreement between the\nEuropean",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-03-26-451089_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-05-21-465054",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on Development - 2025/2085(INI) - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2085",
+      "refers_to": [
+        "eli/dl/proc/2025-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/2085(INI) - Humanitarian aid in a time of polycrisis –\nreaffirming our princip",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-05-21-465054_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-05-21-465055",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on Development - 2025/2083(INI) - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2083",
+      "refers_to": [
+        "eli/dl/proc/2025-2083"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/2083(INI) - EU political strategy on Latin America\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-05-21-465055_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-05-21-465056",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Member participating in an official delegation - Committee on Development - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: DEVE ad hoc delegation to the Conference on Financing for Development, Seville,\nS",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-05-21-465056_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-08-12-487096",
+      "date": "2025-08-12",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Member participating in an official delegation - Committee on Development - 12-08-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: DEVE Committee ad hoc delegation to Namibia, 17-19 September 2025\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-08-12-487096_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-08-21-487397",
+      "date": "2025-08-21",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0090(COD) - 21-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0090",
+      "refers_to": [
+        "eli/dl/proc/2025-0090"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0090(COD) - Conservation and sustainable use of m",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-08-21-487397_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-09-27-494989",
+      "date": "2025-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Member participating in an official delegation - Committee on Development - 27-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: DEVE Committee delegation to Pakistan - 26 - 30 October 2025\nConflict of interest",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-09-27-494989_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-09-27-494990",
+      "date": "2025-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on Development - 2025/0262(COD) - 27-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0262",
+      "refers_to": [
+        "eli/dl/proc/2025-0262"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/0262(COD) - Amending Regulation (EU) 2021/947 as regards\nincreased efficiency ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-09-27-494990_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-09-27-494993",
+      "date": "2025-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on Development - 2025/2111(INI) - 27-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2111",
+      "refers_to": [
+        "eli/dl/proc/2025-2111"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/2111(INI) - Reinforcing development cooperation to address\nirregular populatio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-09-27-494993_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-11-12-507017",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on Development - 2025/2073(INI) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2073",
+      "refers_to": [
+        "eli/dl/proc/2025-2073"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/2073(INI) - Global Gateway -– past impacts and future\norientation\nConflict of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-11-12-507017_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-11-12-507018",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on Development - 2025/2050(INI) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2050",
+      "refers_to": [
+        "eli/dl/proc/2025-2050"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/2050(INI) - EU strategy to face the new theories against\ndemocracy",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-11-12-507018_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2025-11-12-507019",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on Development - 2025/0540(COD) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0540",
+      "refers_to": [
+        "eli/dl/proc/2025-0540"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/0540(COD) - Establishing the Union support for asylum,\nmigration a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2025-11-12-507019_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-01-22-527365",
+      "date": "2026-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on Development - 2025/0227(COD) - 22-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/0227(COD) - Establishing Global Europe\nConflict of interest\nI am not aware of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-01-22-527365_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-01-22-527377",
+      "date": "2026-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on Development - 2025/0264(CNS) - 22-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0264",
+      "refers_to": [
+        "eli/dl/proc/2025-0264"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/0264(CNS) - Amending Decision (EU) 2021/1764 on the\nAssociation of the Oversea",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-01-22-527377_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-01-22-527381",
+      "date": "2026-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Member participating in an official delegation - Delegation to the Caribbean-EU Parliamentary Assembly - - 22-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DCAB - Delegation to the Caribbean-EU Parliamentary\nAssembly\nparliamentary procedure or negotiations: 1st Caribbean-EU Parliamentary Ass",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-01-22-527381_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-03-19-543000",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0223(COD) - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0223(COD) - Union Civil Protection Mechanism and ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-03-19-543000_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-04-28-543001",
+      "date": "2026-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0406(COD) - 28-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0406",
+      "refers_to": [
+        "eli/dl/proc/2025-0406"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0406(COD) - Establishing a framework ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-04-28-543001_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-04-28-553257",
+      "date": "2026-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on Development - 2025/0545(COD) - 28-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure tracking and\nperform",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-04-28-553257_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-04-28-553309",
+      "date": "2026-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0385(COD) - 28-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0385",
+      "refers_to": [
+        "eli/dl/proc/2025-0385"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0385(COD) - Amending Regulation (EU) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-04-28-553309_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-05-20-559279",
+      "date": "2026-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Member participating in an official delegation - Committee on Development - 20-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: Joint DEVE / ENVI mission to the HLPF, 21-23 July 2025, New York, United States\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-05-20-559279_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-06-10-565723",
+      "date": "2026-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Member participating in an official delegation - Committee on Development - 10-06-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: Joint DEVE / ENVI mission to the HLPF, 21-23 July 2025, New York, United States\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-06-10-565723_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256942-2026-06-12-566205",
+      "date": "2026-06-12",
+      "title": "Declaration on awareness of conflicts of interest - Marc JONGEN - Member participating in an official delegation - Committee on Development - 12-06-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname JONGEN\nFirst name Marc\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: DEVE/ENVI Delegation to the 2026 HLPF on Sustainable Development, New-York,\n13-15",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256942-2026-06-12-566205_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 32,
+    "conflict_declaration_count": 29
+  },
+  "voting": {
+    "rcv_participated": 4403,
+    "rebel_votes": 40,
+    "group_code": "ESN",
+    "rebel_rate": 0.0091
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256942",
+    "parltrack": "https://parltrack.eu/meps/256942"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "197843",
+  "name": "Andrius KUBILIUS",
+  "country": "",
+  "political_group": "PPE",
+  "national_party": "TS-LKD",
+  "status": "published",
+  "initials": "AK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197843",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197843/ANDRIUS_KUBILIUS/declarations",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "3 financial declaration PDF(s) on EP profile",
+    "Mandate ended 2024-11-30 (EP API)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [],
+  "mandate_active": false,
+  "mandate_ended": "2024-11-30",
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": null,
+    "declared_outside_income_eur_max": null,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": null,
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197843",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": false,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 18819,
+    "rebel_votes": 747,
+    "group_code": "EPP",
+    "rebel_rate": 0.0397
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197843",
+    "parltrack": "https://parltrack.eu/meps/197843"
+  }
+}

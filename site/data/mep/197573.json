@@ -1,0 +1,732 @@
+{
+  "id": "197573",
+  "name": "Kira Marie PETER-HANSEN",
+  "country": "DE",
+  "political_group": "Verts/ALE",
+  "national_party": "F",
+  "status": "published",
+  "initials": "KM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197573",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197573/KIRA_MARIE_PETER-HANSEN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 47 financial PDF(s), 42 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €5.806–6.386/yr (WMM)",
+    "Receives €5.805/yr — Chairman of the board for Europaskolen i København",
+    "47 financial declaration PDF(s) on EP profile",
+    "42 conflict-of-interest declaration(s) on record (2 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Chairman of the board for Europaskolen i København",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 5805,
+      "currency": "EUR",
+      "income_band_eur": "5805",
+      "date": null,
+      "plain_label": "Chairman of the board for Europaskolen i København — €5,805.9/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197573",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "National leadership member Socialistisk Folkeparti",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "National leadership member Socialistisk Folkeparti — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197573",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Chairman of the board for Europaskolen i København",
+      "income_eur": 5805,
+      "flow": "receives"
+    },
+    {
+      "role": "National leadership member Socialistisk Folkeparti",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "FISC",
+    "JURI",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 5806,
+    "declared_outside_income_eur_max": 6386,
+    "financial_pdf_count": 47,
+    "conflict_declaration_count": 42
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q64084024",
+    "citizenship": [
+      "dk"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197573",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197573",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 42,
+  "conflict_pdf_count": 42,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197573-2024-07-22-387800",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Parliamentary committee vice-chair - Subcommittee on Tax Matters - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-07-22-387800_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-10-10-400599",
+      "date": "2024-10-10",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2024/0152(CNS) - 10-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0152",
+      "refers_to": [
+        "eli/dl/proc/2024-0152"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: On 8 July the Commission adopted the proposal \"for a\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-10-10-400599_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-10-17-407660",
+      "date": "2024-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 17-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Interinstitutional negotiations on Labour Market Stat",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-10-17-407660_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-10-18-407968",
+      "date": "2024-10-18",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Rapporteur - Committee on Economic and Monetary Affairs - 18-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: DGSD 2 - Amending Directive 2014/49/EU as regards the scope\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-10-18-407968_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-10-21-408005",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0112(COD) - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0112",
+      "refers_to": [
+        "eli/dl/proc/2023-0112"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: BRRD 3 - Amending Directive 2014/59/EU as regards ear",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-10-21-408005_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-10-21-408006",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0111(COD) - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0111",
+      "refers_to": [
+        "eli/dl/proc/2023-0111"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: SRMR 3 - Amending Regulation (EU) No 806/2014 as rega",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-10-21-408006_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-11-12-414290",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2015/0270(COD) - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2015/0270",
+      "refers_to": [
+        "eli/dl/proc/2015-0270"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2015/0270(COD) – Proposal for a regulation of the Eur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-11-12-414290_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-11-18-416114",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Legal Affairs - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: Harmonising certain aspects of insolvency law - COD(2022)0408\nConflic",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-11-18-416114_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-11-22-417222",
+      "date": "2024-11-22",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2024/0017(COD) - 22-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0017",
+      "refers_to": [
+        "eli/dl/proc/2024-0017"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: ECON opinion on FDI Screening Regulation ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-11-22-417222_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-12-10-423134",
+      "date": "2024-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 10-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Council directive amending Directive 2006/112/EC as r",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-12-10-423134_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2024-12-18-425716",
+      "date": "2024-12-18",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Subcommittee on Tax Matters - 18-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nparliamentary procedure or negotiations: On 28 October 2024, the European Commission adopted a proposal\nfor a",
+      "pdf_pages": 3,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2024-12-18-425716_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-01-14-430245",
+      "date": "2025-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 14-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Banking Union – annual report 2024, (2024/2055 (INI))",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-01-14-430245_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-01-15-430707",
+      "date": "2025-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Industry, Research and Energy - 15-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: Electricity Grids: the backbone of the EU energy mark",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-01-15-430707_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-01-23-432789",
+      "date": "2025-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 23-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Competition Policy - Annual Report 2024. OWN-INITIATI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-01-23-432789_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-01-28-433661",
+      "date": "2025-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Legal Affairs - 28-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: European Union regulatory fitness and subsidiarity and\nproportionalit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-01-28-433661_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-01-28-433664",
+      "date": "2025-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for opinion - Committee on Legal Affairs - 28-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: Monitoring the application of European Union Law in 2023 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-01-28-433664_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-02-04-436140",
+      "date": "2025-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Subcommittee on Tax Matters - 04-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nparliamentary procedure or negotiations: Proposal for a Council Directive restructuring the Union framework\nf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-02-04-436140_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-02-04-436142",
+      "date": "2025-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Subcommittee on Tax Matters - 04-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nparliamentary procedure or negotiations: The Role of Simple Tax Rules and Tax Fragmentation in European\nCompe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-02-04-436142_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-02-14-440034",
+      "date": "2025-02-14",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2022/0408(COD) - 14-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2022/0408",
+      "refers_to": [
+        "eli/dl/proc/2022-0408"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2022/0408(COD) - Harmonising certain aspe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-02-14-440034_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-04-02-453030",
+      "date": "2025-04-02",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0044(COD) - 02-04-2025",
+      "awareness_of_conflict": true,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0044",
+      "refers_to": [
+        "eli/dl/proc/2025-0044"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0044(COD) - Amending Directives (EU) 2022/2464 and (EU)\n2024/176",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-04-02-453030_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-04-02-453031",
+      "date": "2025-04-02",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0045(COD) - 02-04-2025",
+      "awareness_of_conflict": true,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 2013/34/\nEU, (EU) 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-04-02-453031_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-04-29-459491",
+      "date": "2025-04-29",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Legal Affairs - 2025/2079(INL) - 29-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2079",
+      "refers_to": [
+        "eli/dl/proc/2025-2079"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/2079(INL) - The 28th Regime: a new legal framework for\ninnovativ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-04-29-459491_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-05-08-461217",
+      "date": "2025-05-08",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0077(COD) - 08-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0077",
+      "refers_to": [
+        "eli/dl/proc/2025-0077"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0077(COD) - Amending Regulation (EU) No 575/2013",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-05-08-461217_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-05-12-461541",
+      "date": "2025-05-12",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0022(COD) - 12-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0022",
+      "refers_to": [
+        "eli/dl/proc/2025-0022"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0022(COD) - Amendment of Regulation (EU) No 909/",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-05-12-461541_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-05-13-462145",
+      "date": "2025-05-13",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 13-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2024/0101R(NLE) - Interim report in view ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-05-13-462145_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-05-21-464483",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2024/2108(INI) - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2024/2108(INI) - Implementation of the EU",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-05-21-464483_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-06-06-470716",
+      "date": "2025-06-06",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Legal Affairs - 06-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0023(COD) - Amendment of Regulation (EU) 2015/848 on\ninsolvency ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-06-06-470716_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-06-16-472263",
+      "date": "2025-06-16",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0158(CNS) - 16-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0158",
+      "refers_to": [
+        "eli/dl/proc/2023-0158"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2023/0158(CNS) - Amending Directive 2006/112/EC as re",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-06-16-472263_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-07-25-484972",
+      "date": "2025-07-25",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Member participating in an official delegation - Subcommittee on Tax Matters - 25-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nMission or delegation: FISC Mission to Nicosia, Cyprus 15-17 September 2025\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-07-25-484972_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-09-22-493953",
+      "date": "2025-09-22",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Rapporteur - Committee on Economic and Monetary Affairs - 22-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: European Semester for economic policy coordination 2026\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-09-22-493953_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-09-29-495827",
+      "date": "2025-09-29",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0052(COD) - 29-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0052",
+      "refers_to": [
+        "eli/dl/proc/2025-0052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0052(COD) - Non-financial commercial real estate",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-09-29-495827_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-10-24-501852",
+      "date": "2025-10-24",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0806(CNS) - 24-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0806",
+      "refers_to": [
+        "eli/dl/proc/2025-0806"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0806(CNS) - Collection of statistical informatio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-10-24-501852_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2025-11-14-507483",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/2211(INI) - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2211",
+      "refers_to": [
+        "eli/dl/proc/2025-2211"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/2211(INI) - Feasibility of a 28th tax regime and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2025-11-14-507483_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-01-26-528093",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0382(COD) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0382",
+      "refers_to": [
+        "eli/dl/proc/2025-0382"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0382(COD) - Amending Directives 2009/65/EC, 2011",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-01-26-528093_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-01-26-528095",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0383(COD) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0383",
+      "refers_to": [
+        "eli/dl/proc/2025-0383"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0383(COD) - Amending Regulations (EU) No 1095/20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-01-26-528095_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-01-26-528096",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0381(COD) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0381",
+      "refers_to": [
+        "eli/dl/proc/2025-0381"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0381(COD) - Settlement finality and repealing Di",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-01-26-528096_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-03-17-542472",
+      "date": "2026-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0361(COD) - 17-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0361",
+      "refers_to": [
+        "eli/dl/proc/2025-0361"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0361(COD) - Amending Regulation (EU) 2019/2088 o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-03-17-542472_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-03-25-544566",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Rapporteur for the opinion - Committee on Industry, Research and Energy - 2025/0394(COD) - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0394",
+      "refers_to": [
+        "eli/dl/proc/2025-0394"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0394(COD) - Amending Directives 2008/98/EC,",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-03-25-544566_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-04-30-553585",
+      "date": "2026-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Legal Affairs - 2026/0074(COD) - 30-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0074",
+      "refers_to": [
+        "eli/dl/proc/2026-0074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2026/0074(COD) - The 28th regime corporate legal framework –\n'EU Inc.",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-04-30-553585_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-05-04-554052",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0244(NLE) - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0244",
+      "refers_to": [
+        "eli/dl/proc/2025-0244"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0244(NLE) - Conclusion, on behalf of the European Union, of\nthe ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-05-04-554052_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-05-22-559813",
+      "date": "2026-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/0239(COD) - 22-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0239",
+      "refers_to": [
+        "eli/dl/proc/2025-0239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0239(COD) - Establishing the European Social Fun",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-05-22-559813_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197573-2026-06-01-560999",
+      "date": "2026-06-01",
+      "title": "Declaration on awareness of conflicts of interest - Kira Marie PETER-HANSEN - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2024/0301(COD) - 01-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0301",
+      "refers_to": [
+        "eli/dl/proc/2024-0301"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PETER-HANSEN\nFirst name Kira Marie\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2024/0301(COD) - Public interface connected to the In",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197573-2026-06-01-560999_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 47,
+    "conflict_declaration_count": 42
+  },
+  "voting": {
+    "rcv_participated": 22380,
+    "rebel_votes": 357,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.016
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197573",
+    "parltrack": "https://parltrack.eu/meps/197573"
+  }
+}

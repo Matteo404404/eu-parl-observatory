@@ -1,0 +1,363 @@
+{
+  "id": "96752",
+  "name": "Martin HÄUSLING",
+  "country": "DE",
+  "political_group": "Verts/ALE",
+  "national_party": "GRÜNE.",
+  "status": "published",
+  "initials": "MH",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96752",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96752/MARTIN_HAUSLING/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €9.845–10.830/yr (WMM)",
+    "Receives €9.845/yr — participation in the partnership GbR Kellerwaldhof",
+    "20 financial declaration PDF(s) on EP profile",
+    "17 conflict-of-interest declaration(s) on record (6 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "participation in the partnership GbR Kellerwaldhof",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 9845,
+      "currency": "EUR",
+      "income_band_eur": "9845",
+      "date": null,
+      "plain_label": "Agriculture - participation in the partnership GbR Kellerwaldhof — €9,845/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96752",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Agriculture - participation in the partnership GbR Kellerwaldhof",
+      "income_eur": 9845,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "SANT",
+    "ENVI",
+    "AGRI",
+    "D-CL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 9845,
+    "declared_outside_income_eur_max": 10830,
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q95895",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96752",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96752",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 17,
+  "conflict_pdf_count": 17,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96752-2024-10-08-404922",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 08-10-2024",
+      "awareness_of_conflict": true,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: Proposal for a DECISION OF THE EUROPEAN ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2024-10-08-404922_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2024-10-17-407570",
+      "date": "2024-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 17-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umweltfragen, öffentliche Gesundheit\nund Lebensmittelsicherheit\nParlamentarisches Verfahren: Soil monitoring l",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2024-10-17-407570_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2024-11-25-417380",
+      "date": "2024-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 25-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: Forstliches Vermehrungsgut der Kategorie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2024-11-25-417380_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2024-11-25-417384",
+      "date": "2024-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 25-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: VERORDNUNG DES EUROPÄISCHEN PARLAMENTS U",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2024-11-25-417384_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2024-11-25-417386",
+      "date": "2024-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 25-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: VERORDNUNG DES EUROPÄISCHEN PARLAMENTS U",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2024-11-25-417386_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2025-02-20-442123",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2024/0318(COD) - 20-02-2025",
+      "awareness_of_conflict": true,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0318",
+      "refers_to": [
+        "eli/dl/proc/2024-0318"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2024/0318(COD) - Zusammenarbeit zwischen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-02-20-442123_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2025-03-24-450014",
+      "date": "2025-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2023/0226(COD) - 24-03-2025",
+      "awareness_of_conflict": true,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0226",
+      "refers_to": [
+        "eli/dl/proc/2023-0226"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2023/0226(COD) - Mit bestimmten neuen ge",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-03-24-450014_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2025-04-23-458260",
+      "date": "2025-04-23",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/2052(INI) - 23-04-2025",
+      "awareness_of_conflict": true,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2052",
+      "refers_to": [
+        "eli/dl/proc/2025-2052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/2052(INI) - Die Zukunft ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-04-23-458260_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2025-09-03-489360",
+      "date": "2025-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0236(COD) - 03-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0236",
+      "refers_to": [
+        "eli/dl/proc/2025-0236"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0236(COD) - Änderung der",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-09-03-489360_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2025-11-04-503835",
+      "date": "2025-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Public Health - 2025/2132(INI) - 04-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2132",
+      "refers_to": [
+        "eli/dl/proc/2025-2132"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2025/2132(INI) - EU-Strategie für Herz-Kreislauf-Erkrankun",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-11-04-503835_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2025-11-18-508882",
+      "date": "2025-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2023/0227(COD) - 18-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0227",
+      "refers_to": [
+        "eli/dl/proc/2023-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2023/0227(COD) - Erzeugung und Inverkehr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2025-11-18-508882_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2026-03-10-540321",
+      "date": "2026-03-10",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0410(COD) - 10-03-2026",
+      "awareness_of_conflict": true,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0410",
+      "refers_to": [
+        "eli/dl/proc/2025-0410"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2025/0410(COD) - Amending Regulations (E",
+      "pdf_pages": 3,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-03-10-540321_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2026-03-11-540616",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0405(COD) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0405",
+      "refers_to": [
+        "eli/dl/proc/2025-0405"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0405(COD) - Änderung der Richtlinie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-03-11-540616_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2026-03-16-541299",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0417(COD) - 16-03-2026",
+      "awareness_of_conflict": true,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0417",
+      "refers_to": [
+        "eli/dl/proc/2025-0417"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2025/0417(COD) - Änderung der Verordnung",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-03-16-541299_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2026-03-25-544655",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for report - Committee on Public Health - 2025/0406(COD) - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0406",
+      "refers_to": [
+        "eli/dl/proc/2025-0406"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2025/0406(COD) - Establishing a framework of measures for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-03-25-544655_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2026-04-13-548637",
+      "date": "2026-04-13",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0406(COD) - 13-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0406",
+      "refers_to": [
+        "eli/dl/proc/2025-0406"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0406(COD) - Establishing",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-04-13-548637_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96752-2026-04-29-553416",
+      "date": "2026-04-29",
+      "title": "Declaration on awareness of conflicts of interest - Martin HÄUSLING - Shadow rapporteur for opinion - Committee on Public Health - 2025/0240(COD) - 29-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HÄUSLING\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2025/0240(COD) - Einrichtung des Europäischen F",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96752-2026-04-29-553416_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "voting": {
+    "rcv_participated": 22416,
+    "rebel_votes": 288,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0128
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96752",
+    "parltrack": "https://parltrack.eu/meps/96752"
+  }
+}

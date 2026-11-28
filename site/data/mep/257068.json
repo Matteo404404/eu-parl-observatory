@@ -1,0 +1,780 @@
+{
+  "id": "257068",
+  "name": "Hélder SOUSA SILVA",
+  "country": "PO",
+  "political_group": "PPE",
+  "national_party": "PSD",
+  "status": "published",
+  "initials": "HS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257068",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257068/HELDER_SOUSA_SILVA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 53 financial PDF(s), 50 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "53 financial declaration PDF(s) on EP profile",
+    "50 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "SEDE",
+    "CULT",
+    "BUDG"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 53,
+    "conflict_declaration_count": 50
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q16940072",
+    "citizenship": [
+      "pt"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257068",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257068",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 50,
+  "conflict_pdf_count": 50,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257068-2024-09-16-397153",
+      "date": "2024-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Budgets - 16-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SOUSA SILVA\nFirst name Hélder\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Protocol (2024-2029) implementing the Fisheries Partnership\nAgreement between the Europ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-09-16-397153_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-09-17-397973",
+      "date": "2024-09-17",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - 17-09-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SOUSA SILVA\nFirst name Hélder\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: Ad hoc European Parliament Delegation to the United Nations Summit of the\nFuture 20 – 23 September 2024, New York, United States\nConflict of intere",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-09-17-397973_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-09-25-400365",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Parliamentary delegation chair - Delegation for relations with the Federative Republic of Brazil - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nPresidente de delegação\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: D-BR - Delegação para as relações com a República\nFederativa do Brasil\nConflito de interesses\nNão tenho conhecimento de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-09-25-400365_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-09-25-400630",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ntipo e destino da missão: Mission da Comissão CULT a Bad Ischl, Austria\nConflito de interesses\nNão tenho conhecimento de um conflito de interesses relativ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-09-25-400630_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-10-02-403175",
+      "date": "2024-10-02",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - 02-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ntipo e destino da missão: Observação Eleitoral em Moçambique\nConflito de interesses\nNão tenho conhecimento de um conflito de interesses relativamente às m",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-10-02-403175_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-10-08-404763",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for report - Committee on Budgets - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)-sombra\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: rapporteur for Decentralised Agencies\nConflito de interesses\nNão tenh",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-10-08-404763_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-10-08-404774",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for report - Committee on Budgets - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)-sombra\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: Shadow Rapporteur: budgetary assessment on the Council Decision on th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-10-08-404774_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-10-08-404776",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Budgets - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: standing rapporteur for Invest EU\nConflito de interesses\nNão tenho conhecime",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-10-08-404776_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-10-22-408976",
+      "date": "2024-10-22",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for report - Committee on Culture and Education - 22-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)-sombra\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: Opinion on the Own-initiative report ‘A revamped long-term ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-10-22-408976_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-10-28-410430",
+      "date": "2024-10-28",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in interinstitutional negotiations - Committee on Budgets - 28-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante em negociações interinstitucionais\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: EP Delegation to the Conciliation Commi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-10-28-410430_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-11-12-414482",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Budgets - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: Part of a scrutiny team for INVEST EU\nConflito de interesses\nNão tenho conhe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-11-12-414482_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-11-13-414530",
+      "date": "2024-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Budgets - 13-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: relator do dossiê Medidas específicas no âmbito do Fundo Europeu Agrícola de",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-11-13-414530_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-11-20-416280",
+      "date": "2024-11-20",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Budgets - 20-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: Standing Rapporteur for Agencies in Budgets Committee\nConflito de interesses",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-11-20-416280_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-11-28-418635",
+      "date": "2024-11-28",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Budgets - 28-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: Rapporteur: Budgetary assessment on the Regulation of the European Parliamen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-11-28-418635_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-12-10-422763",
+      "date": "2024-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur for the opinion - Committee on Budgets - 10-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a) de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: Revision of the Union Customs Code\nConflito de interesses\nNão ten",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-12-10-422763_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-12-11-423250",
+      "date": "2024-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for opinion - Committee on Culture and Education - 11-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)-sombra de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: EPP shadow rapporteur for CULT opinion on the BU",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-12-11-423250_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2024-12-12-423567",
+      "date": "2024-12-12",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Culture and Education - 12-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator(a)\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: Rapporteur for the CULT opinion on Budgetary procedure 2026 and 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2024-12-12-423567_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-02-17-439855",
+      "date": "2025-02-17",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Committee on Security and Defence - 17-02-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: SEDE - Comissão da Segurança e da Defesa\nMissão ou delegação: Missão da Comissão SEDE à Bósnia-Herzegovina, ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-02-17-439855_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-03-27-451128",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Committee on Budgets - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nMissão ou delegação: Missão da Comissão BUDG à Letónia, em abril de 2025\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-03-27-451128_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-03-31-451535",
+      "date": "2025-03-31",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for opinion - Committee on Budgets - 2024/0061(COD) - 31-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0061",
+      "refers_to": [
+        "eli/dl/proc/2024-0061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2024/0061(COD) - Programa da indústria de defesa europeia e u",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-03-31-451535_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-05-15-462458",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Committee on Budgets - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nMissão ou delegação: Missão da Comissão BUDG ao Montenegro - Maio de 2025\nCon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-05-15-462458_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-05-15-462514",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for opinion - Committee on Security and Defence - 2025/0103(COD) - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0103",
+      "refers_to": [
+        "eli/dl/proc/2025-0103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: SEDE - Comissão da Segurança e da Defesa\nprocedimento parlamentar: 2025/0103(COD) - Alteração dos regulamentos (UE) 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-05-15-462514_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-06-16-471331",
+      "date": "2025-06-16",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Delegation for relations with the Federative Republic of Brazil - 16-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: D-BR - Delegação para as relações com a República\nFederativa do Brasil\nprocedimento parlamentar: INTA missio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-06-16-471331_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-06-16-472231",
+      "date": "2025-06-16",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for report - Committee on Culture and Education - 2025/2115(INI) - 16-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2115",
+      "refers_to": [
+        "eli/dl/proc/2025-2115"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: 2025/2115(INI) - Estratégia da UE para a Juventude 2019-2027\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-06-16-472231_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-07-07-479277",
+      "date": "2025-07-07",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Delegation for relations with the Federative Republic of Brazil - 07-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: D-BR - Delegação para as relações com a República\nFederativa do Brasil\nprocedimento parlamentar: INTA Missio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-07-07-479277_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-09-16-492637",
+      "date": "2025-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Parliamentary delegation chair - Delegation for relations with the Federative Republic of Brazil - 16-09-2025",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nPresidente de delegação\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: D-BR - Delegação para as relações com a República\nFederativa do Brasil\nConflito de interesses\nNão tenho conhecimento de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-09-16-492637_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-09-16-492640",
+      "date": "2025-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for opinion - Committee on Budgets - 2025/0202(NLE) - 16-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0202",
+      "refers_to": [
+        "eli/dl/proc/2025-0202"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2025/0202(NLE) - Conclusão, em nome da União, do Protocolo de",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-09-16-492640_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-09-16-492643",
+      "date": "2025-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - 16-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\nprocedimento parlamentar: EP delegation to the to observe the second General elections in Bolivia 18 October\n(am) and will end on 21 October 2025\nConflito",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-09-16-492643_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-09-29-495979",
+      "date": "2025-09-29",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Delegation for relations with the Federative Republic of Brazil - 29-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: D-BR - Delegação para as relações com a República\nFederativa do Brasil\nprocedimento parlamentar: AGRI Missio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-09-29-495979_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-10-20-500963",
+      "date": "2025-10-20",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in interinstitutional negotiations - Committee on Budgets - 20-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante em negociações interinstitucionais\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: Orçamento geral da União Europeia para ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-10-20-500963_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-11-05-503911",
+      "date": "2025-11-05",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Culture and Education - 05-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: Relator permanente – Orçamento e quitação\nConflito de interesses\nNão ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-11-05-503911_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-11-19-508948",
+      "date": "2025-11-19",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur for the opinion - Committee on Culture and Education - 19-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: 2025/0571R(APP) - Relatório intercalar sobre a proposta re",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-11-19-508948_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-12-03-513230",
+      "date": "2025-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/0543(COD) - 03-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: 2025/0543(COD) - Criação do Horizonte Europa, Progr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-12-03-513230_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-12-04-513238",
+      "date": "2025-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur for the opinion - Committee on Budgets - 2025/0207(COD) - 04-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0207",
+      "refers_to": [
+        "eli/dl/proc/2025-0207"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2025/0207(COD) - Agência Europeia dos Produtos Químicos e alteração ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-12-04-513238_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2025-12-16-518153",
+      "date": "2025-12-16",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for opinion - Committee on Budgets - 2025/0287(NLE) - 16-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0287",
+      "refers_to": [
+        "eli/dl/proc/2025-0287"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2025/0287(NLE) - Celebração, em nome da União Europeia, do Pr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2025-12-16-518153_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-01-13-523554",
+      "date": "2026-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur for the opinion - Committee on Budgets - 2025/0543(COD) - 13-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2025/0543(COD) - Criação do Horizonte Europa, Programa-Quadro de\nInv",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-01-13-523554_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-01-17-525890",
+      "date": "2026-01-17",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Committee on Security and Defence - - 17-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: SEDE - Comissão da Segurança e da Defesa\nMissão ou delegação: Missão da Comissão SEDE à Polónia e à Chéquia,",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-01-17-525890_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-01-28-529004",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for opinion - Committee on Budgets - 2025/0550(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2025/0550(COD) - Criação do programa «AgoraEU» para o período",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-01-28-529004_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-02-13-533926",
+      "date": "2026-02-13",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Budgets - 2026/0038(BUD) - 13-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2026/0038",
+      "refers_to": [
+        "eli/dl/proc/2026-0038"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2026/0038(BUD) - Mobilização do Fundo Europeu de Ajustamento à\nGlobalização a f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-02-13-533926_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-03-09-540145",
+      "date": "2026-03-09",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Delegation for relations with Mercosur - - 09-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: DMER - Delegação para as relações com o Mercosul\nprocedimento parlamentar: The Mission of the Delegation for",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-03-09-540145_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-03-09-540249",
+      "date": "2026-03-09",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for report - Committee on Budgets - 2026/0066(BUD) - 09-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0066",
+      "refers_to": [
+        "eli/dl/proc/2026-0066"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2026/0066(BUD) - Mobilização do Fundo Europeu de Ajustamento à\nGlobaliza",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-03-09-540249_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-03-23-543394",
+      "date": "2026-03-23",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur for the opinion - Committee on Culture and Education - 2025/0240(COD) - 23-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: 2025/0240(COD) - Criação do Fundo Europeu para a Coesão Ec",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-03-23-543394_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-04-07-545445",
+      "date": "2026-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Parliamentary delegation chair - Delegation for relations with the Federative Republic of Brazil - - 07-04-2026",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nPresidente de delegação\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: D-BR - Delegação para as relações com a República\nFederativa do Brasil\nConflito de interesses\nNão tenho conhecimento de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-04-07-545445_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-04-08-547950",
+      "date": "2026-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur for the opinion - Committee on Budgets - 2026/0011(COD) - 08-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2026/0011",
+      "refers_to": [
+        "eli/dl/proc/2026-0011"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2026/0011(COD) - A Agência da União Europeia para a Cibersegurança (",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-04-08-547950_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-04-08-547958",
+      "date": "2026-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur for the opinion - Committee on Budgets - 2025/0404(COD) - 08-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0404",
+      "refers_to": [
+        "eli/dl/proc/2025-0404"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2025/0404(COD) - Alteração dos Regulamentos (UE) 2017/745 e (UE) 201",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-04-08-547958_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-04-08-547959",
+      "date": "2026-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur for the opinion - Committee on Budgets - 2025/0383(COD) - 08-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0383",
+      "refers_to": [
+        "eli/dl/proc/2025-0383"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator de parecer\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: BUDG - Comissão dos Orçamentos\nprocedimento parlamentar: 2025/0383(COD) - Alteração dos Regulamentos (UE) n.º 1095/2010, n.º\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-04-08-547959_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-04-09-548097",
+      "date": "2026-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Delegation for relations with the Federative Republic of Brazil - - 09-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: D-BR - Delegação para as relações com a República\nFederativa do Brasil\nprocedimento parlamentar: Mission to ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-04-09-548097_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-04-28-553212",
+      "date": "2026-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Member participating in an official delegation - Committee on Culture and Education - 28-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nParticipante numa delegação oficial\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nMissão ou delegação: Missão da Comissão CULT a Tromsø (Noruega)\nCon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-04-28-553212_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-05-19-558922",
+      "date": "2026-05-19",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Shadow rapporteur for report - Committee on Security and Defence - 2026/2060(INI) - 19-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2060",
+      "refers_to": [
+        "eli/dl/proc/2026-2060"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator-sombra\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: SEDE - Comissão da Segurança e da Defesa\nprocedimento parlamentar: 2026/2060(INI) - Execução da política comum de segurança e def",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-05-19-558922_pt.pdf"
+    },
+    {
+      "doc_id": "DCI-257068-2026-06-10-565383",
+      "date": "2026-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Hélder SOUSA SILVA - Rapporteur - Committee on Culture and Education - 2025/2180(INI) - 10-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2180",
+      "refers_to": [
+        "eli/dl/proc/2025-2180"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAÇÃO SOBRE O CONHECIMENTO\nDE CONFLITOS DE INTERESSES\nNOS TERMOS DO ARTIGO 3.º DO ANEXO I DO REGIMENTO DO PARLAMENTO EUROPEU\nApelido SOUSA SILVA\nNome próprio Hélder\nConfirmo por este meio o meu compromisso para com o cumprimento do artigo 3.º do Código de Conduta dos Deputados\nao Parlamento Europeu em matéria de integridade e transparência.\nTítulo a que faço a declaração:\nRelator\nincluindo, se for caso disso,\ncomissão ou delegação parlamentar pertinente: CULT - Comissão da Cultura e da Educação\nprocedimento parlamentar: 2025/2180(INI) - Os setores culturais e criativos na era da IA\nConfli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257068-2026-06-10-565383_pt.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 53,
+    "conflict_declaration_count": 50
+  },
+  "voting": {
+    "rcv_participated": 4170,
+    "rebel_votes": 248,
+    "group_code": "EPP",
+    "rebel_rate": 0.0595
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257068",
+    "parltrack": "https://parltrack.eu/meps/257068"
+  }
+}

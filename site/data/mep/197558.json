@@ -1,0 +1,309 @@
+{
+  "id": "197558",
+  "name": "Asger CHRISTENSEN",
+  "country": "DE",
+  "political_group": "Renew",
+  "national_party": "V",
+  "status": "published",
+  "initials": "AC",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197558",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197558/ASGER_CHRISTENSEN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 18 financial PDF(s), 14 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €6.030–6.633/yr (WMM)",
+    "Receives €6.029/yr — Brand Insurance",
+    "18 financial declaration PDF(s) on EP profile",
+    "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Brand Insurance",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 6029,
+      "currency": "EUR",
+      "income_band_eur": "6029",
+      "date": null,
+      "plain_label": "Board of Representatives - Brand Insurance — €6,029.67/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197558",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Board of Representatives - Brand Insurance",
+      "income_eur": 6029,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AGRI",
+    "TRAN",
+    "PECH"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 6030,
+    "declared_outside_income_eur_max": 6633,
+    "financial_pdf_count": 18,
+    "conflict_declaration_count": 14
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q64076211",
+    "citizenship": [
+      "dk"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197558",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197558",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 14,
+  "conflict_pdf_count": 14,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197558-2024-10-08-404797",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CHRISTENSEN\nFirst name Asger\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Protection of animals during transport and related oper",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2024-10-08-404797_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2024-10-14-406444",
+      "date": "2024-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for report - Committee on Fisheries - 14-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CHRISTENSEN\nFirst name Asger\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Opinion: Agreement between the EU, Iceland, Liechtenstein and\nNorway on an EEA ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2024-10-14-406444_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2024-12-18-425620",
+      "date": "2024-12-18",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 18-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CHRISTENSEN\nFirst name Asger\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: AGRO opinion to REGI -Strengthening rural a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2024-12-18-425620_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2024-12-18-425621",
+      "date": "2024-12-18",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for report - Committee on Fisheries - 18-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CHRISTENSEN\nFirst name Asger\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Shadow Rapporteur for Renew Europe in PECH - Fisheries\nmanagement approaches to",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2024-12-18-425621_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2025-05-22-465203",
+      "date": "2025-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Member participating in an official delegation - Committee on Fisheries - 22-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nDeltager i en officiel delegation***\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: PECH - Fiskeriudvalget\nTjenesterejse eller delegation: Fiskeriudvalgets delegationsrejse til Hirtshals/København, Danmark, den\n2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2025-05-22-465203_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2025-06-03-468834",
+      "date": "2025-06-03",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0096(COD) - 03-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0096",
+      "refers_to": [
+        "eli/dl/proc/2025-0096"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nSkyggeordfører\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: TRAN - Transport- og Turismeudvalget\nparlamentarisk procedure: 2025/0096(COD) - Registreringsdokumenter for køretøjer og oplysninger fra\nnationale kør",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2025-06-03-468834_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2025-06-03-468835",
+      "date": "2025-06-03",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0097(COD) - 03-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0097",
+      "refers_to": [
+        "eli/dl/proc/2025-0097"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nSkyggeordfører\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: TRAN - Transport- og Turismeudvalget\nparlamentarisk procedure: 2025/0097(COD) - Ændring af direktiv 2014/45/EU om periodisk teknisk\nkontrol med motork",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2025-06-03-468835_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2025-06-24-474424",
+      "date": "2025-06-24",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Member participating in an official delegation - Committee on Transport and Tourism - 24-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nDeltager i en officiel delegation***\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: TRAN - Transport- og Turismeudvalget\nTjenesterejse eller delegation: TRAN-udvalgets delegationsrejse til Irland (uge 30, 2025)\nI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2025-06-24-474424_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2025-09-01-488796",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Member participating in an official delegation - Committee on Agriculture and Rural Development - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nDeltager i en officiel delegation***\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: AGRI - Udvalget om Landbrug og Udvikling af\nLanddistrikter\nTjenesterejse eller delegation: Tjenesterejse – Italien\nInteressekonf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2025-09-01-488796_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2025-12-09-516113",
+      "date": "2025-12-09",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0531(COD) - 09-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0531",
+      "refers_to": [
+        "eli/dl/proc/2025-0531"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nSkyggeordfører for udtalelse\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: AGRI - Udvalget om Landbrug og Udvikling af\nLanddistrikter\nparlamentarisk procedure: 2025/0531(COD) - Ændring af forordning (EF) nr. 127",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2025-12-09-516113_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2026-01-26-527143",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0555(COD) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nSkyggeordfører for udtalelse\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: AGRI - Udvalget om Landbrug og Udvikling af\nLanddistrikter\nparlamentarisk procedure: 2025/0555(COD) - Oprettelse af Den Europæiske Fond ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2026-01-26-527143_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2026-05-04-554257",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Member participating in an official delegation - Committee on Fisheries - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nDeltager i en officiel delegation***\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: PECH - Fiskeriudvalget\nTjenesterejse eller delegation: Det 30. IOTC-møde, Malé, Maldiverne\nInteressekonflikter\nJeg er ikke beken",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2026-05-04-554257_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2026-05-05-555380",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Member participating in an official delegation - Committee on Agriculture and Rural Development - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nDeltager i en officiel delegation***\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: AGRI - Udvalget om Landbrug og Udvikling af\nLanddistrikter\nTjenesterejse eller delegation: Tjenesterejse – Azorerne\nInteressekon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2026-05-05-555380_da.pdf"
+    },
+    {
+      "doc_id": "DCI-197558-2026-05-20-559165",
+      "date": "2026-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Asger CHRISTENSEN - Shadow rapporteur for report - Committee on Fisheries - 2025/0235(COD) - 20-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0235",
+      "refers_to": [
+        "eli/dl/proc/2025-0235"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÆRINGER OM KENDSKAB TIL INTERESSEKONFLIKTER\nI HENHOLD TIL ARTIKEL 3 I BILAG I TIL EUROPA-PARLAMENTETS FORRETNINGSORDEN\nEfternavn CHRISTENSEN\nFornavn Asger\nJeg bekræfter hermed mit tilsagn om at overholde artikel 3 i adfærdskodeksen for Europa-Parlamentets medlemmer\nvedrørende integritet og gennemsigtighed.\nEgenskab, hvori jeg indgiver erklæringen:\nSkyggeordfører\nherunder, hvis det er relevant,\nrelevant parlamentarisk udvalg eller delegation: PECH - Fiskeriudvalget\nparlamentarisk procedure: 2025/0235(COD) - Betingelserne for gennemførelsen af EU-støtten til den fælles\nfiskeripolitik, den eu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197558-2026-05-20-559165_da.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 18,
+    "conflict_declaration_count": 14
+  },
+  "voting": {
+    "rcv_participated": 22577,
+    "rebel_votes": 3189,
+    "group_code": "RENEW",
+    "rebel_rate": 0.1412
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197558",
+    "parltrack": "https://parltrack.eu/meps/197558"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "256894",
+  "name": "Sylvie JOSSERAND",
+  "country": "",
+  "political_group": "PfE",
+  "national_party": "RN",
+  "status": "published",
+  "initials": "SJ",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256894",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256894/SYLVIE_JOSSERAND/declarations",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 1 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "1 financial declaration PDF(s) on EP profile",
+    "Mandate ended 2024-09-26 (EP API)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [],
+  "mandate_active": false,
+  "mandate_ended": "2024-09-26",
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": null,
+    "declared_outside_income_eur_max": null,
+    "financial_pdf_count": 1,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": null,
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256894",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": false,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 1,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 0,
+    "rebel_votes": 0,
+    "group_code": "PFE",
+    "rebel_rate": null
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256894",
+    "parltrack": "https://parltrack.eu/meps/256894"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "id": "256881",
+  "name": "Barbara BONTE",
+  "country": "BE",
+  "political_group": "PfE",
+  "national_party": "Vlaams Belang",
+  "status": "published",
+  "initials": "BB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256881",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256881/BARBARA_BONTE/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 11 financial PDF(s), 8 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "11 financial declaration PDF(s) on EP profile",
+    "8 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of party council Vlaams Belang",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of party council Vlaams Belang — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256881",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of party council Vlaams Belang",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "FEMM",
+    "AGRI",
+    "D-UK",
+    "ITRE",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 8
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q17350470",
+    "citizenship": [
+      "be"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256881",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256881",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 8,
+  "conflict_pdf_count": 8,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256881-2024-09-17-397911",
+      "date": "2024-09-17",
+      "title": "Declaration on awareness of conflicts of interest - Barbara BONTE - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 17-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam BONTE\nVoornaam Barbara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nSchaduwrapporteur\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: ENVI - Commissie milieubeheer, volksgezondheid en\nvoedselveiligheid\nparlementaire procedure: EP first readings - rule 62 (ex-61) on ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2024-09-17-397911_nl.pdf"
+    },
+    {
+      "doc_id": "DCI-256881-2024-09-26-400839",
+      "date": "2024-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Barbara BONTE - Parliamentary delegation vice-chair - Delegation for relations with South Africa - 26-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam BONTE\nVoornaam Barbara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nOndervoorzitter delegatie\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: D-ZA - Delegatie voor de betrekkingen met Zuid-Afrika\nBelangenconflict\nBij mijn weten bestaat er geen belangenconflict met b",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2024-09-26-400839_nl.pdf"
+    },
+    {
+      "doc_id": "DCI-256881-2024-10-18-408127",
+      "date": "2024-10-18",
+      "title": "Declaration on awareness of conflicts of interest - Barbara BONTE - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 18-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam BONTE\nVoornaam Barbara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nSchaduwrapporteur\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: ENVI - Commissie milieubeheer, volksgezondheid en\nvoedselveiligheid\nparlementaire procedure: Soil monitoring Law Trilogue\nBelangenco",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2024-10-18-408127_nl.pdf"
+    },
+    {
+      "doc_id": "DCI-256881-2024-11-27-418563",
+      "date": "2024-11-27",
+      "title": "Declaration on awareness of conflicts of interest - Barbara BONTE - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 27-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam BONTE\nVoornaam Barbara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nSchaduwrapporteur\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: ENVI - Commissie milieubeheer, volksgezondheid en\nvoedselveiligheid\nparlementaire procedure: Soil Monitoring Law\nBelangenconflict\nBi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2024-11-27-418563_nl.pdf"
+    },
+    {
+      "doc_id": "DCI-256881-2025-05-14-462437",
+      "date": "2025-05-14",
+      "title": "Declaration on awareness of conflicts of interest - Barbara BONTE - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2024/2108(INI) - 14-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam BONTE\nVoornaam Barbara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nSchaduwrapporteur voor advies\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: ITRE - Commissie industrie, onderzoek en energie\nparlementaire procedure: 2024/2108(INI) - Uitvoering van de handels- en",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2025-05-14-462437_nl.pdf"
+    },
+    {
+      "doc_id": "DCI-256881-2025-10-08-497976",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Barbara BONTE - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0130(COD) - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0130",
+      "refers_to": [
+        "eli/dl/proc/2025-0130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam BONTE\nVoornaam Barbara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nSchaduwrapporteur\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: ENVI - Commissie milieubeheer, klimaat en\nvoedselveiligheid\nparlementaire procedure: 2025/0130(COD) - Wijziging van de Verordeningen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2025-10-08-497976_nl.pdf"
+    },
+    {
+      "doc_id": "DCI-256881-2026-02-25-537614",
+      "date": "2026-02-25",
+      "title": "Declaration on awareness of conflicts of interest - Barbara BONTE - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0241(COD) - 25-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0241",
+      "refers_to": [
+        "eli/dl/proc/2025-0241"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam BONTE\nVoornaam Barbara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nSchaduwrapporteur voor advies\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: ENVI - Commissie milieubeheer, klimaat en\nvoedselveiligheid\nparlementaire procedure: 2025/0241(COD) - Vaststelling van d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2026-02-25-537614_nl.pdf"
+    },
+    {
+      "doc_id": "DCI-256881-2026-04-21-551637",
+      "date": "2026-04-21",
+      "title": "Declaration on awareness of conflicts of interest - Barbara BONTE - Member participating in an official delegation - Committee on Industry, Research and Energy - - 21-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam BONTE\nVoornaam Barbara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nDeelnemer aan een officiële delegatie\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: ITRE - Commissie industrie, onderzoek en energie\nWerkbezoek of delegatie: Werkbezoek aan Houston en Austin (Texa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256881-2026-04-21-551637_nl.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 8
+  },
+  "voting": {
+    "rcv_participated": 4918,
+    "rebel_votes": 796,
+    "group_code": "PFE",
+    "rebel_rate": 0.1619
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256881",
+    "parltrack": "https://parltrack.eu/meps/256881"
+  }
+}

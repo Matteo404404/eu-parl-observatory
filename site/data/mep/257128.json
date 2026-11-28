@@ -1,0 +1,373 @@
+{
+  "id": "257128",
+  "name": "Giusi PRINCI",
+  "country": "IT",
+  "political_group": "PPE",
+  "national_party": "FI",
+  "status": "published",
+  "initials": "GP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257128",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257128/GIUSI_PRINCI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 22 financial PDF(s), 13 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "22 financial declaration PDF(s) on EP profile",
+    "13 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of national steering committee for biomedical health orientation pathway ",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of national steering committee for biomedical health orientation pathway … — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257128",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "President of the Coordination Committee of the SNA Territorial Training Hub of R",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of the Coordination Committee of the SNA Territorial Training Hub of R… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257128",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Calabria Region representative for RECAPP CAL project",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Calabria Region representative for RECAPP CAL project — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257128",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member technical table for socio-health integration, Calabria Region",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member technical table for socio-health integration, Calabria Region — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257128",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Honorary President of ACES Europe",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Honorary President of ACES Europe — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257128",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of national steering committee for biomedical health orientation pathway …",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "President of the Coordination Committee of the SNA Territorial Training Hub of R…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Calabria Region representative for RECAPP CAL project",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member technical table for socio-health integration, Calabria Region",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Honorary President of ACES Europe",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "CULT",
+    "FEMM",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 13
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q126489294",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257128",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257128",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 13,
+  "conflict_pdf_count": 13,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257128-2024-08-13-393188",
+      "date": "2024-08-13",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for report - Committee on Employment and Social Affairs - 13-08-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: \"Guidelines for the employment policies of the Member States\"\n20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2024-08-13-393188_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2024-09-30-400453",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Parliamentary delegation chair - Delegation for relations with Central Asia - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DCAS - Delegation for relations with Central Asia\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2024-09-30-400453_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2024-11-12-414254",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: Human rights and democracy in the world and the",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2024-11-12-414254_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2025-02-20-441502",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Rapporteur for the opinion - Committee on Employment and Social Affairs - 2024/2121(INI) - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2024/2121",
+      "refers_to": [
+        "eli/dl/proc/2024-2121"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2024/2121(INI) - The role of cohesion policy in supporting ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2025-02-20-441502_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2025-02-20-442024",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Rapporteur for the opinion - Committee on Women’s Rights and Gender Equality - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: The EU strategy for rights of persons with disabilitie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2025-02-20-442024_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2025-03-20-449615",
+      "date": "2025-03-20",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/2038(INI) - 20-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2038",
+      "refers_to": [
+        "eli/dl/proc/2025-2038"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/2038(INI) - Gender pay and pension gap in the EU: state of\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2025-03-20-449615_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2025-06-17-472271",
+      "date": "2025-06-17",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/2120(INI) - 17-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2120",
+      "refers_to": [
+        "eli/dl/proc/2025-2120"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2120(INI) - Enhancing connectivity, preserving cultural",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2025-06-17-472271_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2025-11-04-503371",
+      "date": "2025-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 2025/2166(INI) - 04-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2166",
+      "refers_to": [
+        "eli/dl/proc/2025-2166"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: 2025/2166(INI) - Human Rights and Democracy in ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2025-11-04-503371_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2025-12-16-516482",
+      "date": "2025-12-16",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/0239(COD) - 16-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0239",
+      "refers_to": [
+        "eli/dl/proc/2025-0239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/0239(COD) - Establishing the European Social Fund as pa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2025-12-16-516482_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2026-01-21-526797",
+      "date": "2026-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/2184(INI) - 21-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2184",
+      "refers_to": [
+        "eli/dl/proc/2025-2184"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2184(INI) - Implementation of the Council Recommendatio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2026-01-21-526797_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2026-02-05-529277",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 2025/0545(COD) - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expendit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2026-02-05-529277_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2026-02-11-533070",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/0238(COD) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0238",
+      "refers_to": [
+        "eli/dl/proc/2025-0238"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0238(COD) - Establishing the European Fund for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2026-02-11-533070_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257128-2026-05-08-556496",
+      "date": "2026-05-08",
+      "title": "Declaration on awareness of conflicts of interest - Giusi PRINCI - Member participating in an official delegation - Committee on Employment and Social Affairs - 08-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PRINCI\nFirst name Giusi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: Joint EMPL, LIBE and PETI Delegation to the 19th session of th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257128-2026-05-08-556496_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 13
+  },
+  "voting": {
+    "rcv_participated": 4972,
+    "rebel_votes": 235,
+    "group_code": "EPP",
+    "rebel_rate": 0.0473
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257128",
+    "parltrack": "https://parltrack.eu/meps/257128"
+  }
+}

@@ -1,0 +1,603 @@
+{
+  "id": "257002",
+  "name": "José CEPEDA",
+  "country": "SP",
+  "political_group": "S&D",
+  "national_party": "PSOE",
+  "status": "published",
+  "initials": "JC",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257002",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257002/JOSE_CEPEDA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 39 financial PDF(s), 36 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "39 financial declaration PDF(s) on EP profile",
+    "36 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "IMCO",
+    "CONT",
+    "SEDE",
+    "JURI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 39,
+    "conflict_declaration_count": 36
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q5938944",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257002",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257002",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 36,
+  "conflict_pdf_count": 36,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257002-2024-07-26-389270",
+      "date": "2024-07-26",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Rapporteur for the opinion - Committee on Budgetary Control - 2024/0176(BUD) - 26-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2024/0176",
+      "refers_to": [
+        "eli/dl/proc/2024-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: Opinion on General budget of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2024-07-26-389270_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2024-09-25-400385",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Budgetary Control - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2024/2019(DEC) 2023 discharg",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2024-09-25-400385_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2024-09-25-400509",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Parliamentary delegation vice-chair - Delegation for relations with the countries of Central America, including the EU-Central America Association Parliamentary Committee - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nVicepresidente de delegación\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DCAM - Delegación para las Relaciones con los\nPaíses de la América Central, incluida la Comis",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2024-09-25-400509_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2024-11-19-416497",
+      "date": "2024-11-19",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Budgetary Control - 2024/2051(INI) - 19-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente de opinión alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: A revamped long-t",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2024-11-19-416497_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-01-14-430387",
+      "date": "2025-01-14",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2024/2051(INI) - 14-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente de opinión alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: IMCO - Comisión de Mercado Interior y Protección\ndel Consumidor\nel procedimiento parlamenta",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-01-14-430387_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-01-29-433990",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Legal Affairs - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente de opinión alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: JURI - Comisión de Asuntos Jurídicos\nel procedimiento parlamentario: 2023/0463(COD\nConflict",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-01-29-433990_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-02-07-437606",
+      "date": "2025-02-07",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Budgetary Control - 07-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CEPEDA\nFirst name José\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2024/2110 (BUI) Opinion to BUDG on the guidelines for 2026\nBudget section III",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-02-07-437606_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-03-14-447194",
+      "date": "2025-03-14",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 14-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CEPEDA\nFirst name José\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DLAT - Delegation to the Euro-Latin American\nParliamentary Assembly\nparliamentary procedure or negotiations: Joint Parliamentary Committ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-03-14-447194_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-05-15-462597",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nel procedimiento parlamentario: Mision AFCO Madrid 19, 20 May 2025 Out of quote as Local Member of\nSpain\nConflicto de intereses\nNo tengo co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-05-15-462597_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-05-15-462603",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nel procedimiento parlamentario: DNAT NATO PA Spring session Dayton 22-26 May 2025 SEDE member\ncomission\nConflicto de intereses\nNo tengo con",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-05-15-462603_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-05-15-462604",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nel procedimient",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-05-15-462604_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-05-28-467604",
+      "date": "2025-05-28",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Security and Defence - 2025/0084(COD) - 28-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: SEDE - Comisión de Seguridad y Defensa\nel procedimiento parlamentario: 2025/0084(COD) - M",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-05-28-467604_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-07-07-479180",
+      "date": "2025-07-07",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Delegation for relations with the countries of Central America, including the EU-Central America Association Parliamentary Committee - 07-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DCAM - Delegación para las Relaciones con los\nPaíses de la América Central, incluid",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-07-07-479180_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-07-15-481935",
+      "date": "2025-07-15",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Rapporteur for the opinion - Committee on the Internal Market and Consumer Protection - 2025/2133(INI) - 15-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2133",
+      "refers_to": [
+        "eli/dl/proc/2025-2133"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: IMCO - Comisión de Mercado Interior y Protección\ndel Consumidor\nel procedimiento parlamentario: 2025/21",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-07-15-481935_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-07-16-482177",
+      "date": "2025-07-16",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Security and Defence - 2025/0210(BUD) - 16-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0210",
+      "refers_to": [
+        "eli/dl/proc/2025-0210"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: SEDE - Comisión de Seguridad y Defensa\nel procedimiento parlamentario: 2025/0210(BUD) - P",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-07-16-482177_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-07-16-482178",
+      "date": "2025-07-16",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0210(BUD) - 16-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0210",
+      "refers_to": [
+        "eli/dl/proc/2025-0210"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2025/0210(BUD) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-07-16-482178_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-07-16-482180",
+      "date": "2025-07-16",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 16-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: IMCO - Comisión de Mercado Interior y Protección\ndel Consumidor\nMisión o delegación",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-07-16-482180_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-08-30-488346",
+      "date": "2025-08-30",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2154(DEC) - 30-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2154",
+      "refers_to": [
+        "eli/dl/proc/2025-2154"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2025/2154(DEC) - Aprobació",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-08-30-488346_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-08-30-488348",
+      "date": "2025-08-30",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2153(DEC) - 30-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2153",
+      "refers_to": [
+        "eli/dl/proc/2025-2153"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2025/2153(DEC) - Aprobació",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-08-30-488348_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-08-30-488349",
+      "date": "2025-08-30",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2150(DEC) - 30-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2150",
+      "refers_to": [
+        "eli/dl/proc/2025-2150"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2025/2150(DEC) - Aprobació",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-08-30-488349_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-08-30-488350",
+      "date": "2025-08-30",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2148(DEC) - 30-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2148",
+      "refers_to": [
+        "eli/dl/proc/2025-2148"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2025/2148(DEC) - Aprobació",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-08-30-488350_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-09-03-489501",
+      "date": "2025-09-03",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 03-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: IMCO - Comisión de Mercado Interior y Protección\ndel Consumidor\nMisión o delegación",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-09-03-489501_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-09-11-491366",
+      "date": "2025-09-11",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Rapporteur - Committee on the Internal Market and Consumer Protection - 11-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: IMCO - Comisión de Mercado Interior y Protección\ndel Consumidor\nel procedimiento parlamentario: 2025/0136(NLE) - C",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-09-11-491366_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-10-14-499376",
+      "date": "2025-10-14",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Delegation for relations with Canada - 14-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: D-CA - Delegación para las Relaciones con Canadá\nel procedimiento parlamentario: 43",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-10-14-499376_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-11-05-504127",
+      "date": "2025-11-05",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Rapporteur - Committee on Budgetary Control - 2025/0809(NLE) - 05-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0809",
+      "refers_to": [
+        "eli/dl/proc/2025-0809"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2025/0809(NLE) - Renovación parcial de l",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-11-05-504127_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-12-02-512870",
+      "date": "2025-12-02",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2238(INI) - 02-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2238",
+      "refers_to": [
+        "eli/dl/proc/2025-2238"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2025/2238(INI) - Protecció",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-12-02-512870_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2025-12-02-512875",
+      "date": "2025-12-02",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Legal Affairs - 2025/2239(INI) - 02-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2239",
+      "refers_to": [
+        "eli/dl/proc/2025-2239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: JURI - Comisión de Asuntos Jurídicos\nel procedimiento parlamentario: 2025/2239(INI) - Inf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2025-12-02-512875_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-01-21-527177",
+      "date": "2026-01-21",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0590(COD) - 21-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: CONT - Comisión de Control Presupuestario\nel procedimiento parlamentario: 2025/0590(COD) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-01-21-527177_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-01-27-528537",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Legal Affairs - 2025/2148(DEC) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2148",
+      "refers_to": [
+        "eli/dl/proc/2025-2148"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: JURI - Comisión de Asuntos Jurídicos\nel procedimiento parlamentario: 2025/2148(DEC) - Apr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-01-27-528537_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-01-27-528538",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Legal Affairs - 2025/0359(COD) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0359",
+      "refers_to": [
+        "eli/dl/proc/2025-0359"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: JURI - Comisión de Asuntos Jurídicos\nel procedimiento parlamentario: 2025/0359(COD) - Mod",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-01-27-528538_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-02-02-529944",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for opinion - Committee on Security and Defence - - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: SEDE - Comisión de Seguridad y Defensa\nel procedimiento parlamentario: 2025/0571R(APP) - ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-02-02-529944_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-02-02-529947",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Delegation for relations with the countries of Central America, including the EU-Central America Association Parliamentary Committee - - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DCAM - Delegación para las Relaciones con los\nPaíses de la América Central, incluid",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-02-02-529947_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-03-16-541370",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Committee on Security and Defence - - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: SEDE - Comisión de Seguridad y Defensa\nMisión o delegación: SEDE delegation to Taiw",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-03-16-541370_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-04-23-552099",
+      "date": "2026-04-23",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Security and Defence - 2026/2024(INI) - 23-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2024",
+      "refers_to": [
+        "eli/dl/proc/2026-2024"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: SEDE - Comisión de Seguridad y Defensa\nel procedimiento parlamentario: 2026/2024(INI) - Guerra híbri",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-04-23-552099_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-04-30-553593",
+      "date": "2026-04-30",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Shadow rapporteur for report - Committee on Legal Affairs - 2026/0041(NLE) - 30-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0041",
+      "refers_to": [
+        "eli/dl/proc/2026-0041"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: JURI - Comisión de Asuntos Jurídicos\nel procedimiento parlamentario: 2026/0041(NLE) - Autorización a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-04-30-553593_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257002-2026-05-05-555505",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - José CEPEDA - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) CEPEDA\nNombre de pila José\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nel procedimient",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257002-2026-05-05-555505_es.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 39,
+    "conflict_declaration_count": 36
+  },
+  "voting": {
+    "rcv_participated": 4411,
+    "rebel_votes": 82,
+    "group_code": "SD",
+    "rebel_rate": 0.0186
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257002",
+    "parltrack": "https://parltrack.eu/meps/257002"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "id": "197810",
+  "name": "Nils UŠAKOVS",
+  "country": "LA",
+  "political_group": "S&D",
+  "national_party": "Saskaņa SDP",
+  "status": "published",
+  "initials": "NU",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197810",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197810/NILS_USAKOVS/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 25 financial PDF(s), 22 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "25 financial declaration PDF(s) on EP profile",
+    "22 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "SDP Saskana",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "co-chairman - SDP Saskana — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197810",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "co-chairman - SDP Saskana",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "PETI",
+    "TRAN",
+    "BUDG"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 25,
+    "conflict_declaration_count": 22
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q1287239",
+    "citizenship": [
+      "lv"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197810",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197810",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 22,
+  "conflict_pdf_count": 22,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197810-2024-07-22-387790",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Parliamentary committee vice-chair - Committee on Petitions - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-07-22-387790_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2024-07-23-388057",
+      "date": "2024-07-23",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Rapporteur - Committee on Budgets - 23-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Annual Budget 2024 - other sections\nConflict of interest\nI am not aware of having a conflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-07-23-388057_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2024-07-23-388137",
+      "date": "2024-07-23",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for report - Committee on Budgets - 23-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Annual Budget 2025 Other sections\nConflict of interest\nI am not aware of having a conf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-07-23-388137_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2024-09-10-396247",
+      "date": "2024-09-10",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for report - Committee on Budgets - 10-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: EU Building policy\nConflict of interest\nI am not aware of having a conflict of interes",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-09-10-396247_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2024-09-16-397198",
+      "date": "2024-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Rapporteur for the opinion - Committee on Petitions - 16-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nparliamentary procedure or negotiations: Standing rapporteur for the Budget in the PETI-Committee.\nParticipation in Stan",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-09-16-397198_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2024-09-25-400375",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Parliamentary delegation chair - Delegation to the EU-Armenia Parliamentary Partnership Committee, the EU-Azerbaijan Parliamentary Cooperation Committee and the EU-Georgia Parliamentary Association Committee - 25-",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DSCA - Delegation to the EU-Armenia Parliamentary\nPartnership Committee, the EU-Azerbaijan Parliamentary Cooperation Committee and the EU-Georgia\nParliament",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-09-25-400375_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2024-11-08-413457",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Member participating in interinstitutional negotiations - Committee on Budgets - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Budgetary conciliation\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-11-08-413457_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2024-11-25-417416",
+      "date": "2024-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for opinion - Committee on Transport and Tourism - 25-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Discharge 2023\nConflict of interest\nI am not aware of having",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-11-25-417416_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2024-12-02-420060",
+      "date": "2024-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for report - Committee on Budgets - 02-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Budget 2026 (Section III)\nConflict of interest\nI am not aware of having a conflict of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2024-12-02-420060_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-02-20-442170",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Parliamentary delegation chair - Delegation to the EU-Armenia Parliamentary Partnership Committee, the EU-Azerbaijan Parliamentary Cooperation Committee and the EU-Georgia Parliamentary Association Committee - 20-",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DSCA - Delegation to the EU-Armenia Parliamentary\nPartnership Committee, the EU-Azerbaijan Parliamentary Cooperation Committee and the EU-Georgia\nParliament",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-02-20-442170_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-04-03-453053",
+      "date": "2025-04-03",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for report - Committee on Budgets - 2025/0040(COD) - 03-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0040(COD) - Amending Regulations (EU) 2015/1017, (EU)\n2021/523, (EU) 2021/695 and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-04-03-453053_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-04-10-455306",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Member participating in an official delegation - Committee on Budgets - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG mission to Latvia - April 2025\nConflict of interest\nI am not aware of having a ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-04-10-455306_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-06-11-471649",
+      "date": "2025-06-11",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for report - Committee on Petitions - 11-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nparliamentary procedure or negotiations: Report under Rule 233(7) on the outcome of the Committee on\nPetitions deliberations ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-06-11-471649_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-10-23-501681",
+      "date": "2025-10-23",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Member participating in interinstitutional negotiations - Committee on Budgets - 23-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: General budget of the European Union for the financial ye",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-10-23-501681_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-11-13-507237",
+      "date": "2025-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2156(DEC) - 13-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2156(DEC) - Discharge 2024: General budget of the EU -\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-11-13-507237_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-11-18-507234",
+      "date": "2025-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2157(DEC) - 18-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2157",
+      "refers_to": [
+        "eli/dl/proc/2025-2157"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2157(DEC) - Discharge 2024: General budget of the EU - ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-11-18-507234_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-11-27-511186",
+      "date": "2025-11-27",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2145(DEC) - 27-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2145",
+      "refers_to": [
+        "eli/dl/proc/2025-2145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2145(DEC) - Discharge 2024: General budget of the EU -\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-11-27-511186_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2025-12-11-516638",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Rapporteur - Committee on Budgets - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Standing rapporteur - Budget 2027 - Section III (Commission)\nConflict of interest\nI am not aw",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2025-12-11-516638_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2026-03-18-542685",
+      "date": "2026-03-18",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for opinion - Committee on Budgets - 2025/0221(COD) - 18-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0221",
+      "refers_to": [
+        "eli/dl/proc/2025-0221"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0221(COD) - Establishing the Connecting Europe Facility for\nthe perio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2026-03-18-542685_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2026-03-18-542687",
+      "date": "2026-03-18",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for opinion - Committee on Budgets - 2025/0542(COD) - 18-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0542",
+      "refers_to": [
+        "eli/dl/proc/2025-0542"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0542(COD) - Establishing the Union support for internal\nsecurity for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2026-03-18-542687_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2026-04-20-550667",
+      "date": "2026-04-20",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Shadow rapporteur for opinion - Committee on Budgets - 2025/0223(COD) - 20-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0223(COD) - Union Civil Protection Mechanism and Union\nsupport for he",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2026-04-20-550667_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197810-2026-05-19-559145",
+      "date": "2026-05-19",
+      "title": "Declaration on awareness of conflicts of interest - Nils UŠAKOVS - Rapporteur - Committee on Petitions - 19-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname UŠAKOVS\nFirst name Nils\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nparliamentary procedure or negotiations: Deliberations of the Committee on Petitions in 2025\nConflict of interest\nI am not aware of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197810-2026-05-19-559145_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 25,
+    "conflict_declaration_count": 22
+  },
+  "voting": {
+    "rcv_participated": 21173,
+    "rebel_votes": 727,
+    "group_code": "SD",
+    "rebel_rate": 0.0343
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197810",
+    "parltrack": "https://parltrack.eu/meps/197810"
+  }
+}

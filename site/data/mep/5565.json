@@ -1,0 +1,64 @@
+{
+  "id": "5565",
+  "name": "MEP 5565",
+  "country": "",
+  "political_group": "",
+  "national_party": "",
+  "status": "unknown",
+  "initials": "M",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/5565",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/5565/MEP_5565/declarations",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 0 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "EP metadata only — no WMM profile yet"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": null,
+    "declared_outside_income_eur_max": null,
+    "financial_pdf_count": 0,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": null,
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/5565",
+      "publisher": "European Parliament"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": false,
+    "wmm": false,
+    "financial": false,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": false
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 0,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 18489,
+    "rebel_votes": 2365,
+    "group_code": "EPP",
+    "rebel_rate": 0.1279
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/5565",
+    "parltrack": "https://parltrack.eu/meps/5565"
+  }
+}

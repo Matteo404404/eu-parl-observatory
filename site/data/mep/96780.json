@@ -1,0 +1,647 @@
+{
+  "id": "96780",
+  "name": "Monika HOHLMEIER",
+  "country": "DE",
+  "political_group": "PPE",
+  "national_party": "CSU",
+  "status": "published",
+  "initials": "MH",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96780",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96780/MONIKA_HOHLMEIER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €77.000–84.700/yr (WMM)",
+    "Receives €75.000/yr — BayWa AG",
+    "20 financial declaration PDF(s) on EP profile",
+    "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "BayWa AG",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 75000,
+      "currency": "EUR",
+      "income_band_eur": "75000",
+      "date": null,
+      "plain_label": "Member of the Supervisory Board - BayWa AG — €75,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "District Council of Landkreis Lichtenfels",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1600,
+      "currency": "EUR",
+      "income_band_eur": "1600",
+      "date": null,
+      "plain_label": "Member - District Council of Landkreis Lichtenfels — €1,600/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Bad Staffelstein",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 400,
+      "currency": "EUR",
+      "income_band_eur": "400",
+      "date": null,
+      "plain_label": "City Councilor - Bad Staffelstein — €400/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Deputy Chairwoman of the Foundation Board of Marianne Strauß Stiftung",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Chairwoman of the Foundation Board of Marianne Strauß Stiftung — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Deputy Chairwoman of Verein zur Förderung der Marianne Strauß Stiftung",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Chairwoman of Verein zur Förderung der Marianne Strauß Stiftung — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairwoman of the Board of Josef und Luise Kraft Stiftung für Multiple Sklerose ",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairwoman of the Board of Josef und Luise Kraft Stiftung für Multiple Sklerose … — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairwoman of Verein der Freunde des Klosters Waldsassen e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairwoman of Verein der Freunde des Klosters Waldsassen e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Foundation Board of Kultur- und Begegnungszentrum des Klosters Wal",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Foundation Board of Kultur- und Begegnungszentrum des Klosters Wal… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Co-opted member of CSU- Bezirksvorstand Oberfranken",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Co-opted member of CSU- Bezirksvorstand Oberfranken — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Co-opted member of the Party Board of CSU Bayern",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Co-opted member of the Party Board of CSU Bayern — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Co-opted member of the District Board of CSU Lichtenfels",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Co-opted member of the District Board of CSU Lichtenfels — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Regional Chairwoman of Europa Union Oberfranken",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Regional Chairwoman of Europa Union Oberfranken — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Board of Wirtschaftsbeirat der Union and Co-Chairwoman of the Euro",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Board of Wirtschaftsbeirat der Union and Co-Chairwoman of the Euro… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "President of Europäische Bewegung Bayern e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of Europäische Bewegung Bayern e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Advisory Board member BSZ Blinden- und Sehbehindertenzentrum Neufahrn bei Freisi",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Advisory Board member BSZ Blinden- und Sehbehindertenzentrum Neufahrn bei Freisi… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board of Trustees member of Universität Bayreuth",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board of Trustees member of Universität Bayreuth — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Advisory Board of Verein Oberfranken Offensiv e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Advisory Board of Verein Oberfranken Offensiv e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96780",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the Supervisory Board - BayWa AG",
+      "income_eur": 75000,
+      "flow": "receives"
+    },
+    {
+      "role": "Member - District Council of Landkreis Lichtenfels",
+      "income_eur": 1600,
+      "flow": "receives"
+    },
+    {
+      "role": "City Councilor - Bad Staffelstein",
+      "income_eur": 400,
+      "flow": "receives"
+    },
+    {
+      "role": "Deputy Chairwoman of the Foundation Board of Marianne Strauß Stiftung",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Deputy Chairwoman of Verein zur Förderung der Marianne Strauß Stiftung",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chairwoman of the Board of Josef und Luise Kraft Stiftung für Multiple Sklerose …",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chairwoman of Verein der Freunde des Klosters Waldsassen e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Foundation Board of Kultur- und Begegnungszentrum des Klosters Wal…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Co-opted member of CSU- Bezirksvorstand Oberfranken",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Co-opted member of the Party Board of CSU Bayern",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Co-opted member of the District Board of CSU Lichtenfels",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Regional Chairwoman of Europa Union Oberfranken",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Board of Wirtschaftsbeirat der Union and Co-Chairwoman of the Euro…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "President of Europäische Bewegung Bayern e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Advisory Board member BSZ Blinden- und Sehbehindertenzentrum Neufahrn bei Freisi…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board of Trustees member of Universität Bayreuth",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Advisory Board of Verein Oberfranken Offensiv e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "CONT",
+    "BUDG"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 77000,
+    "declared_outside_income_eur_max": 84700,
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q78415",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96780",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96780",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 17,
+  "conflict_pdf_count": 17,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96780-2024-07-18-386851",
+      "date": "2024-07-18",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Parliamentary committee vice-chair - Committee on Budgets - 18-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nStellvertretende Ausschussvorsitzende\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2024-07-18-386851_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2024-09-05-395410",
+      "date": "2024-09-05",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Shadow rapporteur for report - Committee on Budgets - 05-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: Schattenberichterstatterin Gebäude\nInteressenkonflikt\nMir ist kein Intere",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2024-09-05-395410_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2024-09-18-398275",
+      "date": "2024-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Rapporteur - Committee on Budgetary Control - 18-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nParlamentarisches Verfahren: Entlastungsverfahren EP-Haushalt 2023\nInteressenkonflikt\nMir ist kein Int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2024-09-18-398275_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2024-10-28-410469",
+      "date": "2024-10-28",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Shadow rapporteur for opinion - Committee on Budgetary Control - 2024/0804(NLE) - 28-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0804",
+      "refers_to": [
+        "eli/dl/proc/2024-0804"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasserin der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nParlamentarisches Verfahren: 2024/0804(NLE) ● Partial renewal of Members of the Cou",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2024-10-28-410469_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2024-10-28-410471",
+      "date": "2024-10-28",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Member participating in interinstitutional negotiations - Committee on Budgets - 28-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmerin an interinstitutionellen Verhandlungen\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: Conciliation Budget 2025\nInteressenkonflikt\nMir ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2024-10-28-410471_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2024-10-29-410740",
+      "date": "2024-10-29",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Shadow rapporteur for opinion - Committee on Budgets - 29-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasserin der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: Proposal for a decision on the mobilisation of the EUSF to pro",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2024-10-29-410740_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2025-06-27-476015",
+      "date": "2025-06-27",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Rapporteur - Committee on Budgetary Control - 2025/2061(INI) - 27-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2061",
+      "refers_to": [
+        "eli/dl/proc/2025-2061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nParlamentarisches Verfahren: 2025/2061(INI) - Umsetzung der Konditionalitätsregelung\nInteressenkonflik",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2025-06-27-476015_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2025-09-04-489678",
+      "date": "2025-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Shadow rapporteur for report - Committee on Budgets - 2025/0245(BUD) - 04-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0245",
+      "refers_to": [
+        "eli/dl/proc/2025-0245"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2025/0245(BUD) - Inanspruchnahme des Europäischen Fonds für die\nAnpassung",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2025-09-04-489678_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2025-09-04-489681",
+      "date": "2025-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Rapporteur - Committee on Budgetary Control - 2025/2156(DEC) - 04-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nParlamentarisches Verfahren: 2025/2156(DEC) - Entlastung 2024: Gesamthaushaltsplan der EU – Agenturen\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2025-09-04-489681_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2025-10-23-501716",
+      "date": "2025-10-23",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Member participating in interinstitutional negotiations - Committee on Budgets - 2025/0210(BUD) - 23-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2025/0210",
+      "refers_to": [
+        "eli/dl/proc/2025-0210"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmerin an interinstitutionellen Verhandlungen\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2025/0210(BUD) - Gesamthaushaltsplan der Europäi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2025-10-23-501716_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2025-11-07-504625",
+      "date": "2025-11-07",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Rapporteur - Committee on Budgetary Control - 2025/2032(INI) - 07-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2032",
+      "refers_to": [
+        "eli/dl/proc/2025-2032"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nParlamentarisches Verfahren: 2025/2032(INI) - Kontrolle, Transparenz und Rückverfolgbarkeit von\nleistu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2025-11-07-504625_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2026-01-12-523833",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Shadow rapporteur for report - Committee on Budgets - 2025/0545(COD) - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2025/0545(COD) - Festlegung eines Ausgabenverfolgungs- und\nLeistungsrahme",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-01-12-523833_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2026-01-12-523834",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Shadow rapporteur for report - Committee on Budgets - 2026/0001(BUD) - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0001",
+      "refers_to": [
+        "eli/dl/proc/2026-0001"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2026/0001(BUD) - Inanspruchnahme des Europäischen Fonds für die\nAnpassung",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-01-12-523834_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2026-01-15-525381",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0543(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasserin der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nParlamentarisches Verfahren: 2025/0543(COD) - Einrichtung von „Horizont Europa“, de",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-01-15-525381_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2026-01-15-525382",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Rapporteur for the opinion - Committee on Budgets - 2025/0255(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0255",
+      "refers_to": [
+        "eli/dl/proc/2025-0255"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasserin der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2025/0255(COD) - Einrichtung des Programms „Justiz“ für den\nZeitraum 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-01-15-525382_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2026-05-12-557475",
+      "date": "2026-05-12",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Shadow rapporteur for report - Committee on Budgets - 2026/0097(BUD) - 12-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0097",
+      "refers_to": [
+        "eli/dl/proc/2026-0097"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2026/0097(BUD) - Inanspruchnahme des Europäischen Fonds für die\nAnpassung",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-05-12-557475_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96780-2026-05-19-558991",
+      "date": "2026-05-19",
+      "title": "Declaration on awareness of conflicts of interest - Monika HOHLMEIER - Member participating in an official delegation - Committee on Budgetary Control - 19-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HOHLMEIER\nVorname Monika\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmerin an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nDienstreise oder Delegation: Reise einer Delegation des CONT-Ausschusses vom",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96780-2026-05-19-558991_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "voting": {
+    "rcv_participated": 21544,
+    "rebel_votes": 826,
+    "group_code": "EPP",
+    "rebel_rate": 0.0383
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96780",
+    "parltrack": "https://parltrack.eu/meps/96780"
+  }
+}

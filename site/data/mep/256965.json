@@ -1,0 +1,670 @@
+{
+  "id": "256965",
+  "name": "Kai TEGETHOFF",
+  "country": "DE",
+  "political_group": "Verts/ALE",
+  "national_party": "V",
+  "status": "published",
+  "initials": "KT",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256965",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256965/KAI_TEGETHOFF/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 44 financial PDF(s), 40 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "44 financial declaration PDF(s) on EP profile",
+    "40 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "TRAN",
+    "ENVI",
+    "BUDG"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 44,
+    "conflict_declaration_count": 40
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q126541156",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256965",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256965",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 40,
+  "conflict_pdf_count": 40,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256965-2024-07-22-387590",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: General budget of the European Union for the financial year",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-07-22-387590_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-07-22-387594",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Budgets - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: EU General Budget 2025 (Other Sections - Parliament and other\ninstitutions)\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-07-22-387594_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-15-406790",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0436(COD) - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0436",
+      "refers_to": [
+        "eli/dl/proc/2023-0436"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Passenger rights in the context of multimodal journeys (Regulation\n2023",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-15-406790_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-15-406794",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Transport and Tourism - 2024/0011(COD) - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0011",
+      "refers_to": [
+        "eli/dl/proc/2024-0011"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Revision of the directive on harmonised river information services\n(Dir",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-15-406794_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-15-406801",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Transport and Tourism - 2021/0387(COD) - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2021/0387",
+      "refers_to": [
+        "eli/dl/proc/2021-0387"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Measures against transport operators facilitating trafficking in\nperson",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-15-406801_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-15-406807",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2022/0344(COD) - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2022/0344",
+      "refers_to": [
+        "eli/dl/proc/2022-0344"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Review of the lists of pollutants affecting su",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-15-406807_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-15-406813",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2023/0085(COD) - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0085",
+      "refers_to": [
+        "eli/dl/proc/2023-0085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Substantiating green claims (2023/0085(COD))\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-15-406813_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-15-406818",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Budgets - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: EU General Budget 2024 (Other Sections - Parliament and other\ninstitutions)\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-15-406818_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-15-406823",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Budgets - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: EU General Budget 2027 (Other Sections - Parliament and other\ninstitutions)\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-15-406823_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-15-406831",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Budgets - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: EU General Budget 2028 (Section III – European Commission)\nConflict of interest\nI am ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-15-406831_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-16-407268",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Rapporteur - Committee on Budgets - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Revision of the Financial Regulation\nConflict of interest\nI am not aware of having a conflic",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-16-407268_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-10-16-407270",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Budgets - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Western Balkans Facility\nConflict of interest\nI am not aware of having a conflict of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-10-16-407270_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-11-28-418678",
+      "date": "2024-11-28",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2024/2030(DEC) - 28-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2030",
+      "refers_to": [
+        "eli/dl/proc/2024-2030"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023 discharge: General budget of the EU - Agencies\n(2024/2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-11-28-418678_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-11-28-418680",
+      "date": "2024-11-28",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2024/2031(DEC) - 28-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2031",
+      "refers_to": [
+        "eli/dl/proc/2024-2031"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023 discharge: General budget of the EU - Joint Undertakin",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-11-28-418680_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-11-28-418684",
+      "date": "2024-11-28",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2024/2019(DEC) - 28-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2019",
+      "refers_to": [
+        "eli/dl/proc/2024-2019"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023 discharge: General budget of the EU - Commission\n(2024",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-11-28-418684_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-12-02-419839",
+      "date": "2024-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Budgets - 2024/0258(COD) - 02-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0258",
+      "refers_to": [
+        "eli/dl/proc/2024-0258"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Establishing the Reform and Growth Facility for Moldova\n(2024/0258(COD))\nConflict of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-12-02-419839_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2024-12-02-419876",
+      "date": "2024-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 02-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: General budget of the European Union for the financial year",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2024-12-02-419876_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-01-22-432657",
+      "date": "2025-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2024/2085(INI) - 22-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2085",
+      "refers_to": [
+        "eli/dl/proc/2024-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Implementation report of the Recovery and Resilience Facili",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-01-22-432657_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-01-22-432663",
+      "date": "2025-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2024/2108(INI) - 22-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Implementation of the EU-UK Trade and Cooperation Agreement",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-01-22-432663_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-04-11-455728",
+      "date": "2025-04-11",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0040(COD) - 11-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0040(COD) - Amending Regulations (EU) 2015/1017, (EU)\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-04-11-455728_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-05-06-460835",
+      "date": "2025-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0070(COD) - 06-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0070",
+      "refers_to": [
+        "eli/dl/proc/2025-0070"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0070(COD) - Amending Regulation (EU) 2019/631 t",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-05-06-460835_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-05-06-460836",
+      "date": "2025-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0070(COD) - 06-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0070",
+      "refers_to": [
+        "eli/dl/proc/2025-0070"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0070(COD) - Amending Regulation (EU) 2019/631 to inclu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-05-06-460836_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-05-14-462390",
+      "date": "2025-05-14",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Member participating in an official delegation - Committee on Budgets - 14-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG mission to Montenegro - May 2025\nConflict of interest\nI am not aware of having",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-05-14-462390_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-09-03-489585",
+      "date": "2025-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 03-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Amending Regulation (EU) 2021/1119 establishing the framewo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-09-03-489585_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-09-15-492458",
+      "date": "2025-09-15",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0221(COD) - 15-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0221",
+      "refers_to": [
+        "eli/dl/proc/2025-0221"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0221(COD) - Establishing the Connecting Europe Facility for\nthe pe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-09-15-492458_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-10-14-499241",
+      "date": "2025-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2145(DEC) - 14-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2145",
+      "refers_to": [
+        "eli/dl/proc/2025-2145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2145(DEC) - Discharge 2024: General budget of the EU -",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-10-14-499241_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-10-14-499243",
+      "date": "2025-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2157(DEC) - 14-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2157",
+      "refers_to": [
+        "eli/dl/proc/2025-2157"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2157(DEC) - Discharge 2024: General budget of the EU -",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-10-14-499243_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-10-14-499246",
+      "date": "2025-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2156(DEC) - 14-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2156(DEC) - Discharge 2024: General budget of the EU -",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-10-14-499246_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-10-14-499253",
+      "date": "2025-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0176(COD) - 14-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0176",
+      "refers_to": [
+        "eli/dl/proc/2025-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0176(COD) - Amending Regulations (EC) No 1907/2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-10-14-499253_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-10-14-499260",
+      "date": "2025-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0240(COD) - 14-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the Europe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-10-14-499260_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-10-24-501759",
+      "date": "2025-10-24",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Member participating in interinstitutional negotiations - Committee on Budgets - 24-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: General budget of the European Union for the financial y",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-10-24-501759_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-12-11-516677",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Rapporteur for the opinion - Committee on Transport and Tourism - 2025/0545(COD) - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure tracking and\npe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-12-11-516677_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-12-11-516680",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0240(COD) - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the European Fund for economi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-12-11-516680_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2025-12-11-516681",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Budgets - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Standing rapporteur - Budget 2027 - Other Sections\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2025-12-11-516681_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2026-01-19-526673",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Transport and Tourism - 2011/0102(NLE) - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2011/0102",
+      "refers_to": [
+        "eli/dl/proc/2011-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2011/0102(NLE) - Air Transport Agreement and Ancillary\nAgreement on the",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2026-01-19-526673_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2026-01-20-526848",
+      "date": "2026-01-20",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2246(BUI) - 20-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2246",
+      "refers_to": [
+        "eli/dl/proc/2025-2246"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2246(BUI) - Guidelines for the 2027 Budget - Section I",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2026-01-20-526848_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2026-02-06-532008",
+      "date": "2026-02-06",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Member participating in interinstitutional negotiations - - 06-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: EP delegation to the Conciliation Committee on Air Passenger\nRights 2013/0072(COD)\nConflict of interest\nI am not aware of having a c",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2026-02-06-532008_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2026-03-16-541528",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0421(COD) - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0421",
+      "refers_to": [
+        "eli/dl/proc/2025-0421"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0421(COD) - Clean corporate vehicles\nConflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2026-03-16-541528_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2026-03-26-544940",
+      "date": "2026-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0142(NLE) - 26-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0142",
+      "refers_to": [
+        "eli/dl/proc/2023-0142"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023/0142(NLE) - Protocol amending the Euro-Mediterranean\nAviation Agre",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2026-03-26-544940_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256965-2026-04-08-547670",
+      "date": "2026-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Kai TEGETHOFF - Member participating in an official delegation - Committee on the Environment, Climate and Food Safety - - 08-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname TEGETHOFF\nFirst name Kai\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nMission or delegation: ENVI ad-hoc mission to the First Conference on Tra",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256965-2026-04-08-547670_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 44,
+    "conflict_declaration_count": 40
+  },
+  "voting": {
+    "rcv_participated": 4434,
+    "rebel_votes": 125,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0282
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256965",
+    "parltrack": "https://parltrack.eu/meps/256965"
+  }
+}

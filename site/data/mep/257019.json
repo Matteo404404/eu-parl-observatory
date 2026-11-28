@@ -1,0 +1,181 @@
+{
+  "id": "257019",
+  "name": "Alvise PÉREZ",
+  "country": "SP",
+  "political_group": "NI",
+  "national_party": "SALF",
+  "status": "published",
+  "initials": "AP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257019",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257019/ALVISE_PEREZ/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 0 meeting(s), 5 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €142.000–156.200/yr (WMM)",
+    "Receives €6.000/yr — Meta Platform Ireland",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "5 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Meta Platform Ireland",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 6000,
+      "currency": "EUR",
+      "income_band_eur": "6000",
+      "date": null,
+      "plain_label": "Subscription of social media activity (Instagram) - Meta Platform Ireland — €6,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257019",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Patreon, Inc.",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 30000,
+      "currency": "EUR",
+      "income_band_eur": "30000",
+      "date": null,
+      "plain_label": "Subscription of social media activity (including X and Youtube) - Patreon, Inc. — €30,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257019",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "microdonations from individuals who support my social movement",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Influencer - microdonations from individuals who support my social movement — —",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257019",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Spanish companies in th…",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 106000,
+      "currency": "EUR",
+      "income_band_eur": "106000",
+      "date": null,
+      "plain_label": "Freelance consulting in social media and communication - Spanish companies in th… — €106,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257019",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Subscription of social media activity (Instagram) - Meta Platform Ireland",
+      "income_eur": 6000,
+      "flow": "receives"
+    },
+    {
+      "role": "Subscription of social media activity (including X and Youtube) - Patreon, Inc.",
+      "income_eur": 30000,
+      "flow": "receives"
+    },
+    {
+      "role": "Influencer - microdonations from individuals who support my social movement",
+      "income_eur": null,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Freelance consulting in social media and communication - Spanish companies in th…",
+      "income_eur": 106000,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [
+    {
+      "line": "3. Influencer - microdonations from individuals who support my Exact generated Yearly",
+      "amount_eur": null
+    },
+    {
+      "line": "My previous and current activity as Influencer, declared in sections A and B, includes only microdonations of individuals who support",
+      "amount_eur": null
+    },
+    {
+      "line": "Madrid. I do not receive any direct payments from sponsors or any companies for my former and current Influencer activities, nor from",
+      "amount_eur": null
+    },
+    {
+      "line": "3. Influencer - microdonations from individuals who support my Exact generated Yearly",
+      "amount_eur": null
+    },
+    {
+      "line": "My previous and current activity as Influencer, declared in sections A and B, includes only microdonations of individuals who support",
+      "amount_eur": null
+    },
+    {
+      "line": "Madrid. I do not receive any direct payments from sponsors or any companies for my former and current Influencer activities, nor from",
+      "amount_eur": null
+    }
+  ],
+  "committees": [
+    "PETI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 142000,
+    "declared_outside_income_eur_max": 156200,
+    "financial_pdf_count": 5,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q121434583",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257019",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257019",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 5,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 2920,
+    "rebel_votes": 1508,
+    "group_code": "NI",
+    "rebel_rate": 0.5164
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257019",
+    "parltrack": "https://parltrack.eu/meps/257019"
+  }
+}

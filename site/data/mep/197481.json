@@ -1,0 +1,65 @@
+{
+  "id": "197481",
+  "name": "Maximilian KRAH",
+  "country": "",
+  "political_group": "NI",
+  "national_party": "AfD",
+  "status": "published",
+  "initials": "MK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197481",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197481/MAXIMILIAN_KRAH/declarations",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 2 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "2 financial declaration PDF(s) on EP profile",
+    "Mandate ended 2025-03-24 (EP API)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [],
+  "mandate_active": false,
+  "mandate_ended": "2025-03-24",
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": null,
+    "declared_outside_income_eur_max": null,
+    "financial_pdf_count": 2,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": null,
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197481",
+      "publisher": "European Parliament"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": false,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 2,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 16462,
+    "rebel_votes": 4935,
+    "group_code": "NI",
+    "rebel_rate": 0.2998
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197481",
+    "parltrack": "https://parltrack.eu/meps/197481"
+  }
+}

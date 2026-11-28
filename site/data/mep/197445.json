@@ -1,0 +1,272 @@
+{
+  "id": "197445",
+  "name": "Moritz KÖRNER",
+  "country": "DE",
+  "political_group": "Renew",
+  "national_party": "FDP",
+  "status": "published",
+  "initials": "MK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197445",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197445/MORITZ_KORNER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 14 financial PDF(s), 10 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €2.000–2.200/yr (WMM)",
+    "Receives €2.000/yr — Member in the Future Council of Verbandes der Sparda-Banken ",
+    "14 financial declaration PDF(s) on EP profile",
+    "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "General Secretary of FDP NRW",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "General Secretary of FDP NRW — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197445",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member in the Future Council of Verbandes der Sparda-Banken e.V.",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 2000,
+      "currency": "EUR",
+      "income_band_eur": "2000",
+      "date": null,
+      "plain_label": "Member in the Future Council of Verbandes der Sparda-Banken e.V. — €2,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197445",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "General Secretary of FDP NRW",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member in the Future Council of Verbandes der Sparda-Banken e.V.",
+      "income_eur": 2000,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "BUDG"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 2000,
+    "declared_outside_income_eur_max": 2200,
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 10
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q30010698",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197445",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197445",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 10,
+  "conflict_pdf_count": 10,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197445-2024-09-24-399529",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Recommendation authorising the negotiations for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2024-09-24-399529_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2024-10-17-407799",
+      "date": "2024-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 17-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: LIBE own-initiative Report on",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2024-10-17-407799_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2024-12-04-420635",
+      "date": "2024-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Shadow rapporteur for report - Committee on Budgets - 04-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: Macro-financial assistance to the Arab Republic of Egypt\nInteressenkonflikt\nMi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2024-12-04-420635_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2025-07-22-483991",
+      "date": "2025-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Member participating in an official delegation - Committee on Budgets - 22-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nDienstreise oder Delegation: Reise des BUDG-Ausschusses nach Washington im Juli 2025\nInte",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2025-07-22-483991_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2025-09-19-493267",
+      "date": "2025-09-19",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Shadow rapporteur for report - Committee on Budgets - 2025/2061(INI) - 19-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2061",
+      "refers_to": [
+        "eli/dl/proc/2025-2061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2025/2061(INI) - Umsetzung der Konditionalitätsregelung\nInteressenkonflikt\nMir",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2025-09-19-493267_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2025-10-22-501355",
+      "date": "2025-10-22",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Member participating in an official delegation - Delegation for relations with Israel - 22-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: D-IL - Delegation für die Beziehungen zu Israel\nParlamentarisches Verfahren: 47th EU-Israel Inter-Parliamentary Mee",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2025-10-22-501355_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2025-11-03-503142",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Member participating in interinstitutional negotiations - Committee on Budgets - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an interinstitutionellen Verhandlungen\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: Gesamthaushaltsplan der Europäischen Union für das Ha",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2025-11-03-503142_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2025-12-10-516289",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Shadow rapporteur for opinion - Committee on Budgets - 2025/2239(INI) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2239",
+      "refers_to": [
+        "eli/dl/proc/2025-2239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2025/2239(INI) - Bericht der Kommission über die Rechtsstaatlichkei",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2025-12-10-516289_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2026-01-14-524969",
+      "date": "2026-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Shadow rapporteur for report - Committee on Budgets - 2025/2246(BUI) - 14-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2246",
+      "refers_to": [
+        "eli/dl/proc/2025-2246"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2025/2246(BUI) - Leitlinien für den Haushaltsplan 2027 – Einzelplan III\nIntere",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2026-01-14-524969_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197445-2026-01-21-527052",
+      "date": "2026-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Moritz KÖRNER - Shadow rapporteur for opinion - Committee on Budgets - 2025/0255(COD) - 21-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0255",
+      "refers_to": [
+        "eli/dl/proc/2025-0255"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname KÖRNER\nVorname Moritz\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: BUDG - Haushaltsausschuss\nParlamentarisches Verfahren: 2025/0255(COD) - Einrichtung des Programms „Justiz“ für den\nZeitrau",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197445-2026-01-21-527052_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 10
+  },
+  "voting": {
+    "rcv_participated": 23351,
+    "rebel_votes": 2630,
+    "group_code": "RENEW",
+    "rebel_rate": 0.1126
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197445",
+    "parltrack": "https://parltrack.eu/meps/197445"
+  }
+}

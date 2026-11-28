@@ -1,0 +1,466 @@
+{
+  "id": "256884",
+  "name": "Kris VAN DIJCK",
+  "country": "BE",
+  "political_group": "ECR",
+  "national_party": "N-VA",
+  "status": "published",
+  "initials": "KV",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256884",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256884/KRIS_VAN_DIJCK/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €39.984–43.982/yr (WMM)",
+    "Receives €39.984/yr — Dessel",
+    "20 financial declaration PDF(s) on EP profile",
+    "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Dessel",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 39984,
+      "currency": "EUR",
+      "income_band_eur": "39984",
+      "date": null,
+      "plain_label": "Mayor - Dessel — €39,984/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256884",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "vzw STORA chairman of board",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "vzw STORA chairman of board — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256884",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "vzw RLKGN vice-chairman of board",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "vzw RLKGN vice-chairman of board — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256884",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "vzw N-VA member of board of directors",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "vzw N-VA member of board of directors — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256884",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "vzw Vormingsinstituut L. Dosfel member of board of directors",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "vzw Vormingsinstituut L. Dosfel member of board of directors — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256884",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "vzw Vereniging Vlaamse Mandatarissen member of board of directors",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "vzw Vereniging Vlaamse Mandatarissen member of board of directors — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256884",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "vzw VPRTI member of board of directors",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "vzw VPRTI member of board of directors — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256884",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Mayor - Dessel",
+      "income_eur": 39984,
+      "flow": "receives"
+    },
+    {
+      "role": "vzw STORA chairman of board",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "vzw RLKGN vice-chairman of board",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "vzw N-VA member of board of directors",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "vzw Vormingsinstituut L. Dosfel member of board of directors",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "vzw Vereniging Vlaamse Mandatarissen member of board of directors",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "vzw VPRTI member of board of directors",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "TRAN",
+    "INTA",
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 39984,
+    "declared_outside_income_eur_max": 43982,
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q2012761",
+    "citizenship": [
+      "be"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256884",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256884",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 17,
+  "conflict_pdf_count": 17,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256884-2024-09-24-399570",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for report - Committee on Transport and Tourism - 2024/0011(COD) - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0011",
+      "refers_to": [
+        "eli/dl/proc/2024-0011"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2024/0011(COD) - Ordinary legislative procedure - amending\nDirective 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2024-09-24-399570_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2024-09-24-399647",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Parliamentary delegation vice-chair - Delegation for relations with Australia and New Zealand - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DANZ - Delegation for relations with Australia and New\nZealand\nConflict of interest\nI am not aware of having a conflict of interest in relation to my",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2024-09-24-399647_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2024-09-24-399650",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for report - Committee on Transport and Tourism - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Amending Directive 2005/44/EC on harmonised river information\nservices",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2024-09-24-399650_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2024-11-21-416914",
+      "date": "2024-11-21",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 21-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: A revamped long-term budget for the Union in a cha",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2024-11-21-416914_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2024-12-16-424879",
+      "date": "2024-12-16",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for report - Committee on International Trade - 2024/0052(NLE) - 16-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0052",
+      "refers_to": [
+        "eli/dl/proc/2024-0052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: • Agreement between the EU, Iceland, Liechtenstein and Norway\non an EEA ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2024-12-16-424879_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2024-12-16-424880",
+      "date": "2024-12-16",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for report - Committee on International Trade - 2023/0341(NLE) - 16-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0341",
+      "refers_to": [
+        "eli/dl/proc/2023-0341"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: • Agreement in the form of an Exchange of Letters between the\nEU and Nor",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2024-12-16-424880_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2025-01-29-434152",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Member participating in an official delegation - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: INTA delegation to Indonesia, which will take place between 13 and 17 April\n2025. According to Article 3(5) of Annex I of the EP Rules of Procedure, al",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2025-01-29-434152_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2025-06-05-470304",
+      "date": "2025-06-05",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Member participating in an official delegation - Committee on International Trade - 05-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nMission or delegation: Mission to Ghent, Belgium, 26 June 2025\nConflict of interest\nI am not ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2025-06-05-470304_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2025-07-08-479742",
+      "date": "2025-07-08",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Rapporteur - Committee on International Trade - 2025/0108(COD) - 08-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0108",
+      "refers_to": [
+        "eli/dl/proc/2025-0108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0108(COD) - Amending Regulation (EU) 2024/823 of 28\nFebruary 2024 on excep",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2025-07-08-479742_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2025-11-03-503293",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0726(COD) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0726",
+      "refers_to": [
+        "eli/dl/proc/2025-0726"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0726(COD) - Addressing the negative trade-rel",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2025-11-03-503293_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2025-11-11-506659",
+      "date": "2025-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for opinion - Committee on International Trade - 11-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0162R(NLE) - Interim report in view of the consent proc",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2025-11-11-506659_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2026-02-05-531779",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Member participating in an official delegation - - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nparliamentary procedure or negotiations: EP delegation to the Conciliation Committee on Air Passenger\nRights 2013/0072(COD)\nConflict of interest\nI am not aware of having a conflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-02-05-531779_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2026-03-05-539703",
+      "date": "2026-03-05",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0265(CNS) - 05-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0265",
+      "refers_to": [
+        "eli/dl/proc/2025-0265"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0265(CNS) - Establishing the Instrument for Nuclear Safet",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-03-05-539703_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2026-03-26-544913",
+      "date": "2026-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Member participating in an official delegation - Committee on International Trade - - 26-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nMission or delegation: Mission to Pretoria, Johannesburg and Cape Town, South Africa, 25-27 M",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-03-26-544913_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2026-04-14-549641",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for report - Committee on International Trade - 2025/0260(COD) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0260",
+      "refers_to": [
+        "eli/dl/proc/2025-0260"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0260(COD) - Non-application of customs duties on imports of\ncertain",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-04-14-549641_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2026-04-14-549644",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for report - Committee on International Trade - 2025/0261(COD) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0261",
+      "refers_to": [
+        "eli/dl/proc/2025-0261"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0261(COD) - Adjustment of customs duties on the import\nof certain g",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-04-14-549644_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256884-2026-04-14-549726",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Kris VAN DIJCK - Shadow rapporteur for opinion - Committee on International Trade - 2025/0162(NLE) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0162",
+      "refers_to": [
+        "eli/dl/proc/2025-0162"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VAN DIJCK\nFirst name Kris\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0162(NLE) - Conclusion of a broad package of agreements",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256884-2026-04-14-549726_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "voting": {
+    "rcv_participated": 4508,
+    "rebel_votes": 1487,
+    "group_code": "ECR",
+    "rebel_rate": 0.3299
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256884",
+    "parltrack": "https://parltrack.eu/meps/256884"
+  }
+}

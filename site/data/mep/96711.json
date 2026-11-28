@@ -1,0 +1,503 @@
+{
+  "id": "96711",
+  "name": "Pascal CANFIN",
+  "country": "FR",
+  "political_group": "Renew",
+  "national_party": "Ren",
+  "status": "published",
+  "initials": "PC",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96711",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96711/PASCAL_CANFIN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 28 financial PDF(s), 25 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "28 financial declaration PDF(s) on EP profile",
+    "25 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Institut National du Service Public",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Institut National du Service Public — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96711",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Parti Renaissance",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Secretary General - Parti Renaissance — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96711",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Institut National du Service Public",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Deputy Secretary General - Parti Renaissance",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "INTA",
+    "ENVI",
+    "ECON",
+    "FISC",
+    "JURI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 28,
+    "conflict_declaration_count": 25
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q929393",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96711",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96711",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 25,
+  "conflict_pdf_count": 25,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96711-2024-09-06-395553",
+      "date": "2024-09-06",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2024/0176(BUD) - 06-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0176",
+      "refers_to": [
+        "eli/dl/proc/2024-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: I am shadow rapporteur for Renew o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2024-09-06-395553_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2024-11-27-418429",
+      "date": "2024-11-27",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Rapporteur - Committee on the Environment, Climate and Food Safety - 27-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: EU Deforestation Regulation - Renew shadow rapporteur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2024-11-27-418429_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2024-12-11-423183",
+      "date": "2024-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 11-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Circularity Requirements for vehicle design an",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2024-12-11-423183_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-02-13-439791",
+      "date": "2025-02-13",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2024/2085(INI) - 13-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2085",
+      "refers_to": [
+        "eli/dl/proc/2024-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2024/2085(INI) - Implementation report o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-02-13-439791_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-03-27-451337",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0039(COD) - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0039",
+      "refers_to": [
+        "eli/dl/proc/2025-0039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0039(COD) - Amending Regulation (EU) 2023/956 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-03-27-451337_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-03-28-451509",
+      "date": "2025-03-28",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/2647(RSP) - 28-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2647",
+      "refers_to": [
+        "eli/dl/proc/2025-2647"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/2647(RSP) - Objection pursuant to Rule 115(2) a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-03-28-451509_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-04-01-452518",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0045(COD) - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 2013/34/\nEU, (EU) 2022/2464 an",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-04-01-452518_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-04-01-452669",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0045(COD) - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-04-01-452669_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-04-25-452649",
+      "date": "2025-04-25",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0045(COD) - 25-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-04-25-452649_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-04-03-453231",
+      "date": "2025-04-03",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Member participating in an official delegation - Committee on Economic and Monetary Affairs - 03-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nMission or delegation: ECON Committee mission to Paris, 14-16 April 2025\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-04-03-453231_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-04-25-453234",
+      "date": "2025-04-25",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Member participating in an official delegation - Committee on Economic and Monetary Affairs - 25-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nMission or delegation: ECON Committee mission to Paris, 14-16 April 2025\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-04-25-453234_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-04-29-459500",
+      "date": "2025-04-29",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on Legal Affairs - 2025/2079(INL) - 29-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2079",
+      "refers_to": [
+        "eli/dl/proc/2025-2079"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/2079(INL) - The 28th Regime: a new legal framework for\ninnovative companie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-04-29-459500_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-04-30-459776",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2023/0226(COD) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0226",
+      "refers_to": [
+        "eli/dl/proc/2023-0226"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2023/0226(COD) - Plants obtained by certain new geno",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-04-30-459776_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-05-20-464330",
+      "date": "2025-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0084(COD) - 20-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0084(COD) - Amending Regulations (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-05-20-464330_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-06-10-471099",
+      "date": "2025-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/2052(INI) - 10-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2052",
+      "refers_to": [
+        "eli/dl/proc/2025-2052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/2052(INI) - The future of agricultu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-06-10-471099_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-11-18-508652",
+      "date": "2025-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/2145(DEC) - 18-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2145",
+      "refers_to": [
+        "eli/dl/proc/2025-2145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/2145(DEC) - Discharge 2024: General",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-11-18-508652_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-11-18-508654",
+      "date": "2025-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/2156(DEC) - 18-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/2156(DEC) - Discharge 2024: General",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-11-18-508654_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2025-12-03-512252",
+      "date": "2025-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0329(COD) - 03-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0329",
+      "refers_to": [
+        "eli/dl/proc/2025-0329"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0329(COD) - Amending Regulation (EU) 2023/1115 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2025-12-03-512252_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2026-02-06-529552",
+      "date": "2026-02-06",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0349(COD) - 06-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0349",
+      "refers_to": [
+        "eli/dl/proc/2025-0349"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0349(COD) - Empowering France to accede to the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2026-02-06-529552_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2026-03-06-538621",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0418(COD) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0418",
+      "refers_to": [
+        "eli/dl/proc/2025-0418"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0418(COD) - Establishing the Temporary Decarbonisation",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2026-03-06-538621_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2026-03-11-540313",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0419(COD) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0419",
+      "refers_to": [
+        "eli/dl/proc/2025-0419"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0419(COD) - Amending Regulation (EU) 2023/956 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2026-03-11-540313_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2026-03-25-544636",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0419(COD) - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0419",
+      "refers_to": [
+        "eli/dl/proc/2025-0419"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0419(COD) - Amending Regulation (EU) 2023/956 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2026-03-25-544636_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2026-04-14-549519",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on International Trade - 2025/2112(INI) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2112",
+      "refers_to": [
+        "eli/dl/proc/2025-2112"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/2112(INI) - Opportunities and challenges presented by a\ncomprehensiv",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2026-04-14-549519_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2026-04-14-549523",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on International Trade - 2025/0193(NLE) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0193",
+      "refers_to": [
+        "eli/dl/proc/2025-0193"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0193(NLE) - Union Approval of the amendment to Article 36\nof the 201",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2026-04-14-549523_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96711-2026-04-28-553217",
+      "date": "2026-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Pascal CANFIN - Shadow rapporteur for report - Committee on Legal Affairs - 2026/0074(COD) - 28-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0074",
+      "refers_to": [
+        "eli/dl/proc/2026-0074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CANFIN\nFirst name Pascal\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2026/0074(COD) - The 28th regime corporate legal framework –\n'EU Inc.'\nConflict",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96711-2026-04-28-553217_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 28,
+    "conflict_declaration_count": 25
+  },
+  "voting": {
+    "rcv_participated": 22952,
+    "rebel_votes": 1268,
+    "group_code": "RENEW",
+    "rebel_rate": 0.0552
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96711",
+    "parltrack": "https://parltrack.eu/meps/96711"
+  }
+}

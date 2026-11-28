@@ -1,0 +1,374 @@
+{
+  "id": "197845",
+  "name": "Tsvetelina PENKOVA",
+  "country": "BU",
+  "political_group": "S&D",
+  "national_party": "BSP",
+  "status": "published",
+  "initials": "TP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197845",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197845/TSVETELINA_PENKOVA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 21 financial PDF(s), 13 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "21 financial declaration PDF(s) on EP profile",
+    "13 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "European Forum for Manufacturing (Board Member)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "European Forum for Manufacturing (Board Member) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197845",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "European Energy Forum (President)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "European Energy Forum (President) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197845",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chair for the Bulgarian branch",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Union of the European Federalists (Bulgaria) - Chair for the Bulgarian branch — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197845",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Bulgarian Socialist Party (Member of National Council)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Bulgarian Socialist Party (Member of National Council) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197845",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Steering Committee of the European Parliamentary Financial Service",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Steering Committee of the European Parliamentary Financial Service… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197845",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "European Forum for Manufacturing (Board Member)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "European Energy Forum (President)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Union of the European Federalists (Bulgaria) - Chair for the Bulgarian branch",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Bulgarian Socialist Party (Member of National Council)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Steering Committee of the European Parliamentary Financial Service…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "D-ME",
+    "REGI",
+    "D-UK",
+    "IMCO",
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 21,
+    "conflict_declaration_count": 13
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q64226233",
+    "citizenship": [
+      "bg"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197845",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197845",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 13,
+  "conflict_pdf_count": 13,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197845-2024-07-22-387718",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Parliamentary committee vice-chair - Committee on Industry, Research and Energy - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsib",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2024-07-22-387718_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2024-09-13-396995",
+      "date": "2024-09-13",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 13-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Proposal for a Regulation of the European Pa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2024-09-13-396995_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2024-11-11-414097",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Member participating in an official delegation - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: Official Delegation of the European Parliament to the UNFCCC COP29 meeting\nin Baku, Azerbaijan (18-22 November 2024)\nConflict of interest\nI am not ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2024-11-11-414097_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2025-01-14-430249",
+      "date": "2025-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Parliamentary delegation vice-chair - Delegation to the EU-Montenegro Stabilisation and Association Parliamentary Committee - 14-01-2025",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: D-ME - Delegation to the EU-Montenegro Stabilisation and\nAssociation Parliamentary Committee\nConflict of interest\nI am not aware of having a conf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2025-01-14-430249_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2025-04-01-452660",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Member participating in an official delegation - Committee on Industry, Research and Energy - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nMission or delegation: Mission to Germany (Munich), 14-16 April 2025\nConflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2025-04-01-452660_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2025-04-01-452734",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/2072(INI) - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2072",
+      "refers_to": [
+        "eli/dl/proc/2025-2072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/2072(INI) - Access to finance for SMEs and scale-ups\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2025-04-01-452734_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2025-06-10-471049",
+      "date": "2025-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0158(NLE) - 10-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0158",
+      "refers_to": [
+        "eli/dl/proc/2025-0158"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0158(NLE) - Bulgaria's adoption of the euro on 1 Janu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2025-06-10-471049_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2025-07-03-478712",
+      "date": "2025-07-03",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Member participating in an official delegation - Committee on Regional Development - 03-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Sweden, 26-28 May 2025\nConflict of interest\nI am ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2025-07-03-478712_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2026-01-12-523544",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0265(CNS) - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0265",
+      "refers_to": [
+        "eli/dl/proc/2025-0265"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0265(CNS) - Establishing the Instrument for Nuclear S",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-01-12-523544_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2026-01-12-523548",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0594(NLE) - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0594",
+      "refers_to": [
+        "eli/dl/proc/2025-0594"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0594(NLE) - Research and training programme of the\nEu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-01-12-523548_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2026-01-27-528360",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Shadow rapporteur for opinion - Committee on Regional Development - 2025/0543(COD) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 2025/0543(COD) - Establishing Horizon Europe, the Frame",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-01-27-528360_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2026-01-27-528363",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0590(COD) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0590(COD) - Establishing the Single Marke",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-01-27-528363_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197845-2026-02-10-533200",
+      "date": "2026-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Tsvetelina PENKOVA - Rapporteur - Committee on Industry, Research and Energy - 2025/0399(COD) - 10-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0399",
+      "refers_to": [
+        "eli/dl/proc/2025-0399"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PENKOVA\nFirst name Tsvetelina\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0399(COD) - Guidelines for trans-European energy\ninfrastruct",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197845-2026-02-10-533200_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 21,
+    "conflict_declaration_count": 13
+  },
+  "voting": {
+    "rcv_participated": 20263,
+    "rebel_votes": 793,
+    "group_code": "SD",
+    "rebel_rate": 0.0391
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197845",
+    "parltrack": "https://parltrack.eu/meps/197845"
+  }
+}

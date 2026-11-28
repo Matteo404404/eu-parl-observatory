@@ -1,0 +1,388 @@
+{
+  "id": "257012",
+  "name": "Estrella GALÁN",
+  "country": "SP",
+  "political_group": "The Left",
+  "national_party": "SMR",
+  "status": "published",
+  "initials": "EG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257012",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257012/ESTRELLA_GALAN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 22 financial PDF(s), 19 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "22 financial declaration PDF(s) on EP profile",
+    "19 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Board Member of Fundación Alternativas",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board Member of Fundación Alternativas — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257012",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Board Member of Fundación Alternativas",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 19
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": {
+    "id": "Q126339534",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257012",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257012",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 19,
+  "conflict_pdf_count": 19,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257012-2024-07-22-387715",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Parliamentary committee vice-chair - Committee on Civil Liberties, Justice and Home Affairs - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nVicepresidenta de comisión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nConflicto de intereses",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2024-07-22-387715_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2024-09-16-397295",
+      "date": "2024-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2023/0371(COD) - 16-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0371",
+      "refers_to": [
+        "eli/dl/proc/2023-0371"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativa\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento parlamentari",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2024-09-16-397295_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2024-09-30-402320",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativa\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento parlamentari",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2024-09-30-402320_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2024-10-03-403363",
+      "date": "2024-10-03",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Employment and Social Affairs - 03-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativa\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: EMPL - Comisión de Empleo y Asuntos Sociales\nel procedimiento parlamentario: Fututure of the Europe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2024-10-03-403363_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2024-12-09-422582",
+      "date": "2024-12-09",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 09-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativa\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento parlamentari",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2024-12-09-422582_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-03-05-444924",
+      "date": "2025-03-05",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Rapporteur for the opinion - Committee on Employment and Social Affairs - 2024/2120(INI) - 05-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2024/2120",
+      "refers_to": [
+        "eli/dl/proc/2024-2120"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: EMPL - Comisión de Empleo y Asuntos Sociales\nel procedimiento parlamentario: 2024/2120(INI) - Papel ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-03-05-444924_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-03-21-449882",
+      "date": "2025-03-21",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/2039(INI) - 21-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2039",
+      "refers_to": [
+        "eli/dl/proc/2025-2039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: EMPL - Comisión de Empleo y Asuntos Sociales\nel procedimiento parlamentario: 2025/2039(INI) - Ava",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-03-21-449882_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-05-05-460342",
+      "date": "2025-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0059(COD) - 05-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0059",
+      "refers_to": [
+        "eli/dl/proc/2025-0059"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento parlamenta",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-05-05-460342_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-05-22-465200",
+      "date": "2025-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/2060(INI) - 22-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2060",
+      "refers_to": [
+        "eli/dl/proc/2025-2060"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-05-22-465200_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-05-26-466206",
+      "date": "2025-05-26",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/2081(INI) - 26-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2081",
+      "refers_to": [
+        "eli/dl/proc/2025-2081"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-05-26-466206_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-06-02-468183",
+      "date": "2025-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/0085(COD) - 02-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0085",
+      "refers_to": [
+        "eli/dl/proc/2025-0085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: EMPL - Comisión de Empleo y Asuntos Sociales\nel procedimiento parlamentario: 2025/0085(COD) - Mod",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-06-02-468183_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-09-05-489966",
+      "date": "2025-09-05",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Member participating in an official delegation - Committee on Employment and Social Affairs - 05-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: EMPL - Comisión de Empleo y Asuntos Sociales\nMisión o delegación: Delegación de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-09-05-489966_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-09-19-493272",
+      "date": "2025-09-19",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 19-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nel procedimi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-09-19-493272_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-10-01-496206",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0305(NLE) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0305",
+      "refers_to": [
+        "eli/dl/proc/2024-0305"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento parlamenta",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-10-01-496206_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-10-01-496432",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/2039(INI) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2039",
+      "refers_to": [
+        "eli/dl/proc/2025-2039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: EMPL - Comisión de Empleo y Asuntos Sociales\nel procedimiento parlamentario: 2025/2039(INI) - Ava",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-10-01-496432_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-11-14-507408",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0136(NLE) - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0136",
+      "refers_to": [
+        "eli/dl/proc/2025-0136"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento parlamenta",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-11-14-507408_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2025-12-09-515995",
+      "date": "2025-12-09",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/0239(COD) - 09-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0239",
+      "refers_to": [
+        "eli/dl/proc/2025-0239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: EMPL - Comisión de Empleo y Asuntos Sociales\nel procedimiento parlamentario: 2025/0239(COD) - Cre",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2025-12-09-515995_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2026-01-30-529497",
+      "date": "2026-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Rapporteur for the opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/0227(COD) - 30-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento parlamentario",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2026-01-30-529497_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257012-2026-02-09-532200",
+      "date": "2026-02-09",
+      "title": "Declaration on awareness of conflicts of interest - Estrella GALÁN - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0540(COD) - 09-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0540",
+      "refers_to": [
+        "eli/dl/proc/2025-0540"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GALÁN\nNombre de pila Estrella\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: LIBE - Comisión de Libertades Civiles, Justicia y\nAsuntos de Interior\nel procedimiento parlamenta",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257012-2026-02-09-532200_es.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 19
+  },
+  "voting": {
+    "rcv_participated": 4329,
+    "rebel_votes": 182,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.042
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257012",
+    "parltrack": "https://parltrack.eu/meps/257012"
+  }
+}

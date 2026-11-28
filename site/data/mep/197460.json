@@ -1,0 +1,486 @@
+{
+  "id": "197460",
+  "name": "Sergey LAGODINSKY",
+  "country": "DE",
+  "political_group": "Verts/ALE",
+  "national_party": "GRÜNE.",
+  "status": "published",
+  "initials": "SL",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197460",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197460/SERGEY_LAGODINSKY/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 26 financial PDF(s), 21 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "26 financial declaration PDF(s) on EP profile",
+    "21 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Fellow, Global Public Policy Institute",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Fellow, Global Public Policy Institute — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197460",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the European Council on Foreign Relations (ECFR)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the European Council on Foreign Relations (ECFR) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197460",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board Member, European Alliance of Holocaust Survivors (EAHS)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board Member, European Alliance of Holocaust Survivors (EAHS) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197460",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member, Foundation Board Amadeu Antonio Stiftung",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member, Foundation Board Amadeu Antonio Stiftung — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197460",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Vice-Chair, Working Group Against Antisemitism (WGAS) European Parliament",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Vice-Chair, Working Group Against Antisemitism (WGAS) European Parliament — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197460",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Fellow, Global Public Policy Institute",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the European Council on Foreign Relations (ECFR)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board Member, European Alliance of Holocaust Survivors (EAHS)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member, Foundation Board Amadeu Antonio Stiftung",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Vice-Chair, Working Group Against Antisemitism (WGAS) European Parliament",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "JURI",
+    "AFET",
+    "D-TR"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 26,
+    "conflict_declaration_count": 21
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q2272984",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197460",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197460",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 21,
+  "conflict_pdf_count": 21,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197460-2024-09-23-399101",
+      "date": "2024-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Parliamentary delegation chair - Delegation to the Euronest Parliamentary Assembly - 23-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVorsitzender der Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: DEPA - Delegation in der Parlamentarischen Versammlung\nEuronest\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2024-09-23-399101_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2024-11-12-414362",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Rapporteur - Committee on Legal Affairs - 2023/0315(COD) - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2023/0315",
+      "refers_to": [
+        "eli/dl/proc/2023-0315"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: JURI/10/011624 - 2023/0315(COD)\nInteressenkonflikt\nMir ist kein Interessenkonflikt im",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2024-11-12-414362_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2024-11-28-418634",
+      "date": "2024-11-28",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Legal Affairs - 28-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LAGODINSKY\nFirst name Sergey\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: AI liability\nConflict of interest\nI am not aware of having a conflict of in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2024-11-28-418634_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2024-12-02-419993",
+      "date": "2024-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Foreign Affairs - 02-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nParlamentarisches Verfahren: Shadow Rapporteur Russia, US, Armenia, Azerbaijan an",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2024-12-02-419993_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-03-17-448699",
+      "date": "2025-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for opinion - Committee on Legal Affairs - 2023/0463(COD) - 17-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2023/0463",
+      "refers_to": [
+        "eli/dl/proc/2023-0463"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LAGODINSKY\nFirst name Sergey\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2023/0463(COD) - Establishing harmonised requirements in the\nin",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-03-17-448699_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-03-19-449198",
+      "date": "2025-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for opinion - Committee on Foreign Affairs - 2024/0061(COD) - 19-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0061",
+      "refers_to": [
+        "eli/dl/proc/2024-0061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LAGODINSKY\nFirst name Sergey\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2024/0061(COD) - European Defence Industry Programme and a\nfr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-03-19-449198_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-06-03-459606",
+      "date": "2025-06-03",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2084(INI) - 03-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2084",
+      "refers_to": [
+        "eli/dl/proc/2025-2084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LAGODINSKY\nFirst name Sergey\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2084(INI) - EU-US political relations\nConflict of interest\nI am not ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-06-03-459606_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-06-04-469677",
+      "date": "2025-06-04",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0103(COD) - 04-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0103",
+      "refers_to": [
+        "eli/dl/proc/2025-0103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LAGODINSKY\nFirst name Sergey\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0103(COD) - Amending Regulations (EU) 2021/694, (EU)\n2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-06-04-469677_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-07-11-480421",
+      "date": "2025-07-11",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Legal Affairs - 11-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LAGODINSKY\nFirst name Sergey\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: Standing Rapporteur - Legal Basis (JURI)\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-07-11-480421_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-09-25-494978",
+      "date": "2025-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0335(COD) - 25-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0335",
+      "refers_to": [
+        "eli/dl/proc/2025-0335"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ITRE - Ausschuss für Industrie, Forschung und Energie\nParlamentarisches Verfahren: 2025/0335(COD) - Sicherheit, Resilienz und Nac",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-09-25-494978_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-10-07-497854",
+      "date": "2025-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Member participating in an official delegation - Delegation to the Euronest Parliamentary Assembly - 07-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: DEPA - Delegation in der Parlamentarischen Versammlung\nEuronest\nParlamentarisches Verfahren: Parliamentary Asse",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-10-07-497854_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-11-03-503426",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0229(NLE) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0229",
+      "refers_to": [
+        "eli/dl/proc/2025-0229"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ITRE - Ausschuss für Industrie, Forschung und Energie\nParlamentarisches Verfahren: 2025/0229(NLE) - Änderung der Verordnung (EU) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-11-03-503426_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-11-18-508690",
+      "date": "2025-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2164(INI) - 18-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2164",
+      "refers_to": [
+        "eli/dl/proc/2025-2164"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nParlamentarisches Verfahren: 2025/2164(INI) - Umsetzung der Gemeinsamen Außen- un",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-11-18-508690_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2025-12-08-515704",
+      "date": "2025-12-08",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Rapporteur for the opinion - Committee on Legal Affairs - 2025/0359(COD) - 08-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0359",
+      "refers_to": [
+        "eli/dl/proc/2025-0359"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/0359(COD) - Amending Regulations (EU) 2024/1689 and (EU)\n2018/1139 as",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2025-12-08-515704_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2026-01-16-523693",
+      "date": "2026-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Member participating in an official delegation - Committee on Industry, Research and Energy - - 16-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ITRE - Ausschuss für Industrie, Forschung und Energie\nDienstreise oder Delegation: Reise einer Delegation vom 3",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2026-01-16-523693_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2026-02-02-528991",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for opinion - Committee on Legal Affairs - 2025/0358(COD) - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0358",
+      "refers_to": [
+        "eli/dl/proc/2025-0358"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/0358(COD) - Einrichtung europäischer Unternehmensbrieftaschen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2026-02-02-528991_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2026-03-03-538934",
+      "date": "2026-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Member participating in an official delegation - Committee on Legal Affairs - - 03-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nDienstreise oder Delegation: Reise einer Delegation nach Washington D.C. und Boston (USA",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2026-03-03-538934_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2026-04-15-550021",
+      "date": "2026-04-15",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Member participating in an official delegation - Committee on Legal Affairs - - 15-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nDienstreise oder Delegation: Reise einer Delegation nach Washington D.C. und Boston (USA",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2026-04-15-550021_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2026-04-17-550346",
+      "date": "2026-04-17",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Member participating in an official delegation - Delegation to the Euronest Parliamentary Assembly - - 17-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: DEPA - Delegation in der Parlamentarischen Versammlung\nEuronest\nParlamentarisches Verfahren: Parliamtary Assemb",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2026-04-17-550346_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2026-05-05-555330",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2026/0078(COD) - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0078",
+      "refers_to": [
+        "eli/dl/proc/2026-0078"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ITRE - Ausschuss für Industrie, Forschung und Energie\nParlamentarisches Verfahren: 2026/0078(COD) - Einrichtung des Programms für",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2026-05-05-555330_de.pdf"
+    },
+    {
+      "doc_id": "DCI-197460-2026-05-11-556799",
+      "date": "2026-05-11",
+      "title": "Declaration on awareness of conflicts of interest - Sergey LAGODINSKY - Shadow rapporteur for opinion - Committee on Legal Affairs - 2025/0358(COD) - 11-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0358",
+      "refers_to": [
+        "eli/dl/proc/2025-0358"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname LAGODINSKY\nVorname Sergey\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/0358(COD) - Einrichtung europäischer Unternehmensbrieftaschen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197460-2026-05-11-556799_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 26,
+    "conflict_declaration_count": 21
+  },
+  "voting": {
+    "rcv_participated": 20878,
+    "rebel_votes": 524,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0251
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197460",
+    "parltrack": "https://parltrack.eu/meps/197460"
+  }
+}

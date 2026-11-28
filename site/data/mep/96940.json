@@ -1,0 +1,383 @@
+{
+  "id": "96940",
+  "name": "Gerben-Jan GERBRANDY",
+  "country": "NE",
+  "political_group": "Renew",
+  "national_party": "D66",
+  "status": "published",
+  "initials": "GG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96940",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96940/GERBEN-JAN_GERBRANDY/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "20 financial declaration PDF(s) on EP profile",
+    "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Board member HV & CV Quick",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member HV & CV Quick — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96940",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairman Advisory Board CML Universiteit Leiden",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairman Advisory Board CML Universiteit Leiden — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96940",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Board member HV & CV Quick",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chairman Advisory Board CML Universiteit Leiden",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "CONT",
+    "ENVI",
+    "ECON"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q455179",
+    "citizenship": [
+      "nl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96940",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96940",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 17,
+  "conflict_pdf_count": 17,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96940-2024-09-30-402394",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Member participating in an official delegation - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: ENVI delegation to the COP of CBD in Cali, Colombia, from 27 October to 1\nNovember 20204\nConflict of interest\nI am not aware of having a conflict",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2024-09-30-402394_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2024-10-22-409063",
+      "date": "2024-10-22",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on Budgetary Control - 2024/2020(DEC) - 22-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2020",
+      "refers_to": [
+        "eli/dl/proc/2024-2020"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2023 discharge: General budget of the EU - European Parliament\n(2024",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2024-10-22-409063_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2024-10-23-409227",
+      "date": "2024-10-23",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 23-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Opinion to BUDG: A revamped",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2024-10-23-409227_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2024-11-06-412808",
+      "date": "2024-11-06",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on Budgetary Control - 2024/2021(DEC) - 06-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2021",
+      "refers_to": [
+        "eli/dl/proc/2024-2021"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2024/2021(DEC) 2023 discharge: General budget of the EU -\nEuropean C",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2024-11-06-412808_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2025-02-10-438335",
+      "date": "2025-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2024/2110(BUI) - 10-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2110",
+      "refers_to": [
+        "eli/dl/proc/2024-2110"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: Opinion on Guidelines for the 2026 Budget - S",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2025-02-10-438335_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2025-04-28-459121",
+      "date": "2025-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0040(COD) - 28-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0040(COD) - Amending Regulations (EU) 2015/1017, (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2025-04-28-459121_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2025-06-23-474079",
+      "date": "2025-06-23",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0236(COD) - 23-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0236",
+      "refers_to": [
+        "eli/dl/proc/2025-0236"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0236(COD) - Amending Regulat",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2025-06-23-474079_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2025-07-16-482294",
+      "date": "2025-07-16",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0524(COD) - 16-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0524",
+      "refers_to": [
+        "eli/dl/proc/2025-0524"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0524(COD) - Amending Regulation (EU) 202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2025-07-16-482294_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2025-07-22-483995",
+      "date": "2025-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Rapporteur - Committee on Budgetary Control - 2025/2146(DEC) - 22-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2146",
+      "refers_to": [
+        "eli/dl/proc/2025-2146"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2146(DEC) - Discharge 2024: General budget of the EU -\nEuropean Parlia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2025-07-22-483995_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2025-08-27-488010",
+      "date": "2025-08-27",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 27-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: Proposals for pilot projects and preparatory ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2025-08-27-488010_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2025-08-28-488147",
+      "date": "2025-08-28",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0210(BUD) - 28-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0210",
+      "refers_to": [
+        "eli/dl/proc/2025-0210"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0210(BUD) - General budget o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2025-08-28-488147_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2025-09-30-496086",
+      "date": "2025-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2147(DEC) - 30-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2147",
+      "refers_to": [
+        "eli/dl/proc/2025-2147"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2147(DEC) - Discharge 2024: General budget of the EU -\nEuropean",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2025-09-30-496086_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2026-01-26-527953",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/2246(BUI) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2246",
+      "refers_to": [
+        "eli/dl/proc/2025-2246"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/2246(BUI) - Guidelines for t",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2026-01-26-527953_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2026-01-29-529260",
+      "date": "2026-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Rapporteur - Committee on Economic and Monetary Affairs - 2025/0361(COD) - 29-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0361",
+      "refers_to": [
+        "eli/dl/proc/2025-0361"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0361(COD) - Amending Regulation (EU) 2019/2088 on\nsustaina",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2026-01-29-529260_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2026-03-11-540583",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0405(COD) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0405",
+      "refers_to": [
+        "eli/dl/proc/2025-0405"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0405(COD) - Amending Directives 2001/18/",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2026-03-11-540583_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2026-03-17-542471",
+      "date": "2026-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on Budgetary Control - 2025/0545(COD) - 17-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure tracking and\nperf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2026-03-17-542471_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96940-2026-03-17-542473",
+      "date": "2026-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Gerben-Jan GERBRANDY - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0408(COD) - 17-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0408",
+      "refers_to": [
+        "eli/dl/proc/2025-0408"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GERBRANDY\nFirst name Gerben-Jan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0408(COD) - Amending Regulation (EU) No ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96940-2026-03-17-542473_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "voting": {
+    "rcv_participated": 4965,
+    "rebel_votes": 160,
+    "group_code": "RENEW",
+    "rebel_rate": 0.0322
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96940",
+    "parltrack": "https://parltrack.eu/meps/96940"
+  }
+}

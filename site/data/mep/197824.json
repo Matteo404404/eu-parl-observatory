@@ -1,0 +1,270 @@
+{
+  "id": "197824",
+  "name": "Giuseppe MILAZZO",
+  "country": "IT",
+  "political_group": "ECR",
+  "national_party": "FdL",
+  "status": "published",
+  "initials": "GM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197824",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197824/GIUSEPPE_MILAZZO/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 11 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "14 financial declaration PDF(s) on EP profile",
+    "11 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Municipal councilor of Palermo",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Municipal councilor of Palermo — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197824",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Municipal councilor of Palermo",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "REGI",
+    "PECH",
+    "LIBE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 11
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q64692014",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197824",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197824",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 11,
+  "conflict_pdf_count": 11,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197824-2024-07-22-387932",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Parliamentary committee vice-chair - Committee on Fisheries - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office hold",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2024-07-22-387932_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2024-09-24-399696",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for report - Committee on Fisheries - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Proposal for a Regulation amending Regulation (EU) No 2023/2124\nof 4 October 202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2024-09-24-399696_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2024-09-25-400441",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for report - Committee on Fisheries - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Fisheries Partnership Agreement between the EU and the Republic\nof Cabo Verde\nCo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2024-09-25-400441_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2024-09-25-400442",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for report - Committee on Fisheries - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Fisheries Partnership Agreement between the EU and the Republic\nof Guinea-Bissau",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2024-09-25-400442_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2024-10-07-404701",
+      "date": "2024-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 07-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: EU Talent Pool\nConflict of interest\nI am not awa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2024-10-07-404701_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2025-11-13-507235",
+      "date": "2025-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0136(NLE) - 13-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0136",
+      "refers_to": [
+        "eli/dl/proc/2025-0136"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0136(NLE) - Conclusion, on behalf of the Eu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2025-11-13-507235_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2026-01-14-522398",
+      "date": "2026-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for report - Committee on Fisheries - 2025/0287(NLE) - 14-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0287",
+      "refers_to": [
+        "eli/dl/proc/2025-0287"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: 2025/0287(NLE) - Conclusion, on behalf of the Union, of the\nProtocol on the impl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2026-01-14-522398_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2026-01-23-527553",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for opinion - Committee on Regional Development - 2025/0241(COD) - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0241",
+      "refers_to": [
+        "eli/dl/proc/2025-0241"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 2025/0241(COD) - Establishing the conditions for the\nimpl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2026-01-23-527553_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2026-01-23-527555",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for opinion - Committee on Regional Development - 2025/0237(COD) - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0237",
+      "refers_to": [
+        "eli/dl/proc/2025-0237"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 2025/0237(COD) - Amending Regulation (EU) No 1308/2013 as",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2026-01-23-527555_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2026-01-27-528556",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Shadow rapporteur for opinion - Committee on Regional Development - 2025/0237(COD) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0237",
+      "refers_to": [
+        "eli/dl/proc/2025-0237"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 2025/0237(COD) - Amending Regulation (EU) No 1308/2013 as",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2026-01-27-528556_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197824-2026-02-04-531518",
+      "date": "2026-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe MILAZZO - Member participating in an official delegation - Committee on Fisheries - - 04-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MILAZZO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nMission or delegation: PECH mission to Seychelles\nConflict of interest\nI am not aware of having a con",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197824-2026-02-04-531518_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 11
+  },
+  "voting": {
+    "rcv_participated": 17737,
+    "rebel_votes": 1372,
+    "group_code": "ECR",
+    "rebel_rate": 0.0774
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197824",
+    "parltrack": "https://parltrack.eu/meps/197824"
+  }
+}

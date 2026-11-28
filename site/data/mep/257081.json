@@ -1,0 +1,299 @@
+{
+  "id": "257081",
+  "name": "Sebastião BUGALHO",
+  "country": "PO",
+  "political_group": "PPE",
+  "national_party": "PSD",
+  "status": "published",
+  "initials": "SB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257081",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257081/SEBASTIAO_BUGALHO/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 18 financial PDF(s), 13 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €42.000–46.200/yr (WMM)",
+    "Receives €42.000/yr — Impresa",
+    "18 financial declaration PDF(s) on EP profile",
+    "13 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Impresa",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 42000,
+      "currency": "EUR",
+      "income_band_eur": "42000",
+      "date": null,
+      "plain_label": "Freelance analyst - Impresa — €42,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257081",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Freelance analyst - Impresa",
+      "income_eur": 42000,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "DROI",
+    "HOUS",
+    "IMCO",
+    "AFCO",
+    "D-UK"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 42000,
+    "declared_outside_income_eur_max": 46200,
+    "financial_pdf_count": 18,
+    "conflict_declaration_count": 13
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q114398640",
+    "citizenship": [
+      "pt"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257081",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257081",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 13,
+  "conflict_pdf_count": 13,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257081-2024-10-16-407300",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Regulation on passenger rights in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2024-10-16-407300_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2024-10-16-407301",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Regulation as regards enforcement",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2024-10-16-407301_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2024-11-26-418276",
+      "date": "2024-11-26",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Rapporteur - Committee on Foreign Affairs - 26-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Standing rapporteur for Morrocco\nConflict of interest\nI am not aware of having a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2024-11-26-418276_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2024-11-26-418278",
+      "date": "2024-11-26",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for report - Committee on Foreign Affairs - 26-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Standing shadow rapporteur for Tunisia files\nConflict of interest\nI am no",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2024-11-26-418278_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2025-01-13-429801",
+      "date": "2025-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 13-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Proposal for a Council Decision on the conclu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2025-01-13-429801_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2025-05-22-465204",
+      "date": "2025-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Member participating in an official delegation - Committee on Foreign Affairs - 22-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET Delegation to the United States from 21-25 July 2025\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2025-05-22-465204_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2025-09-22-494001",
+      "date": "2025-09-22",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Member participating in an official delegation - Committee on Foreign Affairs - 22-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET mission to Nigeria (Abuja and Lagos) and Ghana (Accra) from 26 to ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2025-09-22-494001_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2025-09-22-494003",
+      "date": "2025-09-22",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2041(INI) - 22-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2041",
+      "refers_to": [
+        "eli/dl/proc/2025-2041"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2041(INI) - Institutional consequences of the EU enlargement\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2025-09-22-494003_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2026-02-11-533329",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for report - Committee on Foreign Affairs - 2024/0038(NLE) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0038",
+      "refers_to": [
+        "eli/dl/proc/2024-0038"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2024/0038(NLE) - EU- Canada agreement: participation of Canada\nto the Uni",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-02-11-533329_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2026-02-11-533389",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2168(INI) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2168",
+      "refers_to": [
+        "eli/dl/proc/2025-2168"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2168(INI) - Recommendation to the Council, the Commission\nand the Vi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-02-11-533389_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2026-02-16-534097",
+      "date": "2026-02-16",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/0358(COD) - 16-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0358",
+      "refers_to": [
+        "eli/dl/proc/2025-0358"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/0358(COD) - Establishment of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-02-16-534097_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2026-03-02-538694",
+      "date": "2026-03-02",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Member participating in an official delegation - Committee on Foreign Affairs - - 02-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET mission to South Korea and Japan, from 30 March to 3 April 2026\nCo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-03-02-538694_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257081-2026-04-13-548621",
+      "date": "2026-04-13",
+      "title": "Declaration on awareness of conflicts of interest - Sebastião BUGALHO - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2169(INI) - 13-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2169",
+      "refers_to": [
+        "eli/dl/proc/2025-2169"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUGALHO\nFirst name Sebastião\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2169(INI) - Recommendation for the Council, for the\nCommission and f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257081-2026-04-13-548621_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 18,
+    "conflict_declaration_count": 13
+  },
+  "voting": {
+    "rcv_participated": 4538,
+    "rebel_votes": 234,
+    "group_code": "EPP",
+    "rebel_rate": 0.0516
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257081",
+    "parltrack": "https://parltrack.eu/meps/257081"
+  }
+}

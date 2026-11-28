@@ -1,0 +1,374 @@
+{
+  "id": "257079",
+  "name": "Sérgio GONÇALVES",
+  "country": "PO",
+  "political_group": "S&D",
+  "national_party": "PS",
+  "status": "published",
+  "initials": "SG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257079",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257079/SERGIO_GONCALVES/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 22 financial PDF(s), 19 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "22 financial declaration PDF(s) on EP profile",
+    "19 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Owner of the Company in Business Consultancy Never before Lda",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Owner of the Company in Business Consultancy Never before Lda — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257079",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Owner of the Company in Business Consultancy Never before Lda",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "PECH",
+    "D-UK",
+    "TRAN",
+    "REGI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 19
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q89452753",
+    "citizenship": [
+      "pt"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257079",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257079",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 19,
+  "conflict_pdf_count": 19,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257079-2024-09-17-398059",
+      "date": "2024-09-17",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for opinion - Committee on Transport and Tourism - 17-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Opinion to IMCO - Package travel directive: amending Dir",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2024-09-17-398059_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2024-09-17-398061",
+      "date": "2024-09-17",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for report - Committee on Transport and Tourism - 17-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: European Maritime Safety Agency\nConflict of interest\nI am not aware ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2024-09-17-398061_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2024-11-06-412719",
+      "date": "2024-11-06",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Member participating in an official delegation - 06-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: Mission to South Africa of the Delegation to South Africa.\nConflict of interest\nI am not aware of having a conflict of interest in relation to my res",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2024-11-06-412719_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2024-11-06-412721",
+      "date": "2024-11-06",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for report - Committee on Regional Development - 06-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 9th Report on economic, social and territorial cohesion\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2024-11-06-412721_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-01-03-426909",
+      "date": "2025-01-03",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Member participating in an official delegation - 03-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: TRAN mission to Aragon on 24 – 27 February 2025\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibiliti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-01-03-426909_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-01-15-430870",
+      "date": "2025-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for report - Committee on Fisheries - 15-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Decarbonisation and modernisation of EU Fisheries INI Report\nConflict of interes",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-01-15-430870_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-01-31-434545",
+      "date": "2025-01-31",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Rapporteur - Committee on Transport and Tourism - 31-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Measures against transport operators involved in human trafficking\nand migr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-01-31-434545_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-01-31-434547",
+      "date": "2025-01-31",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Member participating in an official delegation - 31-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: 28th Interparliamentary meeting EP South Africa\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibiliti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-01-31-434547_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-04-07-454140",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Member participating in an official delegation - Committee on Transport and Tourism - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nMission or delegation: TRAN Mission to Malta (week 22, 2025)\nConflict of interest\nI am no",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-04-07-454140_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-06-01-468148",
+      "date": "2025-06-01",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Member participating in an official delegation - Committee on Transport and Tourism - 01-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nMission or delegation: TRAN Mission to Malta (week 22, 2025)\nConflict of interest\nI am no",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-06-01-468148_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-06-02-468477",
+      "date": "2025-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0084(COD) - 02-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0084(COD) - Amending Regulations (EU) 2021/1058 and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-06-02-468477_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-06-17-472445",
+      "date": "2025-06-17",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0103(COD) - 17-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0103",
+      "refers_to": [
+        "eli/dl/proc/2025-0103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0103(COD) - Amending Regulations (EU) 2021/694, (EU",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-06-17-472445_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-07-10-480099",
+      "date": "2025-07-10",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0097(COD) - 10-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0097",
+      "refers_to": [
+        "eli/dl/proc/2025-0097"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0097(COD) - Amending Directive 2014/45/EU on periodic\nroadworth",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-07-10-480099_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-09-09-490858",
+      "date": "2025-09-09",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Member participating in an official delegation - Committee on Regional Development - 09-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Corfu, Greece, 15-17 September 2025\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-09-09-490858_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-10-21-501224",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Member participating in an official delegation - Delegation to the EU-UK Parliamentary Partnership Assembly - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: D-UK - Delegation to the EU-UK Parliamentary Partnership\nAssembly\nparliamentary procedure or negotiations: 6th EU-UK Parliamentary ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-10-21-501224_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-10-21-501226",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Rapporteur for the opinion - Committee on Transport and Tourism - 2025/0555(COD) - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competitiveness Fund",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-10-21-501226_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2025-12-16-517986",
+      "date": "2025-12-16",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for opinion - Committee on Transport and Tourism - 16-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for the",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2025-12-16-517986_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2026-01-28-528984",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Shadow rapporteur for opinion - Committee on Regional Development - 2025/0221(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0221",
+      "refers_to": [
+        "eli/dl/proc/2025-0221"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 2025/0221(COD) - Establishing the Connecting Europe Facil",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2026-01-28-528984_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257079-2026-02-11-533395",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Sérgio GONÇALVES - Member participating in interinstitutional negotiations - - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GONÇALVES\nFirst name Sérgio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: EP Delegation to the conciliation committee on Air Passenger Rights\n2013/0072\nConflict of interest\nI am not aware of having a con",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257079-2026-02-11-533395_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 19
+  },
+  "voting": {
+    "rcv_participated": 4875,
+    "rebel_votes": 46,
+    "group_code": "SD",
+    "rebel_rate": 0.0094
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257079",
+    "parltrack": "https://parltrack.eu/meps/257079"
+  }
+}

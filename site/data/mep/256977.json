@@ -1,0 +1,223 @@
+{
+  "id": "256977",
+  "name": "Andrea WECHSLER",
+  "country": "DE",
+  "political_group": "PPE",
+  "national_party": "CDU",
+  "status": "published",
+  "initials": "AW",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256977",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256977/ANDREA_WECHSLER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 11 financial PDF(s), 5 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "11 financial declaration PDF(s) on EP profile",
+    "5 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Advisory board, EPICO KlimaInnovation, think tank and network for sustainable, m",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Advisory board, EPICO KlimaInnovation, think tank and network for sustainable, m… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256977",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Administrative board, Zentrum für Europäischen Verbraucherschutz (ZEV e.V.)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Administrative board, Zentrum für Europäischen Verbraucherschutz (ZEV e.V.) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256977",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Co-chair of The Forum for Mobility and Society",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Co-chair of The Forum for Mobility and Society — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256977",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Advisory board, EPICO KlimaInnovation, think tank and network for sustainable, m…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Administrative board, Zentrum für Europäischen Verbraucherschutz (ZEV e.V.)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Co-chair of The Forum for Mobility and Society",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "ENVI",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 5
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q95193588",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256977",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256977",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 5,
+  "conflict_pdf_count": 5,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256977-2024-11-03-411332",
+      "date": "2024-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Andrea WECHSLER - Member participating in an official delegation - 03-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WECHSLER\nFirst name Andrea\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: COP29, Azerbaijan\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder or in relat",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256977-2024-11-03-411332_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256977-2025-03-28-451582",
+      "date": "2025-03-28",
+      "title": "Declaration on awareness of conflicts of interest - Andrea WECHSLER - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0051(COD) - 28-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0051",
+      "refers_to": [
+        "eli/dl/proc/2025-0051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WECHSLER\nFirst name Andrea\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0051(COD) - Amending Regulation (EU)2017/1938 as regards",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256977-2025-03-28-451582_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256977-2025-07-14-481328",
+      "date": "2025-07-14",
+      "title": "Declaration on awareness of conflicts of interest - Andrea WECHSLER - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0180(COD) - 14-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0180",
+      "refers_to": [
+        "eli/dl/proc/2025-0180"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WECHSLER\nFirst name Andrea\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0180(COD) - Phasing out Russian natural gas imports,\nimp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256977-2025-07-14-481328_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256977-2025-10-23-501625",
+      "date": "2025-10-23",
+      "title": "Declaration on awareness of conflicts of interest - Andrea WECHSLER - Member participating in an official delegation - Delegation to the Euronest Parliamentary Assembly - 23-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WECHSLER\nFirst name Andrea\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEPA - Delegation to the Euronest Parliamentary Assembly\nparliamentary procedure or negotiations: Participation in the 12th Ordinary",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256977-2025-10-23-501625_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256977-2026-02-23-536524",
+      "date": "2026-02-23",
+      "title": "Declaration on awareness of conflicts of interest - Andrea WECHSLER - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0400(COD) - 23-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0400",
+      "refers_to": [
+        "eli/dl/proc/2025-0400"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WECHSLER\nFirst name Andrea\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0400(COD) - Amending Directives (EU) 2018/2001, (EU)\n201",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256977-2026-02-23-536524_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 5
+  },
+  "voting": {
+    "rcv_participated": 4848,
+    "rebel_votes": 110,
+    "group_code": "EPP",
+    "rebel_rate": 0.0227
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256977",
+    "parltrack": "https://parltrack.eu/meps/256977"
+  }
+}

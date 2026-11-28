@@ -1,0 +1,133 @@
+{
+  "id": "197711",
+  "name": "Dolors MONTSERRAT",
+  "country": "SP",
+  "political_group": "PPE",
+  "national_party": "PP",
+  "status": "published",
+  "initials": "DM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197711",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197711/DOLORS_MONTSERRAT/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 10 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "10 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the Steering Committee and Executive Committee of the PP in Spain",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Steering Committee and Executive Committee of the PP in Spain — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197711",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Secretary General of political party EPP (more information in section G)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Secretary General of political party EPP (more information in section G) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197711",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the Steering Committee and Executive Committee of the PP in Spain",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Secretary General of political party EPP (more information in section G)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "SANT",
+    "PETI",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 10,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q11917597",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197711",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197711",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 10,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 22802,
+    "rebel_votes": 1244,
+    "group_code": "EPP",
+    "rebel_rate": 0.0546
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197711",
+    "parltrack": "https://parltrack.eu/meps/197711"
+  }
+}

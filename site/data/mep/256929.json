@@ -1,0 +1,133 @@
+{
+  "id": "256929",
+  "name": "René AUST",
+  "country": "DE",
+  "political_group": "ESN",
+  "national_party": "AfD",
+  "status": "published",
+  "initials": "RA",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256929",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256929/RENE_AUST/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €2.400–2.640/yr (WMM)",
+    "Receives €2.400/yr — District council member Schmalkalden-Meiningen",
+    "3 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Board member of the AfD state association Thuringia",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member of the AfD state association Thuringia — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256929",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "District council member Schmalkalden-Meiningen",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 2400,
+      "currency": "EUR",
+      "income_band_eur": "2400",
+      "date": null,
+      "plain_label": "District council member Schmalkalden-Meiningen — €2,400/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256929",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Board member of the AfD state association Thuringia",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "District council member Schmalkalden-Meiningen",
+      "income_eur": 2400,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "FISC",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 2400,
+    "declared_outside_income_eur_max": 2640,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": {
+    "party": "Europe of Sovereign Nations",
+    "abbreviation": "ESN",
+    "contributions_legal_persons_eur": 0.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q73624220",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256929",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256929",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 4576,
+    "rebel_votes": 84,
+    "group_code": "ESN",
+    "rebel_rate": 0.0184
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256929",
+    "parltrack": "https://parltrack.eu/meps/256929"
+  }
+}

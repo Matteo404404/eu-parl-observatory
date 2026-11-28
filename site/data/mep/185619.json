@@ -1,0 +1,476 @@
+{
+  "id": "185619",
+  "name": "Tiemo WÖLKEN",
+  "country": "DE",
+  "political_group": "S&D",
+  "national_party": "SPD",
+  "status": "published",
+  "initials": "TW",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/185619",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/185619/TIEMO_WOLKEN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 25 financial PDF(s), 22 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "25 financial declaration PDF(s) on EP profile",
+    "22 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Board member in Weser-Ems district boa…",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Sozialdemokratische Partei Deutschlands - Board member in Weser-Ems district boa… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/185619",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Deputy Chairman Europa-Union e.V. Stadt und Landkreis Osnabrück",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Chairman Europa-Union e.V. Stadt und Landkreis Osnabrück — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/185619",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Council of Agora Energiewende",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Council of Agora Energiewende — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/185619",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Sozialdemokratische Partei Deutschlands - Board member in Weser-Ems district boa…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Deputy Chairman Europa-Union e.V. Stadt und Landkreis Osnabrück",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Council of Agora Energiewende",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ENVI",
+    "SANT",
+    "JURI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 25,
+    "conflict_declaration_count": 22
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q27903982",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/185619",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/185619",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 22,
+  "conflict_pdf_count": 22,
+  "conflicts": [
+    {
+      "doc_id": "DCI-185619-2024-09-17-398067",
+      "date": "2024-09-17",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Member participating in an official delegation - 17-09-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: New York UN Summit of the future\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Amt",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-09-17-398067_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2024-11-11-413859",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur - Committee on Legal Affairs - 2023/0127(COD) - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2023/0127",
+      "refers_to": [
+        "eli/dl/proc/2023-0127"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Unitary supplementary certificate for medicinal products - 2023/0127(COD)\nInteressenkonfli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413859_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2024-11-11-413861",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur - Committee on Legal Affairs - 2023/0128(COD) - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2023/0128",
+      "refers_to": [
+        "eli/dl/proc/2023-0128"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Supplementary protection certificate for plant protection products. Recast -\n2023/0128(COD",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413861_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2024-11-11-413862",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur - Committee on Legal Affairs - 2023/0126(COD) - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2023/0126",
+      "refers_to": [
+        "eli/dl/proc/2023-0126"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Unitary supplementary protection certificate for plant protection products -\n2023/0126(COD",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413862_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2024-11-11-413863",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur - Committee on Legal Affairs - 2023/0130(COD) - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2023/0130",
+      "refers_to": [
+        "eli/dl/proc/2023-0130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Supplementary protection certificate for medicinal products. Recast -\n2023/0130(COD)\nInter",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413863_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2024-11-11-413864",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for report - Committee on Legal Affairs - 2023/0129(COD) - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0129",
+      "refers_to": [
+        "eli/dl/proc/2023-0129"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Compulsory licensing of patents in crisis situations - 2023/0129(COD)\nInteressenko",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413864_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2024-11-11-413866",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for report - Committee on Legal Affairs - 2023/0133(COD) - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0133",
+      "refers_to": [
+        "eli/dl/proc/2023-0133"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Standard essential patents - 2023/0133(COD)\nInteressenkonflikt\nMir ist kein Intere",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-11-11-413866_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2024-12-04-420861",
+      "date": "2024-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur - Committee on the Environment, Climate and Food Safety - 2023/0131(COD) - 04-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2023/0131",
+      "refers_to": [
+        "eli/dl/proc/2023-0131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umweltfragen, öffentliche Gesundheit\nund Lebensmittelsicherheit\nParlamentarisches Verfahren: Laying down Union procedures",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-12-04-420861_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2024-12-18-425833",
+      "date": "2024-12-18",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2024/2085(INI) - 18-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2085",
+      "refers_to": [
+        "eli/dl/proc/2024-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umweltfragen, öffentliche Gesundheit\nund Lebensmittelsicherheit\nParlamentarisches Verfahren: Implement",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2024-12-18-425833_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-01-28-433675",
+      "date": "2025-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur - Committee on Public Health - 28-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2023/0131(COD) - Authorisation and supervision of medicinal products ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-01-28-433675_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-04-29-459634",
+      "date": "2025-04-29",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for report - Committee on Legal Affairs - 2025/2058(INI) - 29-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2058",
+      "refers_to": [
+        "eli/dl/proc/2025-2058"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/2058(INI) - Urheberrecht und generative künstliche Intelligenz – Chancen\nund ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-04-29-459634_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-05-08-461145",
+      "date": "2025-05-08",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0045(COD) - 08-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0045(COD) - Änderung der Ri",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-05-08-461145_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-05-21-464492",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for report - Committee on Public Health - 2025/0102(COD) - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2025/0102(COD) - Schaffung eines Rahmens für die Stärkung der",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-05-21-464492_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-05-21-464561",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur - Committee on the Environment, Climate and Food Safety - 2023/0085(COD) - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2023/0085",
+      "refers_to": [
+        "eli/dl/proc/2023-0085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2023/0085(COD) - Begründung ausdrücklicher Umweltau",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-05-21-464561_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-06-23-474293",
+      "date": "2025-06-23",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0102(COD) - 23-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0102(COD) - Schaffung eines",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-06-23-474293_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-10-21-501249",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0133(COD) - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0133",
+      "refers_to": [
+        "eli/dl/proc/2025-0133"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0133(COD) - Änderung der Ri",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-10-21-501249_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-10-21-501250",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0134(COD) - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0134",
+      "refers_to": [
+        "eli/dl/proc/2025-0134"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0134(COD) - Änderung der Ve",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-10-21-501250_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2025-11-17-508351",
+      "date": "2025-11-17",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for report - Committee on Legal Affairs - 2025/2015(INI) - 17-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2015",
+      "refers_to": [
+        "eli/dl/proc/2025-2015"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/2015(INI) - Regulatorische Eignung der Unionsvorschriften und\nSubsidiarität u",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2025-11-17-508351_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2026-03-10-540486",
+      "date": "2026-03-10",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur for the opinion - Committee on Legal Affairs - 2025/0406(COD) - 10-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0406",
+      "refers_to": [
+        "eli/dl/proc/2025-0406"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/0406(COD) - Establishing a framework of measures for strengthening\nUnion’s",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2026-03-10-540486_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2026-04-15-549991",
+      "date": "2026-04-15",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Shadow rapporteur for report - Committee on Public Health - 2025/0404(COD) - 15-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0404",
+      "refers_to": [
+        "eli/dl/proc/2025-0404"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2025/0404(COD) - Änderung der Verordnungen (EU) 2017/745 und\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2026-04-15-549991_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2026-04-21-551517",
+      "date": "2026-04-21",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0421(COD) - 21-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0421",
+      "refers_to": [
+        "eli/dl/proc/2025-0421"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WÖLKEN\nVorname Tiemo\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0421(COD) - Saubere Unternehmensfahrzeuge\nInte",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2026-04-21-551517_de.pdf"
+    },
+    {
+      "doc_id": "DCI-185619-2026-05-06-555910",
+      "date": "2026-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Tiemo WÖLKEN - Member participating in interinstitutional negotiations - 06-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WÖLKEN\nFirst name Tiemo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: Replacing S&D shadow rapporteur for the Amending Regulations\n(EU) 2024/1689 and (EU) 2018/1139 as regards the simplification of the i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-185619-2026-05-06-555910_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 25,
+    "conflict_declaration_count": 22
+  },
+  "voting": {
+    "rcv_participated": 22097,
+    "rebel_votes": 815,
+    "group_code": "SD",
+    "rebel_rate": 0.0369
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/185619",
+    "parltrack": "https://parltrack.eu/meps/185619"
+  }
+}

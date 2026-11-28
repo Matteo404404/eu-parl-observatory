@@ -1,0 +1,467 @@
+{
+  "id": "257115",
+  "name": "Gheorghe PIPEREA",
+  "country": "RO",
+  "political_group": "ECR",
+  "national_party": "AUR",
+  "status": "published",
+  "initials": "GP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257115",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257115/GHEORGHE_PIPEREA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 4 paid role(s), 0 meeting(s), 21 financial PDF(s), 18 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €644.262–708.688/yr (WMM)",
+    "Receives €25.496/yr — Bucharest University",
+    "21 financial declaration PDF(s) on EP profile",
+    "18 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Bucharest University",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 25496,
+      "currency": "EUR",
+      "income_band_eur": "25496",
+      "date": null,
+      "plain_label": "Professor Law School - Bucharest University — €25,496.54/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257115",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "CH beck Editing House",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1598,
+      "currency": "EUR",
+      "income_band_eur": "1598",
+      "date": null,
+      "plain_label": "Author - CH beck Editing House — €1,598.59/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257115",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "SCA Piperea and Associates",
+      "flow": "advisory_paid",
+      "link_type": "network",
+      "amount": 444745,
+      "currency": "EUR",
+      "income_band_eur": "444745",
+      "date": null,
+      "plain_label": "Lawyer - SCA Piperea and Associates — €444,745.27/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257115",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "RomInslov SPRL",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 172421,
+      "currency": "EUR",
+      "income_band_eur": "172421",
+      "date": null,
+      "plain_label": "Insolvency practitioner - RomInslov SPRL — €172,421.65/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257115",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "President Parakletos Association",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President Parakletos Association — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257115",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "President Association for Civic Action and Direct Democracy",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President Association for Civic Action and Direct Democracy — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257115",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Professor Law School - Bucharest University",
+      "income_eur": 25496,
+      "flow": "receives"
+    },
+    {
+      "role": "Author - CH beck Editing House",
+      "income_eur": 1598,
+      "flow": "receives"
+    },
+    {
+      "role": "Lawyer - SCA Piperea and Associates",
+      "income_eur": 444745,
+      "flow": "advisory_paid"
+    },
+    {
+      "role": "Insolvency practitioner - RomInslov SPRL",
+      "income_eur": 172421,
+      "flow": "receives"
+    },
+    {
+      "role": "President Parakletos Association",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "President Association for Civic Action and Direct Democracy",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFCO",
+    "JURI",
+    "IMCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 644262,
+    "declared_outside_income_eur_max": 708688,
+    "financial_pdf_count": 21,
+    "conflict_declaration_count": 18
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q12729203",
+    "citizenship": [
+      "ro"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257115",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257115",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 18,
+  "conflict_pdf_count": 18,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257115-2024-09-26-400850",
+      "date": "2024-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0376(COD) - 26-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0376",
+      "refers_to": [
+        "eli/dl/proc/2023-0376"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Amending Directive 2013/11/EU on alternative d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-09-26-400850_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2024-09-26-400855",
+      "date": "2024-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0124(COD) - 26-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0124",
+      "refers_to": [
+        "eli/dl/proc/2023-0124"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Detergents and surfactants, amending Regulatio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-09-26-400855_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2024-09-26-401043",
+      "date": "2024-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0375(COD) - 26-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0375",
+      "refers_to": [
+        "eli/dl/proc/2023-0375"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Repealing Regulation (EU) No 524/2013 and amen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-09-26-401043_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2024-10-01-402770",
+      "date": "2024-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Parliamentary delegation chair - Delegation to the Pacific-EU Parliamentary Assembly - 01-10-2024",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DPAC - Delegation to the Pacific-EU Parliamentary\nAssembly\nConflict of interest\nI am not aware of having a conflict of interest in relation to my respon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-10-01-402770_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2024-11-18-415915",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on Legal Affairs - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: Harmonising certain aspects of insolvency law - COD(2022)0408 -\nRapporteur E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-11-18-415915_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2024-11-18-416198",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on Constitutional Affairs - 2021/0375(COD) - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2021/0375",
+      "refers_to": [
+        "eli/dl/proc/2021-0375"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2021/0375(COD) The statute and funding of European political\npartie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2024-11-18-416198_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2025-03-12-447046",
+      "date": "2025-03-12",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/2037(INI) - 12-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2037",
+      "refers_to": [
+        "eli/dl/proc/2025-2037"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/2037(INI) - Product safety and regulatory",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-03-12-447046_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2025-03-24-450348",
+      "date": "2025-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2024/0318(COD) - 24-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0318",
+      "refers_to": [
+        "eli/dl/proc/2024-0318"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2024/0318(COD) - Cooperation among",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-03-24-450348_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2025-04-07-454518",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Member participating in an official delegation - Committee on Legal Affairs - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nMission or delegation: JURI Extraordinary Committee meeting in Luxembourg, 10 April 2025\nConflict",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-04-07-454518_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2025-06-05-470655",
+      "date": "2025-06-05",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on Legal Affairs - 05-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0023(COD) - Amendment of Regulation (EU) 2015/848 on\ninsolvency proceed",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-06-05-470655_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2025-09-10-491141",
+      "date": "2025-09-10",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 10-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nMission or delegation: IMCO mission to Copenhagen, Denmark and Goth",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-09-10-491141_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2025-10-15-499683",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/0131(COD) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0131",
+      "refers_to": [
+        "eli/dl/proc/2025-0131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/0131(COD) - Amending Directiv",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-10-15-499683_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2025-10-15-499687",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/2118(INI) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2118",
+      "refers_to": [
+        "eli/dl/proc/2025-2118"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/2118(INI) - Institutional asp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-10-15-499687_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2025-10-30-502846",
+      "date": "2025-10-30",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2042(INI) - 30-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2042",
+      "refers_to": [
+        "eli/dl/proc/2025-2042"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2042(INI) - Application of the Treaty provisions related to th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2025-10-30-502846_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2026-02-04-531584",
+      "date": "2026-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Rapporteur for the opinion - Committee on the Internal Market and Consumer Protection - 2025/2118(INI) - 04-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2118",
+      "refers_to": [
+        "eli/dl/proc/2025-2118"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/2118(INI) - Institutional aspects of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2026-02-04-531584_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2026-03-05-539751",
+      "date": "2026-03-05",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2118(INI) - 05-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2118",
+      "refers_to": [
+        "eli/dl/proc/2025-2118"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2118(INI) - Institutional aspects of Artificial Intelligence i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2026-03-05-539751_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2026-05-19-559097",
+      "date": "2026-05-19",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0156(COD) - 19-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0156",
+      "refers_to": [
+        "eli/dl/proc/2023-0156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2023/0156(COD) - Establishing the Union Custom",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2026-05-19-559097_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257115-2026-05-19-559141",
+      "date": "2026-05-19",
+      "title": "Declaration on awareness of conflicts of interest - Gheorghe PIPEREA - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0590(COD) - 19-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PIPEREA\nFirst name Gheorghe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/0590(COD) - Establishing the Single Marke",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257115-2026-05-19-559141_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 21,
+    "conflict_declaration_count": 18
+  },
+  "voting": {
+    "rcv_participated": 4114,
+    "rebel_votes": 592,
+    "group_code": "ECR",
+    "rebel_rate": 0.1439
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257115",
+    "parltrack": "https://parltrack.eu/meps/257115"
+  }
+}

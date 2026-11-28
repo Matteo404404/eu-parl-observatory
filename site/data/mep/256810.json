@@ -1,0 +1,287 @@
+{
+  "id": "256810",
+  "name": "Mika AALTOLA",
+  "country": "FI",
+  "political_group": "PPE",
+  "national_party": "KOK",
+  "status": "published",
+  "initials": "MA",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256810",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256810/MIKA_AALTOLA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 9 financial PDF(s), 11 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €1.200–1.320/yr (WMM)",
+    "Receives €1.200/yr — Board Member of Artic Center University of Lapland",
+    "9 financial declaration PDF(s) on EP profile",
+    "11 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Board Member of Artic Center University of Lapland",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1200,
+      "currency": "EUR",
+      "income_band_eur": "1200",
+      "date": null,
+      "plain_label": "Board Member of Artic Center University of Lapland — €1,200/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256810",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of EPIS Advisory Board",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of EPIS Advisory Board — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256810",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Board Member of Artic Center University of Lapland",
+      "income_eur": 1200,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of EPIS Advisory Board",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "EUDS",
+    "AFET",
+    "INTA",
+    "D-UK"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 1200,
+    "declared_outside_income_eur_max": 1320,
+    "financial_pdf_count": 9,
+    "conflict_declaration_count": 11
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q63094096",
+    "citizenship": [
+      "fi"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256810",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256810",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 11,
+  "conflict_pdf_count": 11,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256810-2024-09-30-402122",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Parliamentary delegation vice-chair - Delegation to the EU-UK Parliamentary Partnership Assembly - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: D-UK - Delegation to the EU-UK Parliamentary Partnership\nAssembly\nConflict of interest\nI am not aware of having a conflict of interest in relation to m",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2024-09-30-402122_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2024-11-21-416839",
+      "date": "2024-11-21",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Shadow rapporteur for report - Committee on Foreign Affairs - 21-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: EPP Shadow rapporteur for the Arctic\nConflict of interest\nI am not aware of ha",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2024-11-21-416839_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2025-01-30-434360",
+      "date": "2025-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Member participating in an official delegation - 30-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: INTA delegation to India (24-26 February)\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as offi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2025-01-30-434360_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2025-04-10-455399",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Member participating in an official delegation - Special committee on the European Democracy Shield - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special committee on the European Democracy\nShield\nMission or delegation: Mission to The Hague and Paris\nConflict of interest\nI ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2025-04-10-455399_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2025-04-15-456174",
+      "date": "2025-04-15",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Rapporteur for the opinion - Committee on International Trade - 2025/0045(COD) - 15-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 2013/34/\nEU, (EU) 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2025-04-15-456174_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2025-05-21-464441",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Member participating in an official delegation - Special committee on the European Democracy Shield - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special committee on the European Democracy\nShield\nMission or delegation: Mission to Moldova - Chișinău\nConflict of interest\nI a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2025-05-21-464441_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2025-09-18-493006",
+      "date": "2025-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Shadow rapporteur for report - Committee on Foreign Affairs - 18-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: AFET Standing rapporteur/ shadow rapporteurs - Arctic\nConflict of interest\nI a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2025-09-18-493006_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2025-09-18-493007",
+      "date": "2025-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Shadow rapporteur for opinion - Committee on International Trade - 2025/2073(INI) - 18-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2073",
+      "refers_to": [
+        "eli/dl/proc/2025-2073"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/2073(INI) - Global Gateway -– past impacts and future\nori",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2025-09-18-493007_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2025-10-21-501088",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Member participating in an official delegation - Special committee on the European Democracy Shield - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special committee on the European Democracy\nShield\nMission or delegation: Mission to Helsinki (Finland) and Stockholm (Sweden)\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2025-10-21-501088_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2026-02-04-531537",
+      "date": "2026-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Shadow rapporteur for opinion - Committee on Foreign Affairs - 2025/0264(CNS) - 04-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0264",
+      "refers_to": [
+        "eli/dl/proc/2025-0264"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/0264(CNS) - Amending Decision (EU) 2021/1764 on the\nAssociati",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2026-02-04-531537_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256810-2026-04-16-550111",
+      "date": "2026-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Mika AALTOLA - Shadow rapporteur for report - Committee on International Trade - 2025/0384(COD) - 16-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0384",
+      "refers_to": [
+        "eli/dl/proc/2025-0384"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AALTOLA\nFirst name Mika\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0384(COD) - Monitoring and controlling drug precursors and\nrepealing ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256810-2026-04-16-550111_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 9,
+    "conflict_declaration_count": 11
+  },
+  "voting": {
+    "rcv_participated": 4280,
+    "rebel_votes": 69,
+    "group_code": "EPP",
+    "rebel_rate": 0.0161
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256810",
+    "parltrack": "https://parltrack.eu/meps/256810"
+  }
+}

@@ -1,0 +1,734 @@
+{
+  "id": "106936",
+  "name": "Daniel FREUND",
+  "country": "DE",
+  "political_group": "Verts/ALE",
+  "national_party": "GRÜNE.",
+  "status": "published",
+  "initials": "DF",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/106936",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/106936/DANIEL_FREUND/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 50 financial PDF(s), 42 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "50 financial declaration PDF(s) on EP profile",
+    "42 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the assembly of curators of the Institute for European Politics (IEP)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the assembly of curators of the Institute for European Politics (IEP) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/106936",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Political Observatory of the Jaques Delors Institute in Paris",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Political Observatory of the Jaques Delors Institute in Paris — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/106936",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the assembly of curators of the Institute for European Politics (IEP)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Political Observatory of the Jaques Delors Institute in Paris",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "CONT",
+    "LIBE",
+    "AFCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 50,
+    "conflict_declaration_count": 42
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q64043969",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/106936",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/106936",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 42,
+  "conflict_pdf_count": 42,
+  "conflicts": [
+    {
+      "doc_id": "DCI-106936-2024-09-25-400401",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Parliamentary delegation vice-chair - Delegation for relations with the Arab Peninsula - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DARP - Delegation for relations with the Arab Peninsula\nConflict of interest\nI am not aware of having a conflict of interest in relation to my respons",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2024-09-25-400401_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2024-09-26-399648",
+      "date": "2024-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 26-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: Discharge of the European Commission 2023 (For full transparency:\nmy wife w",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2024-09-26-399648_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2024-09-30-401093",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2023/0135(COD) - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0135",
+      "refers_to": [
+        "eli/dl/proc/2023-0135"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Report on the proposal for a Directive of the Europ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2024-09-30-401093_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2024-10-21-407871",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: LIBE own-initiative report on the Commission’s 2024",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2024-10-21-407871_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2024-11-13-414596",
+      "date": "2024-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 2024/2083(INI) - 13-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2083",
+      "refers_to": [
+        "eli/dl/proc/2024-2083"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: Shadow rapporteur for the file Protection of the European Union’s\nfinancial",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2024-11-13-414596_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2024-11-29-418639",
+      "date": "2024-11-29",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/2051(INI) - 29-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: LIBE opinion to BUDG on ‘A revamped long-term budge",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2024-11-29-418639_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2024-12-04-420684",
+      "date": "2024-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 04-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: shadow rapporteur of the following opinions: • 2023 discharge:\nGeneral",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2024-12-04-420684_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-01-29-434061",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: BUDG/ECON INI report on RRF implementation\nConflict of interest\nI am not aw",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-01-29-434061_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-01-29-434063",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: Draft opinion on the proposal for a regulation of the European\nParliament a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-01-29-434063_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-02-06-436123",
+      "date": "2025-02-06",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Rapporteur - Committee on Budgetary Control - 06-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: (Standing Rapporteur) CONT/10/01839 - Monitoring of the financial\nassistance to Uk",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-02-06-436123_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-02-11-438638",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 2024/2051(INI) - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: Draft opinion to BUDG on a revamped long-term budget for the\nUnion in a cha",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-02-11-438638_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-03-03-443141",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2012(INI) - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2012",
+      "refers_to": [
+        "eli/dl/proc/2025-2012"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2012(INI) - Stock-taking of the European elections 2024\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-03-03-443141_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-03-03-443144",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2044(REG) - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2044",
+      "refers_to": [
+        "eli/dl/proc/2025-2044"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2044(REG) - Amendments to Parliament’s Rules of Procedure\nimpleme",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-03-03-443144_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-03-18-446542",
+      "date": "2025-03-18",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 2025/0801(NLE) - 18-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0801",
+      "refers_to": [
+        "eli/dl/proc/2025-0801"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0801(NLE) - Partial renewal of Members of the Court of\nAuditors - RO n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-03-18-446542_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-03-25-450277",
+      "date": "2025-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2013(INI) - 25-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2013",
+      "refers_to": [
+        "eli/dl/proc/2025-2013"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2013(INI) - Institutional aspects of the Report on the future of\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-03-25-450277_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-05-08-460926",
+      "date": "2025-05-08",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2061(INI) - 08-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2061",
+      "refers_to": [
+        "eli/dl/proc/2025-2061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2061(INI) - Implementation of the rule of law conditionality\nregime\nCo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-05-08-460926_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-05-14-462310",
+      "date": "2025-05-14",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2067(REG) - 14-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2067",
+      "refers_to": [
+        "eli/dl/proc/2025-2067"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2067(REG) - Amendments to Parliament’s Rules of Procedure\nconcern",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-05-14-462310_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-05-15-462318",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/2061(INI) - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2061",
+      "refers_to": [
+        "eli/dl/proc/2025-2061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/2061(INI) - Implementation of the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-05-15-462318_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-05-15-462517",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Member participating in an official delegation - Committee on Civil Liberties, Justice and Home Affairs - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nMission or delegation: LIBE DRFMG Mission to Bratislava, Slovakia, 1-3 J",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-05-15-462517_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-05-15-462518",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Member participating in an official delegation - Committee on Budgetary Control - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nMission or delegation: CONT mission to Slovakia (26 - 28 May 2025)\nConflict of interest\nI am not",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-05-15-462518_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-06-11-485830",
+      "date": "2025-06-11",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Member participating in an official delegation - 11-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nparliamentary procedure or negotiations: CONT mission to Ukraine\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office hol",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-06-11-485830_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-06-17-472506",
+      "date": "2025-06-17",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2022/0084(COD) - 17-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2022/0084",
+      "refers_to": [
+        "eli/dl/proc/2022-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2022/0084(COD) - Information security in the instit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-06-17-472506_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-08-25-487709",
+      "date": "2025-08-25",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Rapporteur - Committee on Budgetary Control - 2025/2145(DEC) - 25-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2145",
+      "refers_to": [
+        "eli/dl/proc/2025-2145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2145(DEC) - Discharge 2024: General budget of the EU -\nCommission\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-08-25-487709_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-08-29-488041",
+      "date": "2025-08-29",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0210(BUD) - 29-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0210",
+      "refers_to": [
+        "eli/dl/proc/2025-0210"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0210(BUD) - General budget of the European Union for the\nf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-08-29-488041_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-09-02-488956",
+      "date": "2025-09-02",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Member participating in an official delegation - Delegation to the OACPS-EU Joint Parliamentary Assembly - 02-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DACP - Delegation to the OACPS-EU Joint Parliamentary\nAssembly\nparliamentary procedure or negotiations: Participant in DACP fact-findi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-09-02-488956_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-09-22-493982",
+      "date": "2025-09-22",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/2061(INI) - 22-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2061",
+      "refers_to": [
+        "eli/dl/proc/2025-2061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/2061(INI) - Implementation of the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-09-22-493982_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-10-02-496368",
+      "date": "2025-10-02",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 02-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: Amendment of the European Electoral act, allowing Members to\nvote in p",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-10-02-496368_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-10-15-499212",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2195(INL) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2195",
+      "refers_to": [
+        "eli/dl/proc/2025-2195"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2195(INL) - Amendment of the European Electoral act,\nallowing Mem",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-10-15-499212_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2025-11-07-504276",
+      "date": "2025-11-07",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Member participating in an official delegation - Committee on Constitutional Affairs - 07-11-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nMission or delegation: AFCO Mission to London, United Kingdom, 3-4 December 2025\nConflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2025-11-07-504276_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-01-05-519818",
+      "date": "2026-01-05",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Member participating in an official delegation - Delegation to the Caribbean-EU Parliamentary Assembly - - 05-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DCAB - Delegation to the Caribbean-EU Parliamentary\nAssembly\nparliamentary procedure or negotiations: first Caribbean-EU Parliamentary",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-01-05-519818_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-01-07-522046",
+      "date": "2026-01-07",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Rapporteur for the opinion - Committee on Budgetary Control - 2025/0222(COD) - 07-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0222",
+      "refers_to": [
+        "eli/dl/proc/2025-0222"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0222(COD) - Establishing the Erasmus+ programme for the\nperiod 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-01-07-522046_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-01-15-525277",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 2025/0545(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure tracking and\nperformance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-01-15-525277_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-01-15-525278",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2262(REG) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2262",
+      "refers_to": [
+        "eli/dl/proc/2025-2262"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2262(REG) - Amendments to Parliament's Rules of Procedure\nconcern",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-01-15-525278_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-01-26-528072",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Rapporteur for the opinion - Committee on Budgetary Control - 2025/2246(BUI) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2246",
+      "refers_to": [
+        "eli/dl/proc/2025-2246"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2246(BUI) - Guidelines for the 2027 Budget - Section III\nConflict",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-01-26-528072_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-04-01-546295",
+      "date": "2026-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/0900(APP) - 01-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0900",
+      "refers_to": [
+        "eli/dl/proc/2025-0900"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/0900(APP) - Amending the Act concerning the election of the\nmembe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-04-01-546295_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-04-16-550096",
+      "date": "2026-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/0900(APP) - 16-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0900",
+      "refers_to": [
+        "eli/dl/proc/2025-0900"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/0900(APP) - Amending the Act concerning the election of the\nmembe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-04-16-550096_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-05-04-552400",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 2025/0545(COD) - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure tracking and\nperformance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-05-04-552400_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-05-04-553232",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2121(INI) - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2121",
+      "refers_to": [
+        "eli/dl/proc/2025-2121"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2121(INI) - Combating VAT fraud – the effectiveness of cross-\nborder c",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-05-04-553232_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-05-04-553280",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0240(COD) - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the European Fund for economic,\ns",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-05-04-553280_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-05-04-553285",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Member participating in an official delegation - Delegation for relations with the countries of Southeast Asia and the Association of Southeast Asian Nations (ASEAN) - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DASE - Delegation for relations with the countries of\nSoutheast Asia and the Association of Southeast Asian Nations (ASEAN)\nparliament",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-05-04-553285_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-05-04-553360",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for report - Committee on Budgetary Control - 2026/2006(INI) - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2006",
+      "refers_to": [
+        "eli/dl/proc/2026-2006"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2026/2006(INI) - Protection of the Union’s financial interests in the\npost-",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-05-04-553360_en.pdf"
+    },
+    {
+      "doc_id": "DCI-106936-2026-06-09-564821",
+      "date": "2026-06-09",
+      "title": "Declaration on awareness of conflicts of interest - Daniel FREUND - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0240(COD) - 09-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FREUND\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the European Fund for economic,\ns",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-106936-2026-06-09-564821_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 50,
+    "conflict_declaration_count": 42
+  },
+  "voting": {
+    "rcv_participated": 24104,
+    "rebel_votes": 260,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0108
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/106936",
+    "parltrack": "https://parltrack.eu/meps/106936"
+  }
+}

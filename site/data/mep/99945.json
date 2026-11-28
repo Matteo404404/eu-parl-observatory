@@ -1,0 +1,327 @@
+{
+  "id": "99945",
+  "name": "Lena DÜPONT",
+  "country": "DE",
+  "political_group": "PPE",
+  "national_party": "CDU",
+  "status": "published",
+  "initials": "LD",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/99945",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/99945/LENA_DUPONT/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 11 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "14 financial declaration PDF(s) on EP profile",
+    "11 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Deputy State Chairwoman of CDU in Niedersachsen",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy State Chairwoman of CDU in Niedersachsen — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/99945",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Advisory Board member for Politics & Public Affairs at Quadriga Hochschule Berli",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Advisory Board member for Politics & Public Affairs at Quadriga Hochschule Berli… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/99945",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Gesellschaft für Sicherheitspolitik e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Gesellschaft für Sicherheitspolitik e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/99945",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Förderkreis für Polizeigeschichte Niedersachsen e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Förderkreis für Polizeigeschichte Niedersachsen e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/99945",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Deputy State Chairwoman of CDU in Niedersachsen",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Advisory Board member for Politics & Public Affairs at Quadriga Hochschule Berli…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Gesellschaft für Sicherheitspolitik e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Förderkreis für Polizeigeschichte Niedersachsen e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "AGRI",
+    "EUDS"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 11
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q64068338",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/99945",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/99945",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 11,
+  "conflict_pdf_count": 11,
+  "conflicts": [
+    {
+      "doc_id": "DCI-99945-2024-09-24-399013",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 2022/0084(COD) - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2022/0084",
+      "refers_to": [
+        "eli/dl/proc/2022-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Proposal for a regulation of the European Parlia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2024-09-24-399013_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2024-09-30-402147",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Laying down minimum rules to prevent and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2024-09-30-402147_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2024-10-10-402827",
+      "date": "2024-10-10",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2022/0134(COD) - 10-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2022/0134",
+      "refers_to": [
+        "eli/dl/proc/2022-0134"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: 2022/0134(COD) – Long-Term Residents Dir",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2024-10-10-402827_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2024-10-15-407084",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2023/0404(COD) - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0404",
+      "refers_to": [
+        "eli/dl/proc/2023-0404"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: 2023/0404(COD) - Establishing an EU tale",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2024-10-15-407084_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2024-11-13-414685",
+      "date": "2024-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2021/0427(COD) - 13-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2021/0427",
+      "refers_to": [
+        "eli/dl/proc/2021-0427"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Instrumentalisation in the field of migr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2024-11-13-414685_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2025-09-08-490400",
+      "date": "2025-09-08",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 2025/0132(COD) - 08-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0132",
+      "refers_to": [
+        "eli/dl/proc/2025-0132"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: 2025/0132(COD) - Änderung der Verordnung (EU) 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2025-09-08-490400_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2025-10-05-496904",
+      "date": "2025-10-05",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Member participating in an official delegation - Special committee on the European Democracy Shield - 05-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmerin an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: EUDS - Sonderausschuss für den Europäischen Schutzschild\nfür die Demokratie\nDienstreise oder Delegation: Reise eine",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2025-10-05-496904_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2025-12-14-516773",
+      "date": "2025-12-14",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0542(COD) - 14-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0542",
+      "refers_to": [
+        "eli/dl/proc/2025-0542"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: 2025/0542(COD) - Unionsunterstützung im ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2025-12-14-516773_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2026-03-15-541194",
+      "date": "2026-03-15",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2023/0441(CNS) - 15-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0441",
+      "refers_to": [
+        "eli/dl/proc/2023-0441"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatterin\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: 2023/0441(CNS) - Maßnahmen zur Erleichte",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2026-03-15-541194_de.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2026-03-19-540295",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Member participating in an official delegation - Special Committee on the European Democracy Shield - - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DÜPONT\nFirst name Lena\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special Committee on the European Democracy\nShield\nMission or delegation: EUDS mission to Warsaw and Terespol (Poland), as well a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2026-03-19-540295_en.pdf"
+    },
+    {
+      "doc_id": "DCI-99945-2026-05-13-557711",
+      "date": "2026-05-13",
+      "title": "Declaration on awareness of conflicts of interest - Lena DÜPONT - Member participating in an official delegation - 13-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname DÜPONT\nVorname Lena\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmerin an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarisches Verfahren: Participating in one part of the BUDG/10/04618: BUDG mission to Poland -\nMay 2026 in her capacity as chair of the Schengen and Bord",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-99945-2026-05-13-557711_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 11
+  },
+  "voting": {
+    "rcv_participated": 21250,
+    "rebel_votes": 629,
+    "group_code": "EPP",
+    "rebel_rate": 0.0296
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/99945",
+    "parltrack": "https://parltrack.eu/meps/99945"
+  }
+}

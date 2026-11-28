@@ -1,0 +1,241 @@
+{
+  "id": "28150",
+  "name": "Kinga GÁL",
+  "country": "HU",
+  "political_group": "PfE",
+  "national_party": "Fidesz-KDNP",
+  "status": "published",
+  "initials": "KG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/28150",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/28150/KINGA_GAL/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 9 financial PDF(s), 4 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "9 financial declaration PDF(s) on EP profile",
+    "4 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Fidesz Magyar Polgári Szövetség (Vice- President)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Fidesz Magyar Polgári Szövetség (Vice- President) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28150",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Patriots.eu Party (Vice-President)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Patriots.eu Party (Vice-President) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28150",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Political Network for Values (Board of Directors)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Political Network for Values (Board of Directors) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28150",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Tom Lantos Institute (Executive Committee)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Tom Lantos Institute (Executive Committee) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28150",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Political Network for Values Hungary Association (Board Member)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Political Network for Values Hungary Association (Board Member) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28150",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Fidesz Magyar Polgári Szövetség (Vice- President)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Patriots.eu Party (Vice-President)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Political Network for Values (Board of Directors)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Tom Lantos Institute (Executive Committee)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Political Network for Values Hungary Association (Board Member)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "AFET"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 9,
+    "conflict_declaration_count": 4
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q721647",
+    "citizenship": [
+      "hu"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/28150",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/28150",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 4,
+  "conflict_pdf_count": 4,
+  "conflicts": [
+    {
+      "doc_id": "DCI-28150-2024-07-22-387869",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Kinga GÁL - Parliamentary committee vice-chair - Committee on Foreign Affairs - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÁL\nFirst name Kinga\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holde",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28150-2024-07-22-387869_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28150-2024-11-26-418301",
+      "date": "2024-11-26",
+      "title": "Declaration on awareness of conflicts of interest - Kinga GÁL - Shadow rapporteur for opinion - Committee on Foreign Affairs - 2024/0071(COD) - 26-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0071",
+      "refers_to": [
+        "eli/dl/proc/2024-0071"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÁL\nFirst name Kinga\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: AFET Opinion on providing macro-financial assistance to Egypt\nAFET/10",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28150-2024-11-26-418301_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28150-2024-12-03-420392",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Kinga GÁL - Shadow rapporteur for report - Committee on Foreign Affairs - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÁL\nFirst name Kinga\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2023/2024 Commission Reports on Serbia\nConflict of interest\nI am not aware of hav",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28150-2024-12-03-420392_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28150-2024-12-03-420396",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Kinga GÁL - Shadow rapporteur for report - Committee on Foreign Affairs - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÁL\nFirst name Kinga\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: \"Conclusion, on behalf of the European Union, of the Agreement\nestablishing an as",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28150-2024-12-03-420396_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 9,
+    "conflict_declaration_count": 4
+  },
+  "voting": {
+    "rcv_participated": 21009,
+    "rebel_votes": 4301,
+    "group_code": "PFE",
+    "rebel_rate": 0.2047
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/28150",
+    "parltrack": "https://parltrack.eu/meps/28150"
+  }
+}

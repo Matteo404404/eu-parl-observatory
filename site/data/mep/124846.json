@@ -1,0 +1,129 @@
+{
+  "id": "124846",
+  "name": "Pina PICIERNO",
+  "country": "IT",
+  "political_group": "S&D",
+  "national_party": "PD",
+  "status": "published",
+  "initials": "PP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/124846",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/124846/PINA_PICIERNO/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 4 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "4 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Founding member of the non-profit organization REA Reagire alla violenza, based ",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Founding member of the non-profit organization REA Reagire alla violenza, based … — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124846",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Founding member of the non-profit organization REA Reagire alla violenza, based …",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "EUDS",
+    "PETI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q3905080",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/124846",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/124846",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-124846-2024-07-15-385443",
+      "date": "2024-07-15",
+      "title": "Declaration on awareness of conflicts of interest - Pina PICIERNO - Vice-President - 15-07-2024",
+      "awareness_of_conflict": false,
+      "role": "president vice",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICIERNO\nCognome Pina\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nVicepresidente\nConflitti di interessi\nNon sono a conoscenza di un conflitto di interessi in relazione alle mie responsabilità in quanto titolare di una\ncarica o in connessione alla relazione, al parer",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124846-2024-07-15-385443_it.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 22026,
+    "rebel_votes": 850,
+    "group_code": "SD",
+    "rebel_rate": 0.0386
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/124846",
+    "parltrack": "https://parltrack.eu/meps/124846"
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "id": "256844",
+  "name": "Jaroslava POKORNÁ JERMANOVÁ",
+  "country": "CZ",
+  "political_group": "PfE",
+  "national_party": "ANO 2011",
+  "status": "published",
+  "initials": "JP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256844",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256844/JAROSLAVA_POKORNA_JERMANOVA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €9.268–10.195/yr (WMM)",
+    "Receives €4.390/yr — Member of assembly of Central Bohemian Region",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "20 financial declaration PDF(s) on EP profile",
+    "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of assembly of Central Bohemian Region",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 4390,
+      "currency": "EUR",
+      "income_band_eur": "4390",
+      "date": null,
+      "plain_label": "Member of assembly of Central Bohemian Region — €4,390.24/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256844",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of assembly of city Benešov",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1463,
+      "currency": "EUR",
+      "income_band_eur": "1463",
+      "date": null,
+      "plain_label": "Member of assembly of city Benešov — €1,463.41/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256844",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the supervisory board ON Benesov",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 3414,
+      "currency": "EUR",
+      "income_band_eur": "3414",
+      "date": null,
+      "plain_label": "Member of the supervisory board ON Benesov — €3,414.63/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256844",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of assembly of Central Bohemian Region",
+      "income_eur": 4390,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of assembly of city Benešov",
+      "income_eur": 1463,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of the supervisory board ON Benesov",
+      "income_eur": 3414,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "FISC",
+    "BUDG",
+    "SEDE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 9268,
+    "declared_outside_income_eur_max": 10195,
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q15146515",
+    "citizenship": [
+      "cz"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256844",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256844",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 17,
+  "conflict_pdf_count": 17,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256844-2024-10-17-407767",
+      "date": "2024-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 17-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POKORNÁ JERMANOVÁ\nFirst name Jaroslava\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Negotiating Team on Labour Market Statistics on B",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2024-10-17-407767_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-01-27-433290",
+      "date": "2025-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Parliamentary committee vice-chair - Committee on Security and Defence - 27-01-2025",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\nmístopředsedkyně výboru\nPřípadně:\nparlamentní výbor nebo delegace: SEDE - Výbor pro bezpečnost a obranu\nStřet zájmů\nNejsem si vědom(a) střetu zájmů v souvislosti s mými povinnostmi poslance vykonávajícího funkci nebo v\nsouvislosti se zprávou či stanoviskem nebo delegací či ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-01-27-433290_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-01-27-433292",
+      "date": "2025-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2024/2053(INI) - 27-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2053",
+      "refers_to": [
+        "eli/dl/proc/2024-2053"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\nstínová zpravodajka (zpráva)\nPřípadně:\nparlamentní výbor nebo delegace: ECON - Hospodářský a měnový výbor\nparlamentní postup: Financial activities of the European Investment Bank – annual report\n2024’ (2024/2053(INI))\nStřet zájmů\nNejsem si vědom(a) střetu zájmů v souvislost",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-01-27-433292_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-02-11-438611",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POKORNÁ JERMANOVÁ\nFirst name Jaroslava\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Restructuring the Union framework for the taxatio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-02-11-438611_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-04-01-452556",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0321(CNS) - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0321",
+      "refers_to": [
+        "eli/dl/proc/2023-0321"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POKORNÁ JERMANOVÁ\nFirst name Jaroslava\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2023/0321(CNS) - Business in Europe: Framework fo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-04-01-452556_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-05-07-461037",
+      "date": "2025-05-07",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2024/2108(INI) - 07-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POKORNÁ JERMANOVÁ\nFirst name Jaroslava\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2024/2108(INI) - Implementation of th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-05-07-461037_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-06-26-475654",
+      "date": "2025-06-26",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Security and Defence - 2025/2088(INI) - 26-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2088",
+      "refers_to": [
+        "eli/dl/proc/2025-2088"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POKORNÁ JERMANOVÁ\nFirst name Jaroslava\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SEDE - Committee on Security and Defence\nparliamentary procedure or negotiations: 2025/2088(INI) - Drones and new systems of warfare – the E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-06-26-475654_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-09-11-490940",
+      "date": "2025-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Member participating in an official delegation - Committee on Economic and Monetary Affairs - 11-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\núčastnice oficiální delegace\nPřípadně:\nparlamentní výbor nebo delegace: ECON - Hospodářský a měnový výbor\nPracovní cesta nebo delegace: Pracovní cesta ad-hoc na výroční zasedání MMF, Washington DC (USA), 15.–\n19. října 2025\nStřet zájmů\nNejsem si vědom(a) střetu zájmů v souv",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-09-11-490940_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-12-10-515752",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0111(NLE) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0111",
+      "refers_to": [
+        "eli/dl/proc/2025-0111"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\nstínová zpravodajka (zpráva)\nPřípadně:\nparlamentní výbor nebo delegace: ECON - Hospodářský a měnový výbor\nparlamentní postup: 2025/0111(NLE) - Dohoda mezi Evropskou unií a Spojeným královstvím Velké Británie\na Severního Irska o spolupráci při uplatňování jejich právních pře",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-12-10-515752_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2025-12-10-515753",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0555(COD) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\nstínová zpravodajka (stanovisko)\nPřípadně:\nparlamentní výbor nebo delegace: ECON - Hospodářský a měnový výbor\nparlamentní postup: 2025/0555(COD) - Zřízení Evropského fondu pro konkurenceschopnost (dále jen\n„ERF“), včetně zvláštního programu pro výzkum a inovace v oblasti ob",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2025-12-10-515753_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2026-01-21-527117",
+      "date": "2026-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0361(COD) - 21-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0361",
+      "refers_to": [
+        "eli/dl/proc/2025-0361"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\nstínová zpravodajka (zpráva)\nPřípadně:\nparlamentní výbor nebo delegace: ECON - Hospodářský a měnový výbor\nparlamentní postup: 2025/0361(COD) - Změna nařízení (EU) 2019/2088 o zveřejňování informací\nsouvisejících s udržitelností v odvětví finančních služeb, nařízení (EU) č. ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2026-01-21-527117_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2026-02-05-531441",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Member participating in an official delegation - Delegation for relations with the countries of Central America, including the EU-Central America Association Parliamentary Committee - - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\núčastnice oficiální delegace\nPřípadně:\nparlamentní výbor nebo delegace: DCAM - Delegace pro vztahy se zeměmi Střední Ameriky, včetně\nParlamentního výboru pro přidružení EU–Střední Amerika\nparlamentní postup: Official DCAM mission to Guatemala\nStřet zájmů\nNejsem si vědom(a) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2026-02-05-531441_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2026-02-25-537732",
+      "date": "2026-02-25",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for opinion - Committee on Security and Defence - 2025/0555(COD) - 25-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\nstínová zpravodajka (stanovisko)\nPřípadně:\nparlamentní výbor nebo delegace: SEDE - Výbor pro bezpečnost a obranu\nparlamentní postup: 2025/0555(COD) - Zřízení Evropského fondu pro konkurenceschopnost (dále jen\n„ERF“), včetně zvláštního programu pro výzkum a inovace v oblasti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2026-02-25-537732_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2026-02-25-537733",
+      "date": "2026-02-25",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for opinion - Committee on Budgets - 2025/0555(COD) - 25-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\nstínová zpravodajka (stanovisko)\nPřípadně:\nparlamentní výbor nebo delegace: BUDG - Rozpočtový výbor\nparlamentní postup: 2025/0555(COD) - Zřízení Evropského fondu pro konkurenceschopnost (dále jen\n„ERF“), včetně zvláštního programu pro výzkum a inovace v oblasti obrany\nStřet",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2026-02-25-537733_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2026-02-25-537746",
+      "date": "2026-02-25",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Security and Defence - 2025/0847(COD) - 25-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0847",
+      "refers_to": [
+        "eli/dl/proc/2025-0847"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "PROHLÁŠENÍ, ZDA JE POSLANCI ZNÁM STŘET ZÁJMŮ\nPODLE ČLÁNKU 3 PŘÍLOHY I JEDNACÍHO ŘÁDU EVROPSKÉHO PARLAMENTU\nPříjmení POKORNÁ JERMANOVÁ\nJméno Jaroslava\nTímto potvrzuji, že se zavazuji dodržovat článek 3 kodexu chování poslanců Evropského parlamentu týkající se integrity\na transparentnosti.\nFunkce, v níž činím toto prohlášení:\nstínová zpravodajka (zpráva)\nPřípadně:\nparlamentní výbor nebo delegace: SEDE - Výbor pro bezpečnost a obranu\nparlamentní postup: 2025/0847(COD) - Rámec opatření pro usnadnění přepravy vojenského vybavení,\nmateriálu a personálu v celé Unii\nStřet zájmů\nNejsem si vědom(a) stře",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2026-02-25-537746_cs.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2026-05-04-554000",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Budgets - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POKORNÁ JERMANOVÁ\nFirst name Jaroslava\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Ukraine Facility Dialogue\nConflict of interest\nI am not aware of having",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2026-05-04-554000_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256844-2026-06-08-564661",
+      "date": "2026-06-08",
+      "title": "Declaration on awareness of conflicts of interest - Jaroslava POKORNÁ JERMANOVÁ - Shadow rapporteur for report - Committee on Security and Defence - 2026/2025(INI) - 08-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2025",
+      "refers_to": [
+        "eli/dl/proc/2026-2025"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POKORNÁ JERMANOVÁ\nFirst name Jaroslava\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SEDE - Committee on Security and Defence\nparliamentary procedure or negotiations: 2026/2025(INI) - From prototypes to capabilities – enablin",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256844-2026-06-08-564661_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "voting": {
+    "rcv_participated": 4282,
+    "rebel_votes": 1082,
+    "group_code": "PFE",
+    "rebel_rate": 0.2527
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256844",
+    "parltrack": "https://parltrack.eu/meps/256844"
+  }
+}

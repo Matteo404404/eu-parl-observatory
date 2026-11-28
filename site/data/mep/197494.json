@@ -1,0 +1,400 @@
+{
+  "id": "197494",
+  "name": "Nathalie LOISEAU",
+  "country": "FR",
+  "political_group": "Renew",
+  "national_party": "Hor",
+  "status": "published",
+  "initials": "NL",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197494",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197494/NATHALIE_LOISEAU/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 30 financial PDF(s), 20 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "30 financial declaration PDF(s) on EP profile",
+    "20 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Council Member",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "European Council on Foreign Relations - Council Member — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197494",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Horizons, member of the Political Bureau, in charge of Europe and international ",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Horizons, member of the Political Bureau, in charge of Europe and international … — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197494",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "European Council on Foreign Relations - Council Member",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Horizons, member of the Political Bureau, in charge of Europe and international …",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "SEDE",
+    "LIBE",
+    "AFET",
+    "D-UK",
+    "EUDS"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 20
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q16666184",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197494",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197494",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 20,
+  "conflict_pdf_count": 20,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197494-2024-09-27-401316",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Parliamentary delegation vice-chair - Delegation to the EU-Armenia Parliamentary Partnership Committee, the EU-Azerbaijan Parliamentary Cooperation Committee and the EU-Georgia Parliamentary Association Commit",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-présidente de délégation\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: DSCA - Délégation au comité parlementaire de\npartenariat UE-Arménie, à la commission de coopération parlementaire ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2024-09-27-401316_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2024-10-08-404870",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nparticipante à une délégation officielle\ny compris, le cas échéant,\ntype de mission et destination: AFET ad hoc delegation to London, the United Kingdom - 28-30 October 2024\nConflit d’intérêts\nJe n’ai pas connaissance d’u",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2024-10-08-404870_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2024-11-15-415210",
+      "date": "2024-11-15",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Shadow rapporteur for report - Committee on Foreign Affairs - 15-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFET - Commission des affaires étrangères\nprocédure parlementaire: Rapporteur fictive permanente sur les Etats-Unis\nConflit ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2024-11-15-415210_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2024-11-20-416134",
+      "date": "2024-11-20",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Shadow rapporteur for report - Committee on Foreign Affairs - 20-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFET - Commission des affaires étrangères\nprocédure parlementaire: Rapporteur fictive permanente sur l'Arménie\nConflit d’int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2024-11-20-416134_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2024-11-20-416649",
+      "date": "2024-11-20",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Shadow rapporteur for report - Committee on Foreign Affairs - 20-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFET - Commission des affaires étrangères\nprocédure parlementaire: Rapporteur fictive sur le Royaume-Uni\nConflit d’intérêts\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2024-11-20-416649_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2024-12-02-419543",
+      "date": "2024-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Shadow rapporteur for report - Committee on Foreign Affairs - 02-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFET - Commission des affaires étrangères\nprocédure parlementaire: Rapporteure fictive suppléante pour la Turquie\nConflit d’",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2024-12-02-419543_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2024-12-10-423035",
+      "date": "2024-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Rapporteur - Committee on Foreign Affairs - 10-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFET - Commission des affaires étrangères\nprocédure parlementaire: Rapporteure permanente sur la Syrie\nConflit d’intérêts\nJe n’ai pa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2024-12-10-423035_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-01-27-433359",
+      "date": "2025-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Committee Chair - Special committee on the European Democracy Shield - 27-01-2025",
+      "awareness_of_conflict": false,
+      "role": "chair committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nprésidente de commission\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EUDS - Commission spéciale sur le bouclier européen de\nla démocratie\nConflit d’intérêts\nJe n’ai pas connaissance d’un c",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-01-27-433359_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-02-10-436133",
+      "date": "2025-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - 10-02-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nparticipante à une délégation officielle\ny compris, le cas échéant,\ntype de mission et destination: Mission officielle de la délégation en charge du Caucase du Sud au Parlement\neuropéen dans le cadre du comité parlementai",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-02-10-436133_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-03-27-451377",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Committee on Security and Defence - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SEDE - Commission de la sécurité et de la défense\nMission ou délégation: Délégation de la sous-commissi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-03-27-451377_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-03-28-451530",
+      "date": "2025-03-28",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Shadow rapporteur for report - Committee on Security and Defence - 2024/0061(COD) - 28-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0061",
+      "refers_to": [
+        "eli/dl/proc/2024-0061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SEDE - Commission de la sécurité et de la défense\nprocédure parlementaire: 2024/0061(COD) - Programme européen d'investissem",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-03-28-451530_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-04-03-453208",
+      "date": "2025-04-03",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Special committee on the European Democracy Shield - 03-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EUDS - Commission spéciale sur le bouclier européen de\nla démocratie\nMission ou délégation: Mission à L",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-04-03-453208_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-05-02-460053",
+      "date": "2025-05-02",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Special committee on the European Democracy Shield - 02-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EUDS - Commission spéciale sur le bouclier européen de\nla démocratie\nMission ou délégation: Mission en ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-05-02-460053_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-05-02-460055",
+      "date": "2025-05-02",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Special committee on the European Democracy Shield - 02-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EUDS - Commission spéciale sur le bouclier européen de\nla démocratie\nMission ou délégation: Mission de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-05-02-460055_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-07-08-479519",
+      "date": "2025-07-08",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Special committee on the European Democracy Shield - 08-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EUDS - Commission spéciale sur le bouclier européen de\nla démocratie\nMission ou délégation: Mission de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-07-08-479519_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-09-09-490798",
+      "date": "2025-09-09",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Committee on Security and Defence - 09-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SEDE - Commission de la sécurité et de la défense\nMission ou délégation: Mission de la commission SEDE ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-09-09-490798_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-10-08-498100",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Committee on Foreign Affairs - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFET - Commission des affaires étrangères\nMission ou délégation: Mission ad hoc de la commission AFET e",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-10-08-498100_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2025-10-23-501610",
+      "date": "2025-10-23",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Shadow rapporteur for report - Committee on Security and Defence - 2025/2165(INI) - 23-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2165",
+      "refers_to": [
+        "eli/dl/proc/2025-2165"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SEDE - Commission de la sécurité et de la défense\nprocédure parlementaire: 2025/2165(INI) - Mise en œuvre de la politique de",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2025-10-23-501610_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2026-01-19-526725",
+      "date": "2026-01-19",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Special Committee on the European Democracy Shield - - 19-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EUDS - Commission spéciale sur le bouclier européen de\nla démocratie\nMission ou délégation: Mission de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2026-01-19-526725_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197494-2026-03-06-539899",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Nathalie LOISEAU - Member participating in an official delegation - Special Committee on the European Democracy Shield - - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom LOISEAU\nPrénom Nathalie\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: EUDS - Commission spéciale sur le bouclier européen de\nla démocratie\nMission ou délégation: Mission de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197494-2026-03-06-539899_fr.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 20
+  },
+  "voting": {
+    "rcv_participated": 22171,
+    "rebel_votes": 1153,
+    "group_code": "RENEW",
+    "rebel_rate": 0.052
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197494",
+    "parltrack": "https://parltrack.eu/meps/197494"
+  }
+}

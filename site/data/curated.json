@@ -1,0 +1,761 @@
+{
+  "organizations": [],
+  "ecosystem": [],
+  "meps_scaffold_count": 1,
+  "concepts": [
+    {
+      "id": "auto-register-scale",
+      "term": "18,144 organisations in the EU register",
+      "summary": "This build indexes 18,144 interest representatives and 8,864 accredited persons. Mandatory registration has applied to most EU lobbyists since 2021.",
+      "bullets": [
+        "Top register categories: Non-governmental organisations, platforms and networks and similar (4,956)",
+        "Trade/business associations: 4,167",
+        "NGO-style entries: 4,956"
+      ],
+      "sources": [
+        {
+          "label": "EU Transparency Register",
+          "url": "https://transparency-register.europa.eu/"
+        },
+        {
+          "label": "Official guidelines",
+          "url": "https://transparency-register.europa.eu/guidance/guidelines_en"
+        }
+      ],
+      "_generated": true
+    },
+    {
+      "id": "auto-topic-tags",
+      "term": "Topic exposure in the register (auto-tagged)",
+      "summary": "We tag register organisations by declared goals and sector keywords. These counts show where Brussels lobbying mass is concentrated — not individual guilt.",
+      "bullets": [
+        "Agriculture: 5,322 organisations",
+        "Defence: 3,645 organisations",
+        "Finance: 3,313 organisations",
+        "Big tech: 1,825 organisations",
+        "Pharma: 1,115 organisations",
+        "Fossil fuels: 802 organisations",
+        "Russia / energy: 441 organisations",
+        "Tobacco: 193 organisations"
+      ],
+      "sources": [
+        {
+          "label": "This observatory build",
+          "url": "https://github.com/Matteo404404/eu-parl-observatory"
+        }
+      ],
+      "_generated": true
+    },
+    {
+      "id": "auto-mep-declarations",
+      "term": "MEP outside roles & income (official declarations)",
+      "summary": "From EP / Where's My MEP data for term 10: 293 paid outside roles, 0 declared lobby meetings, 15 paid advisory roles, 1362 unpaid board/network roles.",
+      "body": "Financial and conflict declarations list employers, boards, and advisory work. Most links are legal outside employment — the risk is overlap with files MEPs vote on. This site surfaces patterns; journalists still need case-by-case verification.",
+      "sources": [
+        {
+          "label": "EP MEP search",
+          "url": "https://www.europarl.europa.eu/meps/en/search"
+        },
+        {
+          "label": "Where's My MEP",
+          "url": "https://www.wheresmymep.eu/"
+        }
+      ],
+      "_generated": true
+    },
+    {
+      "id": "auto-appf",
+      "term": "Europarty public funding (APPF 2024)",
+      "summary": "European parties receive public contributions and must disclose donations from legal persons. This is official party-level finance, separate from individual MEP income.",
+      "bullets": [
+        "EPP: €1,483,572 contributions, €0 donations (legal persons)",
+        "PES: €1,114,450 contributions, €0 donations (legal persons)",
+        "EGP: €503,478 contributions, €18,247 donations (legal persons)",
+        "ECRP: €344,212 contributions, €123,258 donations (legal persons)"
+      ],
+      "sources": [
+        {
+          "label": "APPF donations register",
+          "url": "https://www.appf.europa.eu/appf/en/donations-and-contributions"
+        }
+      ],
+      "_generated": true
+    },
+    {
+      "id": "auto-ec-meetings",
+      "term": "Commission lobby meetings (transparency log)",
+      "summary": "Dataset 2429 logs 12,667 meetings with 5,248 registered organisations.",
+      "body": "Commissioners and top officials publish lobby meetings. This captures executive-branch access, not EP votes — but shows who reaches the Berlaymont.",
+      "sources": [
+        {
+          "label": "EC transparency initiative",
+          "url": "https://ec.europa.eu/transparencyinitiative/meetings/"
+        }
+      ],
+      "_generated": true
+    },
+    {
+      "id": "glossary-chatham-house",
+      "term": "Chatham House Rules",
+      "summary": "Confidentiality protocol — use the information, never identify who said what.",
+      "body": "Born in 1927 at Chatham House, London: participants may use information received in a meeting\nbut must not reveal the identity or affiliation of speakers or other participants.\n",
+      "bullets": [
+        "No public minutes of covered meetings.",
+        "Participating parliamentarians are not required to disclose what was said.",
+        "Discussion content can remain confidential indefinitely.",
+        "Journalists cannot verify claims about closed sessions."
+      ],
+      "footer": "ELNET applies these rules at its events and \"leadership forums\". A tool designed for academic\nexchange becomes, in parliamentary lobbying, a mechanism of institutional opacity.\n",
+      "sources": [
+        {
+          "label": "Chatham House",
+          "url": "https://www.chathamhouse.org/about-us/chatham-house-rule"
+        },
+        {
+          "label": "EU Transparency Register",
+          "url": "https://transparency-register.europa.eu"
+        },
+        {
+          "label": "openDemocracy",
+          "url": "https://www.opendemocracy.net"
+        }
+      ],
+      "_file": "chatham-house-rules.yaml"
+    },
+    {
+      "id": "glossary-daf",
+      "term": "Donor-advised funds (DAF)",
+      "term_short": "DAF",
+      "summary": "US philanthropic vehicles that hide original donors while funnelling money to European lobbying.",
+      "body": "A donor-advised fund lets an American donor deposit money, take an immediate tax deduction, and\ndistribute grants over time — often without ever revealing the original donor's name.\n",
+      "footer": "Example flow: a US billionaire places $5M in a DAF. The fund grants $500k to Friends of ELNET.\nELNET receives money from \"an American foundation\" — legal and opaque. The Intercept (Dec 2025)\nreported 100+ US foundations and trusts funding ELNET, many via DAF structures.\n",
+      "sources": [
+        {
+          "label": "The Intercept, Dec 2025",
+          "url": "https://theintercept.com"
+        },
+        {
+          "label": "IRS Form 990 filings",
+          "url": "https://www.irs.gov"
+        },
+        {
+          "label": "openDemocracy",
+          "url": "https://www.opendemocracy.net"
+        }
+      ],
+      "_file": "daf.yaml"
+    },
+    {
+      "id": "glossary-ep-badges",
+      "term": "EP accreditation badges",
+      "summary": "Lobbyists registered in Brussels can get physical access to European Parliament buildings.",
+      "body": "The European Parliament issues accreditation badges to interest representatives on the EU\nTransparency Register. Badges allow physical access to EP premises in Brussels and Strasbourg\nand facilitate direct contact with elected members.\n",
+      "bullets": [
+        "Presence in institutional corridors and meeting areas.",
+        "Formal legitimacy that eases scheduled and informal encounters.",
+        "Post-Qatargate reforms exist but critics say enforcement remains weak."
+      ],
+      "footer": "National parliaments often lack equivalent systems. Informal contacts without mandatory logs\nremain common at member-state level.\n",
+      "sources": [
+        {
+          "label": "EU Transparency Register",
+          "url": "https://transparency-register.europa.eu"
+        },
+        {
+          "label": "LobbyFacts EU",
+          "url": "https://lobbyfacts.eu"
+        }
+      ],
+      "_file": "ep-badges.yaml"
+    },
+    {
+      "id": "glossary-ms-lobby-gaps",
+      "term": "Member-state lobbying gaps",
+      "summary": "The EU register covers Brussels — many national parliaments still lack mandatory lobby disclosure.",
+      "body": "Several EU member states still have no mandatory national lobby register. Even where registers\nexist, rules on third-party-funded travel and informal contacts vary widely.\n",
+      "bullets": [
+        "No national register in some large member states.",
+        "No obligation to declare privately funded trips in several systems.",
+        "Few limits on informal contacts between lobbyists and officials.",
+        "Weak or absent sanctions for non-disclosure."
+      ],
+      "footer": "Germany, France, and EU institutions maintain registers. ELNET is registered in Brussels.\nNational gaps mean influence can be legal, partially visible at EU level, and nearly invisible\ndomestically.\n",
+      "sources": [
+        {
+          "label": "Transparency International",
+          "url": "https://transparency.eu"
+        },
+        {
+          "label": "EU Transparency Register guidelines",
+          "url": "https://transparency-register.europa.eu/guidance/guidelines_en"
+        }
+      ],
+      "_file": "member-state-lobby-gaps.yaml"
+    },
+    {
+      "id": "glossary-qatargate",
+      "term": "Qatargate (structural parallel)",
+      "summary": "2022 Belgian probe into cash for EP influence — illustrates access mechanics, not a claim about ELNET methods.",
+      "body": "In December 2022 Belgian authorities arrested EU officials and MEPs accused of taking Qatari\nmoney to steer EP positions. €1.5M in cash was found. The parallel with ELNET is structural,\nnot about identical methods — there is no evidence of cash payments to ELNET-linked politicians.\n",
+      "comparison": [
+        {
+          "label": "Qatar case",
+          "points": [
+            "Cash payments",
+            "Third-country sponsor",
+            "EP badge used for access",
+            "Uncovered by criminal investigation"
+          ]
+        },
+        {
+          "label": "ELNET model (documented)",
+          "points": [
+            "Paid trips, events, training",
+            "Third country (Israel) as venue",
+            "EP accreditation from 2016",
+            "Visible in EU Transparency Register if you search",
+            "Legal — gaps in national disclosure rules"
+          ]
+        }
+      ],
+      "footer": "The difference is often visibility thresholds — and willingness to look. After Qatargate the EP\npassed reforms that many observers consider insufficient.\n",
+      "sources": [
+        {
+          "label": "OLAF",
+          "url": "https://european-union.europa.eu/institutions-law-budget/controls-audits/anti-fraud/olaf_en"
+        },
+        {
+          "label": "Politico EU",
+          "url": "https://www.politico.eu"
+        },
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com"
+        }
+      ],
+      "_file": "qatargate.yaml"
+    },
+    {
+      "id": "glossary-asymmetry",
+      "term": "Resource asymmetry",
+      "summary": "Influence is not only about arguments — it is about money, staff, and institutional access over time.",
+      "body": "Effective lobbying depends on being present, repeated, and credible. That requires sustained\nresources. The gap between well-funded networks and under-resourced alternatives is structural.\n",
+      "comparison": [
+        {
+          "label": "ELNET ecosystem (documented)",
+          "points": [
+            "$11M+ US-linked funding (2022–2025, press estimates)",
+            "Offices in multiple countries",
+            "Professional staff and high-cost events",
+            "Institutional EP access"
+          ]
+        },
+        {
+          "label": "Pro-Palestine civil society (typical)",
+          "points": [
+            "Minimal lobbying budgets",
+            "No equivalent institutional access",
+            "Often volunteer-led"
+          ]
+        }
+      ],
+      "footer": "This does not prove any policy position false. It means one side can promote its views\nsystematically while alternative voices struggle for the same intensity of access.\n",
+      "sources": [
+        {
+          "label": "The Intercept 2025",
+          "url": "https://theintercept.com"
+        },
+        {
+          "label": "Pressenza 2025",
+          "url": "https://www.pressenza.com"
+        },
+        {
+          "label": "openDemocracy 2024",
+          "url": "https://www.opendemocracy.net"
+        }
+      ],
+      "_file": "resource-asymmetry.yaml"
+    },
+    {
+      "id": "glossary-transparency-register",
+      "term": "EU Transparency Register",
+      "summary": "Mandatory public database (since 2021) for \"interest representatives\" who seek\nto influence EU institutions. Each organisation declares its name, goals, policy\nareas, and lobbying spend band.\n",
+      "sources": [
+        {
+          "title": "Official guidelines",
+          "url": "https://transparency-register.europa.eu/guidance/guidelines_en",
+          "date": "2024-04-02"
+        }
+      ],
+      "_file": "transparency-register.yaml"
+    }
+  ],
+  "topic_briefings": [],
+  "funding_official": [
+    {
+      "id": "appf-EPP-2024",
+      "amount": "€1,483,572",
+      "label": "European People's Party — public contributions (2024)",
+      "detail": "Donations from legal persons: €0",
+      "source_label": "APPF official register",
+      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "kind": "official"
+    },
+    {
+      "id": "appf-PES-2024",
+      "amount": "€1,114,450",
+      "label": "Party of European Socialists — public contributions (2024)",
+      "detail": "Donations from legal persons: €0",
+      "source_label": "APPF official register",
+      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "kind": "official"
+    },
+    {
+      "id": "appf-EGP-2024",
+      "amount": "€503,478",
+      "label": "European Green Party — public contributions (2024)",
+      "detail": "Donations from legal persons: €18,247",
+      "source_label": "APPF official register",
+      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "kind": "official"
+    },
+    {
+      "id": "appf-ECRP-2024",
+      "amount": "€344,212",
+      "label": "European Conservatives and Reformists Party — public contributions (2024)",
+      "detail": "Donations from legal persons: €123,258",
+      "source_label": "APPF official register",
+      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "kind": "official"
+    },
+    {
+      "id": "appf-ALDE-2024",
+      "amount": "€333,000",
+      "label": "Alliance of Liberals and Democrats for Europe Party — public contributions (2024)",
+      "detail": "Donations from legal persons: €125,000",
+      "source_label": "APPF official register",
+      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "kind": "official"
+    },
+    {
+      "id": "appf-EL-2024",
+      "amount": "€201,762",
+      "label": "Party of the European Left — public contributions (2024)",
+      "detail": "Donations from legal persons: €5,068",
+      "source_label": "APPF official register",
+      "source_url": "https://www.appf.europa.eu/appf/en/donations-and-contributions",
+      "kind": "official"
+    },
+    {
+      "id": "ec-meetings-volume",
+      "amount": "12,667",
+      "label": "Commission lobby meetings (transparency log)",
+      "detail": "5,248 registered organisations with ≥1 meeting",
+      "source_label": "European Commission",
+      "source_url": "https://ec.europa.eu/transparencyinitiative/meetings/",
+      "kind": "official"
+    },
+    {
+      "id": "register-budget-366117914426-10",
+      "amount": "€9,999,999+",
+      "label": "Amazon Europe Core SARL",
+      "detail": "Companies & groups — self-declared annual lobby spend (upper band)",
+      "source_label": "EU Transparency Register",
+      "source_url": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=366117914426-10",
+      "kind": "register"
+    },
+    {
+      "id": "register-budget-9989425105479-46",
+      "amount": "€9,999,999+",
+      "label": "Human Bridge Stiftelse",
+      "detail": "Non-governmental organisations, platforms and networks and similar — self-declared annual lobby spend (upper band)",
+      "source_label": "EU Transparency Register",
+      "source_url": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=9989425105479-46",
+      "kind": "register"
+    },
+    {
+      "id": "register-budget-588327811384-96",
+      "amount": "€8,999,999+",
+      "label": "Apple Inc.",
+      "detail": "Companies & groups — self-declared annual lobby spend (upper band)",
+      "source_label": "EU Transparency Register",
+      "source_url": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=588327811384-96",
+      "kind": "register"
+    },
+    {
+      "id": "register-budget-5059272101374-82",
+      "amount": "€8,999,999+",
+      "label": "Polskie Stowarzyszenie na rzecz Osób z Niepełnosprawnością Intelektualną (PSONI)",
+      "detail": "Non-governmental organisations, platforms and networks and similar — self-declared annual lobby spend (upper band)",
+      "source_label": "EU Transparency Register",
+      "source_url": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=5059272101374-82",
+      "kind": "register"
+    },
+    {
+      "id": "register-budget-288119192442-46",
+      "amount": "€7,999,999+",
+      "label": "EUROFI",
+      "detail": "Non-governmental organisations, platforms and networks and similar — self-declared annual lobby spend (upper band)",
+      "source_label": "EU Transparency Register",
+      "source_url": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=288119192442-46",
+      "kind": "register"
+    },
+    {
+      "id": "register-budget-0801162959-21",
+      "amount": "€7,999,999+",
+      "label": "Microsoft Corporation",
+      "detail": "Companies  groups — self-declared annual lobby spend (upper band)",
+      "source_label": "EU Transparency Register",
+      "source_url": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=0801162959-21",
+      "kind": "register"
+    }
+  ],
+  "funding_press": [
+    {
+      "id": "fund-horizon",
+      "amount": "CORDIS",
+      "label": "EU Horizon / research funding recipients",
+      "detail": "Query CORDIS and EU Financial Transparency for project-level grants to companies and research bodies.",
+      "links": [
+        {
+          "label": "EU CORDIS",
+          "url": "https://cordis.europa.eu/"
+        },
+        {
+          "label": "EU Financial Transparency System",
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/fts"
+        }
+      ],
+      "kind": "reference"
+    }
+  ],
+  "groups": [
+    {
+      "id": "groups-ep",
+      "title": "EP political groups — declaration coverage",
+      "intro": "Counts below come from official EP / Where's My MEP data triangulated in this build.\nThey show how many MEPs per group have outside-income or lobby-meeting declarations on record.\n",
+      "groups": [
+        {
+          "code": "PPE",
+          "name": "European People's Party",
+          "auto_documented_count": 193,
+          "documented_count": 193
+        },
+        {
+          "code": "S&D",
+          "name": "Progressive Alliance of Socialists and Democrats",
+          "auto_documented_count": 139,
+          "documented_count": 139
+        },
+        {
+          "code": "Renew",
+          "name": "Renew Europe",
+          "auto_documented_count": 78,
+          "documented_count": 78
+        },
+        {
+          "code": "Greens/EFA",
+          "name": "Greens / European Free Alliance",
+          "auto_documented_count": 0,
+          "documented_count": 0
+        },
+        {
+          "code": "Verts/ALE",
+          "name": "The Greens / European Free Alliance",
+          "auto_documented_count": 53,
+          "documented_count": 53
+        },
+        {
+          "code": "ECR",
+          "name": "European Conservatives and Reformists",
+          "auto_documented_count": 81,
+          "documented_count": 81
+        },
+        {
+          "code": "PfE",
+          "name": "Patriots for Europe",
+          "auto_documented_count": 92,
+          "documented_count": 92
+        },
+        {
+          "code": "The Left",
+          "name": "The Left",
+          "auto_documented_count": 46,
+          "documented_count": 46
+        },
+        {
+          "code": "NI",
+          "name": "Non-attached",
+          "auto_documented_count": 31,
+          "documented_count": 31
+        },
+        {
+          "code": "ESN",
+          "name": "Europe of Sovereign Nations",
+          "auto_documented_count": 27,
+          "documented_count": 27
+        }
+      ],
+      "_file": "ep-political-groups.yaml",
+      "auto_note": "auto_documented_count = MEPs with WMM/financial/conflict data triangulated from official sources"
+    }
+  ],
+  "sources_institutional": [
+    {
+      "id": "source-lobbyfacts",
+      "index": "14",
+      "title": "LobbyFacts.eu — EU Transparency Register search",
+      "url": "https://lobbyfacts.eu/",
+      "publisher": "Corporate Europe Observatory",
+      "date": "2026-01-01",
+      "note": "Search interface over the consolidated register.",
+      "_file": "lobbyfacts.yaml"
+    }
+  ],
+  "sources_press": [],
+  "group_summaries": [
+    {
+      "code": "PPE",
+      "color": "#3b82f6",
+      "mep_count": 193,
+      "documented": 193,
+      "with_outside_income": 49,
+      "with_meetings": 0,
+      "link_total": 551,
+      "flows": {
+        "receives": 88,
+        "member_unpaid": 460,
+        "advisory_paid": 3
+      }
+    },
+    {
+      "code": "S&D",
+      "color": "#f43f5e",
+      "mep_count": 139,
+      "documented": 139,
+      "with_outside_income": 31,
+      "with_meetings": 0,
+      "link_total": 345,
+      "flows": {
+        "member_unpaid": 293,
+        "receives": 50,
+        "advisory_paid": 2
+      }
+    },
+    {
+      "code": "PfE",
+      "color": "#6366f1",
+      "mep_count": 93,
+      "documented": 92,
+      "with_outside_income": 28,
+      "with_meetings": 0,
+      "link_total": 175,
+      "flows": {
+        "member_unpaid": 140,
+        "receives": 29,
+        "advisory_paid": 6
+      }
+    },
+    {
+      "code": "ECR",
+      "color": "#06b6d4",
+      "mep_count": 81,
+      "documented": 81,
+      "with_outside_income": 22,
+      "with_meetings": 0,
+      "link_total": 145,
+      "flows": {
+        "member_unpaid": 116,
+        "receives": 26,
+        "advisory_paid": 3
+      }
+    },
+    {
+      "code": "Renew",
+      "color": "#eab308",
+      "mep_count": 78,
+      "documented": 78,
+      "with_outside_income": 21,
+      "with_meetings": 0,
+      "link_total": 211,
+      "flows": {
+        "member_unpaid": 170,
+        "receives": 41
+      }
+    },
+    {
+      "code": "Verts/ALE",
+      "color": "#a855f7",
+      "mep_count": 53,
+      "documented": 53,
+      "with_outside_income": 9,
+      "with_meetings": 0,
+      "link_total": 97,
+      "flows": {
+        "member_unpaid": 86,
+        "receives": 11
+      }
+    },
+    {
+      "code": "The Left",
+      "color": "#ef4444",
+      "mep_count": 46,
+      "documented": 46,
+      "with_outside_income": 14,
+      "with_meetings": 0,
+      "link_total": 57,
+      "flows": {
+        "receives": 19,
+        "member_unpaid": 37,
+        "advisory_paid": 1
+      }
+    },
+    {
+      "code": "NI",
+      "color": "#94a3b8",
+      "mep_count": 31,
+      "documented": 31,
+      "with_outside_income": 12,
+      "with_meetings": 0,
+      "link_total": 45,
+      "flows": {
+        "receives": 17,
+        "member_unpaid": 28
+      }
+    },
+    {
+      "code": "ESN",
+      "color": "#64748b",
+      "mep_count": 27,
+      "documented": 27,
+      "with_outside_income": 7,
+      "with_meetings": 0,
+      "link_total": 44,
+      "flows": {
+        "member_unpaid": 32,
+        "receives": 12
+      }
+    },
+    {
+      "code": "?",
+      "color": "#64748b",
+      "mep_count": 6,
+      "documented": 0,
+      "with_outside_income": 0,
+      "with_meetings": 0,
+      "link_total": 0,
+      "flows": {}
+    }
+  ],
+  "register_tag_matrix": {
+    "matched_links": 157,
+    "groups": [
+      "PPE",
+      "S&D",
+      "Renew",
+      "ECR",
+      "Verts/ALE",
+      "PfE",
+      "The Left",
+      "ESN",
+      "NI"
+    ],
+    "tags": [
+      "finance",
+      "agriculture",
+      "defense",
+      "fossil_fuels",
+      "big_tech",
+      "other",
+      "russia_energy",
+      "pharma",
+      "israel_palestine"
+    ],
+    "tag_labels": {
+      "israel_palestine": "Israel / Palestine",
+      "russia_energy": "Russia / energy",
+      "tobacco": "Tobacco",
+      "defense": "Defence",
+      "big_tech": "Big tech",
+      "finance": "Finance",
+      "agriculture": "Agriculture",
+      "fossil_fuels": "Fossil fuels",
+      "pharma": "Pharma",
+      "gambling": "Gambling"
+    },
+    "cells": {
+      "PPE": {
+        "agriculture": 25,
+        "defense": 21,
+        "finance": 30,
+        "other": 9,
+        "russia_energy": 3,
+        "fossil_fuels": 10,
+        "big_tech": 7,
+        "pharma": 1
+      },
+      "S&D": {
+        "finance": 10,
+        "agriculture": 12,
+        "big_tech": 4,
+        "defense": 8,
+        "fossil_fuels": 9,
+        "other": 5,
+        "israel_palestine": 2,
+        "russia_energy": 2,
+        "pharma": 2
+      },
+      "Renew": {
+        "agriculture": 5,
+        "finance": 11,
+        "big_tech": 6,
+        "pharma": 1,
+        "defense": 1,
+        "russia_energy": 1,
+        "other": 1
+      },
+      "ECR": {
+        "agriculture": 6,
+        "finance": 5,
+        "defense": 5,
+        "big_tech": 3,
+        "pharma": 4,
+        "fossil_fuels": 1,
+        "other": 1
+      },
+      "Verts/ALE": {
+        "agriculture": 4,
+        "finance": 6,
+        "other": 3,
+        "big_tech": 2,
+        "defense": 5,
+        "israel_palestine": 2,
+        "russia_energy": 2,
+        "fossil_fuels": 1
+      },
+      "PfE": {
+        "agriculture": 3,
+        "finance": 3,
+        "fossil_fuels": 3,
+        "defense": 2,
+        "big_tech": 1
+      },
+      "The Left": {
+        "defense": 1,
+        "israel_palestine": 1,
+        "finance": 3,
+        "agriculture": 2,
+        "big_tech": 1
+      },
+      "ESN": {
+        "agriculture": 3,
+        "finance": 2
+      },
+      "NI": {
+        "agriculture": 1,
+        "other": 1
+      }
+    },
+    "note": "Counts MEP declaration links that fuzzy-match a Transparency Register organisation (Where's My MEP / EP financial declarations). Not all outside roles are lobbying."
+  }
+}

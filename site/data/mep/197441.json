@@ -1,0 +1,92 @@
+{
+  "id": "197441",
+  "name": "Predrag Fred MATIĆ",
+  "country": "",
+  "political_group": "S&D",
+  "national_party": "SDP",
+  "status": "published",
+  "initials": "PF",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197441",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197441/PREDRAG_FRED_MATIC/declarations",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 3 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "3 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)",
+    "Mandate ended 2024-08-23 (EP API)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [],
+  "mandate_active": false,
+  "mandate_ended": "2024-08-23",
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": null,
+    "declared_outside_income_eur_max": null,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": null,
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197441",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": false,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197441-2024-07-22-387697",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Predrag Fred MATIĆ - Parliamentary committee vice-chair - Committee on Women’s Rights and Gender Equality - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATIĆ\nFirst name Predrag Fred\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nConflict of interest\nI am not aware of having a conflict of interest in relation to my resp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197441-2024-07-22-387697_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 18438,
+    "rebel_votes": 338,
+    "group_code": "SD",
+    "rebel_rate": 0.0183
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197441",
+    "parltrack": "https://parltrack.eu/meps/197441"
+  }
+}

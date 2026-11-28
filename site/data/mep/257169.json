@@ -1,0 +1,275 @@
+{
+  "id": "257169",
+  "name": "Annalisa CORRADO",
+  "country": "IT",
+  "political_group": "S&D",
+  "national_party": "PD",
+  "status": "published",
+  "initials": "AC",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257169",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257169/ANNALISA_CORRADO/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 16 financial PDF(s), 11 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €5.000–5.500/yr (WMM)",
+    "Receives €5.000/yr — Copyright royalties for book sales",
+    "16 financial declaration PDF(s) on EP profile",
+    "11 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Copyright royalties for book sales",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 5000,
+      "currency": "EUR",
+      "income_band_eur": "5000",
+      "date": null,
+      "plain_label": "Copyright royalties for book sales — €5,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257169",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Copyright royalties for book sales",
+      "income_eur": 5000,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "PETI",
+    "AGRI",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 5000,
+    "declared_outside_income_eur_max": 5500,
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 11
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q120989242",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257169",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257169",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 11,
+  "conflict_pdf_count": 11,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257169-2024-09-17-398035",
+      "date": "2024-09-17",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 17-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nCognome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, la sanità pubblica e\nla sicurezza alimentare\nprocedura parlamentare: Diretti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2024-09-17-398035_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2024-11-08-413460",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Member participating in an official delegation - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nCognome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ntipo di missione e destinazione: Delegazione Parlamento europeo COP29 a Baku\nConflitti di interessi\nNon sono a conoscenza di un conflitto",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2024-11-08-413460_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2024-12-18-425710",
+      "date": "2024-12-18",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 18-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nCognome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, la sanità pubblica e\nla sicurezza alimentare\nprocedura parlamenta",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2024-12-18-425710_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2025-04-14-455921",
+      "date": "2025-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/2666(RSP) - 14-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2666",
+      "refers_to": [
+        "eli/dl/proc/2025-2666"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nNome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/2666(RSP) - Conferenz",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2025-04-14-455921_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2025-06-25-475307",
+      "date": "2025-06-25",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/2086(INI) - 25-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2086",
+      "refers_to": [
+        "eli/dl/proc/2025-2086"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nNome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: AGRI - Commissione per l'agricoltura e lo sviluppo\nrurale\nprocedura parlamentare: 2025/2086(INI) - Garantire una r",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2025-06-25-475307_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2025-07-10-480280",
+      "date": "2025-07-10",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2021/0213(CNS) - 10-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2021/0213",
+      "refers_to": [
+        "eli/dl/proc/2021-0213"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nNome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: AGRI - Commissione per l'agricoltura e lo sviluppo\nrurale\nprocedura parlamentare: 2021/0213(CNS) - Rist",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2025-07-10-480280_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2026-03-16-541459",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0391(COD) - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0391",
+      "refers_to": [
+        "eli/dl/proc/2025-0391"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nNome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0391(COD) - Sve",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-16-541459_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2026-03-16-541461",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Member participating in an official delegation - Committee on the Environment, Climate and Food Safety - - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nNome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nMissione o delegazi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-16-541461_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2026-03-17-542489",
+      "date": "2026-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0393(COD) - 17-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0393",
+      "refers_to": [
+        "eli/dl/proc/2025-0393"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nNome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0393(COD) - Mod",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-17-542489_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2026-03-23-543426",
+      "date": "2026-03-23",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0419(COD) - 23-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0419",
+      "refers_to": [
+        "eli/dl/proc/2025-0419"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nNome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ITRE - Commissione per l'industria, la ricerca e l'energia\nprocedura parlamentare: 2025/0419(COD) - Mod",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-23-543426_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257169-2026-03-23-543428",
+      "date": "2026-03-23",
+      "title": "Declaration on awareness of conflicts of interest - Annalisa CORRADO - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0418(COD) - 23-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0418",
+      "refers_to": [
+        "eli/dl/proc/2025-0418"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome CORRADO\nNome Annalisa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ITRE - Commissione per l'industria, la ricerca e l'energia\nprocedura parlamentare: 2025/0418(COD) - Ist",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257169-2026-03-23-543428_it.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 11
+  },
+  "voting": {
+    "rcv_participated": 3836,
+    "rebel_votes": 133,
+    "group_code": "SD",
+    "rebel_rate": 0.0347
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257169",
+    "parltrack": "https://parltrack.eu/meps/257169"
+  }
+}

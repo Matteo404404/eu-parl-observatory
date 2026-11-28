@@ -1,0 +1,113 @@
+{
+  "id": "197618",
+  "name": "Elisabetta GUALMINI",
+  "country": "IT",
+  "political_group": "Renew",
+  "national_party": "AZ",
+  "status": "published",
+  "initials": "EG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197618",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197618/ELISABETTA_GUALMINI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 6 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "6 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Participation in the scientific committee of IAL (Innovazione, Apprendimento e L",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Participation in the scientific committee of IAL (Innovazione, Apprendimento e L… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197618",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Participation in the scientific committee of IAL (Innovazione, Apprendimento e L…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "EMPL",
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q16268441",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197618",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197618",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 22315,
+    "rebel_votes": 800,
+    "group_code": "RENEW",
+    "rebel_rate": 0.0359
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197618",
+    "parltrack": "https://parltrack.eu/meps/197618"
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "id": "197516",
+  "name": "Patryk JAKI",
+  "country": "PO",
+  "political_group": "ECR",
+  "national_party": "PiS",
+  "status": "published",
+  "initials": "PJ",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197516",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197516/PATRYK_JAKI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €9.204–10.125/yr (WMM)",
+    "Receives €9.204/yr — youtube",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "13 financial declaration PDF(s) on EP profile",
+    "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "youtube",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 9204,
+      "currency": "EUR",
+      "income_band_eur": "9204",
+      "date": null,
+      "plain_label": "Journalism - youtube — €9,204.2/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197516",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Journalism - youtube",
+      "income_eur": 9204,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "AFCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 9204,
+    "declared_outside_income_eur_max": 10125,
+    "financial_pdf_count": 13,
+    "conflict_declaration_count": 10
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q11813593",
+    "citizenship": [
+      "pl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197516",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197516",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 10,
+  "conflict_pdf_count": 10,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197516-2024-11-07-413202",
+      "date": "2024-11-07",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Shadow rapporteur for report - Committee on Constitutional Affairs - 07-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: Council Directive Laying down detailed arrangements for the exercise of the right\nto vote and stan",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2024-11-07-413202_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2025-03-17-448432",
+      "date": "2025-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2044(REG) - 17-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2044",
+      "refers_to": [
+        "eli/dl/proc/2025-2044"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2025/2044(REG) - Zmiany w Regulaminie Parlamentu w celu wdrożenia\nporozumieni",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2025-03-17-448432_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2025-04-01-452696",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2067(REG) - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2067",
+      "refers_to": [
+        "eli/dl/proc/2025-2067"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2025/2067(REG) - Poprawki do Regulaminu PE dotyczące wykazu podmiotów, od\nktó",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2025-04-01-452696_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2025-05-13-461942",
+      "date": "2025-05-13",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2012(INI) - 13-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2012",
+      "refers_to": [
+        "eli/dl/proc/2025-2012"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2025/2012(INI) - Bilans wyborów europejskich w 2024 r.\nKonflikt interesów\nNie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2025-05-13-461942_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2025-06-02-468580",
+      "date": "2025-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2012(INI) - 02-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2012",
+      "refers_to": [
+        "eli/dl/proc/2025-2012"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2025/2012(INI) - Bilans wyborów europejskich w 2024 r.\nKonflikt interesów\nNie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2025-06-02-468580_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2025-06-05-470225",
+      "date": "2025-06-05",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Rapporteur for the opinion - Committee on Constitutional Affairs - 2023/0463(COD) - 05-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2023/0463",
+      "refers_to": [
+        "eli/dl/proc/2023-0463"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2023/0463(COD) - Ustanowienie zharmonizowanych wymogów na rynku\nw",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2025-06-05-470225_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2025-06-05-470375",
+      "date": "2025-06-05",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Shadow rapporteur for opinion - Committee on Constitutional Affairs - 2023/0463(COD) - 05-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2023/0463",
+      "refers_to": [
+        "eli/dl/proc/2023-0463"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2023/0463(COD) - Ustanowienie zharmonizowanych wymogów ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2025-06-05-470375_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2026-02-17-535658",
+      "date": "2026-02-17",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2262(REG) - 17-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2262",
+      "refers_to": [
+        "eli/dl/proc/2025-2262"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2025/2262(REG) - Zmiany w Regulaminie Parlamentu dotyczące powoływania\nczłonk",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2026-02-17-535658_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2026-02-24-537281",
+      "date": "2026-02-24",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Shadow rapporteur for opinion - Committee on Constitutional Affairs - 2025/0571(APP) - 24-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0571",
+      "refers_to": [
+        "eli/dl/proc/2025-0571"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2025/0571(APP) - Określenie wieloletnich ram finansowyc",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2026-02-24-537281_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-197516-2026-05-05-555328",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Patryk JAKI - Rapporteur - Committee on Constitutional Affairs - 2026/2013(INI) - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2026/2013",
+      "refers_to": [
+        "eli/dl/proc/2026-2013"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko JAKI\nImię Patryk\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: AFCO - Komisja Spraw Konstytucyjnych\nprocedura parlamentarna: 2026/2013(INI) - Europejskie partie i fundacje polityczne – sprawozdanie 2026 w\nsprawie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197516-2026-05-05-555328_pl.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 13,
+    "conflict_declaration_count": 10
+  },
+  "voting": {
+    "rcv_participated": 23162,
+    "rebel_votes": 956,
+    "group_code": "ECR",
+    "rebel_rate": 0.0413
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197516",
+    "parltrack": "https://parltrack.eu/meps/197516"
+  }
+}

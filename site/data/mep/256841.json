@@ -1,0 +1,372 @@
+{
+  "id": "256841",
+  "name": "Helmut BRANDSTÄTTER",
+  "country": "AU",
+  "political_group": "Renew",
+  "national_party": "NEOS",
+  "status": "published",
+  "initials": "HB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256841",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256841/HELMUT_BRANDSTATTER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 35 financial PDF(s), 17 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €7.000–7.700/yr (WMM)",
+    "Receives €7.000/yr — freelance activity",
+    "35 financial declaration PDF(s) on EP profile",
+    "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "freelance activity",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 7000,
+      "currency": "EUR",
+      "income_band_eur": "7000",
+      "date": null,
+      "plain_label": "Author - freelance activity — €7,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256841",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "President of NEOS Lab (party academy of NEOS)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of NEOS Lab (party academy of NEOS) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256841",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Author - freelance activity",
+      "income_eur": 7000,
+      "flow": "receives"
+    },
+    {
+      "role": "President of NEOS Lab (party academy of NEOS)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "AFCO",
+    "D-AL",
+    "EUDS",
+    "D-RS"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 7000,
+    "declared_outside_income_eur_max": 7700,
+    "financial_pdf_count": 35,
+    "conflict_declaration_count": 17
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q1603428",
+    "citizenship": [
+      "at"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256841",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256841",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 17,
+  "conflict_pdf_count": 17,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256841-2024-09-25-400503",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Parliamentary delegation vice-chair - Delegation to the EU-Ukraine Parliamentary Association Committee - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: D-UA - Delegation to the EU-Ukraine Parliamentary\nAssociation Committee\nConflict of interest\nI am not aware of having a conflict of interest in ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2024-09-25-400503_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2024-11-14-415094",
+      "date": "2024-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Rapporteur - Committee on Foreign Affairs - 14-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Helmut Brandstätter is standing rapporteur for Belarus.\nConflict of interest\nI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2024-11-14-415094_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2024-11-26-418382",
+      "date": "2024-11-26",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Committee on Foreign Affairs - 26-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Appointment as AFET standing shadow rapporteur for Bosnia and\nHerzegovi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2024-11-26-418382_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2024-11-28-418519",
+      "date": "2024-11-28",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Committee on Foreign Affairs - 28-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Shadow rapporteur for Serbia (Renew)\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2024-11-28-418519_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2025-02-13-438826",
+      "date": "2025-02-13",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Rapporteur - Committee on Foreign Affairs - 13-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Shadow rapporteur for Renew for Algeria in AFET\nConflict of interest\nI am not ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2025-02-13-438826_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2025-03-10-446426",
+      "date": "2025-03-10",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Special committee on the European Democracy Shield - 10-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special committee on the European Democracy\nShield\nparliamentary procedure or negotiations: Own initiative report of the Special Committee on",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2025-03-10-446426_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2025-06-10-471235",
+      "date": "2025-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Member participating in an official delegation - Committee on Constitutional Affairs - 10-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nMission or delegation: AFCO MISSION TO TAORMINA, ITALY - 18 TO 20 JUNE 2025\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2025-06-10-471235_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2025-08-01-486393",
+      "date": "2025-08-01",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Member participating in an official delegation - Committee on Foreign Affairs - 01-08-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET ad hoc mission to Bosnia and Herzegovina (Sarajevo, Mostar and B",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2025-08-01-486393_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2025-10-06-497527",
+      "date": "2025-10-06",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2075(INI) - 06-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2075",
+      "refers_to": [
+        "eli/dl/proc/2025-2075"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2075(INI) - Implementation of the Charter on Fundamental\nRi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2025-10-06-497527_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2025-12-16-518102",
+      "date": "2025-12-16",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2179(INI) - 16-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2179",
+      "refers_to": [
+        "eli/dl/proc/2025-2179"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2179(INI) - Countering transnational repression – towards an\nEU st",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2025-12-16-518102_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2026-01-15-524184",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Member participating in an official delegation - Delegation to the EU-Serbia Stabilisation and Association Parliamentary Committee - - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: D-RS - Delegation to the EU-Serbia Stabilisation and\nAssociation Parliamentary Committee\nparliamentary procedure or negotiations",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-01-15-524184_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2026-01-15-525582",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Special Committee on the European Democracy Shield - 2025/2069(INI) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2069",
+      "refers_to": [
+        "eli/dl/proc/2025-2069"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special Committee on the European Democracy\nShield\nparliamentary procedure or negotiations: 2025/2069(INI) - Findings and recommendations of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-01-15-525582_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2026-01-26-528133",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Special Committee on the European Democracy Shield - 2025/2069(INI) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2069",
+      "refers_to": [
+        "eli/dl/proc/2025-2069"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special Committee on the European Democracy\nShield\nparliamentary procedure or negotiations: 2025/2069(INI) - Findings and recommendations of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-01-26-528133_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2026-02-05-531737",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Member participating in an official delegation - Special Committee on the European Democracy Shield - - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EUDS - Special Committee on the European Democracy\nShield\nMission or delegation: EUDS mission in New York and Washington (United",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-02-05-531737_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2026-02-05-531785",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2169(INI) - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2169",
+      "refers_to": [
+        "eli/dl/proc/2025-2169"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2169(INI) - Recommendation for the Council, for the\nCommission and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-02-05-531785_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2026-02-12-533456",
+      "date": "2026-02-12",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2118(INI) - 12-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2118",
+      "refers_to": [
+        "eli/dl/proc/2025-2118"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2118(INI) - Institutional aspects of Artificial Intelligenc",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-02-12-533456_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256841-2026-04-27-552255",
+      "date": "2026-04-27",
+      "title": "Declaration on awareness of conflicts of interest - Helmut BRANDSTÄTTER - Shadow rapporteur for report - Committee on Foreign Affairs - 2026/2035(INI) - 27-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2035",
+      "refers_to": [
+        "eli/dl/proc/2026-2035"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BRANDSTÄTTER\nFirst name Helmut\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2026/2035(INI) - A new co-ownership for the future of Euro-\nMediterrane",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256841-2026-04-27-552255_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 35,
+    "conflict_declaration_count": 17
+  },
+  "voting": {
+    "rcv_participated": 4108,
+    "rebel_votes": 147,
+    "group_code": "RENEW",
+    "rebel_rate": 0.0358
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256841",
+    "parltrack": "https://parltrack.eu/meps/256841"
+  }
+}

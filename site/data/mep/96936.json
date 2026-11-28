@@ -1,0 +1,341 @@
+{
+  "id": "96936",
+  "name": "Gabriel MATO",
+  "country": "SP",
+  "political_group": "PPE",
+  "national_party": "PP",
+  "status": "published",
+  "initials": "GM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96936",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96936/GABRIEL_MATO/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 17 financial PDF(s), 14 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "17 financial declaration PDF(s) on EP profile",
+    "14 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Secretary of Foreign Affairs of Partido Popular",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Secretary of Foreign Affairs of Partido Popular — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96936",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "National Executive Board of Partido Popular",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "National Executive Board of Partido Popular — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96936",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Regional Executive Committee of Partido Popular",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Regional Executive Committee of Partido Popular — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96936",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Secretary of Foreign Affairs of Partido Popular",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "National Executive Board of Partido Popular",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Regional Executive Committee of Partido Popular",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "D-CL",
+    "INTA",
+    "AGRI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 17,
+    "conflict_declaration_count": 14
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q548970",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96936",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96936",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 14,
+  "conflict_pdf_count": 14,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96936-2024-09-23-398843",
+      "date": "2024-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Parliamentary delegation chair - Delegation to the Euro-Latin American Parliamentary Assembly - 23-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATO\nFirst name Gabriel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DLAT - Delegation to the Euro-Latin American\nParliamentary Assembly\nConflict of interest\nI am not aware of having a conflict of interest in relation to my r",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2024-09-23-398843_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2024-10-14-406648",
+      "date": "2024-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Member participating in an official delegation - 14-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATO\nFirst name Gabriel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: AD-HOC DELEGATION TO GUATEMALA\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2024-10-14-406648_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2024-11-19-416309",
+      "date": "2024-11-19",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Shadow rapporteur for report - Committee on Foreign Affairs - 19-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: AFET - Comisión de Asuntos Exteriores\nel procedimiento parlamentario: Argentina\nConflicto de interese",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2024-11-19-416309_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2024-12-04-420681",
+      "date": "2024-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Shadow rapporteur for report - Committee on International Trade - 2021/0297(COD) - 04-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2021/0297",
+      "refers_to": [
+        "eli/dl/proc/2021-0297"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: INTA - Comisión de Comercio Internacional\nel procedimiento parlamentario: Generalised scheme of tarif",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2024-12-04-420681_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2025-01-30-434292",
+      "date": "2025-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Member participating in an official delegation - 30-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nParticipante en una delegación oficial\nIndique, en su caso,\nel tipo de misión y el destino: Misión de DLAT a El Salvador: Reunión de la Mesa Ampliada de la Asamblea\nParlamentaria Eurolatinoamericana",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2025-01-30-434292_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2025-06-26-475553",
+      "date": "2025-06-26",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Rapporteur for the opinion - Committee on Fisheries - 2021/0213(CNS) - 26-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2021/0213",
+      "refers_to": [
+        "eli/dl/proc/2021-0213"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente de opinión\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: PECH - Comisión de Pesca\nel procedimiento parlamentario: 2021/0213(CNS) - Reestructuración del régimen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2025-06-26-475553_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2025-07-04-478975",
+      "date": "2025-07-04",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Rapporteur - Committee on International Trade - 04-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: INTA - Comisión de Comercio Internacional\nel procedimiento parlamentario: Ponente permanente y ponentes alternati",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2025-07-04-478975_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2025-07-07-479331",
+      "date": "2025-07-07",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Member participating in an official delegation - Committee on International Trade - 07-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: INTA - Comisión de Comercio Internacional\nMisión o delegación: Misión a Brasilia y",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2025-07-07-479331_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2025-09-02-488909",
+      "date": "2025-09-02",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Member participating in an official delegation - Committee on Fisheries - 02-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATO\nFirst name Gabriel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nMission or delegation: Mission of the Committee on Fisheries to Greenland, 15-19 September 2025\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2025-09-02-488909_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2025-10-16-499764",
+      "date": "2025-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 16-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nel procedimien",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2025-10-16-499764_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2025-10-29-502495",
+      "date": "2025-10-29",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Parliamentary delegation chair - Delegation to the Euro-Latin American Parliamentary Assembly - 29-10-2025",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\npresidente/a de delegación\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nConflicto de intereses\nNo ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2025-10-29-502495_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2025-11-24-509980",
+      "date": "2025-11-24",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Rapporteur - Committee on International Trade - 2025/0322(COD) - 24-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0322",
+      "refers_to": [
+        "eli/dl/proc/2025-0322"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: INTA - Comisión de Comercio Internacional\nel procedimiento parlamentario: 2025/0322(COD) - Aplicación de la cláus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2025-11-24-509980_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2026-04-07-547360",
+      "date": "2026-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - - 07-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nel procedimien",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2026-04-07-547360_es.pdf"
+    },
+    {
+      "doc_id": "DCI-96936-2026-05-04-554026",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Gabriel MATO - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MATO\nNombre de pila Gabriel\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nel procedimien",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96936-2026-05-04-554026_es.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 17,
+    "conflict_declaration_count": 14
+  },
+  "voting": {
+    "rcv_participated": 21854,
+    "rebel_votes": 1270,
+    "group_code": "EPP",
+    "rebel_rate": 0.0581
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96936",
+    "parltrack": "https://parltrack.eu/meps/96936"
+  }
+}

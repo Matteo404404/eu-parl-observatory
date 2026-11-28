@@ -1,0 +1,469 @@
+{
+  "id": "208722",
+  "name": "Sara MATTHIEU",
+  "country": "BE",
+  "political_group": "Verts/ALE",
+  "national_party": "GROEN",
+  "status": "published",
+  "initials": "SM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/208722",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/208722/SARA_MATTHIEU/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 30 financial PDF(s), 24 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €1.568–1.725/yr (WMM)",
+    "Receives €1.568/yr — gent",
+    "30 financial declaration PDF(s) on EP profile",
+    "24 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "gent",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1568,
+      "currency": "EUR",
+      "income_band_eur": "1568",
+      "date": null,
+      "plain_label": "City councillor gent - gent — €1,568/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/208722",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "City councillor gent - gent",
+      "income_eur": 1568,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "EMPL",
+    "ENVI",
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 1568,
+    "declared_outside_income_eur_max": 1725,
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 24
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q99769691",
+    "citizenship": [
+      "be"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/208722",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/208722",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 24,
+  "conflict_pdf_count": 24,
+  "conflicts": [
+    {
+      "doc_id": "DCI-208722-2024-11-12-414178",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2024/2829(RSP) - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2829",
+      "refers_to": [
+        "eli/dl/proc/2024-2829"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: Shadow rapporteur on MfR on \"Social and employment aspects of\nr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2024-11-12-414178_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2024-11-18-415926",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Proposal for a Regulation on the S",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2024-11-18-415926_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2024-12-03-420498",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Circularity requirements for vehicle design an",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2024-12-03-420498_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-03-03-444256",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2024/2121(INI) - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2121",
+      "refers_to": [
+        "eli/dl/proc/2024-2121"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2024/2121(INI) - The role of cohesion policy in sup",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-03-03-444256_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-03-24-450012",
+      "date": "2025-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2024/2103(INI) - 24-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2103",
+      "refers_to": [
+        "eli/dl/proc/2024-2103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2024/2103(INI) - Public procurement\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-03-24-450012_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-03-25-450401",
+      "date": "2025-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/2059(INI) - 25-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2059",
+      "refers_to": [
+        "eli/dl/proc/2025-2059"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/2059(INI) - Strengthening social conditionality in view of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-03-25-450401_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-04-10-455529",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/2656(RSP) - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2656",
+      "refers_to": [
+        "eli/dl/proc/2025-2656"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/2656(RSP) - Clean Industrial Deal\nConflict of interest\nI a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-04-10-455529_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-04-10-455531",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0039(COD) - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0039",
+      "refers_to": [
+        "eli/dl/proc/2025-0039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0039(COD) - Amending Regulation (EU) 2023/956 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-04-10-455531_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-05-20-464292",
+      "date": "2025-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0084(COD) - 20-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0084(COD) - Amending Regulations (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-05-20-464292_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-05-20-464293",
+      "date": "2025-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/0045(COD) - 20-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-05-20-464293_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-06-18-472751",
+      "date": "2025-06-18",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0129(COD) - 18-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0129",
+      "refers_to": [
+        "eli/dl/proc/2025-0129"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0129(COD) - Amending Regulation (EU) 2023/1542 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-06-18-472751_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-07-07-479270",
+      "date": "2025-07-07",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/2131(INL) - 07-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2131",
+      "refers_to": [
+        "eli/dl/proc/2025-2131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/2131(INL) - Just transition directive in the world of work",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-07-07-479270_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-11-03-503353",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0134(COD) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0134",
+      "refers_to": [
+        "eli/dl/proc/2025-0134"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0134(COD) - Amending Regulations (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-11-03-503353_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-11-03-503355",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0172(COD) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0172",
+      "refers_to": [
+        "eli/dl/proc/2025-0172"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0172(COD) - Acceleration of permit-",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-11-03-503355_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-11-03-503356",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0133(COD) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0133",
+      "refers_to": [
+        "eli/dl/proc/2025-0133"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0133(COD) - Amending Directives 200",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-11-03-503356_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-11-05-504135",
+      "date": "2025-11-05",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Member participating in an official delegation - Committee on Industry, Research and Energy - 05-11-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nMission or delegation: Mission to Chile (Santiago, Atacama), 27-31October 2025\nConfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-11-05-504135_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-12-11-516712",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/0555(COD) - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-12-11-516712_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2025-12-22-520002",
+      "date": "2025-12-22",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Member participating in an official delegation - Committee on Industry, Research and Energy - - 22-12-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nMission or delegation: ITRE Mission to Chile (Punta Arenas, Calama, San Pedro), 5-8 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2025-12-22-520002_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2026-02-26-538094",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0385(COD) - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0385",
+      "refers_to": [
+        "eli/dl/proc/2025-0385"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "VERKLARING OVER KENNIS VAN BELANGENCONFLICTEN\nOVEREENKOMSTIG ARTIKEL 3 VAN BIJLAGE I BIJ HET REGLEMENT VAN HET EUROPEES PARLEMENT\nAchternaam MATTHIEU\nVoornaam Sara\nHierbij verklaar ik mij te zullen houden aan artikel 3 van de gedragscode voor de leden van het Europees Parlement met\nbetrekking tot integriteit en transparantie.\nHoedanigheid waarin ik deze verklaring afleg:\nSchaduwrapporteur\nen, indien van toepassing:\nparlementaire commissie of delegatie in kwestie: ITRE - Commissie industrie, onderzoek en energie\nparlementaire procedure: 2025/0385(COD) - Wijziging van Verordening (EU) 2024/1252\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2026-02-26-538094_nl.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2026-03-10-540316",
+      "date": "2026-03-10",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/0545(COD) - 10-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2026-03-10-540316_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2026-03-25-544589",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0418(COD) - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0418",
+      "refers_to": [
+        "eli/dl/proc/2025-0418"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0418(COD) - Establishing the Temporary Decarbon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2026-03-25-544589_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2026-03-25-544590",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0419(COD) - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0419",
+      "refers_to": [
+        "eli/dl/proc/2025-0419"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0419(COD) - Amending Regulation (EU) 2023/956 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2026-03-25-544590_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2026-05-26-560011",
+      "date": "2026-05-26",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0385(COD) - 26-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0385",
+      "refers_to": [
+        "eli/dl/proc/2025-0385"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0385(COD) - Amending Regulation (EU) 2024/1252\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2026-05-26-560011_en.pdf"
+    },
+    {
+      "doc_id": "DCI-208722-2026-06-01-560975",
+      "date": "2026-06-01",
+      "title": "Declaration on awareness of conflicts of interest - Sara MATTHIEU - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2026/0068(COD) - 01-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0068",
+      "refers_to": [
+        "eli/dl/proc/2026-0068"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MATTHIEU\nFirst name Sara\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2026/0068(COD) - Establishing a framework of measures for the\na",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-208722-2026-06-01-560975_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 24
+  },
+  "voting": {
+    "rcv_participated": 18394,
+    "rebel_votes": 185,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0101
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/208722",
+    "parltrack": "https://parltrack.eu/meps/208722"
+  }
+}

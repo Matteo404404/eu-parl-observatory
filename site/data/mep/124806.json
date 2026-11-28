@@ -1,0 +1,450 @@
+{
+  "id": "124806",
+  "name": "David MCALLISTER",
+  "country": "DE",
+  "political_group": "PPE",
+  "national_party": "CDU",
+  "status": "published",
+  "initials": "DM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/124806",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/124806/DAVID_MCALLISTER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 23 financial PDF(s), 21 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €36.000–39.600/yr (WMM)",
+    "Receives €36.000/yr — Matthäi Bauunternehmen Verwaltungs-GmbH (Verden)",
+    "23 financial declaration PDF(s) on EP profile",
+    "21 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Matthäi Bauunternehmen Verwaltungs-GmbH (Verden)",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 36000,
+      "currency": "EUR",
+      "income_band_eur": "36000",
+      "date": null,
+      "plain_label": "Matthäi Bauunternehmen Verwaltungs-GmbH (Verden) — €36,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124806",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board member of Konrad- Adenauer-Stiftung e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member of Konrad- Adenauer-Stiftung e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124806",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairman of the Board of Governors of the European Endowment for Democracy",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairman of the Board of Governors of the European Endowment for Democracy — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124806",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the representative assembly of Volksbank im Elbe-Weser-Dreieck eG",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the representative assembly of Volksbank im Elbe-Weser-Dreieck eG — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124806",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Matthäi Bauunternehmen Verwaltungs-GmbH (Verden)",
+      "income_eur": 36000,
+      "flow": "receives"
+    },
+    {
+      "role": "Board member of Konrad- Adenauer-Stiftung e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chairman of the Board of Governors of the European Endowment for Democracy",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the representative assembly of Volksbank im Elbe-Weser-Dreieck eG",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "INTA",
+    "D-UK",
+    "AFET"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 36000,
+    "declared_outside_income_eur_max": 39600,
+    "financial_pdf_count": 23,
+    "conflict_declaration_count": 21
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q62093",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/124806",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/124806",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 21,
+  "conflict_pdf_count": 21,
+  "conflicts": [
+    {
+      "doc_id": "DCI-124806-2024-07-19-386889",
+      "date": "2024-07-19",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Committee Chair - Committee on Foreign Affairs - 19-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nAusschussvorsitzender\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflicht",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2024-07-19-386889_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2024-10-16-407402",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Rapporteur - Committee on Foreign Affairs - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nParlamentarisches Verfahren: \"Implementation of the common foreign and security policy - a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2024-10-16-407402_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2024-10-22-409107",
+      "date": "2024-10-22",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - 22-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: AFET Delegation to London\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Amtstr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2024-10-22-409107_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-02-17-440878",
+      "date": "2025-02-17",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - 17-02-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarisches Verfahren: AFET ad hoc delegation to Moldova\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Am",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-02-17-440878_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-03-12-446934",
+      "date": "2025-03-12",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 12-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MCALLISTER\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET ad hoc delegation to Saudi Arabia and United Arab Emirates, 13-17 A",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-03-12-446934_en.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-03-17-448621",
+      "date": "2025-03-17",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Rapporteur for the opinion - Committee on Foreign Affairs - 2022/0084(COD) - 17-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2022/0084",
+      "refers_to": [
+        "eli/dl/proc/2022-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MCALLISTER\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2022/0084(COD) - Information security in the institutions, bodies,\nof",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-03-17-448621_en.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-04-01-452521",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-04-01-452521_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-04-08-454615",
+      "date": "2025-04-08",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - 08-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarisches Verfahren: Enlarged Bureau meeting - delegation to Washington D.C. of 9-11 April\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-04-08-454615_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-05-15-454612",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Öffentliche Anhörung zu den politis",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-05-15-454612_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-05-19-463800",
+      "date": "2025-05-19",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 19-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise der AFET-Delegation in die US",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-05-19-463800_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-07-11-480346",
+      "date": "2025-07-11",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 11-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-07-11-480346_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-07-15-481717",
+      "date": "2025-07-15",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 15-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-07-15-481717_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-07-15-481718",
+      "date": "2025-07-15",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 15-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET- un",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-07-15-481718_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-09-12-491523",
+      "date": "2025-09-12",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Rapporteur - Committee on Foreign Affairs - 2025/2164(INI) - 12-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2164",
+      "refers_to": [
+        "eli/dl/proc/2025-2164"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nParlamentarisches Verfahren: 2025/2164(INI) - Umsetzung der Gemeinsamen Außen- und Sicherh",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-09-12-491523_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-09-16-492532",
+      "date": "2025-09-16",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 16-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-09-16-492532_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-12-16-518235",
+      "date": "2025-12-16",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Rapporteur - Committee on Foreign Affairs - 2025/0262(COD) - 16-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0262",
+      "refers_to": [
+        "eli/dl/proc/2025-0262"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nParlamentarisches Verfahren: 2025/0262(COD) - Änderung der Verordnung (EU) 2021/947 im Hin",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-12-16-518235_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2025-12-18-519355",
+      "date": "2025-12-18",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 18-12-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2025-12-18-519355_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2026-01-27-528663",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Interparlamentarische Konferenz übe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2026-01-27-528663_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2026-01-27-528664",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2026-01-27-528664_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2026-04-15-549830",
+      "date": "2026-04-15",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - - 15-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2026-04-15-549830_de.pdf"
+    },
+    {
+      "doc_id": "DCI-124806-2026-05-11-556998",
+      "date": "2026-05-11",
+      "title": "Declaration on awareness of conflicts of interest - David MCALLISTER - Member participating in an official delegation - Committee on Foreign Affairs - 11-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname MCALLISTER\nVorname David\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nDienstreise oder Delegation: Reise einer Delegation des AFET-Aus",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124806-2026-05-11-556998_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 23,
+    "conflict_declaration_count": 21
+  },
+  "voting": {
+    "rcv_participated": 22336,
+    "rebel_votes": 659,
+    "group_code": "EPP",
+    "rebel_rate": 0.0295
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/124806",
+    "parltrack": "https://parltrack.eu/meps/124806"
+  }
+}

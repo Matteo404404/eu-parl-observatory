@@ -1,0 +1,52 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+
+def _load_json(path: Path) -> dict[str, Any] | None:
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def load_voting_summary(parsed_dir: Path) -> dict[str, Any] | None:
+    return _load_json(parsed_dir / "howtheyvote" / "voting_summary.json")
+
+
+def load_parltrack_meps(parsed_dir: Path) -> dict[str, Any] | None:
+    return _load_json(parsed_dir / "parltrack" / "meps_index.json")
+
+
+def load_parltrack_status(parsed_dir: Path) -> dict[str, Any] | None:
+    return _load_json(parsed_dir / "parltrack" / "dumps_status.json")
+
+
+def load_epdb_status(parsed_dir: Path) -> dict[str, Any] | None:
+    return _load_json(parsed_dir / "epdb" / "status.json")
+
+
+def voting_for_mep(mep_id: str, voting_payload: dict[str, Any] | None) -> dict[str, Any] | None:
+    if not voting_payload:
+        return None
+    row = (voting_payload.get("by_mep_id") or {}).get(str(mep_id))
+    return row or None
+
+
+def parltrack_for_mep(mep_id: str, parltrack_payload: dict[str, Any] | None) -> dict[str, Any] | None:
+    if not parltrack_payload:
+        return None
+    row = (parltrack_payload.get("by_ep_id") or {}).get(str(mep_id))
+    return row or None
+
+
+def external_links_for_mep(mep_id: str, parltrack_row: dict[str, Any] | None) -> dict[str, str]:
+    links: dict[str, str] = {}
+    mid = str(mep_id)
+    links["howtheyvote"] = f"https://howtheyvote.eu/meps/{mid}"
+    if parltrack_row and parltrack_row.get("profile_url"):
+        links["parltrack"] = str(parltrack_row["profile_url"])
+    else:
+        links["parltrack"] = f"https://parltrack.eu/meps/{mid}"
+    return links

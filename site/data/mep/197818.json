@@ -1,0 +1,479 @@
+{
+  "id": "197818",
+  "name": "Billy KELLEHER",
+  "country": "IR",
+  "political_group": "Renew",
+  "national_party": "FF",
+  "status": "published",
+  "initials": "BK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197818",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197818/BILLY_KELLEHER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 29 financial PDF(s), 25 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €24.000–26.400/yr (WMM)",
+    "Receives €24.000/yr — Agriculture farm",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "29 financial declaration PDF(s) on EP profile",
+    "25 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Agriculture farm",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 24000,
+      "currency": "EUR",
+      "income_band_eur": "24000",
+      "date": null,
+      "plain_label": "Agriculture Farm - Agriculture farm — €24,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197818",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Agriculture Farm - Agriculture farm",
+      "income_eur": 24000,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ENVI",
+    "FISC",
+    "SANT",
+    "ECON",
+    "FEMM"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 24000,
+    "declared_outside_income_eur_max": 26400,
+    "financial_pdf_count": 29,
+    "conflict_declaration_count": 25
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q559402",
+    "citizenship": [
+      "ie"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197818",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197818",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 25,
+  "conflict_pdf_count": 25,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197818-2024-11-12-414436",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Commission proposal for a European deposit insurance scheme\n(E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2024-11-12-414436_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2024-11-15-415115",
+      "date": "2024-11-15",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 15-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: ENVI Opinion on the proposal for a regulation",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2024-11-15-415115_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2024-11-15-415118",
+      "date": "2024-11-15",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 15-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: Anti-money laundering and countering terrorist -Finance packag",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2024-11-15-415118_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-02-04-436013",
+      "date": "2025-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Subcommittee on Tax Matters - 04-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nparliamentary procedure or negotiations: own initiative report, Simple Tax Rules and Tax Fragmentation\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-02-04-436013_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-02-20-442161",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2024/2108(INI) - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2024/2108(INI) - Implementation of the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-02-20-442161_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-04-10-455540",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Rapporteur - Committee on Women’s Rights and Gender Equality - 2025/2074(INI) - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2074",
+      "refers_to": [
+        "eli/dl/proc/2025-2074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: FEMM - Committee on Women’s Rights and Gender\nEquality\nparliamentary procedure or negotiations: 2025/2074(INI) - Gender inequalities in health, specifically as\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-04-10-455540_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-05-21-464461",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Member participating in interinstitutional negotiations - Committee on Economic and Monetary Affairs - 2025/2056(INI) - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2025/2056",
+      "refers_to": [
+        "eli/dl/proc/2025-2056"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/2056(INI) - Impact of artifi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-05-21-464461_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-05-21-464505",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/2056(INI) - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2056",
+      "refers_to": [
+        "eli/dl/proc/2025-2056"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/2056(INI) - Impact of artificial intelligence on the fina",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-05-21-464505_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-06-18-472802",
+      "date": "2025-06-18",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0102(COD) - 18-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0102(COD) - Laying a framework for",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-06-18-472802_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-07-18-482738",
+      "date": "2025-07-18",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Member participating in an official delegation - Subcommittee on Tax Matters - 18-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nMission or delegation: FISC Mission to Ireland 21-23 July 2025\nConflict of interest\nI am not aware",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-07-18-482738_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-11-10-483613",
+      "date": "2025-11-10",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Member participating in an official delegation - Subcommittee on Tax Matters - 10-11-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nMission or delegation: FISC Mission to Ireland 21-23 July 2025\nConflict of interest\nI am not aware",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-11-10-483613_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-11-10-505592",
+      "date": "2025-11-10",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0580(CNS) - 10-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0580",
+      "refers_to": [
+        "eli/dl/proc/2025-0580"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0580(CNS) - Structure and rates of excise duty applied to",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-11-10-505592_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-11-10-505597",
+      "date": "2025-11-10",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0581(CNS) - 10-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0581",
+      "refers_to": [
+        "eli/dl/proc/2025-0581"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0581(CNS) - Amending Directive (EU) 2020/262 as regards\nt",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-11-10-505597_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2025-11-17-508285",
+      "date": "2025-11-17",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/2209(INI) - 17-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2209",
+      "refers_to": [
+        "eli/dl/proc/2025-2209"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/2209(INI) - Financial literacy and the rise of finfluence",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2025-11-17-508285_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-01-13-524257",
+      "date": "2026-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2012/0164(APP) - 13-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2012/0164",
+      "refers_to": [
+        "eli/dl/proc/2012-0164"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2012/0164(APP) - Establishing a facility for providing financi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-01-13-524257_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-01-13-524259",
+      "date": "2026-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0312(COD) - 13-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0312",
+      "refers_to": [
+        "eli/dl/proc/2025-0312"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0312(COD) - Amending Regulation (EU) No 472/2013 as\nregar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-01-13-524259_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-01-13-524262",
+      "date": "2026-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0311(COD) - 13-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0311",
+      "refers_to": [
+        "eli/dl/proc/2025-0311"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0311(COD) - Amending Regulations (EU) No 1173/2011 and\n(E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-01-13-524262_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-02-02-530024",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0381(COD) - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0381",
+      "refers_to": [
+        "eli/dl/proc/2025-0381"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0381(COD) - Settlement finality and repealing Directive 9",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-02-02-530024_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-02-02-530027",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0382(COD) - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0382",
+      "refers_to": [
+        "eli/dl/proc/2025-0382"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0382(COD) - Amending Directives 2009/65/EC, 2011/61/\nEU a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-02-02-530027_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-02-02-530028",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0381(COD) - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0381",
+      "refers_to": [
+        "eli/dl/proc/2025-0381"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0381(COD) - Settlement finality and repealing Directive 9",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-02-02-530028_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-02-03-531299",
+      "date": "2026-02-03",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0383(COD) - 03-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0383",
+      "refers_to": [
+        "eli/dl/proc/2025-0383"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0383(COD) - Amending Regulations (EU) No 1095/2010, No\n64",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-02-03-531299_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-02-17-535625",
+      "date": "2026-02-17",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - - 17-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: ECON Standing Rapporteur on EU-Switzerland negotiations\nConfli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-02-17-535625_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-03-06-539863",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Public Health - 2025/2130(INL) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2130",
+      "refers_to": [
+        "eli/dl/proc/2025-2130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nparliamentary procedure or negotiations: 2025/2130(INL) - EU rare disease action plan\nConflict of interest\nI am not awa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-03-06-539863_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-03-19-542982",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Rapporteur for the opinion - Committee on Economic and Monetary Affairs - - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0162R(NLE) - Interim report in view of the consent p",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-03-19-542982_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197818-2026-06-12-566180",
+      "date": "2026-06-12",
+      "title": "Declaration on awareness of conflicts of interest - Billy KELLEHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0111(NLE) - 12-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0111",
+      "refers_to": [
+        "eli/dl/proc/2025-0111"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KELLEHER\nFirst name Billy\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0111(NLE) - Agreement between the European Union and\nthe ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197818-2026-06-12-566180_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 29,
+    "conflict_declaration_count": 25
+  },
+  "voting": {
+    "rcv_participated": 23587,
+    "rebel_votes": 2203,
+    "group_code": "RENEW",
+    "rebel_rate": 0.0934
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197818",
+    "parltrack": "https://parltrack.eu/meps/197818"
+  }
+}

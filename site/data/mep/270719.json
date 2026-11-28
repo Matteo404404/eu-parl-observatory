@@ -1,0 +1,279 @@
+{
+  "id": "270719",
+  "name": "Martin GÜNTHER",
+  "country": "DE",
+  "political_group": "The Left",
+  "national_party": "DIE LINKE.",
+  "status": "published",
+  "initials": "MG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/270719",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/270719/MARTIN_GUNTHER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "13 financial declaration PDF(s) on EP profile",
+    "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the presidium of the party council Die Linke",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the presidium of the party council Die Linke — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/270719",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Financial auditor Europäische Linke",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Financial auditor Europäische Linke — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/270719",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the presidium of the party council Die Linke",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Financial auditor Europäische Linke",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 13,
+    "conflict_declaration_count": 10
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": {
+    "id": "Q61848857",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/270719",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/270719",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 10,
+  "conflict_pdf_count": 10,
+  "conflicts": [
+    {
+      "doc_id": "DCI-270719-2025-10-07-497641",
+      "date": "2025-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0172(COD) - 07-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0172",
+      "refers_to": [
+        "eli/dl/proc/2025-0172"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0172(COD) - Acceleration of permit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2025-10-07-497641_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2025-11-12-506859",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0574(CNS) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0574",
+      "refers_to": [
+        "eli/dl/proc/2025-0574"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0574(CNS) - System of own resources of the Eu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2025-11-12-506859_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2026-02-19-535972",
+      "date": "2026-02-19",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0555(COD) - 19-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2026-02-19-535972_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2026-02-26-537809",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0361(COD) - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0361",
+      "refers_to": [
+        "eli/dl/proc/2025-0361"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0361(COD) - Amending Regulation (EU) 2019/2088 on\nsustain",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2026-02-26-537809_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2026-03-12-540804",
+      "date": "2026-03-12",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0555(COD) - 12-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2026-03-12-540804_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2026-03-13-541070",
+      "date": "2026-03-13",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Member participating in an official delegation - Committee on the Environment, Climate and Food Safety - - 13-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nMission or delegation: ENVI ad-hoc mission to the First Conference on Tr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2026-03-13-541070_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2026-03-27-545114",
+      "date": "2026-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0400(COD) - 27-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0400",
+      "refers_to": [
+        "eli/dl/proc/2025-0400"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0400(COD) - Amending Directives (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2026-03-27-545114_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2026-04-14-548644",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0394(COD) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0394",
+      "refers_to": [
+        "eli/dl/proc/2025-0394"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0394(COD) - Amending Directives 2008/98/EC, 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2026-04-14-548644_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2026-04-14-548645",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0397(COD) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0397",
+      "refers_to": [
+        "eli/dl/proc/2025-0397"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0397(COD) - Amending Regulation (EU) 2023/1542",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2026-04-14-548645_en.pdf"
+    },
+    {
+      "doc_id": "DCI-270719-2026-06-08-564417",
+      "date": "2026-06-08",
+      "title": "Declaration on awareness of conflicts of interest - Martin GÜNTHER - Member participating in an official delegation - Delegation for relations with South Africa - 08-06-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÜNTHER\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: D-ZA - Delegation for relations with South Africa\nparliamentary procedure or negotiations: It is an official mission of the delegatio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-270719-2026-06-08-564417_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 13,
+    "conflict_declaration_count": 10
+  },
+  "voting": {
+    "rcv_participated": 2094,
+    "rebel_votes": 54,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.0258
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/270719",
+    "parltrack": "https://parltrack.eu/meps/270719"
+  }
+}

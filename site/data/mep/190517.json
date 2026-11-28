@@ -1,0 +1,275 @@
+{
+  "id": "190517",
+  "name": "Martin SCHIRDEWAN",
+  "country": "DE",
+  "political_group": "The Left",
+  "national_party": "DIE LINKE.",
+  "status": "published",
+  "initials": "MS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/190517",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/190517/MARTIN_SCHIRDEWAN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 11 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "14 financial declaration PDF(s) on EP profile",
+    "11 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Co-president of DIE LINKE since 06/2022",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Co-president of DIE LINKE since 06/2022 — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/190517",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Co-president of DIE LINKE since 06/2022",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "INTA",
+    "HOUS"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 11
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": {
+    "id": "Q17124693",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/190517",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/190517",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 11,
+  "conflict_pdf_count": 11,
+  "conflicts": [
+    {
+      "doc_id": "DCI-190517-2024-10-21-408843",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHIRDEWAN\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2023/0112(COD) Amending Directive 2014/59/EU as regards ear",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2024-10-21-408843_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2024-11-19-416335",
+      "date": "2024-11-19",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 19-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHIRDEWAN\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2024/0017(COD) Screening of foreign investments",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2024-11-19-416335_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2024-12-03-420390",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHIRDEWAN\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2024/2079 (INI) - Competition policy - annual report 2024\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2024-12-03-420390_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2025-09-23-494421",
+      "date": "2025-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0825(COD) - 23-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0825",
+      "refers_to": [
+        "eli/dl/proc/2025-0825"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHIRDEWAN\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0825(COD) - Amending Regulation (EU) No 575/2013 on\npr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2025-09-23-494421_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2025-09-23-494423",
+      "date": "2025-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0826(COD) - 23-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0826",
+      "refers_to": [
+        "eli/dl/proc/2025-0826"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHIRDEWAN\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0826(COD) - Amending Regulation (EU) 2017/2402 laying\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2025-09-23-494423_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2025-10-30-502731",
+      "date": "2025-10-30",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on International Trade - 2025/0261(COD) - 30-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0261",
+      "refers_to": [
+        "eli/dl/proc/2025-0261"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHIRDEWAN\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0261(COD) - Adjustment of customs duties on the import\nof certai",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2025-10-30-502731_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2025-10-30-502732",
+      "date": "2025-10-30",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on International Trade - 2025/0260(COD) - 30-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0260",
+      "refers_to": [
+        "eli/dl/proc/2025-0260"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SCHIRDEWAN\nFirst name Martin\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0260(COD) - Non-application of customs duties on imports of\ncert",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2025-10-30-502732_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2026-02-23-536497",
+      "date": "2026-02-23",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0363(COD) - 23-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0363",
+      "refers_to": [
+        "eli/dl/proc/2025-0363"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHIRDEWAN\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ECON - Ausschuss für Wirtschaft und Währung\nParlamentarisches Verfahren: 2025/0363(COD) - Änderung der Verordnung (EU) 2019/1238 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2026-02-23-536497_de.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2026-03-10-540384",
+      "date": "2026-03-10",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0362(COD) - 10-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0362",
+      "refers_to": [
+        "eli/dl/proc/2025-0362"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHIRDEWAN\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ECON - Ausschuss für Wirtschaft und Währung\nParlamentarisches Verfahren: 2025/0362(COD) - Änderung der Richtlinien (EU) 2016/2341",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2026-03-10-540384_de.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2026-03-18-542784",
+      "date": "2026-03-18",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for report - Committee on International Trade - 2025/0726(COD) - 18-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0726",
+      "refers_to": [
+        "eli/dl/proc/2025-0726"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHIRDEWAN\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: INTA - Ausschuss für internationalen Handel\nParlamentarisches Verfahren: 2025/0726(COD) - Eindämmung der negativen handelsbezogen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2026-03-18-542784_de.pdf"
+    },
+    {
+      "doc_id": "DCI-190517-2026-04-30-553569",
+      "date": "2026-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Martin SCHIRDEWAN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0240(COD) - 30-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname SCHIRDEWAN\nVorname Martin\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ECON - Ausschuss für Wirtschaft und Währung\nParlamentarisches Verfahren: 2025/0240(COD) - Einrichtung des Europäischen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190517-2026-04-30-553569_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 11
+  },
+  "voting": {
+    "rcv_participated": 20251,
+    "rebel_votes": 756,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.0373
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/190517",
+    "parltrack": "https://parltrack.eu/meps/190517"
+  }
+}

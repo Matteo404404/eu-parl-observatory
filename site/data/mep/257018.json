@@ -1,0 +1,123 @@
+{
+  "id": "257018",
+  "name": "Branislav ONDRUŠ",
+  "country": "SL",
+  "political_group": "NI",
+  "national_party": "Hlas–SD",
+  "status": "published",
+  "initials": "BO",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257018",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257018/BRANISLAV_ONDRUS/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €1.212–1.333/yr (WMM)",
+    "Receives €12/yr — Advisor to the Minister of Labour. Social affairs and Family",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "3 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Advisor to the Minister of Labour, Social affairs and Family of the Slovak Repub",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 12,
+      "currency": "EUR",
+      "income_band_eur": "12",
+      "date": null,
+      "plain_label": "Advisor to the Minister of Labour, Social affairs and Family of the Slovak Repub… — €12/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257018",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "President of Social Economy Slovakia",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of Social Economy Slovakia — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257018",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Advisor to the Minister of Labour, Social affairs and Family of the Slovak Repub…",
+      "income_eur": 12,
+      "flow": "receives"
+    },
+    {
+      "role": "President of Social Economy Slovakia",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "EUDS",
+    "INTA",
+    "EMPL",
+    "D-MK"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 1212,
+    "declared_outside_income_eur_max": 1333,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q12763441",
+    "citizenship": [
+      "sk"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257018",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257018",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 3720,
+    "rebel_votes": 1173,
+    "group_code": "NI",
+    "rebel_rate": 0.3153
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257018",
+    "parltrack": "https://parltrack.eu/meps/257018"
+  }
+}

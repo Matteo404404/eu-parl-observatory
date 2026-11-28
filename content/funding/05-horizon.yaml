@@ -1,0 +1,9 @@
+id: fund-horizon
+index: 5
+amount: "CORDIS"
+label: EU Horizon / research funding recipients
+detail: Query CORDIS and EU Financial Transparency for project-level grants to companies and research bodies.
+primary_label: EU CORDIS
+primary_url: https://cordis.europa.eu/
+primary_label_2: EU Financial Transparency System
+primary_url_2: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/fts

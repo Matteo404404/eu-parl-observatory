@@ -1,0 +1,221 @@
+{
+  "id": "257055",
+  "name": "Małgorzata GOSIEWSKA",
+  "country": "PO",
+  "political_group": "ECR",
+  "national_party": "PiS",
+  "status": "published",
+  "initials": "MG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257055",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257055/MAGORZATA_GOSIEWSKA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 8 financial PDF(s), 5 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €873–960/yr (WMM)",
+    "Receives €317/yr — Vice-chairwoman of the Program Council of Polskie Radio",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "8 financial declaration PDF(s) on EP profile",
+    "5 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Vice-chairwoman of the Program Council of Polskie Radio",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 317,
+      "currency": "EUR",
+      "income_band_eur": "317",
+      "date": null,
+      "plain_label": "Vice-chairwoman of the Program Council of Polskie Radio — €317.41/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257055",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Program Council of TVP Polonia",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 555,
+      "currency": "EUR",
+      "income_band_eur": "555",
+      "date": null,
+      "plain_label": "Member of the Program Council of TVP Polonia — €555.46/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257055",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairman of the Board Fundacja Nasza Solidarność",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairman of the Board Fundacja Nasza Solidarność — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257055",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Vice-chairwoman of the Program Council of Polskie Radio",
+      "income_eur": 317,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of the Program Council of TVP Polonia",
+      "income_eur": 555,
+      "flow": "receives"
+    },
+    {
+      "role": "Chairman of the Board Fundacja Nasza Solidarność",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "DROI",
+    "AFET",
+    "DEVE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 873,
+    "declared_outside_income_eur_max": 960,
+    "financial_pdf_count": 8,
+    "conflict_declaration_count": 5
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q6799365",
+    "citizenship": [
+      "pl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257055",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257055",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 5,
+  "conflict_pdf_count": 5,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257055-2024-10-01-402741",
+      "date": "2024-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Małgorzata GOSIEWSKA - Parliamentary delegation chair - Delegation for relations with Belarus - 01-10-2024",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GOSIEWSKA\nFirst name Małgorzata\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Chair\nIf applicable,\nrelevant parliamentary committee or delegation: D-BY - Delegation for relations with Belarus\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257055-2024-10-01-402741_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257055-2025-02-10-438343",
+      "date": "2025-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Małgorzata GOSIEWSKA - Shadow rapporteur for report - Committee on Foreign Affairs - 10-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GOSIEWSKA\nFirst name Małgorzata\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Standing ECR Shadow Rapporteur for Georgia\nConflict of interest\nI am n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257055-2025-02-10-438343_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257055-2026-02-04-531558",
+      "date": "2026-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Małgorzata GOSIEWSKA - Rapporteur for the opinion - Committee on Development - 2025/0202(NLE) - 04-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0202",
+      "refers_to": [
+        "eli/dl/proc/2025-0202"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GOSIEWSKA\nFirst name Małgorzata\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nparliamentary procedure or negotiations: 2025/0202(NLE) - Conclusion, on behalf of the Union, of the\nProtocol ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257055-2026-02-04-531558_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257055-2026-05-20-559233",
+      "date": "2026-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Małgorzata GOSIEWSKA - Member participating in an official delegation - Committee on Development - 20-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko GOSIEWSKA\nImię Małgorzata\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: DEVE - Komisja Rozwoju\nMisja lub delegacja: Wyjazd delegacji Komisji Rozwoju do Mozambiku\nKonflikt interesów\nNie wiem o konfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257055-2026-05-20-559233_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257055-2026-05-22-559193",
+      "date": "2026-05-22",
+      "title": "Declaration on awareness of conflicts of interest - Małgorzata GOSIEWSKA - Member participating in an official delegation - Committee on Development - 22-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko GOSIEWSKA\nImię Małgorzata\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: DEVE - Komisja Rozwoju\nMisja lub delegacja: Wyjazd delegacji Komisji Rozwoju do Mozambiku\nKonflikt interesów\nNie wiem o konfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257055-2026-05-22-559193_pl.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 8,
+    "conflict_declaration_count": 5
+  },
+  "voting": {
+    "rcv_participated": 4506,
+    "rebel_votes": 363,
+    "group_code": "ECR",
+    "rebel_rate": 0.0806
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257055",
+    "parltrack": "https://parltrack.eu/meps/257055"
+  }
+}

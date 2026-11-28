@@ -1,0 +1,135 @@
+{
+  "id": "197820",
+  "name": "Nicola PROCACCINI",
+  "country": "IT",
+  "political_group": "ECR",
+  "national_party": "FdL",
+  "status": "published",
+  "initials": "NP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197820",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197820/NICOLA_PROCACCINI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €9.000–9.900/yr (WMM)",
+    "Receives €9.000/yr — Bed and Breakfast",
+    "3 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Bed and Breakfast",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 9000,
+      "currency": "EUR",
+      "income_band_eur": "9000",
+      "date": null,
+      "plain_label": "Short-term rental income - Bed and Breakfast — €9,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197820",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board of Directors ECR Party",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board of Directors ECR Party — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197820",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Short-term rental income - Bed and Breakfast",
+      "income_eur": 9000,
+      "flow": "receives"
+    },
+    {
+      "role": "Board of Directors ECR Party",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "LIBE",
+    "AGRI",
+    "EMPL",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 9000,
+    "declared_outside_income_eur_max": 9900,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q64585327",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197820",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197820",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 22197,
+    "rebel_votes": 2899,
+    "group_code": "ECR",
+    "rebel_rate": 0.1306
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197820",
+    "parltrack": "https://parltrack.eu/meps/197820"
+  }
+}

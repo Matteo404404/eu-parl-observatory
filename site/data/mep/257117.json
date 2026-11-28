@@ -1,0 +1,267 @@
+{
+  "id": "257117",
+  "name": "Adrian-George AXINIA",
+  "country": "RO",
+  "political_group": "ECR",
+  "national_party": "AUR",
+  "status": "published",
+  "initials": "AA",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257117",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257117/ADRIAN-GEORGE_AXINIA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 3 financial PDF(s), 11 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "3 financial declaration PDF(s) on EP profile",
+    "11 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Vice-president of AUR",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Vice-president of AUR — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257117",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Vice-president of AUR",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "PETI",
+    "TRAN",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 11
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q104598998",
+    "citizenship": [
+      "ro"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257117",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257117",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 11,
+  "conflict_pdf_count": 11,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257117-2024-09-16-397242",
+      "date": "2024-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Shadow rapporteur for report - Committee on Transport and Tourism - 16-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: To follow the progress of the report.\nConflict of interest\nI am ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2024-09-16-397242_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2024-09-17-398001",
+      "date": "2024-09-17",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Shadow rapporteur for report - Committee on Transport and Tourism - 17-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Follow the process of the report: 2023/0448(COD) - Protection of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2024-09-17-398001_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2024-12-09-422427",
+      "date": "2024-12-09",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Shadow rapporteur for report - Committee on Petitions - 09-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nparliamentary procedure or negotiations: PETI Annual Report 2023\nConflict of interest\nI am not aware of having a conf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2024-12-09-422427_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2025-06-20-473220",
+      "date": "2025-06-20",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Member participating in an official delegation - Committee on Petitions - 20-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nMission or delegation: Mission to Canary Islands, Spain - 15 to 17 September 2025\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2025-06-20-473220_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2025-06-24-474386",
+      "date": "2025-06-24",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Member participating in an official delegation - Delegation to the EU-Moldova Parliamentary Association Committee - 24-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: D-MD - Delegation to the EU-Moldova Parliamentary\nAssociation Committee\nparliamentary procedure or negotiations: there will be ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2025-06-24-474386_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2025-11-04-503812",
+      "date": "2025-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0096(COD) - 04-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0096",
+      "refers_to": [
+        "eli/dl/proc/2025-0096"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0096(COD) - Registration documents for vehicles and vehicle",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2025-11-04-503812_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2026-01-21-527112",
+      "date": "2026-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Shadow rapporteur for opinion - Committee on Transport and Tourism - - 21-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2026-01-21-527112_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2026-02-05-531823",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Member participating in interinstitutional negotiations - - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: EP delegation to the Conciliation Committee on Air Passenger\nRights 2013/0072(COD)\nConflict of interest\nI am not aware of hav",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2026-02-05-531823_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2026-03-17-542508",
+      "date": "2026-03-17",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Rapporteur for the opinion - Committee on the Environment, Climate and Food Safety - 2025/0399(COD) - 17-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0399",
+      "refers_to": [
+        "eli/dl/proc/2025-0399"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0399(COD) - Guidelines for trans-Eu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2026-03-17-542508_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2026-04-09-548066",
+      "date": "2026-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0420(COD) - 09-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0420",
+      "refers_to": [
+        "eli/dl/proc/2025-0420"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0420(COD) - Amending Regulation (EU) 2019/631 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2026-04-09-548066_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257117-2026-04-29-553401",
+      "date": "2026-04-29",
+      "title": "Declaration on awareness of conflicts of interest - Adrian-George AXINIA - Rapporteur - Committee on Petitions - 29-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname AXINIA\nFirst name Adrian-George\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nparliamentary procedure or negotiations: Activities of the European Ombudsman – annual report 2025\nConflict of interest\nI am",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257117-2026-04-29-553401_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 11
+  },
+  "voting": {
+    "rcv_participated": 4176,
+    "rebel_votes": 454,
+    "group_code": "ECR",
+    "rebel_rate": 0.1087
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257117",
+    "parltrack": "https://parltrack.eu/meps/257117"
+  }
+}

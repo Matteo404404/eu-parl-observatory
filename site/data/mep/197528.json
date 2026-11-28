@@ -1,0 +1,648 @@
+{
+  "id": "197528",
+  "name": "Ondřej KNOTEK",
+  "country": "CZ",
+  "political_group": "PfE",
+  "national_party": "ANO 2011",
+  "status": "published",
+  "initials": "OK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197528",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197528/ONDREJ_KNOTEK/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 46 financial PDF(s), 36 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €17.073–18.780/yr (WMM)",
+    "Receives €17.073/yr — Representative of Karlovarsky kraj",
+    "46 financial declaration PDF(s) on EP profile",
+    "36 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Representative of Karlovarsky kraj",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 17073,
+      "currency": "EUR",
+      "income_band_eur": "17073",
+      "date": null,
+      "plain_label": "Representative of Karlovarsky kraj — €17,073.17/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197528",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Representative of Karlovarsky kraj",
+      "income_eur": 17073,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "ENVI",
+    "CONT",
+    "SANT"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 17073,
+    "declared_outside_income_eur_max": 18780,
+    "financial_pdf_count": 46,
+    "conflict_declaration_count": 36
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q64034460",
+    "citizenship": [
+      "cz"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197528",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197528",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 36,
+  "conflict_pdf_count": 36,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197528-2024-09-18-398126",
+      "date": "2024-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Rapporteur - Committee on Budgetary Control - 18-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: Annual report (INI) EIB - 2023\nConflict of interest\nI am not aware of having a con",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2024-09-18-398126_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2024-11-28-418665",
+      "date": "2024-11-28",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 28-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Welfare of dogs and cats and their traceabilit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2024-11-28-418665_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-03-19-449241",
+      "date": "2025-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Rapporteur - Committee on Budgetary Control - 2025/0802(NLE) - 19-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0802",
+      "refers_to": [
+        "eli/dl/proc/2025-0802"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0802(NLE) - Partial renewal of Members of the Court of\nAuditors - HR nominee\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-03-19-449241_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-04-01-452573",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Public Health - 2025/0102(COD) - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nparliamentary procedure or negotiations: 2025/0102(COD) - Laying a framework for strengthening the\navailability and secu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-04-01-452573_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-04-10-455477",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0102(COD) - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0102(COD) - Laying a framework for strengtheni",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-04-10-455477_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-05-21-464375",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Member participating in an official delegation - Committee on Budgetary Control - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nMission or delegation: CONT mission to Slovakia (26 - 28 May 2025)\nConflict of interest\nI am not",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-05-21-464375_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-07-04-478957",
+      "date": "2025-07-04",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for opinion - Committee on Public Health - 04-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nparliamentary procedure or negotiations: General budget of the European Union for the financial year 2026 –\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-07-04-478957_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-07-11-480408",
+      "date": "2025-07-11",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2071(INI) - 11-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2071",
+      "refers_to": [
+        "eli/dl/proc/2025-2071"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2071(INI) - Evaluating the successes achieved and lessons\nlearned from",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-07-11-480408_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-07-15-482061",
+      "date": "2025-07-15",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0524(COD) - 15-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0524",
+      "refers_to": [
+        "eli/dl/proc/2025-0524"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0524(COD) - Amending Regulation (EU) 2021/1119\nestabli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-07-15-482061_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-08-06-486957",
+      "date": "2025-08-06",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Rapporteur - Committee on Budgetary Control - 2025/2121(INI) - 06-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2121",
+      "refers_to": [
+        "eli/dl/proc/2025-2121"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2121(INI) - Combating VAT fraud – the effectiveness of cross-\nborder cooperat",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-08-06-486957_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488467",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2147(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2147",
+      "refers_to": [
+        "eli/dl/proc/2025-2147"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2147(DEC) - Discharge 2024: General budget of the EU -\nEuropean Counci",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488467_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488468",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2148(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2148",
+      "refers_to": [
+        "eli/dl/proc/2025-2148"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2148(DEC) - Discharge 2024: General budget of the EU -\nCourt of Justic",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488468_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488469",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2149(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2149",
+      "refers_to": [
+        "eli/dl/proc/2025-2149"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2149(DEC) - Discharge 2024: General budget of the EU -\nCourt of Audito",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488469_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488471",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2150(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2150",
+      "refers_to": [
+        "eli/dl/proc/2025-2150"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2150(DEC) - Discharge 2024: General budget of the EU -\nEuropean Extern",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488471_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488473",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2151(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2151",
+      "refers_to": [
+        "eli/dl/proc/2025-2151"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2151(DEC) - Discharge 2024: General budget of the EU -\nEuropean Econom",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488473_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488475",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2152(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2152",
+      "refers_to": [
+        "eli/dl/proc/2025-2152"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2152(DEC) - Discharge 2024: General budget of the EU -\nCommittee of th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488475_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488477",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2153(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2153",
+      "refers_to": [
+        "eli/dl/proc/2025-2153"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2153(DEC) - Discharge 2024: General budget of the EU -\nEuropean Ombuds",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488477_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488478",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2154(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2154",
+      "refers_to": [
+        "eli/dl/proc/2025-2154"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2154(DEC) - Discharge 2024: General budget of the EU -\nEuropean Data P",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488478_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-09-01-488480",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2155(DEC) - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2155",
+      "refers_to": [
+        "eli/dl/proc/2025-2155"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2155(DEC) - Discharge 2024: General budget of the EU -\nEuropean Public",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-09-01-488480_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-10-30-502748",
+      "date": "2025-10-30",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Member participating in an official delegation - Committee on Public Health - 30-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nMission or delegation: SANT ad-hoc mission to the WHO in the occasion of the COP11 FCTC WHO in\nGenev",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-10-30-502748_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-11-03-503446",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0207(COD) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0207",
+      "refers_to": [
+        "eli/dl/proc/2025-0207"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0207(COD) - European Chemicals Agency and amend",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-11-03-503446_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-11-03-503447",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0726(COD) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0726",
+      "refers_to": [
+        "eli/dl/proc/2025-0726"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0726(COD) - Addressing the negative trade-rela",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-11-03-503447_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-11-05-504015",
+      "date": "2025-11-05",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Budgetary Control - 2025/0809(NLE) - 05-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0809",
+      "refers_to": [
+        "eli/dl/proc/2025-0809"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0809(NLE) - Partial renewal of Members of the Court of\nAuditors - DE n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-11-05-504015_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-12-01-512151",
+      "date": "2025-12-01",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Public Health - 2025/0102(COD) - 01-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nparliamentary procedure or negotiations: 2025/0102(COD) - Laying a framework for strengthening the\navailability and secu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-12-01-512151_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-12-02-512672",
+      "date": "2025-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0329(COD) - 02-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0329",
+      "refers_to": [
+        "eli/dl/proc/2025-0329"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0329(COD) - Amending Regulation (EU) 2023/1115 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-12-02-512672_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-12-02-512681",
+      "date": "2025-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0574(CNS) - 02-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0574",
+      "refers_to": [
+        "eli/dl/proc/2025-0574"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0574(CNS) - System of own resources",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-12-02-512681_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-12-19-519858",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0268(NLE) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0268",
+      "refers_to": [
+        "eli/dl/proc/2025-0268"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0268(NLE) - Nuclear decommissioning assistance programme\no",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-12-19-519858_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2025-12-19-519861",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Rapporteur for the opinion - Committee on Budgetary Control - 2025/0555(COD) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competitiveness Fund\n('ECF’",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2025-12-19-519861_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2026-02-02-529671",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Rapporteur for the opinion - Committee on Budgetary Control - 2025/0348(CNS) - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0348",
+      "refers_to": [
+        "eli/dl/proc/2025-0348"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0348(CNS) - Amending Regulation (EU) No 904/2010 as\nregards the a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2026-02-02-529671_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2026-02-04-531511",
+      "date": "2026-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0543(COD) - 04-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0543(COD) - Establishing Horizon Europe, the Framework\nPro",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2026-02-04-531511_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2026-02-24-537284",
+      "date": "2026-02-24",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on Public Health - 2025/0405(COD) - 24-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0405",
+      "refers_to": [
+        "eli/dl/proc/2025-0405"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nparliamentary procedure or negotiations: 2025/0405(COD) - Amending Directives 2001/18/EC and 2010/53/\nEU as regards the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2026-02-24-537284_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2026-03-12-540917",
+      "date": "2026-03-12",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0408(COD) - 12-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0408",
+      "refers_to": [
+        "eli/dl/proc/2025-0408"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0408(COD) - Amending Regulation (EU) No 528/201",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2026-03-12-540917_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2026-03-19-543095",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0394(COD) - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0394",
+      "refers_to": [
+        "eli/dl/proc/2025-0394"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0394(COD) - Amending Directives 2008/98/EC, 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2026-03-19-543095_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2026-03-20-543232",
+      "date": "2026-03-20",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0348(CNS) - 20-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0348",
+      "refers_to": [
+        "eli/dl/proc/2025-0348"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0348(CNS) - Amending Regulation (EU) No 904/2010 as\nregard",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2026-03-20-543232_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2026-04-13-548679",
+      "date": "2026-04-13",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0394(COD) - 13-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0394",
+      "refers_to": [
+        "eli/dl/proc/2025-0394"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0394(COD) - Amending Directives 2008/98/EC, 201",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2026-04-13-548679_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197528-2026-04-13-548681",
+      "date": "2026-04-13",
+      "title": "Declaration on awareness of conflicts of interest - Ondřej KNOTEK - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0397(COD) - 13-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0397",
+      "refers_to": [
+        "eli/dl/proc/2025-0397"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KNOTEK\nFirst name Ondřej\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0397(COD) - Amending Regulation (EU) 2023/1542 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197528-2026-04-13-548681_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 46,
+    "conflict_declaration_count": 36
+  },
+  "voting": {
+    "rcv_participated": 22852,
+    "rebel_votes": 5567,
+    "group_code": "PFE",
+    "rebel_rate": 0.2436
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197528",
+    "parltrack": "https://parltrack.eu/meps/197528"
+  }
+}

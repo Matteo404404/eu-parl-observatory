@@ -1,0 +1,303 @@
+{
+  "id": "197404",
+  "name": "Jessica POLFJÄRD",
+  "country": "SW",
+  "political_group": "PPE",
+  "national_party": "M",
+  "status": "published",
+  "initials": "JP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197404",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197404/JESSICA_POLFJARD/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 16 financial PDF(s), 13 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "16 financial declaration PDF(s) on EP profile",
+    "13 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [
+    {
+      "line": "Uppgifter om den eller de tredje parter som berörs, inbegripet deras verksamhetsområde och typ av verksamhet.",
+      "amount_eur": null
+    },
+    {
+      "line": "LEDAMOTEN ÄR PERSONLIGEN ANSVARIG FÖR UPPGIFTERNA I DENNA FÖRKLARING,",
+      "amount_eur": null
+    },
+    {
+      "line": "Rättsligt meddelande: Enheten för ledamotsadministration (Members’ Administration Unit) är personuppgiftsansvarig i den mening",
+      "amount_eur": null
+    },
+    {
+      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
+      "amount_eur": null
+    }
+  ],
+  "committees": [
+    "SANT",
+    "AGRI",
+    "PECH",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 13
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q4559562",
+    "citizenship": [
+      "se"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197404",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197404",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 13,
+  "conflict_pdf_count": 13,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197404-2024-07-22-387688",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Parliamentary committee vice-chair - Committee on Fisheries - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office hold",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2024-07-22-387688_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2024-09-27-401235",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Rapporteur - Committee on the Environment, Climate and Food Safety - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: REPORT on the proposal for a regulation of the Eur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2024-09-27-401235_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2025-01-13-429825",
+      "date": "2025-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on Fisheries - 13-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Implementing Protocol (2025-2030) to the Sustainable Fisheries\nPartnership Agree",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-01-13-429825_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2025-04-22-457323",
+      "date": "2025-04-22",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Rapporteur for the opinion - Committee on the Environment, Climate and Food Safety - 2025/0045(COD) - 22-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-04-22-457323_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2025-06-26-475535",
+      "date": "2025-06-26",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0129(COD) - 26-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0129",
+      "refers_to": [
+        "eli/dl/proc/2025-0129"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0129(COD) - Amending Regulation (EU) 2023/15",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-06-26-475535_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2025-08-28-488139",
+      "date": "2025-08-28",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0090(COD) - 28-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0090",
+      "refers_to": [
+        "eli/dl/proc/2025-0090"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0090(COD) - Conservation and sustainable use",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-08-28-488139_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2025-10-02-496831",
+      "date": "2025-10-02",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0172(COD) - 02-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0172",
+      "refers_to": [
+        "eli/dl/proc/2025-0172"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0172(COD) - Acceleration of perm",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-10-02-496831_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2025-12-19-519318",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on Public Health - 2025/2132(INI) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2132",
+      "refers_to": [
+        "eli/dl/proc/2025-2132"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nparliamentary procedure or negotiations: 2025/2132(INI) - An EU cardiovascular diseases strategy\nConflict of interest",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-12-19-519318_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2025-12-19-519320",
+      "date": "2025-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0235(COD) - 19-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0235",
+      "refers_to": [
+        "eli/dl/proc/2025-0235"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0235(COD) - Establishing the con",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2025-12-19-519320_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2026-03-06-539951",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0405(COD) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0405",
+      "refers_to": [
+        "eli/dl/proc/2025-0405"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0405(COD) - Amending Directives 2001/18/EC a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2026-03-06-539951_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2026-03-06-539952",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on Public Health - 2025/0405(COD) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0405",
+      "refers_to": [
+        "eli/dl/proc/2025-0405"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SANT - Committee on Public Health\nparliamentary procedure or negotiations: 2025/0405(COD) - Amending Directives 2001/18/EC and 2010/53/\nEU as regards t",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2026-03-06-539952_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2026-03-06-539953",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0409(COD) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0409",
+      "refers_to": [
+        "eli/dl/proc/2025-0409"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0409(COD) - Amending Council Directive 98/58",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2026-03-06-539953_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197404-2026-06-03-563828",
+      "date": "2026-06-03",
+      "title": "Declaration on awareness of conflicts of interest - Jessica POLFJÄRD - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0410(COD) - 03-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0410",
+      "refers_to": [
+        "eli/dl/proc/2025-0410"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname POLFJÄRD\nFirst name Jessica\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0410(COD) - Amending Regulations (EC) No 999",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197404-2026-06-03-563828_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 13
+  },
+  "voting": {
+    "rcv_participated": 23587,
+    "rebel_votes": 2230,
+    "group_code": "EPP",
+    "rebel_rate": 0.0945
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197404",
+    "parltrack": "https://parltrack.eu/meps/197404"
+  }
+}

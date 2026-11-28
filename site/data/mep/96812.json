@@ -1,0 +1,491 @@
+{
+  "id": "96812",
+  "name": "Juan Fernando LÓPEZ AGUILAR",
+  "country": "SP",
+  "political_group": "S&D",
+  "national_party": "PSOE",
+  "status": "published",
+  "initials": "JF",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96812",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96812/JUAN_FERNANDO_LOPEZ_AGUILAR/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 30 financial PDF(s), 27 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "30 financial declaration PDF(s) on EP profile",
+    "27 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Board of Trustees Fundación Pedro Zerolo",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board of Trustees Fundación Pedro Zerolo — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96812",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Board of Trustees Fundación Pedro Zerolo",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "DEVE",
+    "LIBE",
+    "AFCO",
+    "EUDS",
+    "DCAR"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 27
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q941950",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96812",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96812",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 27,
+  "conflict_pdf_count": 27,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96812-2024-07-23-386096",
+      "date": "2024-07-23",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Rapporteur - Committee on Constitutional Affairs - 23-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: S&D coordinator\nConflict of interest\nI am not aware of having a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-07-23-386096_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2024-10-15-407024",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: DEVE MISSION. GUATEMALA CITY\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-10-15-407024_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2024-11-12-414285",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a Regulation of the European Pa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-11-12-414285_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2024-12-03-420452",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Constitutional Affairs - 2024/2021(DEC) - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2021",
+      "refers_to": [
+        "eli/dl/proc/2024-2021"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2023 discharge: General budget of the EU - European Coun",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-12-03-420452_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2024-12-03-420454",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Constitutional Affairs - 2024/2020(DEC) - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2020",
+      "refers_to": [
+        "eli/dl/proc/2024-2020"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2023 discharge: General budget of the EU - European Parl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-12-03-420454_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2024-12-03-420459",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Rapporteur - Committee on Constitutional Affairs - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: Reform of the electoral law of the European Union\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-12-03-420459_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2024-12-03-420462",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0248(CNS) - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0248",
+      "refers_to": [
+        "eli/dl/proc/2024-0248"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Proposal for a Council regulation on ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2024-12-03-420462_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-02-13-439781",
+      "date": "2025-02-13",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for opinion - Committee on Constitutional Affairs - 2024/2110(BUI) - 13-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2110",
+      "refers_to": [
+        "eli/dl/proc/2024-2110"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2024/2110(BUI) - Guidelines for the 2026 Bud",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-02-13-439781_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-02-13-439782",
+      "date": "2025-02-13",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for opinion - Committee on Constitutional Affairs - 2024/2051(INI) - 13-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2024/2051(INI) - A revamped long-term budget",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-02-13-439782_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-02-21-442285",
+      "date": "2025-02-21",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2044(REG) - 21-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2044",
+      "refers_to": [
+        "eli/dl/proc/2025-2044"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2044(REG) - Amendments to Parliament’s Rules of Pro",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-02-21-442285_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-03-13-447406",
+      "date": "2025-03-13",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2044(REG) - 13-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2044",
+      "refers_to": [
+        "eli/dl/proc/2025-2044"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2044(REG) - Amendments to Parliament’s Rules of Pro",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-03-13-447406_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-03-24-450096",
+      "date": "2025-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2067(REG) - 24-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2067",
+      "refers_to": [
+        "eli/dl/proc/2025-2067"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2067(REG) - Amendments to Parliament’s Rules of Pro",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-03-24-450096_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-03-27-451239",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Committee on Constitutional Affairs - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nMission or delegation: AFCO AD Hoc delegation to Japan (Tokyo) 14 -18 April 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-03-27-451239_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-04-09-455200",
+      "date": "2025-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Committee on Civil Liberties, Justice and Home Affairs - 09-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nMission or delegation: LIBE Delegation to Canary Islands 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-04-09-455200_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-05-12-461672",
+      "date": "2025-05-12",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Delegation to the Africa-EU Parliamentary Assembly - 12-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DAFR - Delegation to the Africa-EU Parliamentary\nAssembly\nparliamentary procedure or negotiations: FACT-FINDING MISSION ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-05-12-461672_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-05-20-464339",
+      "date": "2025-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Committee on Constitutional Affairs - 20-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nMission or delegation: AFCO MISSION TO MADRID, Spain: 18 - 20 MAY 2025\nConfli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-05-20-464339_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-09-24-494789",
+      "date": "2025-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Committee on Development - 24-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEVE - Committee on Development\nMission or delegation: DEVE Committee delegation to Pakistan - 26 - 30 October 2025\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-09-24-494789_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-10-15-499541",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Rapporteur - Committee on Constitutional Affairs - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: Amendment of the European Electoral act, allowing Members to\nvo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-10-15-499541_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-10-30-502737",
+      "date": "2025-10-30",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 30-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: The Commission’s 2025 Rule of Law rep",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-10-30-502737_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-11-07-504807",
+      "date": "2025-11-07",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Committee on Constitutional Affairs - 07-11-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nMission or delegation: AFCO Mission to London, United Kingdom, 3-4 December 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-11-07-504807_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2025-11-18-508955",
+      "date": "2025-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 18-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: The Commission’s 2025 Rule of Law rep",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2025-11-18-508955_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2026-01-15-525310",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2262(REG) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2262",
+      "refers_to": [
+        "eli/dl/proc/2025-2262"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2262(REG) - Amendments to Parliament's Rules of Pro",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2026-01-15-525310_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2026-01-15-525312",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Delegation to the OACPS-EU Joint Parliamentary Assembly - - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DACP - Delegation to the OACPS-EU Joint Parliamentary\nAssembly\nparliamentary procedure or negotiations: DCAB Mission to ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2026-01-15-525312_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2026-01-29-529223",
+      "date": "2026-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2243(ACI) - 29-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2243",
+      "refers_to": [
+        "eli/dl/proc/2025-2243"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2243(ACI) - Framework Agreement on relations betwee",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2026-01-29-529223_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2026-03-10-540421",
+      "date": "2026-03-10",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Delegation to the OACPS-EU Joint Parliamentary Assembly - - 10-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DACP - Delegation to the OACPS-EU Joint Parliamentary\nAssembly\nparliamentary procedure or negotiations: First Africa-EU ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2026-03-10-540421_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2026-03-30-545301",
+      "date": "2026-03-30",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Rapporteur - Committee on Constitutional Affairs - 2025/0900(APP) - 30-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0900",
+      "refers_to": [
+        "eli/dl/proc/2025-0900"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/0900(APP) - Amending the Act concerning the election of th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2026-03-30-545301_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96812-2026-04-27-552453",
+      "date": "2026-04-27",
+      "title": "Declaration on awareness of conflicts of interest - Juan Fernando LÓPEZ AGUILAR - Member participating in an official delegation - Delegation to the Africa-EU Parliamentary Assembly - 27-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LÓPEZ AGUILAR\nFirst name Juan Fernando\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DAFR - Delegation to the Africa-EU Parliamentary\nAssembly\nparliamentary procedure or negotiations: First EU-Africa Assem",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96812-2026-04-27-552453_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 27
+  },
+  "voting": {
+    "rcv_participated": 23172,
+    "rebel_votes": 638,
+    "group_code": "SD",
+    "rebel_rate": 0.0275
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96812",
+    "parltrack": "https://parltrack.eu/meps/96812"
+  }
+}

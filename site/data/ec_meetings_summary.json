@@ -1,0 +1,201 @@
+{
+  "generated_at": "2026-11-28T12:14:23.093119+00:00",
+  "dataset": "2429",
+  "total_meetings": 12667,
+  "organizations_with_meetings": 5248,
+  "top_register_ids": [
+    {
+      "register_id": "3978240953-79",
+      "meeting_count": 92
+    },
+    {
+      "register_id": "58744833263-19",
+      "meeting_count": 75
+    },
+    {
+      "register_id": "0649790813-47",
+      "meeting_count": 75
+    },
+    {
+      "register_id": "06798511314-27",
+      "meeting_count": 67
+    },
+    {
+      "register_id": "2732167674-76",
+      "meeting_count": 56
+    },
+    {
+      "register_id": "64879142323-90",
+      "meeting_count": 54
+    },
+    {
+      "register_id": "567538843366-43",
+      "meeting_count": 52
+    },
+    {
+      "register_id": "03181945560-59",
+      "meeting_count": 52
+    },
+    {
+      "register_id": "1414929419-24",
+      "meeting_count": 51
+    },
+    {
+      "register_id": "6504541970-40",
+      "meeting_count": 50
+    },
+    {
+      "register_id": "7193977808-18",
+      "meeting_count": 50
+    },
+    {
+      "register_id": "588327811384-96",
+      "meeting_count": 49
+    },
+    {
+      "register_id": "9505781573-45",
+      "meeting_count": 49
+    },
+    {
+      "register_id": "1771817758-48",
+      "meeting_count": 47
+    },
+    {
+      "register_id": "4266797770-31",
+      "meeting_count": 47
+    },
+    {
+      "register_id": "0801162959-21",
+      "meeting_count": 46
+    },
+    {
+      "register_id": "93038071152-83",
+      "meeting_count": 46
+    },
+    {
+      "register_id": "366117914426-10",
+      "meeting_count": 45
+    },
+    {
+      "register_id": "28666427835-74",
+      "meeting_count": 44
+    },
+    {
+      "register_id": "5265780509-97",
+      "meeting_count": 43
+    },
+    {
+      "register_id": "44856881231-49",
+      "meeting_count": 43
+    },
+    {
+      "register_id": "27762251795-15",
+      "meeting_count": 42
+    },
+    {
+      "register_id": "3523776801-85",
+      "meeting_count": 41
+    },
+    {
+      "register_id": "09586631237-74",
+      "meeting_count": 41
+    },
+    {
+      "register_id": "23527541824-60",
+      "meeting_count": 41
+    },
+    {
+      "register_id": "39966101835-69",
+      "meeting_count": 39
+    },
+    {
+      "register_id": "55820581197-35",
+      "meeting_count": 39
+    },
+    {
+      "register_id": "1274604847-34",
+      "meeting_count": 38
+    },
+    {
+      "register_id": "84973761187-60",
+      "meeting_count": 38
+    },
+    {
+      "register_id": "8999533555-91",
+      "meeting_count": 36
+    }
+  ],
+  "by_cabinet": [
+    {
+      "cabinet": "Cabinet of Executive Vice-President Stéphane Séjourné",
+      "meeting_count": 1386,
+      "org_count": 1105
+    },
+    {
+      "cabinet": "Cabinet of Executive Vice-President Henna Virkkunen",
+      "meeting_count": 1257,
+      "org_count": 834
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Jessika Roswall",
+      "meeting_count": 1252,
+      "org_count": 1166
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Maria Luís Albuquerque",
+      "meeting_count": 860,
+      "org_count": 641
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Valdis Dombrovskis",
+      "meeting_count": 778,
+      "org_count": 585
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Dan Jørgensen",
+      "meeting_count": 696,
+      "org_count": 571
+    },
+    {
+      "cabinet": "Cabinet of President Ursula von der Leyen",
+      "meeting_count": 583,
+      "org_count": 473
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Wopke Hoekstra",
+      "meeting_count": 561,
+      "org_count": 543
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Maroš Šefčovič",
+      "meeting_count": 539,
+      "org_count": 554
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Ekaterina Zaharieva",
+      "meeting_count": 511,
+      "org_count": 424
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Christophe Hansen",
+      "meeting_count": 462,
+      "org_count": 467
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Andrius Kubilius",
+      "meeting_count": 407,
+      "org_count": 356
+    },
+    {
+      "cabinet": "Cabinet of Executive Vice-President Teresa Ribera Rodríguez",
+      "meeting_count": 404,
+      "org_count": 457
+    },
+    {
+      "cabinet": "Cabinet of Commissioner Michael McGrath",
+      "meeting_count": 391,
+      "org_count": 368
+    }
+  ],
+  "source_url": "https://ec.europa.eu/transparencyinitiative/meetings/"
+}

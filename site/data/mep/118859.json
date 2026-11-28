@@ -1,0 +1,128 @@
+{
+  "id": "118859",
+  "name": "Roberta METSOLA",
+  "country": "MA",
+  "political_group": "PPE",
+  "national_party": "PN",
+  "status": "published",
+  "initials": "RM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/118859",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/118859/ROBERTA_METSOLA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 4 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "4 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the Executive Board of the Wilfried Martens Centre for European Studie",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Executive Board of the Wilfried Martens Centre for European Studie… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/118859",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the Executive Board of the Wilfried Martens Centre for European Studie…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q7351526",
+    "citizenship": [
+      "mt"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/118859",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/118859",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-118859-2026-02-18-535744",
+      "date": "2026-02-18",
+      "title": "Declaration on awareness of conflicts of interest - Roberta METSOLA - Member participating in interinstitutional negotiations - - 18-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname METSOLA\nFirst name Roberta\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: EP delegation to the Conciliation Committee on Air Passenger\nRights 2013/0072(COD)\nConflict of interest\nI am not aware of having a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-118859-2026-02-18-535744_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 10893,
+    "rebel_votes": 543,
+    "group_code": "EPP",
+    "rebel_rate": 0.0498
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/118859",
+    "parltrack": "https://parltrack.eu/meps/118859"
+  }
+}

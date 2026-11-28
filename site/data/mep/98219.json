@@ -1,0 +1,189 @@
+{
+  "id": "98219",
+  "name": "Aura SALLA",
+  "country": "FI",
+  "political_group": "PPE",
+  "national_party": "KOK",
+  "status": "published",
+  "initials": "AS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/98219",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/98219/AURA_SALLA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 5 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "14 financial declaration PDF(s) on EP profile",
+    "5 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Vice President of the board of SME Europe",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Vice President of the board of SME Europe — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/98219",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Vice President of the board of SME Europe",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "BUDG",
+    "IMCO",
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 5
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q63344065",
+    "citizenship": [
+      "fi"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/98219",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/98219",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 5,
+  "conflict_pdf_count": 5,
+  "conflicts": [
+    {
+      "doc_id": "DCI-98219-2025-01-14-430104",
+      "date": "2025-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Aura SALLA - Rapporteur - Committee on the Internal Market and Consumer Protection - 14-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SALLA\nFirst name Aura\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Rapporteur in the file \"A revamped long-term budget for the",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2025-01-14-430104_en.pdf"
+    },
+    {
+      "doc_id": "DCI-98219-2025-03-24-450140",
+      "date": "2025-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Aura SALLA - Rapporteur - Committee on Budgets - 2025/0040(COD) - 24-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SALLA\nFirst name Aura\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0040(COD) - Amending Regulations (EU) 2015/1017, (EU)\n2021/523, (EU) 2021/695 and (EU) 202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2025-03-24-450140_en.pdf"
+    },
+    {
+      "doc_id": "DCI-98219-2025-10-16-499876",
+      "date": "2025-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Aura SALLA - Rapporteur - Committee on Industry, Research and Energy - 2025/0176(COD) - 16-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0176",
+      "refers_to": [
+        "eli/dl/proc/2025-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SALLA\nFirst name Aura\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0176(COD) - Amending Regulations (EC) No 1907/2006,\n(EC) No 1272/200",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2025-10-16-499876_en.pdf"
+    },
+    {
+      "doc_id": "DCI-98219-2025-10-31-502900",
+      "date": "2025-10-31",
+      "title": "Declaration on awareness of conflicts of interest - Aura SALLA - Rapporteur - Committee on Budgets - 2025/0326(BUD) - 31-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0326",
+      "refers_to": [
+        "eli/dl/proc/2025-0326"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SALLA\nFirst name Aura\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0326(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Displaced Worke",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2025-10-31-502900_en.pdf"
+    },
+    {
+      "doc_id": "DCI-98219-2026-02-12-533571",
+      "date": "2026-02-12",
+      "title": "Declaration on awareness of conflicts of interest - Aura SALLA - Rapporteur - Committee on Industry, Research and Energy - 2025/0360(COD) - 12-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0360",
+      "refers_to": [
+        "eli/dl/proc/2025-0360"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SALLA\nFirst name Aura\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0360(COD) - Amending Regulations (EU) 2016/679, (EU)\n2018/1724, (EU)",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-98219-2026-02-12-533571_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 5
+  },
+  "voting": {
+    "rcv_participated": 4218,
+    "rebel_votes": 172,
+    "group_code": "EPP",
+    "rebel_rate": 0.0408
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/98219",
+    "parltrack": "https://parltrack.eu/meps/98219"
+  }
+}

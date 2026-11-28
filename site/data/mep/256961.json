@@ -1,0 +1,401 @@
+{
+  "id": "256961",
+  "name": "Sebastian EVERDING",
+  "country": "DE",
+  "political_group": "The Left",
+  "national_party": "Die Tierschutzpartei",
+  "status": "published",
+  "initials": "SE",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256961",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256961/SEBASTIAN_EVERDING/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 22 financial PDF(s), 18 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €6.000–6.600/yr (WMM)",
+    "Receives €6.000/yr — Sole proprietorship Better World Machines & Biobilie …",
+    "22 financial declaration PDF(s) on EP profile",
+    "18 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Sole proprietorship Better World Machines & Biobilie …",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 6000,
+      "currency": "EUR",
+      "income_band_eur": "6000",
+      "date": null,
+      "plain_label": "Self-employment as owner - Sole proprietorship Better World Machines & Biobilie … — €6,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256961",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Membership to the MEP Group on Climate Change, Biodiversity and Sustainable Deve",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Membership to the MEP Group on Climate Change, Biodiversity and Sustainable Deve… — —",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256961",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Self-employment as owner - Sole proprietorship Better World Machines & Biobilie …",
+      "income_eur": 6000,
+      "flow": "receives"
+    },
+    {
+      "role": "Membership to the MEP Group on Climate Change, Biodiversity and Sustainable Deve…",
+      "income_eur": null,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "PECH",
+    "D-AL",
+    "SANT",
+    "AGRI",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 6000,
+    "declared_outside_income_eur_max": 6600,
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 18
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": {
+    "id": "Q126464268",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256961",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256961",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 18,
+  "conflict_pdf_count": 18,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256961-2024-09-20-398552",
+      "date": "2024-09-20",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Parliamentary delegation vice-chair - Delegation to the EU-Albania Stabilisation and Association Parliamentary Committee - 20-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nStellvertretender Vorsitzender der Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: D-AL - Delegation im Parlamentarischen Stabilitäts- und\nAssoziationsausschuss EU-Albanien\nInteressenkonflik",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2024-09-20-398552_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2024-10-22-409131",
+      "date": "2024-10-22",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Member participating in an official delegation - 22-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nArt der Dienstreise und Zielort: EU-Albania SAPC, 29-31 October 2024 in Tirana, Albania\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2024-10-22-409131_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2024-11-12-414421",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Fisheries - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: PECH - Fischereiausschuss\nParlamentarisches Verfahren: General Fisheries Commission for the Mediterranean (GFCM)\nInteressenkonfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2024-11-12-414421_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-03-11-446669",
+      "date": "2025-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0021(COD) - 11-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0021",
+      "refers_to": [
+        "eli/dl/proc/2025-0021"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2025/0021(COD) - Änderung ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-03-11-446669_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-05-08-461177",
+      "date": "2025-05-08",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2024/2124(INI) - 08-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2124",
+      "refers_to": [
+        "eli/dl/proc/2024-2124"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2024/2124(INI) - Unternehm",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-05-08-461177_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-05-14-462346",
+      "date": "2025-05-14",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/2086(INI) - 14-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2086",
+      "refers_to": [
+        "eli/dl/proc/2025-2086"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2025/2086(INI) - Schnellere Registrie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-05-14-462346_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-05-27-466797",
+      "date": "2025-05-27",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Fisheries - 2025/2011(INI) - 27-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2011",
+      "refers_to": [
+        "eli/dl/proc/2025-2011"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: PECH - Fischereiausschuss\nParlamentarisches Verfahren: 2025/2011(INI) - Bewirtschaftungsmaßnahmen für die Fischerei zum Schutz\ng",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-05-27-466797_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-06-16-472312",
+      "date": "2025-06-16",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/2053(INI) - 16-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2053",
+      "refers_to": [
+        "eli/dl/proc/2025-2053"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2025/2053(INI) - Möglichkeiten zur Si",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-06-16-472312_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-09-11-491346",
+      "date": "2025-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0335(COD) - 11-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0335",
+      "refers_to": [
+        "eli/dl/proc/2025-0335"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0335(COD) - Sicherhei",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-09-11-491346_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-10-09-498380",
+      "date": "2025-10-09",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Public Health - 2025/2132(INI) - 09-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2132",
+      "refers_to": [
+        "eli/dl/proc/2025-2132"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2025/2132(INI) - EU-Strategie für Herz-Kreislauf-Erkran",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-10-09-498380_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-10-09-498381",
+      "date": "2025-10-09",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Public Health - 2025/2139(INI) - 09-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2139",
+      "refers_to": [
+        "eli/dl/proc/2025-2139"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2025/2139(INI) - Europas Plan gegen den Krebs\nInteresse",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-10-09-498381_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-12-11-516566",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0349(COD) - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0349",
+      "refers_to": [
+        "eli/dl/proc/2025-0349"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0349(COD) - Ermächtigung Frankre",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-12-11-516566_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2025-12-11-516567",
+      "date": "2025-12-11",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Fisheries - 2025/0349(COD) - 11-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0349",
+      "refers_to": [
+        "eli/dl/proc/2025-0349"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: PECH - Fischereiausschuss\nParlamentarisches Verfahren: 2025/0349(COD) - Ermächtigung Frankreichs, dem Interamerikanischen\nÜberei",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2025-12-11-516567_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2026-01-23-526982",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0543(COD) - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2025/0543(COD) - Einrichtu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-01-23-526982_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2026-01-30-529526",
+      "date": "2026-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0349(COD) - 30-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0349",
+      "refers_to": [
+        "eli/dl/proc/2025-0349"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ENVI - Ausschuss für Umwelt, Klima und\nLebensmittelsicherheit\nParlamentarisches Verfahren: 2025/0349(COD) - Ermächtigung Frankre",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-01-30-529526_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2026-03-25-544731",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Public Health - 2025/2139(INI) - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2139",
+      "refers_to": [
+        "eli/dl/proc/2025-2139"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: SANT - Ausschuss für öffentliche Gesundheit\nParlamentarisches Verfahren: 2025/2139(INI) - Europas Plan gegen den Krebs\nInteresse",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-03-25-544731_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2026-06-12-566133",
+      "date": "2026-06-12",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Fisheries - 2026/2029(INI) - 12-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2029",
+      "refers_to": [
+        "eli/dl/proc/2026-2029"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: PECH - Fischereiausschuss\nParlamentarisches Verfahren: 2026/2029(INI) - Rolle der nachhaltigen Fischerei und Aquakultur in der b",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-06-12-566133_de.pdf"
+    },
+    {
+      "doc_id": "DCI-256961-2026-06-12-566134",
+      "date": "2026-06-12",
+      "title": "Declaration on awareness of conflicts of interest - Sebastian EVERDING - Shadow rapporteur for report - Committee on Fisheries - 2026/2074(INI) - 12-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2074",
+      "refers_to": [
+        "eli/dl/proc/2026-2074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname EVERDING\nVorname Sebastian\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: PECH - Fischereiausschuss\nParlamentarisches Verfahren: 2026/2074(INI) - Mehrjahresplan für die Fischereien, die Grundfischbestän",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256961-2026-06-12-566134_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 18
+  },
+  "voting": {
+    "rcv_participated": 4718,
+    "rebel_votes": 305,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.0646
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256961",
+    "parltrack": "https://parltrack.eu/meps/256961"
+  }
+}

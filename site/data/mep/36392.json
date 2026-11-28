@@ -1,0 +1,130 @@
+{
+  "id": "36392",
+  "name": "Aldo PATRICIELLO",
+  "country": "IT",
+  "political_group": "PfE",
+  "national_party": "L",
+  "status": "published",
+  "initials": "AP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/36392",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/36392/ALDO_PATRICIELLO/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 6 financial PDF(s), 2 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "6 financial declaration PDF(s) on EP profile",
+    "2 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "D-RS",
+    "ITRE",
+    "SANT",
+    "D-AL",
+    "ENVI",
+    "REGI",
+    "IMCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 2
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q1077655",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/36392",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/36392",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 2,
+  "conflict_pdf_count": 2,
+  "conflicts": [
+    {
+      "doc_id": "DCI-36392-2025-04-30-459765",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Aldo PATRICIELLO - Shadow rapporteur for opinion - Committee on Public Health - 2025/2057(INI) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2057",
+      "refers_to": [
+        "eli/dl/proc/2025-2057"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PATRICIELLO\nNome Aldo\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: SANT - Commissione per la sanità pubblica\nprocedura parlamentare: 2025/2057(INI) - Strategia dell'UE sui",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-36392-2025-04-30-459765_it.pdf"
+    },
+    {
+      "doc_id": "DCI-36392-2026-04-01-546347",
+      "date": "2026-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Aldo PATRICIELLO - Shadow rapporteur for opinion - Committee on Public Health - 2026/2023(INL) - 01-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2026/2023",
+      "refers_to": [
+        "eli/dl/proc/2026-2023"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PATRICIELLO\nNome Aldo\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: SANT - Commissione per la sanità pubblica\nprocedura parlamentare: 2026/2023(INL) - Rischi psicosociali, ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-36392-2026-04-01-546347_it.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 2
+  },
+  "voting": {
+    "rcv_participated": 15854,
+    "rebel_votes": 1336,
+    "group_code": "PFE",
+    "rebel_rate": 0.0843
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/36392",
+    "parltrack": "https://parltrack.eu/meps/36392"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "204346",
+  "name": "Dominik TARCZYŃSKI",
+  "country": "PO",
+  "political_group": "ECR",
+  "national_party": "PiS",
+  "status": "published",
+  "initials": "DT",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/204346",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/204346/DOMINIK_TARCZYNSKI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 11 financial PDF(s), 7 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "11 financial declaration PDF(s) on EP profile",
+    "7 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "JURI",
+    "INTA"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 7
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q21282143",
+    "citizenship": [
+      "pl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/204346",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/204346",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 7,
+  "conflict_pdf_count": 7,
+  "conflicts": [
+    {
+      "doc_id": "DCI-204346-2024-09-03-394700",
+      "date": "2024-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Dominik TARCZYŃSKI - Rapporteur - Committee on Legal Affairs - 03-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: JURI - Komisja Prawna\nprocedura parlamentarna: Członek Komisji Prawnej, stały sprawozdawca ds. immunitetów\nKonflikt interesów\nNie wiem o konflikcie interesów ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2024-09-03-394700_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-204346-2025-06-02-468178",
+      "date": "2025-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Dominik TARCZYŃSKI - Member participating in an official delegation - Delegation for relations with the United States - 02-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: D-US - Delegacja do spraw stosunków ze\nStanami Zjednoczonymi\nprocedura parlamentarna: 90th EU-US IPM/TLD in Warsaw 14-15 June 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2025-06-02-468178_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-204346-2025-09-04-489772",
+      "date": "2025-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Dominik TARCZYŃSKI - Rapporteur for the opinion - Committee on International Trade - 2025/2084(INI) - 04-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2084",
+      "refers_to": [
+        "eli/dl/proc/2025-2084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: INTA - Komisja Handlu Międzynarodowego\nprocedura parlamentarna: 2025/2084(INI) - Stosunki polityczne UE-USA\nKonflikt int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2025-09-04-489772_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-204346-2025-12-01-512459",
+      "date": "2025-12-01",
+      "title": "Declaration on awareness of conflicts of interest - Dominik TARCZYŃSKI - Rapporteur for the opinion - Committee on International Trade - 2025/2168(INI) - 01-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2168",
+      "refers_to": [
+        "eli/dl/proc/2025-2168"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: INTA - Komisja Handlu Międzynarodowego\nprocedura parlamentarna: 2025/2168(INI) - Zalecenie dla Rady, dla Komisji i dla w",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2025-12-01-512459_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-204346-2026-01-27-528252",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Dominik TARCZYŃSKI - Rapporteur - Committee on International Trade - 2023/0183(NLE) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2023/0183",
+      "refers_to": [
+        "eli/dl/proc/2023-0183"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: INTA - Komisja Handlu Międzynarodowego\nprocedura parlamentarna: 2023/0183(NLE) - Porozumienie w formie wymiany listów między Unią\nEuropejską a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2026-01-27-528252_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-204346-2026-04-14-549567",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Dominik TARCZYŃSKI - Rapporteur - Committee on International Trade - 2025/0260(COD) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0260",
+      "refers_to": [
+        "eli/dl/proc/2025-0260"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: INTA - Komisja Handlu Międzynarodowego\nprocedura parlamentarna: 2025/0260(COD) - Niestosowanie ceł przywozowych na niektóre towary\nKonflikt in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2026-04-14-549567_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-204346-2026-04-14-549569",
+      "date": "2026-04-14",
+      "title": "Declaration on awareness of conflicts of interest - Dominik TARCZYŃSKI - Rapporteur - Committee on International Trade - 2025/0261(COD) - 14-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0261",
+      "refers_to": [
+        "eli/dl/proc/2025-0261"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko TARCZYŃSKI\nImię Dominik\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: INTA - Komisja Handlu Międzynarodowego\nprocedura parlamentarna: 2025/0261(COD) - Dostosowanie ceł przywozowych na niektóre towary\npochodzące z",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-204346-2026-04-14-549569_pl.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 7
+  },
+  "voting": {
+    "rcv_participated": 20794,
+    "rebel_votes": 748,
+    "group_code": "ECR",
+    "rebel_rate": 0.036
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/204346",
+    "parltrack": "https://parltrack.eu/meps/204346"
+  }
+}

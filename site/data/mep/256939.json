@@ -1,0 +1,101 @@
+{
+  "id": "256939",
+  "name": "Thomas GEISEL",
+  "country": "DE",
+  "political_group": "NI",
+  "national_party": "BSW",
+  "status": "published",
+  "initials": "TG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256939",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256939/THOMAS_GEISEL/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 10 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "10 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the board of trustees Duesseldorf Festival!",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the board of trustees Duesseldorf Festival! — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256939",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the board of trustees Duesseldorf Festival!",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "BUDG"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 10,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q17198510",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256939",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256939",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 10,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 4319,
+    "rebel_votes": 1076,
+    "group_code": "NI",
+    "rebel_rate": 0.2491
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256939",
+    "parltrack": "https://parltrack.eu/meps/256939"
+  }
+}

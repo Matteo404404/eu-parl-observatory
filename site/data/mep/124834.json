@@ -1,0 +1,139 @@
+{
+  "id": "124834",
+  "name": "Martin SONNEBORN",
+  "country": "DE",
+  "political_group": "NI",
+  "national_party": "Die PARTEI",
+  "status": "published",
+  "initials": "MS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/124834",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/124834/MARTIN_SONNEBORN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €65.000–71.500/yr (WMM)",
+    "Receives €65.000/yr — Martin…",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "3 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Martin…",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 65000,
+      "currency": "EUR",
+      "income_band_eur": "65000",
+      "date": null,
+      "plain_label": "Self-employed commercial activity (readings, lectures, author activity) - Martin… — €65,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124834",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Federal Chairman Die PARTEI",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Federal Chairman Die PARTEI — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124834",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Co-publisher Titanic Magazin",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Co-publisher Titanic Magazin — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124834",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Self-employed commercial activity (readings, lectures, author activity) - Martin…",
+      "income_eur": 65000,
+      "flow": "receives"
+    },
+    {
+      "role": "Federal Chairman Die PARTEI",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Co-publisher Titanic Magazin",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "LIBE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 65000,
+    "declared_outside_income_eur_max": 71500,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q87485",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/124834",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/124834",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 21580,
+    "rebel_votes": 7968,
+    "group_code": "NI",
+    "rebel_rate": 0.3692
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/124834",
+    "parltrack": "https://parltrack.eu/meps/124834"
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "id": "257150",
+  "name": "Michele PICARO",
+  "country": "IT",
+  "political_group": "ECR",
+  "national_party": "FdL",
+  "status": "published",
+  "initials": "MP",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257150",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257150/MICHELE_PICARO/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 30 financial PDF(s), 22 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "30 financial declaration PDF(s) on EP profile",
+    "22 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Provincial president Fratelli d'Italia Bari",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Provincial president Fratelli d'Italia Bari — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257150",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Provincial president Fratelli d'Italia Bari",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "D-AL",
+    "SANT",
+    "ENVI",
+    "BUDG"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 22
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q127277642",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257150",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257150",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 22,
+  "conflict_pdf_count": 22,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257150-2024-09-25-400621",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Vice-President - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "president vice",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname PICARO\nFirst name Michele\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nVice-President,\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder or in relation to\nthe report or opinion or the delegation or negotiations declared.\nI am aware of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2024-09-25-400621_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2024-09-26-400995",
+      "date": "2024-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Parliamentary delegation vice-chair - Delegation for relations with the Federative Republic of Brazil - 26-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nCognome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nVicepresidente di delegazione\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: D-BR - Delegazione per le relazioni con la Repubblica\nfederativa del Brasile\nConflitti di interessi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2024-09-26-400995_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2024-09-30-402326",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Member participating in an official delegation - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nCognome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ntipo di missione e destinazione: ENVI ad hoc mission to the 16th Conference of the UN Convention on\nBiological Diversity (CBD - COP16) in C",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2024-09-30-402326_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2024-12-03-420220",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2023/0131(COD) - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0131",
+      "refers_to": [
+        "eli/dl/proc/2023-0131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nCognome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, la sanità pubblica e\nla sicurezza alimentare\nprocedura parlamentare: Laying dow",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2024-12-03-420220_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2025-03-26-451037",
+      "date": "2025-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Shadow rapporteur for report - Committee on Public Health - 2023/0131(COD) - 26-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0131",
+      "refers_to": [
+        "eli/dl/proc/2023-0131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nCognome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: SANT - Commissione per la sanità pubblica\nprocedura parlamentare: 2023/0131(COD) - Istituzione delle procedure del",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2025-03-26-451037_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2025-05-21-465060",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Member participating in an official delegation - Committee on Budgets - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: BUDG - Commissione per i bilanci\nMissione o delegazione: Missione della commissione BUDG in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2025-05-21-465060_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2025-05-29-467730",
+      "date": "2025-05-29",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Member participating in interinstitutional negotiations - Delegation to the Euro-Latin American Parliamentary Assembly - 29-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a negoziati interistituzionali\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: DLAT - Delegazione all'Assemblea parlamentare euro-\nlatinoamericana\nprocedura parlamenta",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2025-05-29-467730_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2025-06-11-471416",
+      "date": "2025-06-11",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Rapporteur for the opinion - Committee on the Environment, Climate and Food Safety - 2025/0102(COD) - 11-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore per parere\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0102(COD) - I",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2025-06-11-471416_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2025-06-11-471549",
+      "date": "2025-06-11",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Member participating in an official delegation - 11-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\nprocedura parlamentare: Joint ENVI/DEVE delegation to UN HLPF on Sustainable Development - New York,\n21-23 July 2025\nConflitti di interessi\nNo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2025-06-11-471549_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2025-10-16-499879",
+      "date": "2025-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Member participating in an official delegation - 16-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\nprocedura parlamentare: COSAC MISSION TO COPENHAGEN, 30 NOVEMBER - 02 DECEMBER\nConflitti di interessi\nNon sono a conoscenza di un conflitto di",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2025-10-16-499879_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-02-19-535915",
+      "date": "2026-02-19",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Rapporteur for the opinion - Committee on the Environment, Climate and Food Safety - 2025/0241(COD) - 19-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0241",
+      "refers_to": [
+        "eli/dl/proc/2025-0241"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore per parere\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0241(COD) - D",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-02-19-535915_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-03-11-540760",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0409(COD) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0409",
+      "refers_to": [
+        "eli/dl/proc/2025-0409"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0409(COD) - Modifica del",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-03-11-540760_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-03-11-540761",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0410(COD) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0410",
+      "refers_to": [
+        "eli/dl/proc/2025-0410"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0410(COD) - Amending Reg",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-03-11-540761_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-03-31-546107",
+      "date": "2026-03-31",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Parliamentary delegation vice-chair - Delegation for relations with the Federative Republic of Brazil - 31-03-2026",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nVicepresidente di delegazione\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: D-BR - Delegazione per le relazioni con la Repubblica\nfederativa del Brasile\nConflitti di interessi\nNo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-03-31-546107_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-03-31-546108",
+      "date": "2026-03-31",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 31-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: DLAT - Delegazione all'Assemblea parlamentare euro-\nlatinoamericana\nprocedura parlamentare:",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-03-31-546108_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-04-10-548464",
+      "date": "2026-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Member participating in an official delegation - Delegation for relations with the Federative Republic of Brazil - - 10-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: D-BR - Delegazione per le relazioni con la Repubblica\nfederativa del Brasile\nprocedura parl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-10-548464_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-04-21-551480",
+      "date": "2026-04-21",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0409(COD) - 21-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0409",
+      "refers_to": [
+        "eli/dl/proc/2025-0409"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0409(COD) - Modifica del",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-21-551480_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-04-23-551481",
+      "date": "2026-04-23",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0410(COD) - 23-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0410",
+      "refers_to": [
+        "eli/dl/proc/2025-0410"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0410(COD) - Modifica dei",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-23-551481_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-04-23-552012",
+      "date": "2026-04-23",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Shadow rapporteur for report - Committee on Public Health - 2025/2132(INI) - 23-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2132",
+      "refers_to": [
+        "eli/dl/proc/2025-2132"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: SANT - Commissione per la sanità pubblica\nprocedura parlamentare: 2025/2132(INI) - Una strategia dell'UE in materia d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-23-552012_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-04-23-552015",
+      "date": "2026-04-23",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Shadow rapporteur for report - Committee on Public Health - 2025/2206(INL) - 23-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2206",
+      "refers_to": [
+        "eli/dl/proc/2025-2206"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: SANT - Commissione per la sanità pubblica\nprocedura parlamentare: 2025/2206(INL) - Norme modernizzate sui diritti dei",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-04-23-552015_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-05-05-553444",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Rapporteur - Committee on the Environment, Climate and Food Safety - 2025/0409(COD) - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0409",
+      "refers_to": [
+        "eli/dl/proc/2025-0409"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ENVI - Commissione per l'ambiente, il clima e la\nsicurezza alimentare\nprocedura parlamentare: 2025/0409(COD) - Modifica del",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-05-05-553444_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257150-2026-05-05-555357",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Michele PICARO - Shadow rapporteur for opinion - Committee on Public Health - 2025/0240(COD) - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome PICARO\nNome Michele\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: SANT - Commissione per la sanità pubblica\nprocedura parlamentare: 2025/0240(COD) - Istituzione del Fondo e",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257150-2026-05-05-555357_it.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 22
+  },
+  "voting": {
+    "rcv_participated": 4741,
+    "rebel_votes": 339,
+    "group_code": "ECR",
+    "rebel_rate": 0.0715
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257150",
+    "parltrack": "https://parltrack.eu/meps/257150"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "id": "197503",
+  "name": "David CORMAND",
+  "country": "FR",
+  "political_group": "Verts/ALE",
+  "national_party": "Les Écologistes",
+  "status": "published",
+  "initials": "DC",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197503",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197503/DAVID_CORMAND/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "20 financial declaration PDF(s) on EP profile",
+    "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "City of Canteleu",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Municipal Councillor - City of Canteleu — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197503",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Municipal Councillor - City of Canteleu",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "DCAR",
+    "AGRI",
+    "JURI",
+    "IMCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q23058507",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197503",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197503",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 17,
+  "conflict_pdf_count": 17,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197503-2024-07-23-388000",
+      "date": "2024-07-23",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for report - Committee on Legal Affairs - 23-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: Standing (shadow) rapporteur on immunities\nConflit d’intérêts\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2024-07-23-388000_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2024-07-23-388116",
+      "date": "2024-07-23",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Rapporteur - Committee on Legal Affairs - 23-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: Standing rapporteur on immunities\nConflit d’intérêts\nJe n’ai pas conn",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2024-07-23-388116_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2024-09-24-399701",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Parliamentary delegation vice-chair - Delegation to the Cariforum-EU Parliamentary Committee - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-président de délégation\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: DCAR - Délégation à la commission parlementaire\nCariforum-UE\nConflit d’intérêts\nJe n’ai pas connaissance d’un conflit ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2024-09-24-399701_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2024-10-15-406665",
+      "date": "2024-10-15",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 15-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: IMCO - Commission du marché intérieur et de la\nprotection des consommateurs\nprocédure parlementaire:  Circularity and ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2024-10-15-406665_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-01-09-428769",
+      "date": "2025-01-09",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Rapporteur - Committee on the Internal Market and Consumer Protection - 09-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: IMCO - Commission du marché intérieur et de la\nprotection des consommateurs\nprocédure parlementaire: A new legislative framework that is",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-01-09-428769_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-04-30-459931",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for report - Committee on Legal Affairs - 2025/2058(INI) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2058",
+      "refers_to": [
+        "eli/dl/proc/2025-2058"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/2058(INI) - Le droit d'auteur et l'intelligence artificie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-04-30-459931_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-05-12-461746",
+      "date": "2025-05-12",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for report - Committee on Legal Affairs - 2025/2058(INI) - 12-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2058",
+      "refers_to": [
+        "eli/dl/proc/2025-2058"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: JURI - Commission des affaires juridiques\nprocédure parlementaire: 2025/2058(INI) - Le droit d'auteur et l'intelligence artificie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-05-12-461746_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-05-21-464517",
+      "date": "2025-05-21",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2024/0318(COD) - 21-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0318",
+      "refers_to": [
+        "eli/dl/proc/2024-0318"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: IMCO - Commission du marché intérieur et de la\nprotection des consommateurs\nprocédure parlementaire: 2024/0318(COD) - C",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-05-21-464517_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-06-18-472694",
+      "date": "2025-06-18",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/2053(INI) - 18-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2053",
+      "refers_to": [
+        "eli/dl/proc/2025-2053"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CORMAND\nPrénom David\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AGRI - Commission de l'agriculture et du développement\nrural\nprocédure parlementaire: 2025/2053(INI) - Comment assurer un avenir ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-06-18-472694_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-10-15-498899",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/2053(INI) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2053",
+      "refers_to": [
+        "eli/dl/proc/2025-2053"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CORMAND\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/2053(INI) - How to secure a sustainable future for the",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-10-15-498899_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-10-15-498901",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Rapporteur for the opinion - Committee on Agriculture and Rural Development - 2025/0322(COD) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0322",
+      "refers_to": [
+        "eli/dl/proc/2025-0322"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CORMAND\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0322(COD) - Implementing the bilateral safeguard ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-10-15-498901_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-10-15-498904",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/2081(INI) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2081",
+      "refers_to": [
+        "eli/dl/proc/2025-2081"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CORMAND\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/2081(INI) - Impact of social med",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-10-15-498904_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2025-10-15-498905",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Rapporteur for the opinion - Committee on Agriculture and Rural Development - 2025/0322(COD) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0322",
+      "refers_to": [
+        "eli/dl/proc/2025-0322"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CORMAND\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0322(COD) - Implementing the bilateral safeguard ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2025-10-15-498905_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2026-01-12-523596",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0240(COD) - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CORMAND\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the European Fund for economi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2026-01-12-523596_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2026-05-07-556273",
+      "date": "2026-05-07",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Member participating in an official delegation - 07-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CORMAND\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nparliamentary procedure or negotiations: David is part of the official mission to Cannes of the CULT\nCommittee. As a member of the JURI committee and shadow rapporteur for the IA and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2026-05-07-556273_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2026-05-13-557777",
+      "date": "2026-05-13",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 13-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CORMAND\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nMission or delegation: IMCO mission to Martinique, France, 25 - 29 May",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2026-05-13-557777_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197503-2026-05-20-559253",
+      "date": "2026-05-20",
+      "title": "Declaration on awareness of conflicts of interest - David CORMAND - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2026/0068(COD) - 20-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0068",
+      "refers_to": [
+        "eli/dl/proc/2026-0068"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CORMAND\nFirst name David\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2026/0068(COD) - Establishing a framework of meas",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197503-2026-05-20-559253_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "voting": {
+    "rcv_participated": 23854,
+    "rebel_votes": 843,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0353
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197503",
+    "parltrack": "https://parltrack.eu/meps/197503"
+  }
+}

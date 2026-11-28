@@ -1,0 +1,479 @@
+{
+  "coverage": {
+    "mep_total": 747,
+    "mep_wmm": 718,
+    "mep_published": 740,
+    "mep_scaffold": 1,
+    "lobby_orgs": 18144,
+    "lobby_tagged": 11525,
+    "accredited_total": 8864,
+    "with_conflicts": 689,
+    "total_conflict_rows": 10803,
+    "with_meetings": 0,
+    "with_paid_roles": 188
+  },
+  "flow_totals": {
+    "member_unpaid": 1362,
+    "receives": 293,
+    "advisory_paid": 15
+  },
+  "flow_labels": {
+    "receives": "Receives money",
+    "pays": "Pays",
+    "meets": "Meetings",
+    "member_unpaid": "Unpaid role",
+    "member_paid": "Paid role",
+    "advisory_paid": "Paid advisory",
+    "gifted": "Gift",
+    "funded_trip": "Funded trip"
+  },
+  "evidence_totals": {
+    "aggregated": 1670
+  },
+  "evidence_labels": {
+    "documented": "Curated + sourced",
+    "register": "Official register",
+    "accredited": "EP accreditation",
+    "aggregated": "Declaration aggregate (WMM/EP)",
+    "unknown": "Unclassified"
+  },
+  "income_buckets": {
+    "none": 554,
+    "under_10k": 75,
+    "10k_50k": 92,
+    "over_50k": 26
+  },
+  "tag_counts": {
+    "defense": 3645,
+    "agriculture": 5322,
+    "finance": 3313,
+    "fossil_fuels": 802,
+    "big_tech": 1825,
+    "pharma": 1115,
+    "tobacco": 193,
+    "russia_energy": 441,
+    "israel_palestine": 123,
+    "gambling": 35
+  },
+  "top_linked_orgs": [
+    {
+      "name": "vice-president",
+      "link_count": 4
+    },
+    {
+      "name": "President",
+      "link_count": 4
+    },
+    {
+      "name": "Scoala Nationala de Studii Politice…",
+      "link_count": 3
+    },
+    {
+      "name": "Universitatea Saint- Louis",
+      "link_count": 3
+    },
+    {
+      "name": "Member",
+      "link_count": 3
+    },
+    {
+      "name": "Associate",
+      "link_count": 3
+    },
+    {
+      "name": "President Romanian Community Coalition",
+      "link_count": 3
+    },
+    {
+      "name": "District Councillor in Landkreis Augsburg",
+      "link_count": 2
+    },
+    {
+      "name": "Advisory Board Member for savings bank policy fundamental questions",
+      "link_count": 2
+    },
+    {
+      "name": "member",
+      "link_count": 2
+    },
+    {
+      "name": "National Executive Board of Partido Popular",
+      "link_count": 2
+    },
+    {
+      "name": "Partido Popular",
+      "link_count": 2
+    },
+    {
+      "name": "Kainuun Hyvinvointialue",
+      "link_count": 2
+    },
+    {
+      "name": "Founding President of the Asociația Femeilor Antreprenor din Romania",
+      "link_count": 2
+    },
+    {
+      "name": "ALGEMEEN VLAAMS BELANG VZW, member of general assembly",
+      "link_count": 2
+    },
+    {
+      "name": "European political party",
+      "link_count": 2
+    },
+    {
+      "name": "Thomas Waitz",
+      "link_count": 2
+    },
+    {
+      "name": "MEMBER",
+      "link_count": 2
+    },
+    {
+      "name": "Engin Eroglu",
+      "link_count": 2
+    },
+    {
+      "name": "Member of the Steering Committee of the European Parliamentary Financial Service",
+      "link_count": 2
+    },
+    {
+      "name": "Vice President SME Europe",
+      "link_count": 2
+    },
+    {
+      "name": "year 2024",
+      "link_count": 2
+    },
+    {
+      "name": "Board Member",
+      "link_count": 2
+    },
+    {
+      "name": "Self-employed",
+      "link_count": 2
+    },
+    {
+      "name": "Deputy Federal Chairman of Freie Wähler",
+      "link_count": 2
+    },
+    {
+      "name": "Council Member of the City of Bitburg",
+      "link_count": 2
+    },
+    {
+      "name": "County Council Member Eifelkreis Bitburg-Prüm",
+      "link_count": 2
+    },
+    {
+      "name": "Administrative Council Kreissparkasse Bitburg-Prüm",
+      "link_count": 2
+    },
+    {
+      "name": "member of the Leaders' Council",
+      "link_count": 2
+    },
+    {
+      "name": "G. G. Feltrinelli E…",
+      "link_count": 2
+    }
+  ],
+  "lobby_countries": {
+    "BELGIUM": 2811,
+    "GERMANY": 2234,
+    "FRANCE": 1687,
+    "ITALY": 1199,
+    "SPAIN": 1153,
+    "NETHERLANDS": 1049,
+    "UNITED KINGDOM": 963,
+    "UNITED STATES": 906,
+    "SWEDEN": 421,
+    "AUSTRIA": 408,
+    "FINLAND": 401,
+    "SWITZERLAND": 383,
+    "POLAND": 373,
+    "IRELAND": 347,
+    "DENMARK": 343
+  },
+  "network": {
+    "edge_count": 290,
+    "flow_counts": {
+      "receives": 275,
+      "advisory_paid": 15
+    }
+  },
+  "ec_meetings_total": 12667,
+  "lobby_footprint": {
+    "by_tag": [
+      {
+        "tag": "agriculture",
+        "register_orgs": 5322,
+        "ec_meetings": 6130,
+        "mep_link_mentions": 60
+      },
+      {
+        "tag": "defense",
+        "register_orgs": 3645,
+        "ec_meetings": 6130,
+        "mep_link_mentions": 42
+      },
+      {
+        "tag": "finance",
+        "register_orgs": 3313,
+        "ec_meetings": 6182,
+        "mep_link_mentions": 68
+      },
+      {
+        "tag": "big_tech",
+        "register_orgs": 1825,
+        "ec_meetings": 3167,
+        "mep_link_mentions": 20
+      },
+      {
+        "tag": "pharma",
+        "register_orgs": 1115,
+        "ec_meetings": 1094,
+        "mep_link_mentions": 6
+      },
+      {
+        "tag": "fossil_fuels",
+        "register_orgs": 802,
+        "ec_meetings": 1636,
+        "mep_link_mentions": 20
+      },
+      {
+        "tag": "russia_energy",
+        "register_orgs": 441,
+        "ec_meetings": 586,
+        "mep_link_mentions": 8
+      },
+      {
+        "tag": "tobacco",
+        "register_orgs": 193,
+        "ec_meetings": 95,
+        "mep_link_mentions": 0
+      },
+      {
+        "tag": "israel_palestine",
+        "register_orgs": 123,
+        "ec_meetings": 122,
+        "mep_link_mentions": 5
+      },
+      {
+        "tag": "gambling",
+        "register_orgs": 35,
+        "ec_meetings": 32,
+        "mep_link_mentions": 0
+      }
+    ],
+    "ec_meetings_total": 17697,
+    "orgs_with_ec_meetings": 4902
+  },
+  "voting": {
+    "source": "HowTheyVote.eu — https://howtheyvote.eu/about",
+    "license": "ODbL-1.0",
+    "vote_count": 24313,
+    "mep_count": 1269,
+    "top_rebels": [
+      {
+        "mep_id": "197438",
+        "name": "Mislav KOLAKUŠIĆ",
+        "rcv_participated": 18258,
+        "rebel_votes": 14497,
+        "group_code": "NI",
+        "rebel_rate": 0.794
+      },
+      {
+        "mep_id": "125093",
+        "name": "Kostas PAPADAKIS",
+        "rcv_participated": 20934,
+        "rebel_votes": 14178,
+        "group_code": "NI",
+        "rebel_rate": 0.6773
+      },
+      {
+        "mep_id": "197734",
+        "name": "Lefteris NIKOLAOU-ALAVANOS",
+        "rcv_participated": 20842,
+        "rebel_votes": 14102,
+        "group_code": "NI",
+        "rebel_rate": 0.6766
+      },
+      {
+        "mep_id": "197935",
+        "name": "Ivan Vilibor SINČIĆ",
+        "rcv_participated": 17437,
+        "rebel_votes": 12229,
+        "group_code": "NI",
+        "rebel_rate": 0.7013
+      },
+      {
+        "mep_id": "197763",
+        "name": "Milan UHRÍK",
+        "rcv_participated": 22907,
+        "rebel_votes": 11854,
+        "group_code": "ESN",
+        "rebel_rate": 0.5175
+      },
+      {
+        "mep_id": "197764",
+        "name": "Miroslav RADAČOVSKÝ",
+        "rcv_participated": 17270,
+        "rebel_votes": 9368,
+        "group_code": "NI",
+        "rebel_rate": 0.5424
+      },
+      {
+        "mep_id": "197556",
+        "name": "Ivan DAVID",
+        "rcv_participated": 22730,
+        "rebel_votes": 8791,
+        "group_code": "ESN",
+        "rebel_rate": 0.3868
+      },
+      {
+        "mep_id": "123562",
+        "name": "Charlie WEIMERS",
+        "rcv_participated": 23526,
+        "rebel_votes": 8469,
+        "group_code": "ECR",
+        "rebel_rate": 0.36
+      },
+      {
+        "mep_id": "124834",
+        "name": "Martin SONNEBORN",
+        "rcv_participated": 21580,
+        "rebel_votes": 7968,
+        "group_code": "NI",
+        "rebel_rate": 0.3692
+      },
+      {
+        "mep_id": "125025",
+        "name": "Marcel de GRAAFF",
+        "rcv_participated": 15904,
+        "rebel_votes": 7920,
+        "group_code": "NI",
+        "rebel_rate": 0.498
+      },
+      {
+        "mep_id": "197709",
+        "name": "Robert ROOS",
+        "rcv_participated": 18102,
+        "rebel_votes": 7399,
+        "group_code": "ECR",
+        "rebel_rate": 0.4087
+      },
+      {
+        "mep_id": "197469",
+        "name": "Assita KANKO",
+        "rcv_participated": 21970,
+        "rebel_votes": 7329,
+        "group_code": "ECR",
+        "rebel_rate": 0.3336
+      },
+      {
+        "mep_id": "198176",
+        "name": "Roman HAIDER",
+        "rcv_participated": 24083,
+        "rebel_votes": 7211,
+        "group_code": "PFE",
+        "rebel_rate": 0.2994
+      },
+      {
+        "mep_id": "125001",
+        "name": "Harald VILIMSKY",
+        "rcv_participated": 23512,
+        "rebel_votes": 7076,
+        "group_code": "PFE",
+        "rebel_rate": 0.301
+      },
+      {
+        "mep_id": "197776",
+        "name": "Rob ROOKEN",
+        "rcv_participated": 16527,
+        "rebel_votes": 6929,
+        "group_code": "ECR",
+        "rebel_rate": 0.4193
+      },
+      {
+        "mep_id": "124996",
+        "name": "Peter LUNDGREN",
+        "rcv_participated": 18647,
+        "rebel_votes": 6904,
+        "group_code": "ECR",
+        "rebel_rate": 0.3702
+      },
+      {
+        "mep_id": "204733",
+        "name": "Dorien ROOKMAKER",
+        "rcv_participated": 17390,
+        "rebel_votes": 6871,
+        "group_code": "ECR",
+        "rebel_rate": 0.3951
+      },
+      {
+        "mep_id": "38511",
+        "name": "Georg MAYER",
+        "rcv_participated": 22700,
+        "rebel_votes": 6828,
+        "group_code": "PFE",
+        "rebel_rate": 0.3008
+      },
+      {
+        "mep_id": "125106",
+        "name": "Johan VAN OVERTVELDT",
+        "rcv_participated": 20561,
+        "rebel_votes": 6809,
+        "group_code": "ECR",
+        "rebel_rate": 0.3312
+      },
+      {
+        "mep_id": "197493",
+        "name": "Jaak MADISON",
+        "rcv_participated": 22377,
+        "rebel_votes": 6598,
+        "group_code": "ECR",
+        "rebel_rate": 0.2949
+      },
+      {
+        "mep_id": "185771",
+        "name": "Tom VANDENDRIESSCHE",
+        "rcv_participated": 24054,
+        "rebel_votes": 6569,
+        "group_code": "PFE",
+        "rebel_rate": 0.2731
+      },
+      {
+        "mep_id": "197767",
+        "name": "Eugen JURZYCA",
+        "rcv_participated": 19207,
+        "rebel_votes": 6524,
+        "group_code": "ECR",
+        "rebel_rate": 0.3397
+      },
+      {
+        "mep_id": "124973",
+        "name": "Gerolf ANNEMANS",
+        "rcv_participated": 22444,
+        "rebel_votes": 6392,
+        "group_code": "PFE",
+        "rebel_rate": 0.2848
+      },
+      {
+        "mep_id": "197564",
+        "name": "Hynek BLAŠKO",
+        "rcv_participated": 17879,
+        "rebel_votes": 6375,
+        "group_code": "NI",
+        "rebel_rate": 0.3566
+      },
+      {
+        "mep_id": "190518",
+        "name": "Jörg MEUTHEN",
+        "rcv_participated": 18929,
+        "rebel_votes": 6291,
+        "group_code": "NI",
+        "rebel_rate": 0.3323
+      }
+    ]
+  }
+}

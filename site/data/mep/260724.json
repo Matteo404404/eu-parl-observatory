@@ -1,0 +1,135 @@
+{
+  "id": "260724",
+  "name": "Csaba DÖMÖTÖR",
+  "country": "HU",
+  "political_group": "PfE",
+  "national_party": "Fidesz-KDNP",
+  "status": "published",
+  "initials": "CD",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/260724",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/260724/CSABA_DOMOTOR/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 5 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "5 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "board member, Szövetség a Polgári Magyarországért Alapítvány",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "board member, Szövetség a Polgári Magyarországért Alapítvány — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/260724",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "board member, Szövetség a Polgári Magyarországért Alapítvány",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AGRI",
+    "CONT",
+    "PECH",
+    "D-MK",
+    "EUDS",
+    "D-AL",
+    "ECON"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 5,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q55752813",
+    "citizenship": [
+      "hu"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/260724",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/260724",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-260724-2025-02-20-442053",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Csaba DÖMÖTÖR - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2024/0319(COD) - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0319",
+      "refers_to": [
+        "eli/dl/proc/2024-0319"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DÖMÖTÖR\nFirst name Csaba\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2024/0319(COD) - Strengthening of the position of farmers i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-260724-2025-02-20-442053_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 5,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 4464,
+    "rebel_votes": 932,
+    "group_code": "PFE",
+    "rebel_rate": 0.2088
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/260724",
+    "parltrack": "https://parltrack.eu/meps/260724"
+  }
+}

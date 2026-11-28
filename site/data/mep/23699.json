@@ -1,0 +1,140 @@
+{
+  "id": "23699",
+  "name": "Kateřina KONEČNÁ",
+  "country": "CZ",
+  "political_group": "NI",
+  "national_party": "KSČM",
+  "status": "published",
+  "initials": "KK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/23699",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/23699/KATERINA_KONECNA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 4 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €10.468–11.515/yr (WMM)",
+    "Receives €2.244/yr — 2022-2026",
+    "4 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "2022-2026",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 2244,
+      "currency": "EUR",
+      "income_band_eur": "2244",
+      "date": null,
+      "plain_label": "City councillor of Nový Jičín - 2022-2026 — €2,244.88/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/23699",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Trade Union Association of Bohemia, Moravia, Silesia",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Trade Union Association of Bohemia, Moravia, Silesia — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/23699",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairwoman of Communist Party of Bohemia and Moravia (KSČM)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairwoman of Communist Party of Bohemia and Moravia (KSČM) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/23699",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "City councillor of Nový Jičín - 2022-2026",
+      "income_eur": 2244,
+      "flow": "receives"
+    },
+    {
+      "role": "Trade Union Association of Bohemia, Moravia, Silesia",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chairwoman of Communist Party of Bohemia and Moravia (KSČM)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "SANT",
+    "ENVI",
+    "IMCO",
+    "INTA"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 10468,
+    "declared_outside_income_eur_max": 11515,
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q12028942",
+    "citizenship": [
+      "cz"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/23699",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/23699",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 22967,
+    "rebel_votes": 5962,
+    "group_code": "NI",
+    "rebel_rate": 0.2596
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/23699",
+    "parltrack": "https://parltrack.eu/meps/23699"
+  }
+}

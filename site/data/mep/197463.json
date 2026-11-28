@@ -1,0 +1,952 @@
+{
+  "id": "197463",
+  "name": "Olivier CHASTEL",
+  "country": "BE",
+  "political_group": "Renew",
+  "national_party": "MR",
+  "status": "published",
+  "initials": "OC",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197463",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197463/OLIVIER_CHASTEL/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 85 financial PDF(s), 50 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €2.000–2.200/yr (WMM)",
+    "Receives €2.000/yr — Municipal Councillor City of Charleroi",
+    "85 financial declaration PDF(s) on EP profile",
+    "50 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Municipal Councillor City of Charleroi",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 2000,
+      "currency": "EUR",
+      "income_band_eur": "2000",
+      "date": null,
+      "plain_label": "Municipal Councillor City of Charleroi — €2,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197463",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Administrator asbl ALPH",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Administrator asbl ALPH — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197463",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Administrator asbl GAL",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Administrator asbl GAL — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197463",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Administrator asbl centre Jean Gol",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Administrator asbl centre Jean Gol — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197463",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Administrator Fondation Véronique Cornet",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Administrator Fondation Véronique Cornet — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197463",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the General Assembly SA CDLT",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the General Assembly SA CDLT — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197463",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Board of Directors of Quality Assistance SA",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Board of Directors of Quality Assistance SA — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197463",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Municipal Councillor City of Charleroi",
+      "income_eur": 2000,
+      "flow": "receives"
+    },
+    {
+      "role": "Administrator asbl ALPH",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Administrator asbl GAL",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Administrator asbl centre Jean Gol",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Administrator Fondation Véronique Cornet",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the General Assembly SA CDLT",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Board of Directors of Quality Assistance SA",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "BUDG",
+    "CONT",
+    "SANT",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 2000,
+    "declared_outside_income_eur_max": 2200,
+    "financial_pdf_count": 85,
+    "conflict_declaration_count": 50
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q3143147",
+    "citizenship": [
+      "be"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197463",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197463",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 50,
+  "conflict_pdf_count": 50,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197463-2024-07-23-388099",
+      "date": "2024-07-23",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur - Committee on Budgets - 23-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: standing rapporteur pour les batiments\nConflit d’intérêts\nJe n’ai pas connaissa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-07-23-388099_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2024-08-12-392997",
+      "date": "2024-08-12",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgetary Control - 12-08-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: shadow rapporteur pour la procédure de décharge pour la Commi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-08-12-392997_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2024-09-03-394644",
+      "date": "2024-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 03-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: Draft report on the Mobilisation of the EU Solidarity Fund to provide as",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-09-03-394644_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2024-09-04-395068",
+      "date": "2024-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgetary Control - 04-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: discharge 2022: second draft European council-Council\nConflit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-09-04-395068_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2024-09-04-395071",
+      "date": "2024-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 04-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: Mobilisation of the European Union Solidarity Fund to provide assistance",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-09-04-395071_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2024-10-21-408883",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgetary Control - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/2023: 2023 discharge General budget of the EU- Other Ins",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-10-21-408883_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2024-10-21-408888",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire:  EGF for displacements in Limburg machinery and paper in Belgium - BUD\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-10-21-408888_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2024-10-22-409128",
+      "date": "2024-10-22",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 22-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ENVI - Commission de l'environnement, de la santé\npublique et de la sécurité alimentaire\nprocédure parlementaire: Dis",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-10-22-409128_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2024-11-13-414501",
+      "date": "2024-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 13-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: Macro-financial assistance to the Hashemite Kingdom of Jordan\nConflit d’",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2024-11-13-414501_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-01-02-426852",
+      "date": "2025-01-02",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgetary Control - 02-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: Opinion sur le dossier Afet Libe European Defence I",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-01-02-426852_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-01-02-426854",
+      "date": "2025-01-02",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgetary Control - 02-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: Opinion Budget Opinion in letter form on Guidelines",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-01-02-426854_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-03-03-444141",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgetary Control - 2024/0061(COD) - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0061",
+      "refers_to": [
+        "eli/dl/proc/2024-0061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/0061(COD) - Programme européen d'investissemen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-03-03-444141_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-03-03-444143",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgetary Control - 2024/2085(INI) - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2085",
+      "refers_to": [
+        "eli/dl/proc/2024-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/2085(INI) - Rapport d'exécution sur la facilit",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-03-03-444143_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-04-09-454935",
+      "date": "2025-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Public Health - 2025/2074(INI) - 09-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2074",
+      "refers_to": [
+        "eli/dl/proc/2025-2074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/2074(INI) - Inégalités entre les hommes et les f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-04-09-454935_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-05-15-462525",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Public Health - 2025/2087(INI) - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2087",
+      "refers_to": [
+        "eli/dl/proc/2025-2087"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/2087(INI) - Les aspects liés à la santé publique de la bio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-05-15-462525_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-05-15-462532",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Public Health - 2025/2074(INI) - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2074",
+      "refers_to": [
+        "eli/dl/proc/2025-2074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/2074(INI) - Inégalités entre les hommes et les f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-05-15-462532_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-05-15-462578",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgets - 2025/0085(COD) - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0085",
+      "refers_to": [
+        "eli/dl/proc/2025-0085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0085(COD) - Modification du règlement (UE) 2021/1057 inst",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-05-15-462578_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-05-15-462582",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur - Committee on Budgetary Control - 2025/2034(INI) - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2034",
+      "refers_to": [
+        "eli/dl/proc/2025-2034"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2034(INI) - Choix d'indicateurs de performance pour l'audit et ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-05-15-462582_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-06-16-472319",
+      "date": "2025-06-16",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur for the opinion - Committee on Budgets - 2025/0073(COD) - 16-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0073",
+      "refers_to": [
+        "eli/dl/proc/2025-0073"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0073(COD) - Modification du règlement (UE) 2021/691 en ce qui co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-06-16-472319_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-07-16-482208",
+      "date": "2025-07-16",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur - Committee on Budgets - 16-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: Mobilisation du Fonds européen d’ajustement à la mondialisation en faveur des\nt",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-07-16-482208_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-07-18-483767",
+      "date": "2025-07-18",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2145(DEC) - 18-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2145",
+      "refers_to": [
+        "eli/dl/proc/2025-2145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2145(DEC) - Décharge 2024: Budget général de l'UE - Comm",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-07-18-483767_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-07-18-483769",
+      "date": "2025-07-18",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur - Committee on Budgetary Control - 2025/2034(INI) - 18-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2034",
+      "refers_to": [
+        "eli/dl/proc/2025-2034"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2034(INI) - Choix d'indicateurs de performance pour l'audit et ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-07-18-483769_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-07-18-483770",
+      "date": "2025-07-18",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2149(DEC) - 18-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2149",
+      "refers_to": [
+        "eli/dl/proc/2025-2149"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2149(DEC) - Décharge 2024: Budget général de l'UE - Cour",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-07-18-483770_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-08-29-488231",
+      "date": "2025-08-29",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur - Committee on Budgets - 2025/0198(BUD) - 29-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0198",
+      "refers_to": [
+        "eli/dl/proc/2025-0198"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0198(BUD) - Mobilisation du Fonds européen d’ajustement à\nla mondialisatio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-08-29-488231_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-10-15-499525",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Public Health - 2025/0223(COD) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/0223(COD) - Mécanisme de protection civile de l’Union et s",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-10-15-499525_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-10-15-499536",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Public Health - 2025/2145(DEC) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2145",
+      "refers_to": [
+        "eli/dl/proc/2025-2145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/2145(DEC) - Décharge 2024: Budget général de l'U",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-10-15-499536_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-10-15-499537",
+      "date": "2025-10-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Public Health - 2025/2156(DEC) - 15-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/2156(DEC) - Décharge 2024: Budget général de l'U",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-10-15-499537_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-10-21-501064",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur - Committee on Budgetary Control - 2025/2034(INI) - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2034",
+      "refers_to": [
+        "eli/dl/proc/2025-2034"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2034(INI) - Choix d'indicateurs de performance pour l'audit et ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-10-21-501064_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-10-21-501066",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2145(DEC) - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2145",
+      "refers_to": [
+        "eli/dl/proc/2025-2145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2145(DEC) - Décharge 2024: Budget général de l'UE - Comm",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-10-21-501066_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-11-04-503512",
+      "date": "2025-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 2025/0326(BUD) - 04-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0326",
+      "refers_to": [
+        "eli/dl/proc/2025-0326"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0326(BUD) - Mobilisation du Fonds européen d’ajustement à la\nmondia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-11-04-503512_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-11-04-503768",
+      "date": "2025-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur - Committee on Budgetary Control - 2025/2034(INI) - 04-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2034",
+      "refers_to": [
+        "eli/dl/proc/2025-2034"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2034(INI) - Choix d'indicateurs de performance pour l'audit et ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-11-04-503768_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-11-07-504823",
+      "date": "2025-11-07",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur - Committee on Budgetary Control - 2025/2034(INI) - 07-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2034",
+      "refers_to": [
+        "eli/dl/proc/2025-2034"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2034(INI) - Choix d'indicateurs de performance pour l'audit et ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-11-07-504823_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-11-10-505501",
+      "date": "2025-11-10",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2032(INI) - 10-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2032",
+      "refers_to": [
+        "eli/dl/proc/2025-2032"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2032(INI) - Contrôle, transparence et traçabilité des in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-11-10-505501_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-11-10-505542",
+      "date": "2025-11-10",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Public Health - 2025/0223(COD) - 10-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/0223(COD) - Mécanisme de protection civile de l’Union et s",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-11-10-505542_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2025-11-10-505543",
+      "date": "2025-11-10",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Public Health - 2025/2074(INI) - 10-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2074",
+      "refers_to": [
+        "eli/dl/proc/2025-2074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/2074(INI) - Inégalités entre les hommes et les f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2025-11-10-505543_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-12-523484",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0223(COD) - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0223(COD) - Mécanisme de protection civile de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-12-523484_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-15-525260",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur for the opinion - Committee on Budgets - 2025/0544(CNS) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0544",
+      "refers_to": [
+        "eli/dl/proc/2025-0544"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0544(CNS) - Etablissement du programme spécifique d’exécution du",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-15-525260_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-15-525262",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgets - 2025/0543(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0543(COD) - Établissement du programme-cadre pour la rech",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-15-525262_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-15-525263",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 2025/0545(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0545(COD) - Etablissement d'un cadre de suivi des dépenses et de\npe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-15-525263_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-15-525264",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur for the opinion - Committee on Budgetary Control - 2025/0543(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0543(COD) - Établissement du programme-cadre pour la ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-15-525264_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-15-525495",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 2026/0001(BUD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0001",
+      "refers_to": [
+        "eli/dl/proc/2026-0001"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2026/0001(BUD) - Mobilisation du Fonds européen d’ajustement à la\nmondia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-15-525495_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-28-529028",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Rapporteur for the opinion - Committee on Budgets - 2025/0544(CNS) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0544",
+      "refers_to": [
+        "eli/dl/proc/2025-0544"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0544(CNS) - Etablissement du programme spécifique d’exécution du",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-28-529028_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-28-529030",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 2025/0545(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0545(COD) - Etablissement d'un cadre de suivi des dépenses et de\npe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-28-529030_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-28-529032",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0590(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0590(COD) - Établissement du programme «Marché",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-28-529032_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-28-529034",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgets - 2025/0223(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0223(COD) - Mécanisme de protection civile de l’Union et ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-28-529034_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-01-28-529035",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Budgets - 2025/0268(NLE) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0268",
+      "refers_to": [
+        "eli/dl/proc/2025-0268"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0268(NLE) - Programme d'assistance au déclassement de la ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-01-28-529035_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-02-23-536267",
+      "date": "2026-02-23",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 2025/0545(COD) - 23-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0545(COD) - Etablissement d'un cadre de suivi des dépenses et de\npe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-02-23-536267_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-02-25-537632",
+      "date": "2026-02-25",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 2025/0545(COD) - 25-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2025/0545(COD) - Etablissement d'un cadre de suivi des dépenses et de\npe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-02-25-537632_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-03-11-540522",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for report - Committee on Budgets - 2026/0066(BUD) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0066",
+      "refers_to": [
+        "eli/dl/proc/2026-0066"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nprocédure parlementaire: 2026/0066(BUD) - Mobilisation du Fonds européen d’ajustement à la\nmondia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-03-11-540522_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197463-2026-04-23-552022",
+      "date": "2026-04-23",
+      "title": "Declaration on awareness of conflicts of interest - Olivier CHASTEL - Shadow rapporteur for opinion - Committee on Public Health - 2025/2074(INI) - 23-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2074",
+      "refers_to": [
+        "eli/dl/proc/2025-2074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CHASTEL\nPrénom Olivier\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: SANT - Commission de la santé publique\nprocédure parlementaire: 2025/2074(INI) - Inégalités entre les hommes et les f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197463-2026-04-23-552022_fr.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 85,
+    "conflict_declaration_count": 50
+  },
+  "voting": {
+    "rcv_participated": 23626,
+    "rebel_votes": 777,
+    "group_code": "RENEW",
+    "rebel_rate": 0.0329
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197463",
+    "parltrack": "https://parltrack.eu/meps/197463"
+  }
+}

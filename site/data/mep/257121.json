@@ -1,0 +1,249 @@
+{
+  "id": "257121",
+  "name": "Matteo RICCI",
+  "country": "IT",
+  "political_group": "S&D",
+  "national_party": "PD",
+  "status": "published",
+  "initials": "MR",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257121",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257121/MATTEO_RICCI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "13 financial declaration PDF(s) on EP profile",
+    "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "President of Autonomie Locali Italiane (ALI)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of Autonomie Locali Italiane (ALI) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257121",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "President of Autonomie Locali Italiane (ALI)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "TRAN",
+    "ENVI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 13,
+    "conflict_declaration_count": 10
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q3852194",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257121",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257121",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 10,
+  "conflict_pdf_count": 10,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257121-2024-07-22-387588",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Parliamentary committee vice-chair - Committee on Transport and Tourism - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as off",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2024-07-22-387588_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2024-09-02-394260",
+      "date": "2024-09-02",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Rapporteur - Committee on Transport and Tourism - 02-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Execution of driving disqualifications with a Union-wide effect\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2024-09-02-394260_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2024-09-02-394262",
+      "date": "2024-09-02",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Shadow rapporteur for report - Committee on Transport and Tourism - 02-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Driving licences, amending Directive (EU) 2022/2561 of the\nEuropean Parl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2024-09-02-394262_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2024-09-09-395959",
+      "date": "2024-09-09",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Rapporteur - Committee on Transport and Tourism - 09-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Enforcement of passenger rights in the Union\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2024-09-09-395959_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2024-09-12-395957",
+      "date": "2024-09-12",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Rapporteur - Committee on Transport and Tourism - 12-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Amending Directive 1999/62/EC, Council Directive 1999/37/EC and\nDirective (EU) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2024-09-12-395957_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2024-09-17-398082",
+      "date": "2024-09-17",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 17-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Circularity requirements for vehicle design and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2024-09-17-398082_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2025-03-24-450112",
+      "date": "2025-03-24",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2023/0284(COD) - 24-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2023/0284",
+      "refers_to": [
+        "eli/dl/proc/2023-0284"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023/0284(COD) - Circularity requirements for vehicle design",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2025-03-24-450112_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2025-04-22-457371",
+      "date": "2025-04-22",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Member participating in an official delegation - Committee on Transport and Tourism - 22-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nMission or delegation: TRAN Mission to Malta (week 22, 2025)\nConflict of interest\nI am not aw",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2025-04-22-457371_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2025-04-29-458892",
+      "date": "2025-04-29",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Shadow rapporteur for report - Committee on Transport and Tourism - 2013/0072(COD) - 29-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2013/0072(COD) - Amendment of Regulation (EC) No 261/2004\nestablishing c",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2025-04-29-458892_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257121-2026-04-08-547667",
+      "date": "2026-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Matteo RICCI - Member participating in an official delegation - Committee on Transport and Tourism - - 08-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RICCI\nFirst name Matteo\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nMission or delegation: TRAN Mission to Washington DC, United States (week 22, 2026)\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257121-2026-04-08-547667_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 13,
+    "conflict_declaration_count": 10
+  },
+  "voting": {
+    "rcv_participated": 4238,
+    "rebel_votes": 131,
+    "group_code": "SD",
+    "rebel_rate": 0.0309
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257121",
+    "parltrack": "https://parltrack.eu/meps/257121"
+  }
+}

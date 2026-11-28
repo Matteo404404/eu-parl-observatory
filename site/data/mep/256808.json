@@ -1,0 +1,130 @@
+{
+  "id": "256808",
+  "name": "Petras GRAŽULIS",
+  "country": "LI",
+  "political_group": "ESN",
+  "national_party": "TTS",
+  "status": "published",
+  "initials": "PG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256808",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256808/PETRAS_GRAZULIS/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 4 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "4 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Chairman of political party Tauta ir teisingumas (centrists, nationalists)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairman of political party Tauta ir teisingumas (centrists, nationalists) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256808",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Chairman of political party Tauta ir teisingumas (centrists, nationalists)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ITRE",
+    "D-AL",
+    "PETI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": {
+    "party": "Europe of Sovereign Nations",
+    "abbreviation": "ESN",
+    "contributions_legal_persons_eur": 0.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q1762792",
+    "citizenship": [
+      "lt"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256808",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256808",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256808-2025-02-06-403887",
+      "date": "2025-02-06",
+      "title": "Declaration on awareness of conflicts of interest - Petras GRAŽULIS - Vice-President - 06-02-2025",
+      "awareness_of_conflict": false,
+      "role": "president vice",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DEKLARACIJA DĖL ŽINOJIMO APIE INTERESŲ KONFLIKTUS\nPAGAL EUROPOS PARLAMENTO DARBO TVARKOS TAISYKLIŲ I PRIEDO 3 STRAIPSNĮ\nPavardė GRAŽULIS\nVardas Petras\nPatvirtinu, kad įsipareigoju laikytis Su Europos Parlamento narių sąžiningumu ir skaidrumu susijusio elgesio kodekso\n3 straipsnio.\nPareigos, kurias eidamas (-a) teikiu deklaraciją:\nParlamento pirmininko pavaduotojo,\nInteresų konfliktas\nMan nėra žinoma apie interesų konfliktą, susijusį su mano, kaip einančio atitinkamas pareigas Parlamente\nasmens, funkcijomis arba su pranešimu, nuomone, delegacija ar derybomis, nurodomais deklaracijoje\nMan yra ži",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256808-2025-02-06-403887_lt.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 4146,
+    "rebel_votes": 1288,
+    "group_code": "ESN",
+    "rebel_rate": 0.3107
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256808",
+    "parltrack": "https://parltrack.eu/meps/256808"
+  }
+}

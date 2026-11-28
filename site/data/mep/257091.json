@@ -1,0 +1,457 @@
+{
+  "id": "257091",
+  "name": "Dick ERIXON",
+  "country": "SW",
+  "political_group": "ECR",
+  "national_party": "SD",
+  "status": "published",
+  "initials": "DE",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257091",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257091/DICK_ERIXON/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 23 financial PDF(s), 20 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "23 financial declaration PDF(s) on EP profile",
+    "20 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Board member Bostadsföreningen Smältan nr 1 upa",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member Bostadsföreningen Smältan nr 1 upa — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257091",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board member Vasaborgen Rotaryklubb",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member Vasaborgen Rotaryklubb — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257091",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board member Care2care AB",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member Care2care AB — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257091",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board member Föreningen Noaks Ark",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member Föreningen Noaks Ark — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257091",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Board member Bostadsföreningen Smältan nr 1 upa",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board member Vasaborgen Rotaryklubb",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board member Care2care AB",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board member Föreningen Noaks Ark",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [
+    {
+      "line": "få tillgång till sina egna personuppgifter och få dem korrigerade samt rätt att överklaga. För detta ändamål, skriv till",
+      "amount_eur": null
+    }
+  ],
+  "committees": [
+    "DEVE",
+    "BUDG",
+    "CONT"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 23,
+    "conflict_declaration_count": 20
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q5272889",
+    "citizenship": [
+      "se"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257091",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257091",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 20,
+  "conflict_pdf_count": 20,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257091-2024-09-11-387818",
+      "date": "2024-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for report - Committee on Budgetary Control - 11-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: Discharge 2023 Other institutions - ECA.\nConflict of interest\nI am not aware ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2024-09-11-387818_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2024-09-11-396450",
+      "date": "2024-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Rapporteur - Committee on Budgetary Control - 11-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: Discharge 2023 Other institutions - ECA.\nConflict of interest\nI am not aware of havi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2024-09-11-396450_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2024-09-26-400805",
+      "date": "2024-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for report - Committee on Budgetary Control - 26-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2023 discharge: General budget of the EU - European Parliament.\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2024-09-26-400805_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2025-01-16-431063",
+      "date": "2025-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for opinion - Committee on Budgetary Control - 16-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2024/2085 (INI) Opinion to the BUDG-ECON implementation on\nthe Re",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2025-01-16-431063_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2025-02-04-436112",
+      "date": "2025-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Rapporteur - Committee on Budgetary Control - 04-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: CONT/10/01836 - The anti-fraud architecture: OLAF and Europol/\nEurojust.\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2025-02-04-436112_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2025-05-15-462656",
+      "date": "2025-05-15",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2061(INI) - 15-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2061",
+      "refers_to": [
+        "eli/dl/proc/2025-2061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2061(INI) - Implementation of the rule of law conditionality\nregime\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2025-05-15-462656_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2025-07-22-482743",
+      "date": "2025-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2146(DEC) - 22-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2146",
+      "refers_to": [
+        "eli/dl/proc/2025-2146"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2146(DEC) - Discharge 2024: General budget of the EU -\nEuropean Parliame",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2025-07-22-482743_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2025-07-22-484191",
+      "date": "2025-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2156(DEC) - 22-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2156(DEC) - Discharge 2024: General budget of the EU -\nAgencies\nConflict",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2025-07-22-484191_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2025-09-04-489925",
+      "date": "2025-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2033(INI) - 04-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2033",
+      "refers_to": [
+        "eli/dl/proc/2025-2033"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2033(INI) - 2024 budget – assessing the implementation of the\ngender mai",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2025-09-04-489925_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2025-09-09-490868",
+      "date": "2025-09-09",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Member participating in an official delegation - Committee on Budgetary Control - 09-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nMission or delegation: CONT mission to Albania and Montenegro (16-18 September 2025)\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2025-09-09-490868_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2025-11-20-509483",
+      "date": "2025-11-20",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Rapporteur - Committee on Budgetary Control - 2025/2237(INI) - 20-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2237",
+      "refers_to": [
+        "eli/dl/proc/2025-2237"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2237(INI) - Control of the financial activities of the European\nInvestment Bank",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2025-11-20-509483_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-01-14-525170",
+      "date": "2026-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0223(COD) - 14-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0223(COD) - Union Civil Protection Mechanism and Union\nsuppo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-14-525170_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-01-26-528041",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0550(COD) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0550(COD) - Establishing the 'AgoraEU' programme for the\nper",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-26-528041_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-01-26-528046",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0223(COD) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0223(COD) - Union Civil Protection Mechanism and Union\nsuppo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-26-528046_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-01-26-528058",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0571(APP) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0571",
+      "refers_to": [
+        "eli/dl/proc/2025-0571"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0571(APP) - Laying down the multiannual financial\nframework ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-26-528058_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-01-26-528084",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Rapporteur - Committee on Budgetary Control - 2026/2006(INI) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2026/2006",
+      "refers_to": [
+        "eli/dl/proc/2026-2006"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2026/2006(INI) - Protection of the Union’s financial interests in the\npost-2027 mult",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-26-528084_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-01-30-529407",
+      "date": "2026-01-30",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Rapporteur for the opinion - Committee on Budgetary Control - 2025/0590(COD) - 30-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0590(COD) - Establishing the Single Market and Customs\nProgramme fo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-01-30-529407_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-03-23-543409",
+      "date": "2026-03-23",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Member participating in an official delegation - Committee on Budgetary Control - - 23-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nMission or delegation: CONT mission to Albania and Montenegro (16-18 September 2025)\nConflict of i",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-03-23-543409_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-03-23-543411",
+      "date": "2026-03-23",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Member participating in an official delegation - Committee on Budgetary Control - - 23-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nMission or delegation: CONT Mission to Malta (31 March to 2 April 2026)\nConflict of interest\nI am ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-03-23-543411_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257091-2026-03-25-544558",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Dick ERIXON - Member participating in an official delegation - Committee on Budgetary Control - - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ERIXON\nFirst name Dick\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nMission or delegation: CONT Mission to Malta (31 March to 2 April 2026)\nConflict of interest\nI am ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257091-2026-03-25-544558_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 23,
+    "conflict_declaration_count": 20
+  },
+  "voting": {
+    "rcv_participated": 4984,
+    "rebel_votes": 1311,
+    "group_code": "ECR",
+    "rebel_rate": 0.263
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257091",
+    "parltrack": "https://parltrack.eu/meps/257091"
+  }
+}

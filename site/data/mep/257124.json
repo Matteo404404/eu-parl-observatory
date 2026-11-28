@@ -1,0 +1,601 @@
+{
+  "id": "257124",
+  "name": "Giuseppe LUPO",
+  "country": "IT",
+  "political_group": "S&D",
+  "national_party": "PD",
+  "status": "published",
+  "initials": "GL",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257124",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257124/GIUSEPPE_LUPO/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 36 financial PDF(s), 33 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €192–211/yr (WMM)",
+    "Receives €192/yr — Municipal Councilor Palermo",
+    "36 financial declaration PDF(s) on EP profile",
+    "33 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "President of association Audacia della Speraza Onlus",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of association Audacia della Speraza Onlus — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257124",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Municipal Councilor Palermo",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 192,
+      "currency": "EUR",
+      "income_band_eur": "192",
+      "date": null,
+      "plain_label": "Municipal Councilor Palermo — €192/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257124",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "President of association Audacia della Speraza Onlus",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Municipal Councilor Palermo",
+      "income_eur": 192,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "PECH",
+    "BUDG",
+    "TRAN",
+    "CONT"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 192,
+    "declared_outside_income_eur_max": 211,
+    "financial_pdf_count": 36,
+    "conflict_declaration_count": 33
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q127417743",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257124",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257124",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 33,
+  "conflict_pdf_count": 33,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257124-2024-07-22-387642",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Parliamentary committee vice-chair - Committee on Budgets - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder or",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2024-07-22-387642_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2024-09-18-398282",
+      "date": "2024-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for report - Committee on Budgetary Control - 18-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: European Parliament Discharge 2023\nConflict of interest\nI am not aware of h",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2024-09-18-398282_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2024-09-18-398288",
+      "date": "2024-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for report - Committee on Budgets - 18-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Decentralised Agencies\nConflict of interest\nI am not aware of having a conflict of in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2024-09-18-398288_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2024-10-23-409317",
+      "date": "2024-10-23",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Rapporteur - Committee on Budgets - 23-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Budgetary procedure\nConflict of interest\nI am not aware of having a conflict of interest in ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2024-10-23-409317_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2024-10-23-409319",
+      "date": "2024-10-23",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Rapporteur - Committee on Fisheries - 23-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Opinion to Budget\nConflict of interest\nI am not aware of having a conflict of interest in ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2024-10-23-409319_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2024-10-25-409696",
+      "date": "2024-10-25",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Rapporteur - Committee on Budgets - 2024/0284(BUD) - 25-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2024/0284",
+      "refers_to": [
+        "eli/dl/proc/2024-0284"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Proposal for a decision on the mobilisation of the EUSF (DE, IT) –\nCOM(2024)0480 – 2024/0284",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2024-10-25-409696_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2024-11-04-411620",
+      "date": "2024-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Member participating in interinstitutional negotiations - Committee on Budgets - 04-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Bugetary conciliation\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2024-11-04-411620_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-01-14-430404",
+      "date": "2025-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for report - Committee on Fisheries - 14-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: The role of ocean diplomacy for the competitiveness of EU fisheries\nand aquaculture",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-01-14-430404_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-01-17-431535",
+      "date": "2025-01-17",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Rapporteur for the opinion - Committee on Transport and Tourism - 2024/2085(INI) - 17-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2024/2085",
+      "refers_to": [
+        "eli/dl/proc/2024-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: Report on the implementation of the Recovery and Resilience\nFacili",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-01-17-431535_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-01-27-433320",
+      "date": "2025-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Member participating in an official delegation - 27-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: Mission of the Committee on Fisheries to Northern Greece (25-27th February\n2025)\nConflict of interest\nI am not aware of having a conflict of interest in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-01-27-433320_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-02-19-441676",
+      "date": "2025-02-19",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgets - 2024/2116(INI) - 19-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2116",
+      "refers_to": [
+        "eli/dl/proc/2024-2116"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2024/2116(INI) - Facilitating the financing of investments and\nreforms to",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-02-19-441676_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-02-20-441978",
+      "date": "2025-02-20",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgets - 2023/0438(COD) - 20-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2023/0438",
+      "refers_to": [
+        "eli/dl/proc/2023-0438"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2023/0438(COD) - Enhancing police cooperation in relation to the\npreventi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-02-20-441978_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-04-09-455170",
+      "date": "2025-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Member participating in an official delegation - Committee on Budgets - 09-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG mission to Latvia - April 2025\nConflict of interest\nI am not aware of having a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-04-09-455170_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-04-22-457559",
+      "date": "2025-04-22",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Rapporteur for the opinion - Committee on Budgets - 2025/0046(NLE) - 22-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0046",
+      "refers_to": [
+        "eli/dl/proc/2025-0046"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0046(NLE) - Protocol (2025–2029) on the implementation of\nthe Fisheries Par",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-04-22-457559_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-04-28-459078",
+      "date": "2025-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Member participating in an official delegation - Committee on Budgets - 28-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG-ECON RRF mission to Spain - May 2025\nConflict of interest\nI am not aware of ha",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-04-28-459078_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-05-28-467532",
+      "date": "2025-05-28",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgets - 2025/0084(COD) - 28-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0084(COD) - Amending Regulations (EU) 2021/1058 and\n(EU) 2021/1056 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-05-28-467532_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-06-04-469769",
+      "date": "2025-06-04",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Rapporteur for the opinion - Committee on Fisheries - 04-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: General budget of the European Union for the financial year 2026 -\nall section",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-06-04-469769_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-08-28-488193",
+      "date": "2025-08-28",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2146(DEC) - 28-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2146",
+      "refers_to": [
+        "eli/dl/proc/2025-2146"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/2146(DEC) - Discharge 2024: General budget of the EU -\nEuropean Parlia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-08-28-488193_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-08-29-488237",
+      "date": "2025-08-29",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for report - Committee on Budgets - 2025/0198(BUD) - 29-08-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0198",
+      "refers_to": [
+        "eli/dl/proc/2025-0198"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0198(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for worke",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-08-29-488237_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2025-12-15-517818",
+      "date": "2025-12-15",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgets - 2025/0207(COD) - 15-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0207",
+      "refers_to": [
+        "eli/dl/proc/2025-0207"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0207(COD) - European Chemicals Agency and amending\nRegulations (EC) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2025-12-15-517818_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-01-07-522093",
+      "date": "2026-01-07",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0555(COD) - 07-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competitiveness Fund",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-01-07-522093_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-01-07-522103",
+      "date": "2026-01-07",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Fisheries - 2025/0227(COD) - 07-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: 2025/0227(COD) - Establishing Global Europe\nConflict of interest\nI am n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-01-07-522103_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-01-07-522113",
+      "date": "2026-01-07",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Fisheries - - 07-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for the\nmultiannual fi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-01-07-522113_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-01-23-527662",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgetary Control - - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for the\nmultia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-01-23-527662_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-01-23-527663",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Rapporteur for the opinion - Committee on Budgetary Control - 2025/0555(COD) - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CONT - Committee on Budgetary Control\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the European Competitiveness Fund\n('ECF’",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-01-23-527663_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-01-23-527666",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgets - 2025/0207(COD) - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0207",
+      "refers_to": [
+        "eli/dl/proc/2025-0207"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0207(COD) - European Chemicals Agency and amending\nRegulations (EC) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-01-23-527666_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-01-23-527667",
+      "date": "2026-01-23",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Rapporteur for the opinion - Committee on Budgets - 2025/0239(COD) - 23-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0239",
+      "refers_to": [
+        "eli/dl/proc/2025-0239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0239(COD) - Establishing the European Social Fund as part of\nthe National a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-01-23-527667_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-01-28-528994",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Member participating in an official delegation - Committee on Fisheries - - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nMission or delegation: PECH mission to Seychelles\nConflict of interest\nI am not aware of having a confli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-01-28-528994_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-02-26-538019",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Member participating in interinstitutional negotiations - - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: EP delegation to the Conciliation Committee on Air Passenger\nRights 2013/0072(COD)\nConflict of interest\nI am not aware of having a c",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-02-26-538019_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-04-09-548083",
+      "date": "2026-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgets - 2025/0594(NLE) - 09-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0594",
+      "refers_to": [
+        "eli/dl/proc/2025-0594"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0594(NLE) - Research and training programme of the\nEuropean Atomic E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-04-09-548083_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-04-09-548094",
+      "date": "2026-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgets - 2025/0383(COD) - 09-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0383",
+      "refers_to": [
+        "eli/dl/proc/2025-0383"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0383(COD) - Amending Regulations (EU) No 1095/2010, No\n648/2012, No ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-04-09-548094_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-05-12-557389",
+      "date": "2026-05-12",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Shadow rapporteur for opinion - Committee on Budgets - 2025/0235(COD) - 12-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0235",
+      "refers_to": [
+        "eli/dl/proc/2025-0235"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0235(COD) - Establishing the conditions for the\nimplementation of th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-05-12-557389_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257124-2026-05-18-558058",
+      "date": "2026-05-18",
+      "title": "Declaration on awareness of conflicts of interest - Giuseppe LUPO - Member participating in an official delegation - Committee on Fisheries - 18-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname LUPO\nFirst name Giuseppe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nMission or delegation: PECH mission to Azores\nConflict of interest\nI am not aware of having a conflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257124-2026-05-18-558058_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 36,
+    "conflict_declaration_count": 33
+  },
+  "voting": {
+    "rcv_participated": 4935,
+    "rebel_votes": 137,
+    "group_code": "SD",
+    "rebel_rate": 0.0278
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257124",
+    "parltrack": "https://parltrack.eu/meps/257124"
+  }
+}

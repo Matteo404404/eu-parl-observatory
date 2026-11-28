@@ -1,0 +1,829 @@
+{
+  "id": "96761",
+  "name": "Axel VOSS",
+  "country": "DE",
+  "political_group": "PPE",
+  "national_party": "CDU",
+  "status": "published",
+  "initials": "AV",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96761",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96761/AXEL_VOSS/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 16 financial PDF(s), 12 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €39.006–42.907/yr (WMM)",
+    "Receives €3.000/yr — Data Protection Advisory Board Deutsc…",
+    "16 financial declaration PDF(s) on EP profile",
+    "12 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Data Protection Advisory Board Deutsc…",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 3000,
+      "currency": "EUR",
+      "income_band_eur": "3000",
+      "date": null,
+      "plain_label": "Consulting on data protection law topics - Data Protection Advisory Board Deutsc… — €3,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Bietmann Rechtsanwälte Steuerberater PartmbB",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 36006,
+      "currency": "EUR",
+      "income_band_eur": "36006",
+      "date": null,
+      "plain_label": "Freelance employee - Bietmann Rechtsanwälte Steuerberater PartmbB — €36,006/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Small and Medium Business Association of the CDU/CSU",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Small and Medium Business Association of the CDU/CSU — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Municipal Policy Association of the CDU and CSU Germany",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Municipal Policy Association of the CDU and CSU Germany — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Protestant Working Group of the CDU/CSU",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Protestant Working Group of the CDU/CSU — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Stiftung Christlich-Soziale Politik e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Stiftung Christlich-Soziale Politik e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairman of the Europa-Union Deutschland, Kreisverband Bonn/Rhein-Sieg e-V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairman of the Europa-Union Deutschland, Kreisverband Bonn/Rhein-Sieg e-V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Vice President of the Mérite Européen Freundes- und Förderkreis Deutschland e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Vice President of the Mérite Européen Freundes- und Förderkreis Deutschland e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Senator of SME Europe, Small and Medium Enterprise Association of the European P",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Senator of SME Europe, Small and Medium Enterprise Association of the European P… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Deputy Chairman of the Mid-Atlantic Club Bonn e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Chairman of the Mid-Atlantic Club Bonn e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Verein für Netzpolitik e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of c-netz - Verein für Netzpolitik e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Partnerschaft Bonn-Cape Coast (Ghana) e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Partnerschaft Bonn-Cape Coast (Ghana) e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Weißer Ring e.V. Expert Advisory Board Europe and International",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Weißer Ring e.V. Expert Advisory Board Europe and International — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Rotary Club Bonn",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Rotary Club Bonn — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Board of Trustees Stiftung Bürger für Beethoven e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Board of Trustees Stiftung Bürger für Beethoven e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Karnevalsgesellschaft Wiesse Müüs e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Karnevalsgesellschaft Wiesse Müüs e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Bonner Stadtsoldaten-Corps von 1872 e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Bonner Stadtsoldaten-Corps von 1872 e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "und Jugendhilfe e.V. im Bonner Stadtsoldaten-Corps von 1872…",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Senioren - und Jugendhilfe e.V. im Bonner Stadtsoldaten-Corps von 1872… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of European Internet Fondation",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of European Internet Fondation — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the advisory board of THW Landesvereinigung NRW e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the advisory board of THW Landesvereinigung NRW e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the board of trustees of Kölner Forums für Internationale Beziehungen ",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the board of trustees of Kölner Forums für Internationale Beziehungen … — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the board of trustees of Instituts für Europäische Partnerschaften und",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the board of trustees of Instituts für Europäische Partnerschaften und… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the board of trustees of deutsch- französischen Gesellschaft Bonn und ",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the board of trustees of deutsch- französischen Gesellschaft Bonn und … — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Advisory board member Gustav-Stresemann-Institut e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Advisory board member Gustav-Stresemann-Institut e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Netzwerk für Cyber Intelligence e.V. Bonn",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Netzwerk für Cyber Intelligence e.V. Bonn — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the board of trustees of Internationalen Demokratiepreises Bonn e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the board of trustees of Internationalen Demokratiepreises Bonn e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Europäischen Parlamentarischen Gesellschaft",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Europäischen Parlamentarischen Gesellschaft — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Deutschen Parlamentarischen Gesellschaft",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Deutschen Parlamentarischen Gesellschaft — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Deutschen Mittelstandsverbund e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Deutschen Mittelstandsverbund e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Wirtschaftsrat der CDU e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Wirtschaftsrat der CDU e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "General partner of Vossix KG",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "General partner of Vossix KG — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96761",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Consulting on data protection law topics - Data Protection Advisory Board Deutsc…",
+      "income_eur": 3000,
+      "flow": "receives"
+    },
+    {
+      "role": "Freelance employee - Bietmann Rechtsanwälte Steuerberater PartmbB",
+      "income_eur": 36006,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of the Small and Medium Business Association of the CDU/CSU",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Municipal Policy Association of the CDU and CSU Germany",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Protestant Working Group of the CDU/CSU",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Stiftung Christlich-Soziale Politik e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chairman of the Europa-Union Deutschland, Kreisverband Bonn/Rhein-Sieg e-V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Vice President of the Mérite Européen Freundes- und Förderkreis Deutschland e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Senator of SME Europe, Small and Medium Enterprise Association of the European P…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Deputy Chairman of the Mid-Atlantic Club Bonn e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of c-netz - Verein für Netzpolitik e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Partnerschaft Bonn-Cape Coast (Ghana) e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Weißer Ring e.V. Expert Advisory Board Europe and International",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Rotary Club Bonn",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Board of Trustees Stiftung Bürger für Beethoven e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Karnevalsgesellschaft Wiesse Müüs e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Bonner Stadtsoldaten-Corps von 1872 e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Senioren - und Jugendhilfe e.V. im Bonner Stadtsoldaten-Corps von 1872…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of European Internet Fondation",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the advisory board of THW Landesvereinigung NRW e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the board of trustees of Kölner Forums für Internationale Beziehungen …",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the board of trustees of Instituts für Europäische Partnerschaften und…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the board of trustees of deutsch- französischen Gesellschaft Bonn und …",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Advisory board member Gustav-Stresemann-Institut e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Netzwerk für Cyber Intelligence e.V. Bonn",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the board of trustees of Internationalen Demokratiepreises Bonn e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Europäischen Parlamentarischen Gesellschaft",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Deutschen Parlamentarischen Gesellschaft",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Deutschen Mittelstandsverbund e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Wirtschaftsrat der CDU e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "General partner of Vossix KG",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "IMCO",
+    "LIBE",
+    "JURI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 39006,
+    "declared_outside_income_eur_max": 42907,
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 12
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q16530497",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96761",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96761",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 12,
+  "conflict_pdf_count": 12,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96761-2024-09-16-396831",
+      "date": "2024-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2023/0202(COD) - 16-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0202",
+      "refers_to": [
+        "eli/dl/proc/2023-0202"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: Proposal for a regulation of the European Pa",
+      "pdf_pages": 2,
+      "source_url": "https://www.europarl.europa.eu/distribution/doc/DCI-96761-2024-09-16-396831_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2024-09-16-397210",
+      "date": "2024-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Rapporteur for the opinion - Committee on Civil Liberties, Justice and Home Affairs - 2022/0303(COD) - 16-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2022/0303",
+      "refers_to": [
+        "eli/dl/proc/2022-0303"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: • Opinion - Proposal for a Directive on a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-09-16-397210_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2024-09-30-402290",
+      "date": "2024-09-30",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Rapporteur - Committee on Legal Affairs - 30-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Legal basis\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-09-30-402290_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2024-10-09-405221",
+      "date": "2024-10-09",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0051(NLE) - 09-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0051",
+      "refers_to": [
+        "eli/dl/proc/2024-0051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: LIBE - Ausschuss für bürgerliche Freiheiten, Justiz und\nInneres\nParlamentarisches Verfahren: 2024/0051(NLE)\nInteressenkonflikt\nMir ist ke",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-10-09-405221_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2024-11-07-413261",
+      "date": "2024-11-07",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Rapporteur - Committee on Legal Affairs - 07-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: Proposal for a Directive of the European Parliament and of the Council on\nadapting non-contra",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2024-11-07-413261_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2025-03-20-449618",
+      "date": "2025-03-20",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Rapporteur - Committee on Legal Affairs - 2025/2058(INI) - 20-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2058",
+      "refers_to": [
+        "eli/dl/proc/2025-2058"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nBerichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/2058(INI) - Urheberrecht und generative künstliche Intelligenz – Chancen\nund Herausforde",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2025-03-20-449618_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2025-04-23-458459",
+      "date": "2025-04-23",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Shadow rapporteur for report - Committee on Legal Affairs - 2025/2079(INL) - 23-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2079",
+      "refers_to": [
+        "eli/dl/proc/2025-2079"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/2079(INL) - Das 28. Regime: Ein neuer Rechtsrahmen für innovative\nUnternehmen\nIn",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2025-04-23-458459_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2026-01-12-523753",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Rapporteur for the opinion - Committee on Legal Affairs - 2025/0358(COD) - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0358",
+      "refers_to": [
+        "eli/dl/proc/2025-0358"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname VOSS\nVorname Axel\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nVerfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: JURI - Rechtsausschuss\nParlamentarisches Verfahren: 2025/0358(COD) - Einrichtung europäischer Unternehmensbrieftaschen\nInteressenkonfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-01-12-523753_de.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2026-02-02-529500",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0359(COD) - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0359",
+      "refers_to": [
+        "eli/dl/proc/2025-0359"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VOSS\nFirst name Axel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0359(COD) - Amending Regulations (EU) 2024/1689 an",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-02-02-529500_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2026-02-09-531978",
+      "date": "2026-02-09",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Member participating in an official delegation - Committee on Legal Affairs - - 09-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VOSS\nFirst name Axel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nMission or delegation: JURI Extraordinary Committee meeting in Luxembourg, 10 April 2025\nConflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-02-09-531978_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2026-03-10-540364",
+      "date": "2026-03-10",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Member participating in an official delegation - Committee on Legal Affairs - - 10-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VOSS\nFirst name Axel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nMission or delegation: Mission to Germany (Stuttgart and Heidelberg)\nConflict of interest\nI am not aware",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-03-10-540364_en.pdf"
+    },
+    {
+      "doc_id": "DCI-96761-2026-04-27-552488",
+      "date": "2026-04-27",
+      "title": "Declaration on awareness of conflicts of interest - Axel VOSS - Shadow rapporteur for report - Committee on Legal Affairs - 2026/0074(COD) - 27-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0074",
+      "refers_to": [
+        "eli/dl/proc/2026-0074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VOSS\nFirst name Axel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2026/0074(COD) - The 28th regime corporate legal framework –\n'EU Inc.'\nConflict of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96761-2026-04-27-552488_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 12
+  },
+  "voting": {
+    "rcv_participated": 21862,
+    "rebel_votes": 570,
+    "group_code": "EPP",
+    "rebel_rate": 0.0261
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96761",
+    "parltrack": "https://parltrack.eu/meps/96761"
+  }
+}

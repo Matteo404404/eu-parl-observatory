@@ -1,0 +1,18 @@
+id: glossary-daf
+term: Donor-advised funds (DAF)
+term_short: DAF
+summary: US philanthropic vehicles that hide original donors while funnelling money to European lobbying.
+body: |
+  A donor-advised fund lets an American donor deposit money, take an immediate tax deduction, and
+  distribute grants over time — often without ever revealing the original donor's name.
+footer: |
+  Example flow: a US billionaire places $5M in a DAF. The fund grants $500k to Friends of ELNET.
+  ELNET receives money from "an American foundation" — legal and opaque. The Intercept (Dec 2025)
+  reported 100+ US foundations and trusts funding ELNET, many via DAF structures.
+sources:
+  - label: The Intercept, Dec 2025
+    url: https://theintercept.com
+  - label: IRS Form 990 filings
+    url: https://www.irs.gov
+  - label: openDemocracy
+    url: https://www.opendemocracy.net

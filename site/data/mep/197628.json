@@ -1,0 +1,150 @@
+{
+  "id": "197628",
+  "name": "Jean-Paul GARRAUD",
+  "country": "FR",
+  "political_group": "PfE",
+  "national_party": "RN",
+  "status": "published",
+  "initials": "JG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197628",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197628/JEAN-PAUL_GARRAUD/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 2 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "2 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "President of the Association Professionnelle des Magistrats",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of the Association Professionnelle des Magistrats — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197628",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Associate",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Société Civile Immobilière CAPCOLLIOURE - Associate — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197628",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Conseil régional d'Occitanie",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Regional Council mandate - Conseil régional d'Occitanie — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197628",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "President of the Association Professionnelle des Magistrats",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Société Civile Immobilière CAPCOLLIOURE - Associate",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Regional Council mandate - Conseil régional d'Occitanie",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "D-ME",
+    "AFCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 2,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q954006",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197628",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197628",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 2,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 21819,
+    "rebel_votes": 3872,
+    "group_code": "PFE",
+    "rebel_rate": 0.1775
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197628",
+    "parltrack": "https://parltrack.eu/meps/197628"
+  }
+}

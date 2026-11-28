@@ -1,0 +1,390 @@
+{
+  "id": "198176",
+  "name": "Roman HAIDER",
+  "country": "AU",
+  "political_group": "PfE",
+  "national_party": "FPÖ",
+  "status": "published",
+  "initials": "RH",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/198176",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/198176/ROMAN_HAIDER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 18 financial PDF(s), 15 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "18 financial declaration PDF(s) on EP profile",
+    "15 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Managing Director of VMC Huemer & Haider GmbH",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Managing Director of VMC Huemer & Haider GmbH — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198176",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Deputy Chairman of ÖTB Turnvereines Aschach 1905",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Chairman of ÖTB Turnvereines Aschach 1905 — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198176",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Deputy Chairman of p.c.B! Donauhort zu Aschach",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Chairman of p.c.B! Donauhort zu Aschach — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198176",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Financial Officer of FPÖ Oberösterreich",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Financial Officer of FPÖ Oberösterreich — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/198176",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Managing Director of VMC Huemer & Haider GmbH",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Deputy Chairman of ÖTB Turnvereines Aschach 1905",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Deputy Chairman of p.c.B! Donauhort zu Aschach",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Financial Officer of FPÖ Oberösterreich",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "TRAN",
+    "CONT",
+    "BUDG",
+    "ENVI",
+    "ECON",
+    "FISC"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 18,
+    "conflict_declaration_count": 15
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q2164581",
+    "citizenship": [
+      "at"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/198176",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/198176",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 15,
+  "conflict_pdf_count": 15,
+  "conflicts": [
+    {
+      "doc_id": "DCI-198176-2024-07-22-387915",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Committee Chair - Committee on Transport and Tourism - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nAusschussvorsitzender\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nInteressenkonflikt\nMir ist kein Interessenkonflikt im Zusammenhang mit meinen Pflichten als Am",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2024-07-22-387915_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2024-11-14-414863",
+      "date": "2024-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for report - Committee on Transport and Tourism - 14-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: Accounting of greenhouse gas emissions of transport services 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2024-11-14-414863_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2024-12-03-420371",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for report - Committee on Transport and Tourism - 2023/0055(COD) - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0055",
+      "refers_to": [
+        "eli/dl/proc/2023-0055"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: Driving Disqualification File (DDD - 2023/0055(COD)\nInteressen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2024-12-03-420371_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2025-02-05-436490",
+      "date": "2025-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for report - Committee on Transport and Tourism - 2024/0290(NLE) - 05-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0290",
+      "refers_to": [
+        "eli/dl/proc/2024-0290"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2024/0290(NLE) - TRAN/10/01407 - Agreement between the Europea",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2025-02-05-436490_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2025-04-17-457139",
+      "date": "2025-04-17",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0040(COD) - 17-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: ECON - Ausschuss für Wirtschaft und Währung\nParlamentarisches Verfahren: 2025/0040(COD) - Änderung der Verordnungen (EU) 2015/1017, (E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2025-04-17-457139_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2025-07-10-480070",
+      "date": "2025-07-10",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for report - Committee on Transport and Tourism - 10-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: Gesamthaushaltsplan der Europäischen Union für das Haushaltsja",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2025-07-10-480070_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2025-09-11-491200",
+      "date": "2025-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0524(COD) - 11-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0524",
+      "refers_to": [
+        "eli/dl/proc/2025-0524"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2025/0524(COD) - Änderung der Verordnung (EU) 2021/",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2025-09-11-491200_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2025-10-17-500122",
+      "date": "2025-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0221(COD) - 17-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0221",
+      "refers_to": [
+        "eli/dl/proc/2025-0221"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2025/0221(COD) - Schaffung der Fazilität „Connecting Europe“ f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2025-10-17-500122_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2025-11-27-511200",
+      "date": "2025-11-27",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0555(COD) - 27-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2025/0555(COD) - Einrichtung des Europäischen Fonds",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2025-11-27-511200_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2026-02-10-533117",
+      "date": "2026-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Member participating in interinstitutional negotiations - - 10-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an interinstitutionellen Verhandlungen\neinschließlich, falls zutreffend,\nParlamentarisches Verfahren: „EP-Delegation an den Schlichtungsausschuss für Fluggastrechte\n2013/0072(COD)“\nInteressenkonflikt\nMir ist kein Interessenkonf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2026-02-10-533117_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2026-03-05-539657",
+      "date": "2026-03-05",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0421(COD) - 05-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0421",
+      "refers_to": [
+        "eli/dl/proc/2025-0421"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2025/0421(COD) - Saubere Unternehmensfahrzeuge\nInteressenkonfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2026-03-05-539657_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2026-03-05-539658",
+      "date": "2026-03-05",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0420(COD) - 05-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0420",
+      "refers_to": [
+        "eli/dl/proc/2025-0420"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2025/0420(COD) - Änderung der Verordnung (EU) 2019/",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2026-03-05-539658_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2026-03-11-540652",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/0407(COD) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0407",
+      "refers_to": [
+        "eli/dl/proc/2025-0407"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nParlamentarisches Verfahren: 2025/0407(COD) - Vorschlag für einen Beschluss des Europäische",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2026-03-11-540652_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2026-03-25-544592",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Member participating in an official delegation - Committee on Transport and Tourism - - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nTeilnehmer an einer offiziellen Delegation\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: TRAN - Ausschuss für Verkehr und Tourismus\nDienstreise oder Delegation: Reise einer Delegation des TRAN-Ausschusses ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2026-03-25-544592_de.pdf"
+    },
+    {
+      "doc_id": "DCI-198176-2026-04-27-553090",
+      "date": "2026-04-27",
+      "title": "Declaration on awareness of conflicts of interest - Roman HAIDER - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0550(COD) - 27-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname HAIDER\nVorname Roman\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenverfasser der Stellungnahme\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: CONT - Haushaltskontrollausschuss\nParlamentarisches Verfahren: 2025/0550(COD) - Einrichtung des Programms „AgoraEU“ für den",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-198176-2026-04-27-553090_de.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 18,
+    "conflict_declaration_count": 15
+  },
+  "voting": {
+    "rcv_participated": 24083,
+    "rebel_votes": 7211,
+    "group_code": "PFE",
+    "rebel_rate": 0.2994
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/198176",
+    "parltrack": "https://parltrack.eu/meps/198176"
+  }
+}

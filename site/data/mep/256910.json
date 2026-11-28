@@ -1,0 +1,395 @@
+{
+  "id": "256910",
+  "name": "Anthony SMITH",
+  "country": "FR",
+  "political_group": "The Left",
+  "national_party": "LFI",
+  "status": "published",
+  "initials": "AS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256910",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256910/ANTHONY_SMITH/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 23 financial PDF(s), 19 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "23 financial declaration PDF(s) on EP profile",
+    "19 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the board of directors of the Fondation Copernic",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the board of directors of the Fondation Copernic — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256910",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the board of directors of the Maison des Lanceurs d'Alerte",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the board of directors of the Maison des Lanceurs d'Alerte — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256910",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the board of directors of the Fondation Copernic",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the board of directors of the Maison des Lanceurs d'Alerte",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFCO",
+    "ITRE",
+    "CULT"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 23,
+    "conflict_declaration_count": 19
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": {
+    "id": "eu-meps-256910",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256910",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256910",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 19,
+  "conflict_pdf_count": 19,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256910-2024-09-25-400374",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Parliamentary delegation vice-chair - Delegation to the Euro-Latin American Parliamentary Assembly - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-président de délégation\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: DLAT - Délégation à l'Assemblée parlementaire euro-\nlatino-américaine\nConflit d’intérêts\nJe n’ai pas connaissance d’un",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2024-09-25-400374_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2024-09-27-401283",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for opinion - Committee on Constitutional Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: Opinion on Establishing harmonised requireme",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2024-09-27-401283_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2024-09-27-401284",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for opinion - Committee on Constitutional Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: Budgetary Discharges : European Parlement\nCo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2024-09-27-401284_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2024-09-27-401286",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Constitutional Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: EP Right of inquiry\nConflit d’intérêts\nJe n’ai pas con",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2024-09-27-401286_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2024-09-27-401287",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Constitutional Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: Specific case on INL, “permanent system for seat alloc",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2024-09-27-401287_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-01-13-429974",
+      "date": "2025-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Industry, Research and Energy - 13-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: The future of the EU biotechnology and",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-01-13-429974_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-01-13-429975",
+      "date": "2025-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Industry, Research and Energy - 13-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: Energy-intensive industries\nConflit d’",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-01-13-429975_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-01-17-431438",
+      "date": "2025-01-17",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Constitutional Affairs - 17-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: INI \"Taking stock of the 2024 European elections\"\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-01-17-431438_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-01-17-431439",
+      "date": "2025-01-17",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Constitutional Affairs - 17-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: \"institutional and political consequences of the EU en",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-01-17-431439_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-02-11-438643",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Culture and Education - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CULT - Commission de la culture et de l'éducation\nprocédure parlementaire: Implementation of the EU-UK Trade and Cooperation Agre",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-02-11-438643_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-02-17-441057",
+      "date": "2025-02-17",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Culture and Education - 17-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CULT - Commission de la culture et de l'éducation\nprocédure parlementaire: Rapporteur permanent - Relations avec le Royaume-Uni\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-02-17-441057_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-04-10-455598",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0102(COD) - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0102(COD) - Établisseme",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-04-10-455598_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-07-02-477867",
+      "date": "2025-07-02",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2075(INI) - 02-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2075",
+      "refers_to": [
+        "eli/dl/proc/2025-2075"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: 2025/2075(INI) - Mise en œuvre de la charte des droits",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-07-02-477867_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-09-04-489890",
+      "date": "2025-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Member participating in an official delegation - Delegation for relations with the countries of the Andean Community - 04-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipant à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: DAND - Délégation pour les relations avec les pays de la\nCommunauté andine\nprocédure parlementaire: mission",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-09-04-489890_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-10-21-501097",
+      "date": "2025-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0229(NLE) - 21-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0229",
+      "refers_to": [
+        "eli/dl/proc/2025-0229"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0229(NLE) - Modification du règle",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-10-21-501097_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-11-17-508288",
+      "date": "2025-11-17",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/0239(COD) - 17-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0239",
+      "refers_to": [
+        "eli/dl/proc/2025-0239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CULT - Commission de la culture et de l'éducation\nprocédure parlementaire: 2025/0239(COD) - Etablissement du Fonds soci",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-11-17-508288_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2025-12-01-511953",
+      "date": "2025-12-01",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/2209(INI) - 01-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2209",
+      "refers_to": [
+        "eli/dl/proc/2025-2209"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CULT - Commission de la culture et de l'éducation\nprocédure parlementaire: 2025/2209(INI) - Culture financière et monté",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2025-12-01-511953_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2026-03-23-543442",
+      "date": "2026-03-23",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0406(COD) - 23-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0406",
+      "refers_to": [
+        "eli/dl/proc/2025-0406"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ITRE - Commission de l'industrie, de la recherche et de\nl'énergie\nprocédure parlementaire: 2025/0406(COD) - Établissement d’un ca",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2026-03-23-543442_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256910-2026-05-08-556485",
+      "date": "2026-05-08",
+      "title": "Declaration on awareness of conflicts of interest - Anthony SMITH - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2263(INI) - 08-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2263",
+      "refers_to": [
+        "eli/dl/proc/2025-2263"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom SMITH\nPrénom Anthony\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: 2025/2263(INI) - Le cadre institutionnel de l’Union eu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256910-2026-05-08-556485_fr.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 23,
+    "conflict_declaration_count": 19
+  },
+  "voting": {
+    "rcv_participated": 4757,
+    "rebel_votes": 277,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.0582
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256910",
+    "parltrack": "https://parltrack.eu/meps/256910"
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "id": "125012",
+  "name": "Daniel BUDA",
+  "country": "RO",
+  "political_group": "PPE",
+  "national_party": "PNL",
+  "status": "published",
+  "initials": "DB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/125012",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/125012/DANIEL_BUDA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 20 financial PDF(s), 17 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €136.115–149.727/yr (WMM)",
+    "Receives €22.248/yr — Universitatea Babes-Bolyai",
+    "20 financial declaration PDF(s) on EP profile",
+    "17 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Universitatea Babes-Bolyai",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 22248,
+      "currency": "EUR",
+      "income_band_eur": "22248",
+      "date": null,
+      "plain_label": "Lecturer Universitatea Babes-Bolyai - Universitatea Babes-Bolyai — €22,248.08/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/125012",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "SPN Autentica",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 113866,
+      "currency": "EUR",
+      "income_band_eur": "113866",
+      "date": null,
+      "plain_label": "Public Notary - SPN Autentica — €113,866.98/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/125012",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Asociația de Vânătoare Marian",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Asociația de Vânătoare Marian — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/125012",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Asociația Internațională de Drept Civil",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Asociația Internațională de Drept Civil — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/125012",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Lecturer Universitatea Babes-Bolyai - Universitatea Babes-Bolyai",
+      "income_eur": 22248,
+      "flow": "receives"
+    },
+    {
+      "role": "Public Notary - SPN Autentica",
+      "income_eur": 113866,
+      "flow": "receives"
+    },
+    {
+      "role": "Asociația de Vânătoare Marian",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Asociația Internațională de Drept Civil",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "D-TR",
+    "JURI",
+    "REGI",
+    "AGRI",
+    "ENVI",
+    "HOUS"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 136115,
+    "declared_outside_income_eur_max": 149727,
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q12726380",
+    "citizenship": [
+      "ro"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/125012",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/125012",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 17,
+  "conflict_pdf_count": 17,
+  "conflicts": [
+    {
+      "doc_id": "DCI-125012-2024-07-22-387656",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Rapporteur for the opinion - Committee on Agriculture and Rural Development - 2024/0176(BUD) - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2024/0176",
+      "refers_to": [
+        "eli/dl/proc/2024-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Bugetul General al UE pt exercitiul finanicar 2025 -toat",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2024-07-22-387656_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2024-07-22-387658",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Parliamentary committee vice-chair - Committee on Agriculture and Rural Development - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibili",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2024-07-22-387658_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2024-07-22-387675",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Rapporteur - Committee on Agriculture and Rural Development - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Protection of animals during transport and related operations,\namend",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2024-07-22-387675_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2024-07-22-387680",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Granting equivalence with EU requirements to Moldova and Ukra",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2024-07-22-387680_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2024-07-22-387685",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for report - Committee on Legal Affairs - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: Establishing harmonised requirements in the internal market on\ntransparency of in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2024-07-22-387685_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2024-10-05-403902",
+      "date": "2024-10-05",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for report - Committee on Regional Development - 2018/0198(COD) - 05-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2018/0198",
+      "refers_to": [
+        "eli/dl/proc/2018-0198"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: Regulation on a mechanism to resolve legal and administrative\nobstacles in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2024-10-05-403902_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2025-06-11-471487",
+      "date": "2025-06-11",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/2052(INI) - 11-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2052",
+      "refers_to": [
+        "eli/dl/proc/2025-2052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/2052(INI) - The future of agriculture",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2025-06-11-471487_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2025-08-20-487424",
+      "date": "2025-08-20",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Member participating in an official delegation - Committee on Agriculture and Rural Development - 20-08-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nMission or delegation: Mission - Italy\nConflict of interest\nI am not aware of havi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2025-08-20-487424_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2025-10-20-500954",
+      "date": "2025-10-20",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Member participating in an official delegation - Committee on Regional Development - 20-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Poland, 27-29 October 2025\nConflict of interest\nI am not",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2025-10-20-500954_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2025-12-02-512591",
+      "date": "2025-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for opinion - Committee on Regional Development - 02-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for the\nmulti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2025-12-02-512591_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2025-12-02-512592",
+      "date": "2025-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0238(COD) - 02-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0238",
+      "refers_to": [
+        "eli/dl/proc/2025-0238"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0238(COD) - Establishing the European",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2025-12-02-512592_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2026-01-05-521408",
+      "date": "2026-01-05",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0238(COD) - 05-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0238",
+      "refers_to": [
+        "eli/dl/proc/2025-0238"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0238(COD) - Establishing the European",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2026-01-05-521408_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2026-01-15-525584",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0237(COD) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0237",
+      "refers_to": [
+        "eli/dl/proc/2025-0237"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0237(COD) - Amending Regulation (EU) No 1308/2013 as\nreg",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2026-01-15-525584_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2026-01-17-525906",
+      "date": "2026-01-17",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - - 17-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2026-01-17-525906_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2026-03-06-539943",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Member participating in an official delegation - Special Committee on the Housing Crisis in the European Union - - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: HOUS - Special Committee on the Housing Crisis in the\nEuropean Union\nMission or delegation: HOUS mission to Lisbon\nConflict of interest\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2026-03-06-539943_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2026-04-25-552310",
+      "date": "2026-04-25",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0244(NLE) - 25-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0244",
+      "refers_to": [
+        "eli/dl/proc/2025-0244"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0244(NLE) - Conclusion, on behalf of the European Union, of\nthe Council of E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2026-04-25-552310_en.pdf"
+    },
+    {
+      "doc_id": "DCI-125012-2026-06-08-564685",
+      "date": "2026-06-08",
+      "title": "Declaration on awareness of conflicts of interest - Daniel BUDA - Member participating in an official delegation - Committee on Agriculture and Rural Development - 08-06-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BUDA\nFirst name Daniel\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nMission or delegation: Mission - Azores\nConflict of interest\nI am not aware of hav",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-125012-2026-06-08-564685_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 17
+  },
+  "voting": {
+    "rcv_participated": 23315,
+    "rebel_votes": 1160,
+    "group_code": "EPP",
+    "rebel_rate": 0.0498
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/125012",
+    "parltrack": "https://parltrack.eu/meps/125012"
+  }
+}

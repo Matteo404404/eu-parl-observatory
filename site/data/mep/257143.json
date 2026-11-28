@@ -1,0 +1,601 @@
+{
+  "id": "257143",
+  "name": "Mariateresa VIVALDINI",
+  "country": "IT",
+  "political_group": "ECR",
+  "national_party": "FdL",
+  "status": "published",
+  "initials": "MV",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257143",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257143/MARIATERESA_VIVALDINI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 33 financial PDF(s), 30 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €2.597–2.857/yr (WMM)",
+    "Receives €2.567/yr — ACB Associazione Comun…",
+    "33 financial declaration PDF(s) on EP profile",
+    "30 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "ACB Associazione Comun…",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 2567,
+      "currency": "EUR",
+      "income_band_eur": "2567",
+      "date": null,
+      "plain_label": "ACB Associazione Comuni Bresciani, Presidential Council - ACB Associazione Comun… — €2,567/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257143",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "ANCI Associazione Nazionale Comuni Italiani Lombardia, Member of the Public Work",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 30,
+      "currency": "EUR",
+      "income_band_eur": "30",
+      "date": null,
+      "plain_label": "ANCI Associazione Nazionale Comuni Italiani Lombardia, Member of the Public Work… — €30/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257143",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Agricultural Assistant at Azienda Agricola Sobagno, Family members participating",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Agricultural Assistant at Azienda Agricola Sobagno, Family members participating… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257143",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Mayor of Pavone del Mella, Brescia",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Mayor of Pavone del Mella, Brescia — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257143",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "ACB Associazione Comuni Bresciani, Presidential Council - ACB Associazione Comun…",
+      "income_eur": 2567,
+      "flow": "receives"
+    },
+    {
+      "role": "ANCI Associazione Nazionale Comuni Italiani Lombardia, Member of the Public Work…",
+      "income_eur": 30,
+      "flow": "receives"
+    },
+    {
+      "role": "Agricultural Assistant at Azienda Agricola Sobagno, Family members participating…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Mayor of Pavone del Mella, Brescia",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "EMPL",
+    "ITRE",
+    "D-MX",
+    "IMCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 2597,
+    "declared_outside_income_eur_max": 2857,
+    "financial_pdf_count": 33,
+    "conflict_declaration_count": 30
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q126532675",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257143",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257143",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 30,
+  "conflict_pdf_count": 30,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257143-2024-10-14-406439",
+      "date": "2024-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Parliamentary delegation vice-chair - Delegation to the EU-Mexico Joint Parliamentary Committee - 14-10-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nCognome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nVicepresidente di delegazione\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: D-MX - Delegazione alla commissione parlamentare\nmista UE-Messico\nConflitti di interessi\nNon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2024-10-14-406439_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2024-11-11-414082",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for report - Committee on Employment and Social Affairs - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nCognome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nprocedura parlamentare: Opinion on EU Talent Poo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2024-11-11-414082_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-01-22-432661",
+      "date": "2025-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Member participating in an official delegation - 22-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nCognome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ntipo di missione e destinazione: Delegazione ITRE Venezia, Cremona, Brescia\nConflitti di interessi\nNon sono a conoscenza di un confl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-01-22-432661_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-01-29-434014",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for report - Committee on Industry, Research and Energy - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nCognome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ITRE - Commissione per l'industria, la ricerca e l'energia\nprocedura parlamentare: Question for oral answe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-01-29-434014_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-04-08-454822",
+      "date": "2025-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0039(COD) - 08-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0039",
+      "refers_to": [
+        "eli/dl/proc/2025-0039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname VIVALDINI\nFirst name Mariateresa\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0039(COD) - Amending Regulation (EU) 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-04-08-454822_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-04-24-458782",
+      "date": "2025-04-24",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/0045(COD) - 24-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nprocedura parlamentare: 2025/0045(COD) -",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-04-24-458782_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-06-10-471164",
+      "date": "2025-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Member participating in an official delegation - Committee on Economic and Monetary Affairs - 10-06-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nMissione o delegazione: Missi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-06-10-471164_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-09-01-488514",
+      "date": "2025-09-01",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Member participating in an official delegation - Committee on Employment and Social Affairs - 01-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nMissione o delegazione: Mi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-09-01-488514_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-09-16-492597",
+      "date": "2025-09-16",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Parliamentary delegation vice-chair - Delegation to the EU-Mexico Joint Parliamentary Committee - 16-09-2025",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nVicepresidente di delegazione\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: D-MX - Delegazione alla commissione parlamentare\nmista UE-Messico\nConflitti di interessi\nNon so",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-09-16-492597_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-10-01-496738",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Rapporteur - Committee on Economic and Monetary Affairs - 2025/0130(COD) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0130",
+      "refers_to": [
+        "eli/dl/proc/2025-0130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0130(COD) - Modifica dei regola",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-10-01-496738_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-10-01-496739",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Rapporteur - Committee on Economic and Monetary Affairs - 2025/0130(COD) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0130",
+      "refers_to": [
+        "eli/dl/proc/2025-0130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0130(COD) - Modifica dei regola",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-10-01-496739_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-10-01-496741",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Rapporteur - Committee on Economic and Monetary Affairs - 2025/0131(COD) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0131",
+      "refers_to": [
+        "eli/dl/proc/2025-0131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0131(COD) - Modifica delle dire",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-10-01-496741_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-10-13-496475",
+      "date": "2025-10-13",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Member participating in an official delegation - Committee on Economic and Monetary Affairs - 13-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nMissione o delegazione: MISSI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-10-13-496475_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-10-13-498917",
+      "date": "2025-10-13",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Rapporteur for the opinion - Committee on the Internal Market and Consumer Protection - 2025/0102(COD) - 13-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0102",
+      "refers_to": [
+        "eli/dl/proc/2025-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: 2025/0",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-10-13-498917_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-11-06-504277",
+      "date": "2025-11-06",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on Industry, Research and Energy - 2025/0162(NLE) - 06-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0162",
+      "refers_to": [
+        "eli/dl/proc/2025-0162"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ITRE - Commissione per l'industria, la ricerca e l'energia\nprocedura parlamentare: 2025/0162(NLE) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-11-06-504277_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2025-12-02-512868",
+      "date": "2025-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/0232(COD) - 02-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0232",
+      "refers_to": [
+        "eli/dl/proc/2025-0232"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nprocedura parlamentare: 2025/0232(COD) - Modifica d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2025-12-02-512868_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-01-12-523551",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0268(NLE) - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0268",
+      "refers_to": [
+        "eli/dl/proc/2025-0268"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ITRE - Commissione per l'industria, la ricerca e l'energia\nprocedura parlamentare: 2025/0268(NLE) - Programma",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-01-12-523551_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-02-03-531295",
+      "date": "2026-02-03",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for report - Committee on Employment and Social Affairs - - 03-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nprocedura parlamentare: Rischio psicosociale, stres",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-02-03-531295_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-02-12-533588",
+      "date": "2026-02-12",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Member participating in an official delegation - Committee on Industry, Research and Energy - - 12-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ITRE - Commissione per l'industria, la ricerca e l'energia\nMissione o delegazione: M",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-02-12-533588_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-02-18-535808",
+      "date": "2026-02-18",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0385(COD) - 18-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0385",
+      "refers_to": [
+        "eli/dl/proc/2025-0385"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ITRE - Commissione per l'industria, la ricerca e l'energia\nprocedura parlamentare: 2025/0385(COD) - Modifica ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-02-18-535808_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-03-04-539525",
+      "date": "2026-03-04",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/0358(COD) - 04-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0358",
+      "refers_to": [
+        "eli/dl/proc/2025-0358"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-03-04-539525_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-03-06-539901",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0590(COD) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0590(COD) - Is",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-03-06-539901_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-03-06-539905",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0162(NLE) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0162",
+      "refers_to": [
+        "eli/dl/proc/2025-0162"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0162(NLE) - Co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-03-06-539905_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-03-06-539908",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/0363(COD) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0363",
+      "refers_to": [
+        "eli/dl/proc/2025-0363"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nprocedura parlamentare: 2025/0363(COD) -",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-03-06-539908_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-03-06-539909",
+      "date": "2026-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2026/2023(INL) - 06-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2023",
+      "refers_to": [
+        "eli/dl/proc/2026-2023"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nprocedura parlamentare: 2026/2023(INL) - Rischi psi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-03-06-539909_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-03-26-545003",
+      "date": "2026-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0162(NLE) - 26-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0162",
+      "refers_to": [
+        "eli/dl/proc/2025-0162"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0162(NLE) - Co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-03-26-545003_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-04-16-550292",
+      "date": "2026-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Member participating in an official delegation - Committee on Employment and Social Affairs - - 16-04-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nMissione o delegazione: Mi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-04-16-550292_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-04-28-553147",
+      "date": "2026-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2025/0363(COD) - 28-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0363",
+      "refers_to": [
+        "eli/dl/proc/2025-0363"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: EMPL - Commissione per l'occupazione e gli affari\nsociali\nprocedura parlamentare: 2025/0363(COD) -",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-04-28-553147_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-06-01-561041",
+      "date": "2026-06-01",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2026/0068(COD) - 01-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0068",
+      "refers_to": [
+        "eli/dl/proc/2026-0068"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: 2026/0068(C",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-06-01-561041_it.pdf"
+    },
+    {
+      "doc_id": "DCI-257143-2026-06-10-565742",
+      "date": "2026-06-10",
+      "title": "Declaration on awareness of conflicts of interest - Mariateresa VIVALDINI - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/2059(INI) - 10-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2059",
+      "refers_to": [
+        "eli/dl/proc/2025-2059"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome VIVALDINI\nNome Mariateresa\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatrice per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257143-2026-06-10-565742_it.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 33,
+    "conflict_declaration_count": 30
+  },
+  "voting": {
+    "rcv_participated": 4842,
+    "rebel_votes": 363,
+    "group_code": "ECR",
+    "rebel_rate": 0.075
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257143",
+    "parltrack": "https://parltrack.eu/meps/257143"
+  }
+}

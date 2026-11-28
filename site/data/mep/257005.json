@@ -1,0 +1,148 @@
+{
+  "id": "257005",
+  "name": "Ľuboš BLAHA",
+  "country": "SL",
+  "political_group": "NI",
+  "national_party": "SMER-SD",
+  "status": "published",
+  "initials": "UB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257005",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257005/LUBOS_BLAHA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 28 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "28 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Vice-chairman of SMER-SD party",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Vice-chairman of SMER-SD party — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257005",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Vice-chairman of SMER-SD party",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip myself, including",
+      "amount_eur": null
+    },
+    {
+      "line": "gifts or payments from the Russian side or anyone else. I paid for the entire trip, including",
+      "amount_eur": null
+    }
+  ],
+  "committees": [
+    "EMPL",
+    "AFET",
+    "DROI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 28,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q6695634",
+    "citizenship": [
+      "sk"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257005",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257005",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 28,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 4325,
+    "rebel_votes": 1198,
+    "group_code": "NI",
+    "rebel_rate": 0.277
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257005",
+    "parltrack": "https://parltrack.eu/meps/257005"
+  }
+}

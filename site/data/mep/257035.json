@@ -1,0 +1,152 @@
+{
+  "id": "257035",
+  "name": "Alma EZCURRA ALMANSA",
+  "country": "SP",
+  "political_group": "PPE",
+  "national_party": "PP",
+  "status": "published",
+  "initials": "AE",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257035",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257035/ALMA_EZCURRA_ALMANSA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 4 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €24.750–27.225/yr (WMM)",
+    "Receives €750/yr — Collaboration and occasional celebration of seminars. confer",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "4 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Collaboration and occasional celebration of seminars, conferences and courses in",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 750,
+      "currency": "EUR",
+      "income_band_eur": "750",
+      "date": null,
+      "plain_label": "Collaboration and occasional celebration of seminars, conferences and courses in… — €750/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257035",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Regional Executive Committee of Partido Popular de Madrid",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Regional Executive Committee of Partido Popular de Madrid — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257035",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Vice-secretary of Sectoral Coordination of Partido Popular",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 24000,
+      "currency": "EUR",
+      "income_band_eur": "24000",
+      "date": null,
+      "plain_label": "Vice-secretary of Sectoral Coordination of Partido Popular — €24,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257035",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Collaboration and occasional celebration of seminars, conferences and courses in…",
+      "income_eur": 750,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of Regional Executive Committee of Partido Popular de Madrid",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Vice-secretary of Sectoral Coordination of Partido Popular",
+      "income_eur": 24000,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "FEMM",
+    "LIBE",
+    "AFCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 24750,
+    "declared_outside_income_eur_max": 27225,
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q124293065",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257035",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257035",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 1204,
+    "rebel_votes": 67,
+    "group_code": "EPP",
+    "rebel_rate": 0.0556
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257035",
+    "parltrack": "https://parltrack.eu/meps/257035"
+  }
+}

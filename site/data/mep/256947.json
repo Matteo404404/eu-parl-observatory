@@ -1,0 +1,248 @@
+{
+  "id": "256947",
+  "name": "Fredis BELERIS",
+  "country": "GR",
+  "political_group": "PPE",
+  "national_party": "N.D.",
+  "status": "published",
+  "initials": "FB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256947",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256947/FREDIS_BELERIS/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 14 financial PDF(s), 11 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "14 financial declaration PDF(s) on EP profile",
+    "11 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "REGI",
+    "LIBE",
+    "PECH",
+    "PETI",
+    "D-AL",
+    "D-ME",
+    "EUDS"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 11
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q118669796",
+    "citizenship": [
+      "gr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256947",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256947",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 11,
+  "conflict_pdf_count": 11,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256947-2024-07-19-386774",
+      "date": "2024-07-19",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Parliamentary committee vice-chair - Committee on Petitions - 19-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ΔΗΛΩΣΗ ΕΠΙΓΝΩΣΗΣ ΣΧΕΤΙΚΑ ΜΕ ΣΥΓΚΡΟΥΣΕΙΣ ΣΥΜΦΕΡΟΝΤΩΝ\nΣΥΜΦΩΝΑ ΜΕ ΤΟ ΑΡΘΡΟ 3 ΤΟΥ ΠΑΡΑΡΤΗΜΑΤΟΣ Ι ΤΟΥ ΚΑΝΟΝΙΣΜΟΥ ΤΟΥ ΕΥΡΩΠΑΪΚΟΥ ΚΟΙΝΟΒΟΥΛΙΟΥ\nΕπώνυμο BELERIS\nΌνομα Fredis\nΒεβαιώνω τη δέσμευσή μου να συμμορφώνομαι με το άρθρο 3 του κώδικα δεοντολογίας για τους βουλευτές του\nΕυρωπαϊκού Κοινοβουλίου σχετικά με την ακεραιότητα και τη διαφάνεια.\nΙδιότητα υπό την οποία υποβάλλω τη δήλωση:\nΑντιπρόεδρος επιτροπής\nκαι, κατά περίπτωση, σε\nσχετική κοινοβουλευτική επιτροπή ή αντιπροσωπεία: PETI - Επιτροπή Αναφορών\nΣύγκρουση συμφερόντων\nΕξ όσων γνωρίζω, δεν υπάρχει σύγκρουση συμφερόντων σε σχέση με τις αρμοδιότη",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2024-07-19-386774_el.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2024-11-08-413102",
+      "date": "2024-11-08",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Shadow rapporteur for report - Committee on Regional Development - 08-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: Shadow Rapporteur on the draft Own-initiative report Possibilities\nfor ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2024-11-08-413102_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2024-12-09-422484",
+      "date": "2024-12-09",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0167(NLE) - 09-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0167",
+      "refers_to": [
+        "eli/dl/proc/2024-0167"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Shadow Rapporteur on the EU/Bosnia and Herzegovina",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2024-12-09-422484_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2025-01-07-427986",
+      "date": "2025-01-07",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Shadow rapporteur for report - Committee on Fisheries - 07-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: Shadow Rapporteur on the draft INI report: Fisheries management\napproaches for saf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2025-01-07-427986_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2025-02-11-438602",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Member participating in an official delegation - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: PECH Mission in Greece - 25-27 February 2025\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2025-02-11-438602_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2025-04-30-459758",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Rapporteur - Committee on Petitions - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nparliamentary procedure or negotiations: Report under Rule 233(7) on the outcome of the Committee on\nPetitions deliberations in th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2025-04-30-459758_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2025-07-11-480415",
+      "date": "2025-07-11",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Member participating in an official delegation - Committee on Regional Development - 11-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Corfu, Greece, 15-17 September 2025\nConflict of inter",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2025-07-11-480415_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2025-10-30-502690",
+      "date": "2025-10-30",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 30-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: The Commission’s 2025 Rule of Law report\nConflict ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2025-10-30-502690_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2025-12-08-515601",
+      "date": "2025-12-08",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Shadow rapporteur for opinion - Committee on Fisheries - 08-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: PECH - Committee on Fisheries\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for the\nmultiannual f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2025-12-08-515601_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2026-01-12-523659",
+      "date": "2026-01-12",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Member participating in an official delegation - Committee on Petitions - - 12-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nMission or delegation: PETI Mission to Almaraz and Cabañeros (Spain) 16–18 February 2026\nConflict of in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2026-01-12-523659_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256947-2026-04-22-551794",
+      "date": "2026-04-22",
+      "title": "Declaration on awareness of conflicts of interest - Fredis BELERIS - Shadow rapporteur for report - Committee on Regional Development - 2026/2027(INI) - 22-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2027",
+      "refers_to": [
+        "eli/dl/proc/2026-2027"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BELERIS\nFirst name Fredis\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 2026/2027(INI) - Cohesion policy – the driving force in\nimplementing th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256947-2026-04-22-551794_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 14,
+    "conflict_declaration_count": 11
+  },
+  "voting": {
+    "rcv_participated": 3928,
+    "rebel_votes": 251,
+    "group_code": "EPP",
+    "rebel_rate": 0.0639
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256947",
+    "parltrack": "https://parltrack.eu/meps/256947"
+  }
+}

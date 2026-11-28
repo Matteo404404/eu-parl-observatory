@@ -1,0 +1,170 @@
+{
+  "id": "257108",
+  "name": "Stefano BONACCINI",
+  "country": "IT",
+  "political_group": "S&D",
+  "national_party": "PD",
+  "status": "published",
+  "initials": "SB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257108",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257108/STEFANO_BONACCINI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 7 financial PDF(s), 4 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "7 financial declaration PDF(s) on EP profile",
+    "4 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "President of Partito Democratico",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of Partito Democratico — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257108",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "President of Partito Democratico",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AGRI",
+    "INTA",
+    "D-UK"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 7,
+    "conflict_declaration_count": 4
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q18590052",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257108",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257108",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 4,
+  "conflict_pdf_count": 4,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257108-2024-12-02-420021",
+      "date": "2024-12-02",
+      "title": "Declaration on awareness of conflicts of interest - Stefano BONACCINI - Rapporteur for the opinion - Committee on Agriculture and Rural Development - 02-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BONACCINI\nFirst name Stefano\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: INI Report (BUDG) - A revamped long-term budget fo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257108-2024-12-02-420021_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257108-2025-04-09-455092",
+      "date": "2025-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Stefano BONACCINI - Rapporteur - Committee on Agriculture and Rural Development - 2024/0318(COD) - 09-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2024/0318",
+      "refers_to": [
+        "eli/dl/proc/2024-0318"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BONACCINI\nFirst name Stefano\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2024/0318(COD) - Cooperation among enforcement authorities\nres",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257108-2025-04-09-455092_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257108-2025-09-02-489209",
+      "date": "2025-09-02",
+      "title": "Declaration on awareness of conflicts of interest - Stefano BONACCINI - Member participating in an official delegation - Committee on Agriculture and Rural Development - 02-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BONACCINI\nFirst name Stefano\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nMission or delegation: Mission - Italy\nConflict of interest\nI am not aware o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257108-2025-09-02-489209_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257108-2025-12-04-514433",
+      "date": "2025-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Stefano BONACCINI - Rapporteur for the opinion - Committee on Agriculture and Rural Development - 04-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BONACCINI\nFirst name Stefano\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257108-2025-12-04-514433_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 7,
+    "conflict_declaration_count": 4
+  },
+  "voting": {
+    "rcv_participated": 4668,
+    "rebel_votes": 136,
+    "group_code": "SD",
+    "rebel_rate": 0.0291
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257108",
+    "parltrack": "https://parltrack.eu/meps/257108"
+  }
+}

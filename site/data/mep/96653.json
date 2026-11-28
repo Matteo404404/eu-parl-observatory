@@ -1,0 +1,116 @@
+{
+  "id": "96653",
+  "name": "Katarína ROTH NEVEĎALOVÁ",
+  "country": "SL",
+  "political_group": "NI",
+  "national_party": "SMER-SD",
+  "status": "published",
+  "initials": "KR",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96653",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96653/KATARINA_ROTH_NEVEDALOVA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 6 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "6 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Socialist International",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "vice-president - Socialist International — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/96653",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "vice-president - Socialist International",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "REGI",
+    "AGRI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q1735624",
+    "citizenship": [
+      "sk"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96653",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96653",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96653-2026-05-05-555131",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Katarína ROTH NEVEĎALOVÁ - Member participating in an official delegation - Committee on Regional Development - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ROTH NEVEĎALOVÁ\nFirst name Katarína\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nMission or delegation: REGI mission to Slovakia, 26-28 May 2026\nConflict of intere",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96653-2026-05-05-555131_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 8615,
+    "rebel_votes": 2180,
+    "group_code": "NI",
+    "rebel_rate": 0.253
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96653",
+    "parltrack": "https://parltrack.eu/meps/96653"
+  }
+}

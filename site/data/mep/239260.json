@@ -1,0 +1,518 @@
+{
+  "id": "239260",
+  "name": "Denis NESCI",
+  "country": "IT",
+  "political_group": "ECR",
+  "national_party": "FdL",
+  "status": "published",
+  "initials": "DN",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/239260",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/239260/DENIS_NESCI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 30 financial PDF(s), 27 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €31.584–34.742/yr (WMM)",
+    "Receives €31.584/yr — CISA",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "30 financial declaration PDF(s) on EP profile",
+    "27 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "CISA",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 31584,
+      "currency": "EUR",
+      "income_band_eur": "31584",
+      "date": null,
+      "plain_label": "UNION LEADER CISA - CISA — €31,584/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/239260",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "DIRECTOR F.N.A",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "DIRECTOR F.N.A — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/239260",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "UNION LEADER CISA - CISA",
+      "income_eur": 31584,
+      "flow": "receives"
+    },
+    {
+      "role": "DIRECTOR F.N.A",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "IMCO",
+    "ECON",
+    "REGI",
+    "FISC"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 31584,
+    "declared_outside_income_eur_max": 34742,
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 27
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q115056535",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/239260",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/239260",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 27,
+  "conflict_pdf_count": 27,
+  "conflicts": [
+    {
+      "doc_id": "DCI-239260-2024-09-24-399566",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0435(COD) - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0435",
+      "refers_to": [
+        "eli/dl/proc/2023-0435"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: - Amending Directiv",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-09-24-399566_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-09-24-399567",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0463(COD) - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0463",
+      "refers_to": [
+        "eli/dl/proc/2023-0463"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: - Establishing harm",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-09-24-399567_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-09-24-399568",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0156(COD) - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0156",
+      "refers_to": [
+        "eli/dl/proc/2023-0156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: - Establishing the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-09-24-399568_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-09-27-401194",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: Amending Directives (EU) 2009/65/EC, 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-09-27-401194_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-09-27-401196",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: Amending certain financial services an",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-09-27-401196_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-09-27-401197",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: European Central Bank – annual report ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-09-27-401197_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-09-27-401202",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: Packaged retail and insurance-based in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-09-27-401202_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-11-07-413223",
+      "date": "2024-11-07",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 07-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: Amending Regulation",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-11-07-413223_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-11-11-413829",
+      "date": "2024-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Rapporteur - Committee on Regional Development - 11-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: REGI - Commissione per lo sviluppo regionale\nprocedura parlamentare: Strengthening rural areas in the EU through cohesion p",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-11-11-413829_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-11-15-415193",
+      "date": "2024-11-15",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Regional Development - 15-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: REGI - Commissione per lo sviluppo regionale\nprocedura parlamentare: RESTORE - Regional Emergency Support to Reconstr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-11-15-415193_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-11-22-417160",
+      "date": "2024-11-22",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 22-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: BUDG-ECON own-initiative report ‘Imple",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-11-22-417160_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2024-11-22-417163",
+      "date": "2024-11-22",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 22-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: A new legislative f",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2024-11-22-417163_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2025-02-18-441451",
+      "date": "2025-02-18",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2022/0408(COD) - 18-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2022/0408",
+      "refers_to": [
+        "eli/dl/proc/2022-0408"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nCognome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2022/0408(COD) - Armonizzaz",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2025-02-18-441451_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2025-05-14-462468",
+      "date": "2025-05-14",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0040(COD) - 14-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0040(COD) - Modifica dei regolamenti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2025-05-14-462468_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2025-05-14-462477",
+      "date": "2025-05-14",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Regional Development - 2025/0084(COD) - 14-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0084",
+      "refers_to": [
+        "eli/dl/proc/2025-0084"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: REGI - Commissione per lo sviluppo regionale\nprocedura parlamentare: 2025/0084(COD) - Modifica dei regolamenti (UE) 2021",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2025-05-14-462477_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2025-07-09-479857",
+      "date": "2025-07-09",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Member participating in an official delegation - 09-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\nprocedura parlamentare: Fact-finding mission of the BUDG-ECON standing working group on the scrutiny of\nthe Recovery and Resilience Facility, Rom",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2025-07-09-479857_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2025-09-23-494441",
+      "date": "2025-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0133(COD) - 23-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0133",
+      "refers_to": [
+        "eli/dl/proc/2025-0133"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: 2025/0133(COD) - Modif",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2025-09-23-494441_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2025-09-23-494444",
+      "date": "2025-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0134(COD) - 23-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0134",
+      "refers_to": [
+        "eli/dl/proc/2025-0134"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nprocedura parlamentare: 2025/0134(COD) - Modif",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2025-09-23-494444_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2025-10-20-501029",
+      "date": "2025-10-20",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 20-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: Alfabetizzazione finanziaria e ascesa dei",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2025-10-20-501029_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2026-01-16-525806",
+      "date": "2026-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Regional Development - 2025/0238(COD) - 16-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0238",
+      "refers_to": [
+        "eli/dl/proc/2025-0238"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: REGI - Commissione per lo sviluppo regionale\nprocedura parlamentare: 2025/0238(COD) - Istituzione del Fondo europeo di s",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2026-01-16-525806_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2026-01-16-525807",
+      "date": "2026-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0311(COD) - 16-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0311",
+      "refers_to": [
+        "eli/dl/proc/2025-0311"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0311(COD) - Modifica dei regolamenti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2026-01-16-525807_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2026-01-16-525808",
+      "date": "2026-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0312(COD) - 16-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0312",
+      "refers_to": [
+        "eli/dl/proc/2025-0312"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0312(COD) - Modifica del regolamento",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2026-01-16-525808_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2026-01-16-525809",
+      "date": "2026-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0313(APP) - 16-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0313",
+      "refers_to": [
+        "eli/dl/proc/2025-0313"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0313(APP) - Modifica del regolamento",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2026-01-16-525809_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2026-01-26-528167",
+      "date": "2026-01-26",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for opinion - Committee on Regional Development - 2025/2246(BUI) - 26-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2246",
+      "refers_to": [
+        "eli/dl/proc/2025-2246"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore per parere ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: REGI - Commissione per lo sviluppo regionale\nprocedura parlamentare: 2025/2246(BUI) - Orientamenti relativi a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2026-01-26-528167_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2026-01-28-528963",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0361(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0361",
+      "refers_to": [
+        "eli/dl/proc/2025-0361"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore ombra\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: ECON - Commissione per i problemi economici e\nmonetari\nprocedura parlamentare: 2025/0361(COD) - Amending Regulation (EU)",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2026-01-28-528963_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2026-03-27-545091",
+      "date": "2026-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Rapporteur - Committee on Regional Development - 2026/2027(INI) - 27-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2026/2027",
+      "refers_to": [
+        "eli/dl/proc/2026-2027"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nRelatore\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: REGI - Commissione per lo sviluppo regionale\nprocedura parlamentare: 2026/2027(INI) - La politica di coesione, forza motrice d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2026-03-27-545091_it.pdf"
+    },
+    {
+      "doc_id": "DCI-239260-2026-05-04-553960",
+      "date": "2026-05-04",
+      "title": "Declaration on awareness of conflicts of interest - Denis NESCI - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 04-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DICHIARAZIONI DI CONOSCENZA DI CONFLITTI DI INTERESSI\nA NORMA DELL'ARTICOLO 3 DELL'ALLEGATO I DEL REGOLAMENTO DEL PARLAMENTO EUROPEO\nCognome NESCI\nNome Denis\nIl/La sottoscritto/a conferma l'impegno ad osservare l'articolo 3 del codice di condotta dei deputati al Parlamento europeo\nconcernente l'integrità e la trasparenza.\nVeste in cui il/la sottoscritto/a rilascia la presente dichiarazione::\nPartecipante a una delegazione ufficiale\ne, se applicabile,\ncommissione o delegazione parlamentare pertinente: IMCO - Commissione per il mercato interno e la\nprotezione dei consumatori\nMissione o delegazio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-239260-2026-05-04-553960_it.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 30,
+    "conflict_declaration_count": 27
+  },
+  "voting": {
+    "rcv_participated": 9738,
+    "rebel_votes": 1089,
+    "group_code": "ECR",
+    "rebel_rate": 0.1118
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/239260",
+    "parltrack": "https://parltrack.eu/meps/239260"
+  }
+}

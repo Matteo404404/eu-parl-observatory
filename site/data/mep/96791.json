@@ -1,0 +1,238 @@
+{
+  "id": "96791",
+  "name": "Elżbieta Katarzyna ŁUKACIJEWSKA",
+  "country": "PO",
+  "political_group": "PPE",
+  "national_party": "KO",
+  "status": "published",
+  "initials": "EK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/96791",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/96791/ELZBIETA_KATARZYNA_UKACIJEWSKA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 13 financial PDF(s), 10 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "13 financial declaration PDF(s) on EP profile",
+    "10 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "ENVI",
+    "FEMM",
+    "TRAN"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 13,
+    "conflict_declaration_count": 10
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q432566",
+    "citizenship": [
+      "pl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/96791",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/96791",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 10,
+  "conflict_pdf_count": 10,
+  "conflicts": [
+    {
+      "doc_id": "DCI-96791-2024-09-27-401096",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Parliamentary delegation vice-chair - Delegation for relations with Japan - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nWiceprzewodniczący delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: D-JP - Delegacja do spraw stosunków z\nJaponią\nKonflikt interesów\nNie wiem o konflikcie interesów w związku z obowiązkami, które p",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2024-09-27-401096_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2024-09-27-401100",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Shadow rapporteur for report - Committee on Transport and Tourism - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: TRAN - Komisja Transportu i Turystyki\nprocedura parlamentarna: 2023/0053(COD) COD - Ordinary legislative procedure (ex-codecision procedure)",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2024-09-27-401100_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2025-03-04-444787",
+      "date": "2025-03-04",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Rapporteur - Committee on Women’s Rights and Gender Equality - 2024/2124(INI) - 04-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2024/2124",
+      "refers_to": [
+        "eli/dl/proc/2024-2124"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: FEMM - Komisja Praw Kobiet i\nRównouprawnienia\nprocedura parlamentarna: 2024/2124(INI) - Przedsiębiorczość kobiet na obszarach wie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2025-03-04-444787_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2025-06-26-475762",
+      "date": "2025-06-26",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Rapporteur for the opinion - Committee on the Environment, Climate and Food Safety - 2025/0236(COD) - 26-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0236",
+      "refers_to": [
+        "eli/dl/proc/2025-0236"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: ENVI - Komisja Ochrony Środowiska\nNaturalnego, Klimatu i Bezpieczeństwa Żywności\nprocedura parlamentarna: 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2025-06-26-475762_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2025-07-21-483904",
+      "date": "2025-07-21",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Member participating in an official delegation - Committee on Women’s Rights and Gender Equality - 21-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: FEMM - Komisja Praw Kobiet i\nRównouprawnienia\nMisja lub delegacja: Wyjazd delegacji komisji FEMM do Seulu (Korea P",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2025-07-21-483904_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2026-02-06-532004",
+      "date": "2026-02-06",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Shadow rapporteur for report - Committee on Transport and Tourism - 2011/0102(NLE) - 06-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2011/0102",
+      "refers_to": [
+        "eli/dl/proc/2011-0102"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: TRAN - Komisja Transportu i Turystyki\nprocedura parlamentarna: 2011/0102(NLE) - Umowa o transporcie lotniczym i umowa d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2026-02-06-532004_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2026-02-13-533918",
+      "date": "2026-02-13",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 2025/0227(COD) - 13-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: FEMM - Komisja Praw Kobiet i\nRównouprawnienia\nprocedura parlamentarna: 2025/0227(COD) - Ustanowie",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2026-02-13-533918_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2026-02-13-533920",
+      "date": "2026-02-13",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Member participating in interinstitutional negotiations - - 13-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka negocjacji międzyinstytucjonalnych\nw tym, jeżeli dotyczy,\nprocedura parlamentarna: EP delegation to the Conciliation Committee on Air Passenger Rights\n2013/0072(COD)\nKonflikt interesów\nNie wiem o konflikcie interesów w",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2026-02-13-533920_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2026-03-09-540236",
+      "date": "2026-03-09",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Rapporteur for the opinion - Committee on the Environment, Climate and Food Safety - 2025/0399(COD) - 09-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0399",
+      "refers_to": [
+        "eli/dl/proc/2025-0399"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: ENVI - Komisja Ochrony Środowiska\nNaturalnego, Klimatu i Bezpieczeństwa Żywności\nprocedura parlamentarna: 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2026-03-09-540236_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-96791-2026-05-06-555875",
+      "date": "2026-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Elżbieta Katarzyna ŁUKACIJEWSKA - Member participating in an official delegation - Delegation for relations with Central Asia - 06-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko ŁUKACIJEWSKA\nImię Elżbieta Katarzyna\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: DCAS - Delegacja ds. stosunków z Azją\nŚrodkową\nprocedura parlamentarna: 18th EU-Mongolia Inter-Parliamentary Meeti",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-96791-2026-05-06-555875_pl.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 13,
+    "conflict_declaration_count": 10
+  },
+  "voting": {
+    "rcv_participated": 22531,
+    "rebel_votes": 1640,
+    "group_code": "EPP",
+    "rebel_rate": 0.0728
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/96791",
+    "parltrack": "https://parltrack.eu/meps/96791"
+  }
+}

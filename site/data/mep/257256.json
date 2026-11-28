@@ -1,0 +1,96 @@
+{
+  "id": "257256",
+  "name": "Taner KABILOV",
+  "country": "BU",
+  "political_group": "NI",
+  "national_party": "DPS",
+  "status": "published",
+  "initials": "TK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257256",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257256/TANER_KABILOV/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 6 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "6 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "REGI",
+    "INTA"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q126683791",
+    "citizenship": [
+      "bg"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257256",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257256",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257256-2024-10-08-404788",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Taner KABILOV - Shadow rapporteur for report - Committee on Transport and Tourism - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KABILOV\nFirst name Taner\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: European Maritime Safety Agency 2023/0163(COD)\nConflict of interest\nI a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257256-2024-10-08-404788_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 3844,
+    "rebel_votes": 1901,
+    "group_code": "NI",
+    "rebel_rate": 0.4945
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257256",
+    "parltrack": "https://parltrack.eu/meps/257256"
+  }
+}

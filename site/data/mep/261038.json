@@ -1,0 +1,515 @@
+{
+  "id": "261038",
+  "name": "Tomáš KUBÍN",
+  "country": "CZ",
+  "political_group": "PfE",
+  "national_party": "ANO 2011",
+  "status": "published",
+  "initials": "TK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/261038",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/261038/TOMAS_KUBIN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 32 financial PDF(s), 27 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €11.146–12.261/yr (WMM)",
+    "Receives €11.146/yr — supervisory board member. Teplárna České Budějovice. a.s.",
+    "32 financial declaration PDF(s) on EP profile",
+    "27 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "supervisory board member, Teplárna České Budějovice, a.s.",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 11146,
+      "currency": "EUR",
+      "income_band_eur": "11146",
+      "date": null,
+      "plain_label": "supervisory board member, Teplárna České Budějovice, a.s. — €11,146.34/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/261038",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "supervisory board member, Teplárna České Budějovice, a.s.",
+      "income_eur": 11146,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "FISC",
+    "AGRI",
+    "ECON",
+    "ITRE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 11146,
+    "declared_outside_income_eur_max": 12261,
+    "financial_pdf_count": 32,
+    "conflict_declaration_count": 27
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q112372004",
+    "citizenship": [
+      "cz"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/261038",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/261038",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 27,
+  "conflict_pdf_count": 27,
+  "conflicts": [
+    {
+      "doc_id": "DCI-261038-2025-05-13-461897",
+      "date": "2025-05-13",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 13-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: General budget of the European Union for the financia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-05-13-461897_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-06-19-473073",
+      "date": "2025-06-19",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0236(COD) - 19-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0236",
+      "refers_to": [
+        "eli/dl/proc/2025-0236"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0236(COD) - Amending Regulation (EU) 2021/2115 as regard",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-06-19-473073_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-07-02-477719",
+      "date": "2025-07-02",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0209(COD) - 02-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0209",
+      "refers_to": [
+        "eli/dl/proc/2023-0209"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2023/0209(COD) - Payment services and electronic money services\ni",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-07-02-477719_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-07-02-477733",
+      "date": "2025-07-02",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0210(COD) - 02-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0210",
+      "refers_to": [
+        "eli/dl/proc/2023-0210"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2023/0210(COD) - Payment services in the internal market and\namen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-07-02-477733_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-07-02-477735",
+      "date": "2025-07-02",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0205(COD) - 02-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0205",
+      "refers_to": [
+        "eli/dl/proc/2023-0205"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2023/0205(COD) - Framework for Financial Data Access and\namending",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-07-02-477735_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-07-02-477740",
+      "date": "2025-07-02",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0167(COD) - 02-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0167",
+      "refers_to": [
+        "eli/dl/proc/2023-0167"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2023/0167(COD) - Amending Directives (EU) 2009/65/EC,\n2009/138/EC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-07-02-477740_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-07-02-477857",
+      "date": "2025-07-02",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0166(COD) - 02-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0166",
+      "refers_to": [
+        "eli/dl/proc/2023-0166"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2023/0166(COD) - Amending Regulation (EU) No 1286/2014 as\nregards",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-07-02-477857_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-07-22-482819",
+      "date": "2025-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Member participating in an official delegation - Committee on Agriculture and Rural Development - 22-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nMission or delegation: Mission - Italy\nConflict of interest\nI am not aware of havi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-07-22-482819_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-10-01-496510",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Rapporteur - Committee on Economic and Monetary Affairs - 2025/0580(CNS) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0580",
+      "refers_to": [
+        "eli/dl/proc/2025-0580"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0580(CNS) - Structure and rates of excise duty applied to\ntobacco a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-10-01-496510_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-10-01-496513",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Rapporteur - Committee on Economic and Monetary Affairs - 2025/0581(CNS) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0581",
+      "refers_to": [
+        "eli/dl/proc/2025-0581"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0581(CNS) - Amending Directive (EU) 2020/262 as regards\nthe general",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-10-01-496513_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-10-01-496516",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0214(NLE) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0214",
+      "refers_to": [
+        "eli/dl/proc/2025-0214"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0214(NLE) - Amending Protocol to the Agreement between\nthe E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-10-01-496516_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-10-01-496517",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0215(NLE) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0215",
+      "refers_to": [
+        "eli/dl/proc/2025-0215"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0215(NLE) - Amending Protocol to the Agreement between\nthe E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-10-01-496517_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-10-01-496521",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0219(NLE) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0219",
+      "refers_to": [
+        "eli/dl/proc/2025-0219"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0219(NLE) - Amending Protocol to the Agreement between\nthe E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-10-01-496521_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-10-01-496523",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0224(NLE) - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0224",
+      "refers_to": [
+        "eli/dl/proc/2025-0224"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0224(NLE) - Amending Protocol to the Agreement between\nthe E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-10-01-496523_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-10-02-496752",
+      "date": "2025-10-02",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0052(COD) - 02-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0052",
+      "refers_to": [
+        "eli/dl/proc/2025-0052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0052(COD) - Non-financial commercial real estate statistics\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-10-02-496752_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-10-03-497056",
+      "date": "2025-10-03",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0199(NLE) - 03-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0199",
+      "refers_to": [
+        "eli/dl/proc/2025-0199"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0199(NLE) - Amending Protocol to the Agreement between\nthe E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-10-03-497056_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-11-11-506478",
+      "date": "2025-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0052(COD) - 11-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0052",
+      "refers_to": [
+        "eli/dl/proc/2025-0052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0052(COD) - Non-financial commercial real estate statistics\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-11-11-506478_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-11-21-509682",
+      "date": "2025-11-21",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0590(COD) - 21-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0590(COD) - Establishing the Single Market and C",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-11-21-509682_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2025-11-26-511119",
+      "date": "2025-11-26",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0052(COD) - 26-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0052",
+      "refers_to": [
+        "eli/dl/proc/2025-0052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0052(COD) - Non-financial commercial real estate statistics\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2025-11-26-511119_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2026-01-28-528814",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Industry, Research and Energy - 2025/0543(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ITRE - Committee on Industry, Research and Energy\nparliamentary procedure or negotiations: 2025/0543(COD) - Establishing Horizon Europe, the Framework\nProgr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2026-01-28-528814_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2026-01-28-528835",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0543(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0543",
+      "refers_to": [
+        "eli/dl/proc/2025-0543"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0543(COD) - Establishing Horizon Europe, the",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2026-01-28-528835_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2026-01-29-529062",
+      "date": "2026-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0545(COD) - 29-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2026-01-29-529062_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2026-02-26-537962",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: General budget of the European Union for the financia",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2026-02-26-537962_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2026-03-11-540585",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0348(CNS) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0348",
+      "refers_to": [
+        "eli/dl/proc/2025-0348"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0348(CNS) - Amending Regulation (EU) No 904/2010 as\nregards ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2026-03-11-540585_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2026-03-11-540588",
+      "date": "2026-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for opinion - Committee on Economic and Monetary Affairs - 2025/0590(COD) - 11-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2025/0590(COD) - Establishing the Single Market and C",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2026-03-11-540588_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2026-03-26-544650",
+      "date": "2026-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Member participating in an official delegation - Committee on Economic and Monetary Affairs - - 26-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nMission or delegation: ECON Committee mission to Canada, 25-29 May 2026\nConflict of in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2026-03-26-544650_en.pdf"
+    },
+    {
+      "doc_id": "DCI-261038-2026-04-10-548250",
+      "date": "2026-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Tomáš KUBÍN - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2024/2117(INI) - 10-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2117",
+      "refers_to": [
+        "eli/dl/proc/2024-2117"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname KUBÍN\nFirst name Tomáš\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nparliamentary procedure or negotiations: 2024/2117(INI) - A coherent tax framework for the EU's financial\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-261038-2026-04-10-548250_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 32,
+    "conflict_declaration_count": 27
+  },
+  "voting": {
+    "rcv_participated": 4728,
+    "rebel_votes": 1176,
+    "group_code": "PFE",
+    "rebel_rate": 0.2487
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/261038",
+    "parltrack": "https://parltrack.eu/meps/261038"
+  }
+}

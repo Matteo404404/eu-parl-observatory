@@ -1,0 +1,92 @@
+{
+  "id": "193419",
+  "name": "Christophe HANSEN",
+  "country": "",
+  "political_group": "PPE",
+  "national_party": "CSV",
+  "status": "published",
+  "initials": "CH",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/193419",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/193419/CHRISTOPHE_HANSEN/declarations",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 5 financial PDF(s), 1 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "5 financial declaration PDF(s) on EP profile",
+    "1 conflict-of-interest declaration(s) on record (0 with declared conflict)",
+    "Mandate ended 2024-11-30 (EP API)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [],
+  "mandate_active": false,
+  "mandate_ended": "2024-11-30",
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": null,
+    "declared_outside_income_eur_max": null,
+    "financial_pdf_count": 5,
+    "conflict_declaration_count": 1
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": null,
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/193419",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": false,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 1,
+  "conflict_pdf_count": 1,
+  "conflicts": [
+    {
+      "doc_id": "DCI-193419-2024-10-01-402454",
+      "date": "2024-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Christophe HANSEN - Parliamentary delegation vice-chair - Delegation for relations with the countries of the Andean Community - 01-10-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HANSEN\nFirst name Christophe\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: DAND - Delegation for relations with the countries of the\nAndean Community\nConflict of interest\nI am not aware of having a conflict of interest in",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-193419-2024-10-01-402454_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 5,
+    "conflict_declaration_count": 1
+  },
+  "voting": {
+    "rcv_participated": 16425,
+    "rebel_votes": 1008,
+    "group_code": "EPP",
+    "rebel_rate": 0.0614
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/193419",
+    "parltrack": "https://parltrack.eu/meps/193419"
+  }
+}

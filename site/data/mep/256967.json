@@ -1,0 +1,157 @@
+{
+  "id": "256967",
+  "name": "Jan-Peter WARNKE",
+  "country": "DE",
+  "political_group": "NI",
+  "national_party": "BSW",
+  "status": "published",
+  "initials": "JW",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256967",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256967/JAN-PETER_WARNKE/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €4.500–4.950/yr (WMM)",
+    "Receives €4.500/yr — Adeor Medical",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "3 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Adeor Medical",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 4500,
+      "currency": "EUR",
+      "income_band_eur": "4500",
+      "date": null,
+      "plain_label": "Advisory board - Adeor Medical — €4,500/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256967",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board Vigdis Thompson Foundation",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board Vigdis Thompson Foundation — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256967",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board Hearthstitch Inc.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board Hearthstitch Inc. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256967",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "NOBLES Medical Technology II",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Advisory Board - NOBLES Medical Technology II — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256967",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Advisory board - Adeor Medical",
+      "income_eur": 4500,
+      "flow": "receives"
+    },
+    {
+      "role": "Board Vigdis Thompson Foundation",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board Hearthstitch Inc.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Advisory Board - NOBLES Medical Technology II",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "ECON",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 4500,
+    "declared_outside_income_eur_max": 4950,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q126728517",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256967",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256967",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 4680,
+    "rebel_votes": 1195,
+    "group_code": "NI",
+    "rebel_rate": 0.2553
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256967",
+    "parltrack": "https://parltrack.eu/meps/256967"
+  }
+}

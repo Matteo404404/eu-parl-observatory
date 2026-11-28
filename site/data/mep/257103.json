@@ -1,0 +1,193 @@
+{
+  "id": "257103",
+  "name": "Ştefan MUŞOIU",
+  "country": "RO",
+  "political_group": "S&D",
+  "national_party": "PSD",
+  "status": "published",
+  "initials": "TM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257103",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257103/STEFAN_MUSOIU/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 7 financial PDF(s), 4 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "7 financial declaration PDF(s) on EP profile",
+    "4 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "First Vice President PSD Ialomita",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "First Vice President PSD Ialomita — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257103",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "President National Council PES",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President National Council PES — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257103",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "First Vice President PSD Ialomita",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "President National Council PES",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "D-TR",
+    "TRAN",
+    "INTA",
+    "DROI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 7,
+    "conflict_declaration_count": 4
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q28085796",
+    "citizenship": [
+      "ro"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257103",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257103",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 4,
+  "conflict_pdf_count": 4,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257103-2024-11-12-404849",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Ştefan MUŞOIU - Member participating in an official delegation - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume MUŞOIU\nPrenume Ştefan\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nParticipant la o delegație oficială\ninclusiv, dacă este cazul,\ntipul și destinația misiunii: Full Member of the Delegation - Delegation for the countries with Southeast Asia\nand the ASEAN (DASE)\nConflict de interese\nNu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2024-11-12-404849_ro.pdf"
+    },
+    {
+      "doc_id": "DCI-257103-2025-09-22-494051",
+      "date": "2025-09-22",
+      "title": "Declaration on awareness of conflicts of interest - Ştefan MUŞOIU - Shadow rapporteur for report - Committee on International Trade - 2025/0108(COD) - 22-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0108",
+      "refers_to": [
+        "eli/dl/proc/2025-0108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume MUŞOIU\nPrenume Ştefan\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nRaportor din umbră\ninclusiv, dacă este cazul,\ncomisia sau delegația parlamentară competentă: INTA - Comisia pentru comerț internațional\nprocedură parlamentară: 2025/0108(COD) - Modificarea Regulamentului (UE) 2024/823 ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2025-09-22-494051_ro.pdf"
+    },
+    {
+      "doc_id": "DCI-257103-2026-02-05-531742",
+      "date": "2026-02-05",
+      "title": "Declaration on awareness of conflicts of interest - Ştefan MUŞOIU - Member participating in interinstitutional negotiations - - 05-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume MUŞOIU\nPrenume Ştefan\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nParticipant la negocieri interinstituționale\ninclusiv, dacă este cazul,\nprocedură parlamentară: EP delegation to the Conciliation Committee on Air Passenger Rights\n2013/0072(COD)\"\nConflict de interese\nNu am cunoștință ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2026-02-05-531742_ro.pdf"
+    },
+    {
+      "doc_id": "DCI-257103-2026-03-10-540378",
+      "date": "2026-03-10",
+      "title": "Declaration on awareness of conflicts of interest - Ştefan MUŞOIU - Shadow rapporteur for report - Committee on Transport and Tourism - 2026/2003(INI) - 10-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2003",
+      "refers_to": [
+        "eli/dl/proc/2026-2003"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARAȚIE PRIVIND CONȘTIENTIZAREA CONFLICTELOR DE INTERESE\nÎN CONFORMITATE CU ARTICOLUL 3 DIN ANEXA I LA\nREGULAMENTUL DE PROCEDURĂ AL PARLAMENTULUI EUROPEAN\nNume MUŞOIU\nPrenume Ştefan\nConfirm prin prezenta angajamentul meu de a respecta articolul 3 din Codul de conduită a deputaților în Parlamentul\nEuropean privind integritatea și transparența.\nCalitatea în care fac declarația:\nRaportor din umbră\ninclusiv, dacă este cazul,\ncomisia sau delegația parlamentară competentă: TRAN - Comisia pentru transport și turism\nprocedură parlamentară: 2026/2003(INI) - Conectarea Europei prin intermediul transp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257103-2026-03-10-540378_ro.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 7,
+    "conflict_declaration_count": 4
+  },
+  "voting": {
+    "rcv_participated": 4076,
+    "rebel_votes": 218,
+    "group_code": "SD",
+    "rebel_rate": 0.0535
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257103",
+    "parltrack": "https://parltrack.eu/meps/257103"
+  }
+}

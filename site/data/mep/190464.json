@@ -1,0 +1,381 @@
+{
+  "id": "190464",
+  "name": "Thomas WAITZ",
+  "country": "AU",
+  "political_group": "Verts/ALE",
+  "national_party": "Die Grünen",
+  "status": "published",
+  "initials": "TW",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/190464",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/190464/THOMAS_WAITZ/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 20 financial PDF(s), 15 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €9.000–9.900/yr (WMM)",
+    "Receives €5.000/yr — Thomas Waitz",
+    "20 financial declaration PDF(s) on EP profile",
+    "15 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Thomas Waitz",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 5000,
+      "currency": "EUR",
+      "income_band_eur": "5000",
+      "date": null,
+      "plain_label": "Agriculture (forestry and beekeeping) - Thomas Waitz — €5,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/190464",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Thomas Waitz",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 4000,
+      "currency": "EUR",
+      "income_band_eur": "4000",
+      "date": null,
+      "plain_label": "Small business - Thomas Waitz — €4,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/190464",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Spokesperson and Chairman, Europäische Grüne Partei EGP",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Spokesperson and Chairman, Europäische Grüne Partei EGP — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/190464",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Board member Grüne Bäuer*innen Österreich (GBB)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Board member Grüne Bäuer*innen Österreich (GBB) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/190464",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Agriculture (forestry and beekeeping) - Thomas Waitz",
+      "income_eur": 5000,
+      "flow": "receives"
+    },
+    {
+      "role": "Small business - Thomas Waitz",
+      "income_eur": 4000,
+      "flow": "receives"
+    },
+    {
+      "role": "Spokesperson and Chairman, Europäische Grüne Partei EGP",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Board member Grüne Bäuer*innen Österreich (GBB)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "D-ME",
+    "D-MK",
+    "AFET",
+    "AGRI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 9000,
+    "declared_outside_income_eur_max": 9900,
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 15
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q38057897",
+    "citizenship": [
+      "at"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/190464",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/190464",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 15,
+  "conflict_pdf_count": 15,
+  "conflicts": [
+    {
+      "doc_id": "DCI-190464-2024-09-19-398475",
+      "date": "2024-09-19",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Parliamentary delegation chair - Delegation to the EU-Montenegro Stabilisation and Association Parliamentary Committee - 19-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Chair\nIf applicable,\nrelevant parliamentary committee or delegation: D-ME - Delegation to the EU-Montenegro Stabilisation and\nAssociation Parliamentary Committee\nConflict of interest\nI am not aware of having a conflict of int",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2024-09-19-398475_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2024-09-25-399597",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2024/0027(COD) - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0027",
+      "refers_to": [
+        "eli/dl/proc/2024-0027"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WAITZ\nVorname Thomas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AGRI - Ausschuss für Landwirtschaft und ländliche\nEntwicklung\nParlamentarisches Verfahren: 2024/0027(COD) Granting equivalence with EU",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2024-09-25-399597_de.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2024-10-14-405663",
+      "date": "2024-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 14-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: Protection of animals during transport and related operation",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2024-10-14-405663_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2024-11-18-416150",
+      "date": "2024-11-18",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Rapporteur - Committee on Foreign Affairs - 18-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: Rapporteur for North Macedonia\nConflict of interest\nI am not aware of having a confli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2024-11-18-416150_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-01-22-432630",
+      "date": "2025-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Foreign Affairs - 22-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: shadow rapporteur to the draft report on the Commission Reports on\nKosovo\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-01-22-432630_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-01-22-432631",
+      "date": "2025-01-22",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Foreign Affairs - 22-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: shadow rapporteur on Australia and New Zealand\nConflict of interest\nI am not a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-01-22-432631_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-03-11-446603",
+      "date": "2025-03-11",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/2052(INI) - 11-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2052",
+      "refers_to": [
+        "eli/dl/proc/2025-2052"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/2052(INI) - The future of agriculture and the post-2027",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-03-11-446603_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-04-04-453185",
+      "date": "2025-04-04",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Foreign Affairs - 04-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "ERKLÄRUNG ZUR KENNTNIS VON INTERESSENKONFLIKTEN\nGEMÄSS ARTIKEL 3 DER ANLAGE I ZUR GESCHÄFTSORDNUNG DES EUROPÄISCHEN PARLAMENTS\nNachname WAITZ\nVorname Thomas\nHiermit verpflichte ich mich, Artikel 3 des Verhaltenskodex für die Mitglieder des Europäischen Parlaments in Bezug auf\nIntegrität und Transparenz einzuhalten.\nFunktion, in der ich diese Erklärung abgebe:\nSchattenberichterstatter\neinschließlich, falls zutreffend,\nParlamentarischer Ausschuss oder Delegation: AFET - Ausschuss für auswärtige Angelegenheiten\nParlamentarisches Verfahren: Ständiger Berichterstatter / Schattenberichterstatter des",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-04-04-453185_de.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-07-04-478997",
+      "date": "2025-07-04",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2021/0213(CNS) - 04-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2021/0213",
+      "refers_to": [
+        "eli/dl/proc/2021-0213"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2021/0213(CNS) - Restructuring the Union framewo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-07-04-478997_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-07-04-479000",
+      "date": "2025-07-04",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0236(COD) - 04-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0236",
+      "refers_to": [
+        "eli/dl/proc/2025-0236"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0236(COD) - Amending Regulation (EU) 2021/2115 as regar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-07-04-479000_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-09-09-490834",
+      "date": "2025-09-09",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Member participating in an official delegation - 09-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nparliamentary procedure or negotiations: CONT/10/03609 Could not select CONT Comittee as MEP Waitz is\nnot a member of it but will join the mission to Montenegro as Delegation Chair fo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-09-09-490834_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-10-07-497714",
+      "date": "2025-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2110(INI) - 07-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2110",
+      "refers_to": [
+        "eli/dl/proc/2025-2110"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2110(INI) - EU enlargement strategy\nConflict of interest\nI am not aware o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-10-07-497714_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2025-10-07-497717",
+      "date": "2025-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Member participating in an official delegation - Committee on Agriculture and Rural Development - 07-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nMission or delegation: Mission - Mercosur countries\nConflict of interest\nI am not",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2025-10-07-497717_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2026-01-07-522005",
+      "date": "2026-01-07",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for opinion - Committee on Agriculture and Rural Development - 2025/0531(COD) - 07-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0531",
+      "refers_to": [
+        "eli/dl/proc/2025-0531"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0531(COD) - Amending Regulations (EC) No 12",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2026-01-07-522005_en.pdf"
+    },
+    {
+      "doc_id": "DCI-190464-2026-02-04-531508",
+      "date": "2026-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Thomas WAITZ - Shadow rapporteur for report - Committee on Agriculture and Rural Development - 2025/0241(COD) - 04-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0241",
+      "refers_to": [
+        "eli/dl/proc/2025-0241"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname WAITZ\nFirst name Thomas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AGRI - Committee on Agriculture and Rural Development\nparliamentary procedure or negotiations: 2025/0241(COD) - Establishing the conditions for the\nimpleme",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-190464-2026-02-04-531508_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 20,
+    "conflict_declaration_count": 15
+  },
+  "voting": {
+    "rcv_participated": 23085,
+    "rebel_votes": 358,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0155
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/190464",
+    "parltrack": "https://parltrack.eu/meps/190464"
+  }
+}

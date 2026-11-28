@@ -1,0 +1,215 @@
+{
+  "id": "28419",
+  "name": "Nicola ZINGARETTI",
+  "country": "IT",
+  "political_group": "S&D",
+  "national_party": "PD",
+  "status": "published",
+  "initials": "NZ",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/28419",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/28419/NICOLA_ZINGARETTI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 10 financial PDF(s), 7 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "10 financial declaration PDF(s) on EP profile",
+    "7 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "President Fondazione DEMO",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President Fondazione DEMO — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/28419",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "President Fondazione DEMO",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "ITRE",
+    "D-TR",
+    "D-RS",
+    "CULT"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 10,
+    "conflict_declaration_count": 7
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q87672726",
+    "citizenship": [
+      "it"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/28419",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/28419",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 7,
+  "conflict_pdf_count": 7,
+  "conflicts": [
+    {
+      "doc_id": "DCI-28419-2024-10-08-404926",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Nicola ZINGARETTI - Parliamentary delegation vice-chair - Delegation for relations with Iraq, including the EU-Iraq Parliamentary Cooperation Committee - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: D-IQ - Delegation for relations with Iraq, including the EU-\nIraq Parliamentary Cooperation Committee\nConflict of interest\nI am not aware of havin",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2024-10-08-404926_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28419-2024-12-18-425625",
+      "date": "2024-12-18",
+      "title": "Declaration on awareness of conflicts of interest - Nicola ZINGARETTI - Rapporteur - Committee on Culture and Education - 18-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: CULT opinion to EMPL \"Proposal for a Directive of the European\nParliament ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2024-12-18-425625_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28419-2024-12-19-426026",
+      "date": "2024-12-19",
+      "title": "Declaration on awareness of conflicts of interest - Nicola ZINGARETTI - Shadow rapporteur for report - Committee on Culture and Education - 19-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Budgetary procedure 2026 (Budget and discharge)\nConflict of interes",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2024-12-19-426026_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28419-2025-06-23-474021",
+      "date": "2025-06-23",
+      "title": "Declaration on awareness of conflicts of interest - Nicola ZINGARETTI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/2120(INI) - 23-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2120",
+      "refers_to": [
+        "eli/dl/proc/2025-2120"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2120(INI) - Enhancing connectivity, preserving cul",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2025-06-23-474021_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28419-2025-12-04-514434",
+      "date": "2025-12-04",
+      "title": "Declaration on awareness of conflicts of interest - Nicola ZINGARETTI - Shadow rapporteur for report - Committee on Culture and Education - 04-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: Standing rapporteur - Budget and discharge\nConflict of interest\nI a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2025-12-04-514434_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28419-2026-03-16-541339",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Nicola ZINGARETTI - Shadow rapporteur for opinion - Committee on Culture and Education - 2025/2184(INI) - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2184",
+      "refers_to": [
+        "eli/dl/proc/2025-2184"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: CULT - Committee on Culture and Education\nparliamentary procedure or negotiations: 2025/2184(INI) - Implementation of the Council Recommen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2026-03-16-541339_en.pdf"
+    },
+    {
+      "doc_id": "DCI-28419-2026-05-12-557447",
+      "date": "2026-05-12",
+      "title": "Declaration on awareness of conflicts of interest - Nicola ZINGARETTI - Rapporteur - Committee on Foreign Affairs - 2026/2035(INI) - 12-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2026/2035",
+      "refers_to": [
+        "eli/dl/proc/2026-2035"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ZINGARETTI\nFirst name Nicola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2026/2035(INI) - A new co-ownership for the future of Euro-\nMediterranean relati",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-28419-2026-05-12-557447_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 10,
+    "conflict_declaration_count": 7
+  },
+  "voting": {
+    "rcv_participated": 4601,
+    "rebel_votes": 148,
+    "group_code": "SD",
+    "rebel_rate": 0.0322
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/28419",
+    "parltrack": "https://parltrack.eu/meps/28419"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "40224",
+  "name": "Andi CRISTEA",
+  "country": "RO",
+  "political_group": "S&D",
+  "national_party": "PSD",
+  "status": "published",
+  "initials": "AC",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/40224",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/40224/ANDI_CRISTEA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 8 financial PDF(s), 2 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "8 financial declaration PDF(s) on EP profile",
+    "2 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Honorary member in Board of Trustees / Scoala Laude Reut Bucuresti",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Honorary member in Board of Trustees / Scoala Laude Reut Bucuresti — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/40224",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Mastercard Strive EU Small Business Council (SBC)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the Mastercard Strive EU Small Business Council (SBC) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/40224",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Honorary member in Board of Trustees / Scoala Laude Reut Bucuresti",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Mastercard Strive EU Small Business Council (SBC)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "D-ME",
+    "REGI",
+    "INTA",
+    "D-UK",
+    "ITRE",
+    "PETI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 8,
+    "conflict_declaration_count": 2
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q17176889",
+    "citizenship": [
+      "ro"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/40224",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/40224",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 2,
+  "conflict_pdf_count": 2,
+  "conflicts": [
+    {
+      "doc_id": "DCI-40224-2025-04-08-454623",
+      "date": "2025-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Andi CRISTEA - Shadow rapporteur for opinion - Committee on International Trade - 2025/0045(COD) - 08-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CRISTEA\nFirst name Andi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 2013/34/\nEU, ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40224-2025-04-08-454623_en.pdf"
+    },
+    {
+      "doc_id": "DCI-40224-2026-01-21-527055",
+      "date": "2026-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Andi CRISTEA - Shadow rapporteur for opinion - Committee on Regional Development - 2025/0545(COD) - 21-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname CRISTEA\nFirst name Andi\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure tracking a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-40224-2026-01-21-527055_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 8,
+    "conflict_declaration_count": 2
+  },
+  "voting": {
+    "rcv_participated": 4157,
+    "rebel_votes": 174,
+    "group_code": "SD",
+    "rebel_rate": 0.0419
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/40224",
+    "parltrack": "https://parltrack.eu/meps/40224"
+  }
+}

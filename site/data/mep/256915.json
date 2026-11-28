@@ -1,0 +1,613 @@
+{
+  "id": "256915",
+  "name": "Mélissa CAMARA",
+  "country": "FR",
+  "political_group": "Verts/ALE",
+  "national_party": "Les Écologistes",
+  "status": "published",
+  "initials": "MC",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256915",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256915/MELISSA_CAMARA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 35 financial PDF(s), 32 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €9.300–10.230/yr (WMM)",
+    "Receives €9.300/yr — Member of the Executive Bureau of the party les Ecologistes",
+    "35 financial declaration PDF(s) on EP profile",
+    "32 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Municipal Council Member in Lille",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Municipal Council Member in Lille — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256915",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Metropolitan Council Member in Lille",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Metropolitan Council Member in Lille — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256915",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Executive Bureau of the party les Ecologistes",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 9300,
+      "currency": "EUR",
+      "income_band_eur": "9300",
+      "date": null,
+      "plain_label": "Member of the Executive Bureau of the party les Ecologistes — €9,300/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256915",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Municipal Council Member in Lille",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Metropolitan Council Member in Lille",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the Executive Bureau of the party les Ecologistes",
+      "income_eur": 9300,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "EUDS",
+    "D-TR",
+    "LIBE",
+    "PECH",
+    "FEMM"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 9300,
+    "declared_outside_income_eur_max": 10230,
+    "financial_pdf_count": 35,
+    "conflict_declaration_count": 32
+  },
+  "europarty_funding": {
+    "party": "European Green Party",
+    "abbreviation": "EGP",
+    "contributions_legal_persons_eur": 503478.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 18247.0,
+    "donations_natural_persons_eur": 5345.0
+  },
+  "opensanctions": {
+    "id": "Q126373079",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256915",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256915",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 32,
+  "conflict_pdf_count": 32,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256915-2024-07-25-388968",
+      "date": "2024-07-25",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 2024/0176(DUD) - 25-07-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0176",
+      "refers_to": [
+        "eli/dl/proc/2024-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: FEMM Budget procedure 20",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2024-07-25-388968_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2024-09-19-398390",
+      "date": "2024-09-19",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 19-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: Victim's rights directive\nConflit ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2024-09-19-398390_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2024-09-24-399638",
+      "date": "2024-09-24",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Parliamentary delegation vice-chair - Delegation to the EU-Türkiye Joint Parliamentary Committee - 24-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-présidente de délégation\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: D-TR - Délégation à la commission parlementaire mixte\nUE-Turquie\nConflit d’intérêts\nJe n’ai pas connaissance d’un co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2024-09-24-399638_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2024-10-10-405344",
+      "date": "2024-10-10",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Fisheries - 10-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: Proposal for a Council Decision on the conclusion, on behalf of the Eur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2024-10-10-405344_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2024-10-10-405345",
+      "date": "2024-10-10",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Fisheries - 10-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: Proposal for a Council Decision on the conclusion, on behalf of the Eur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2024-10-10-405345_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2024-11-05-411738",
+      "date": "2024-11-05",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 05-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: European parliament recommendation",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2024-11-05-411738_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2024-11-05-411741",
+      "date": "2024-11-05",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 05-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: \"Human rights and democracy in the",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2024-11-05-411741_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-01-16-431043",
+      "date": "2025-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Fisheries - 16-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: Implementing Protocol (2025-2030) to the Protocol implementing the Sust",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-01-16-431043_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-03-03-443776",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Member participating in an official delegation - Committee on Women’s Rights and Gender Equality - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nMission ou délégation: 69e session de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-03-03-443776_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-03-03-443779",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Member participating in an official delegation - Delegation to the EU-Türkiye Joint Parliamentary Committee - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: D-TR - Délégation à la commission parlementaire mixte\nUE-Turquie\nprocédure parlementaire: Bureau meeting ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-03-03-443779_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-03-03-443975",
+      "date": "2025-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2024/2125(INI) - 03-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2125",
+      "refers_to": [
+        "eli/dl/proc/2024-2125"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: LIBE - Commission des libertés civiles, de la justice et\ndes affaires intérieures\nprocédure parlementaire: 2024/2125",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-03-03-443975_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-04-30-459855",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0059(COD) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0059",
+      "refers_to": [
+        "eli/dl/proc/2025-0059"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: LIBE - Commission des libertés civiles, de la justice et\ndes affaires intérieures\nprocédure parlementaire: 2025/0059(COD) - Ét",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-04-30-459855_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-04-30-459856",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for opinion - Committee on Fisheries - 2024/2108(INI) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2024/2108(INI) - Mise en œuvre de l'accord de commerce et de ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-04-30-459856_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-05-06-460573",
+      "date": "2025-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 2025/2040(INI) - 06-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2040",
+      "refers_to": [
+        "eli/dl/proc/2025-2040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: 2025/2040(INI) - Importance d’une ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-05-06-460573_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-05-06-460576",
+      "date": "2025-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 2025/2074(INI) - 06-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2074",
+      "refers_to": [
+        "eli/dl/proc/2025-2074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: 2025/2074(INI) - Inégalités entre ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-05-06-460576_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-05-23-465466",
+      "date": "2025-05-23",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Fisheries - 2025/2054(INI) - 23-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2054",
+      "refers_to": [
+        "eli/dl/proc/2025-2054"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2025/2054(INI) - Le rôle de la diplomatie des océans pour la compétitiv",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-05-23-465466_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-06-23-474121",
+      "date": "2025-06-23",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for opinion - Committee on Women’s Rights and Gender Equality - 2025/2085(INI) - 23-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2085",
+      "refers_to": [
+        "eli/dl/proc/2025-2085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: 2025/2085(INI) - Aide hu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-06-23-474121_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-07-08-479774",
+      "date": "2025-07-08",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for opinion - Committee on Fisheries - 2025/0090(COD) - 08-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0090",
+      "refers_to": [
+        "eli/dl/proc/2025-0090"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2025/0090(COD) - Conservation et utilisation durable de la di",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-07-08-479774_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-07-08-479777",
+      "date": "2025-07-08",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Rapporteur for the opinion - Committee on Women’s Rights and Gender Equality - 2025/2095(INI) - 08-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2095",
+      "refers_to": [
+        "eli/dl/proc/2025-2095"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: 2025/2095(INI) - Élaboration d’u",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-07-08-479777_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-07-16-482338",
+      "date": "2025-07-16",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for opinion - Committee on Fisheries - 2021/0213(CNS) - 16-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2021/0213",
+      "refers_to": [
+        "eli/dl/proc/2021-0213"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2021/0213(CNS) - Restructuration du cadre de l'Union pour la ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-07-16-482338_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-09-10-490957",
+      "date": "2025-09-10",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 10-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: Recommandation au Conseil sur les ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-09-10-490957_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-09-29-495821",
+      "date": "2025-09-29",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Fisheries - 2025/0046(NLE) - 29-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0046",
+      "refers_to": [
+        "eli/dl/proc/2025-0046"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2025/0046(NLE) - Protocole de mise en œuvre (2025-2029) de l'accord de\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-09-29-495821_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-09-29-495863",
+      "date": "2025-09-29",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0305(NLE) - 29-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0305",
+      "refers_to": [
+        "eli/dl/proc/2024-0305"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: LIBE - Commission des libertés civiles, de la justice et\ndes affaires intérieures\nprocédure parlementaire: 2024/0305(NLE) - Ac",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-09-29-495863_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-11-11-506582",
+      "date": "2025-11-11",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for opinion - Committee on Fisheries - 2025/2156(DEC) - 11-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2025/2156(DEC) - Décharge 2024: Budget général de l'UE - Agen",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-11-11-506582_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-12-10-516256",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Fisheries - 2025/0287(NLE) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0287",
+      "refers_to": [
+        "eli/dl/proc/2025-0287"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2025/0287(NLE) - Conclusion, au nom de l’Union européenne, du protocole",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-12-10-516256_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-12-10-516258",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Fisheries - 2025/0202(NLE) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0202",
+      "refers_to": [
+        "eli/dl/proc/2025-0202"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2025/0202(NLE) - Conclusion, au nom de l'Union, du protocole de mise en",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-12-10-516258_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2025-12-10-516260",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Rapporteur - Committee on Fisheries - 2025/0349(COD) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0349",
+      "refers_to": [
+        "eli/dl/proc/2025-0349"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2025/0349(COD) - Autorisation accordée à la France d'adhérer à la convention\nin",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2025-12-10-516260_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2026-01-27-528418",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Rapporteur for the opinion - Committee on Women’s Rights and Gender Equality - 2025/0550(COD) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: 2025/0550(COD) - Etablissement d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2026-01-27-528418_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2026-01-27-528420",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Women’s Rights and Gender Equality - 2025/2240(INI) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2240",
+      "refers_to": [
+        "eli/dl/proc/2025-2240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nprocédure parlementaire: 2025/2240(INI) - Recommandation au",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2026-01-27-528420_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2026-02-11-533280",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Member participating in an official delegation - Committee on Women’s Rights and Gender Equality - - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nParticipante à une délégation officielle\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FEMM - Commission des droits des femmes et de\nl'égalité des genres\nMission ou délégation: Mission de la c",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2026-02-11-533280_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2026-06-01-561031",
+      "date": "2026-06-01",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0343(NLE) - 01-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0343",
+      "refers_to": [
+        "eli/dl/proc/2025-0343"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: LIBE - Commission des libertés civiles, de la justice et\ndes affaires intérieures\nprocédure parlementaire: 2025/0343(NLE) - Co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2026-06-01-561031_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256915-2026-06-12-566261",
+      "date": "2026-06-12",
+      "title": "Declaration on awareness of conflicts of interest - Mélissa CAMARA - Shadow rapporteur for report - Committee on Fisheries - 2026/2074(INI) - 12-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/2074",
+      "refers_to": [
+        "eli/dl/proc/2026-2074"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom CAMARA\nPrénom Mélissa\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteure fictive\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: PECH - Commission de la pêche\nprocédure parlementaire: 2026/2074(INI) - Plan pluriannuel pour les pêcheries exploitant des sto",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256915-2026-06-12-566261_fr.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 35,
+    "conflict_declaration_count": 32
+  },
+  "voting": {
+    "rcv_participated": 4491,
+    "rebel_votes": 338,
+    "group_code": "GREEN_EFA",
+    "rebel_rate": 0.0753
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256915",
+    "parltrack": "https://parltrack.eu/meps/256915"
+  }
+}

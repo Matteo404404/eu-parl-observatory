@@ -1,0 +1,103 @@
+{
+  "id": "257007",
+  "name": "Erik KALIŇÁK",
+  "country": "SL",
+  "political_group": "NI",
+  "national_party": "SMER-SD",
+  "status": "published",
+  "initials": "EK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257007",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257007/ERIK_KALINAK/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 3 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €6.000–6.600/yr (WMM)",
+    "Receives €6.000/yr — Chairman of the board of advisors for the Prime Minister of ",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "3 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Chairman of the board of advisors for the Prime Minister of Slovakia",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 6000,
+      "currency": "EUR",
+      "income_band_eur": "6000",
+      "date": null,
+      "plain_label": "Chairman of the board of advisors for the Prime Minister of Slovakia — €6,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257007",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Chairman of the board of advisors for the Prime Minister of Slovakia",
+      "income_eur": 6000,
+      "flow": "receives"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "LIBE",
+    "PETI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 6000,
+    "declared_outside_income_eur_max": 6600,
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q124661466",
+    "citizenship": [
+      "sk"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257007",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257007",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 3,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 4525,
+    "rebel_votes": 1119,
+    "group_code": "NI",
+    "rebel_rate": 0.2473
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257007",
+    "parltrack": "https://parltrack.eu/meps/257007"
+  }
+}

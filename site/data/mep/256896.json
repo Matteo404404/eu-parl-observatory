@@ -1,0 +1,832 @@
+{
+  "id": "256896",
+  "name": "Angéline FURET",
+  "country": "FR",
+  "political_group": "PfE",
+  "national_party": "RN",
+  "status": "published",
+  "initials": "AF",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256896",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256896/ANGELINE_FURET/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 52 financial PDF(s), 49 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "52 financial declaration PDF(s) on EP profile",
+    "49 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "President of SASU Le Furet à Plumes",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President of SASU Le Furet à Plumes — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256896",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "President of SASU Le Furet à Plumes",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "EMPL",
+    "BUDG"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 52,
+    "conflict_declaration_count": 49
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q125759249",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256896",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256896",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 49,
+  "conflict_pdf_count": 49,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256896-2024-07-22-387729",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Committee Chair - Committee on Budgets - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Chair\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as office holder or in ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2024-07-22-387729_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2024-07-22-387952",
+      "date": "2024-07-22",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Parliamentary committee vice-chair - Committee on Budgets - 22-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom FURET\nPrénom Angéline\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nvice-présidente de commission\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: BUDG - Commission des budgets\nConflit d’intérêts\nJe n’ai pas connaissance d’un conflit d’intérêts en rapport avec me",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2024-07-22-387952_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-02-11-438692",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: as shadow rapporteur for Buildings policy\nConflict of interest\nI am not aware of hav",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-02-11-438692_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-04-01-452566",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/0040(COD) - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0040",
+      "refers_to": [
+        "eli/dl/proc/2025-0040"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0040(COD) - Amending Regulations (EU) 2015/1017, (EU)\n2021/523, (EU) 2021/695 a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-04-01-452566_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-04-02-452860",
+      "date": "2025-04-02",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 02-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Joint committee - budgetary scrutiny procedure\nConflict of interest\nI am not aware o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-04-02-452860_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-04-17-457142",
+      "date": "2025-04-17",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/0061(BUD) - 17-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0061",
+      "refers_to": [
+        "eli/dl/proc/2025-0061"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0061(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-04-17-457142_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-04-17-457143",
+      "date": "2025-04-17",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2024/0263(NLE) - 17-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/0263",
+      "refers_to": [
+        "eli/dl/proc/2024-0263"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2024/0263(NLE) - Implementing Protocol (2025-2030) to the\nSustainable Fi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-04-17-457143_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-04-17-457144",
+      "date": "2025-04-17",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2024/2053(INI) - 17-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2053",
+      "refers_to": [
+        "eli/dl/proc/2024-2053"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2024/2053(INI) - Financial activities of the European Investment\nBank – ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-04-17-457144_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-04-22-457427",
+      "date": "2025-04-22",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2024/2116(INI) - 22-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2116",
+      "refers_to": [
+        "eli/dl/proc/2024-2116"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2024/2116(INI) - Facilitating the financing of investments and\nreforms t",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-04-22-457427_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-04-24-458495",
+      "date": "2025-04-24",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0046(NLE) - 24-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0046",
+      "refers_to": [
+        "eli/dl/proc/2025-0046"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0046(NLE) - Protocol (2025–2029) on the implementation of\nthe Fishe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-04-24-458495_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-04-30-459755",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2024/2108(INI) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2108",
+      "refers_to": [
+        "eli/dl/proc/2024-2108"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2024/2108(INI) - Implementation of the EU-UK Trade and\nCooperation Agree",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-04-30-459755_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-05-20-464241",
+      "date": "2025-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0085(COD) - 20-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0085",
+      "refers_to": [
+        "eli/dl/proc/2025-0085"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0085(COD) - Amending Regulation (EU) 2021/1057\nestablishing the Eur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-05-20-464241_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-05-20-464327",
+      "date": "2025-05-20",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Member participating in an official delegation - Committee on Budgets - 20-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG mission to Montenegro - May 2025\nConflict of interest\nI am not aware of havin",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-05-20-464327_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-06-02-468282",
+      "date": "2025-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0103(COD) - 02-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0103",
+      "refers_to": [
+        "eli/dl/proc/2025-0103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0103(COD) - Amending Regulations (EU) 2021/694, (EU)\n2021/695, (EU)",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-06-02-468282_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-06-05-469748",
+      "date": "2025-06-05",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/0138(BUD) - 05-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0138",
+      "refers_to": [
+        "eli/dl/proc/2025-0138"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0138(BUD) - Mobilisation of the European Union Solidarity\nFund to provide assis",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-06-05-469748_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-06-13-472003",
+      "date": "2025-06-13",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/0135(BUD) - 13-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0135",
+      "refers_to": [
+        "eli/dl/proc/2025-0135"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0135(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-06-13-472003_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-06-23-473954",
+      "date": "2025-06-23",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0073(COD) - 23-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0073",
+      "refers_to": [
+        "eli/dl/proc/2025-0073"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0073(COD) - Amending Regulation (EU) 2021/691 as regards\nsupport to",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-06-23-473954_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-09-03-489528",
+      "date": "2025-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/0198(BUD) - 03-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0198",
+      "refers_to": [
+        "eli/dl/proc/2025-0198"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0198(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-09-03-489528_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-09-03-489534",
+      "date": "2025-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0073(COD) - 03-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0073",
+      "refers_to": [
+        "eli/dl/proc/2025-0073"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0073(COD) - Amending Regulation (EU) 2021/691 as regards\nsupport to",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-09-03-489534_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-09-03-489537",
+      "date": "2025-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/0245(BUD) - 03-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0245",
+      "refers_to": [
+        "eli/dl/proc/2025-0245"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0245(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-09-03-489537_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-09-29-495908",
+      "date": "2025-09-29",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Member participating in an official delegation - Delegation to the Euronest Parliamentary Assembly - 29-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEPA - Delegation to the Euronest Parliamentary Assembly\nparliamentary procedure or negotiations: Mission to Yerevan, Armenia, 12th O",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-09-29-495908_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-10-08-498077",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/0318(BUD) - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0318",
+      "refers_to": [
+        "eli/dl/proc/2025-0318"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0318(BUD) - Mobilisation of the European Union Solidarity\nFund to provide assis",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-10-08-498077_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-10-08-498079",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/2142(INI) - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2142",
+      "refers_to": [
+        "eli/dl/proc/2025-2142"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/2142(INI) - European Defence Readiness 2030: assessment of\nneeds\nCo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-10-08-498079_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-10-20-500937",
+      "date": "2025-10-20",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0202(NLE) - 20-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0202",
+      "refers_to": [
+        "eli/dl/proc/2025-0202"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0202(NLE) - Conclusion, on behalf of the Union, of the\nProtocol on ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-10-20-500937_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-10-29-502603",
+      "date": "2025-10-29",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 29-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: General budget of the European Union for the financial year 2026 -\nall sections\nConf",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-10-29-502603_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-11-04-503799",
+      "date": "2025-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/0326(BUD) - 04-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0326",
+      "refers_to": [
+        "eli/dl/proc/2025-0326"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0326(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-11-04-503799_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2025-12-05-514568",
+      "date": "2025-12-05",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/2214(INI) - 05-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2214",
+      "refers_to": [
+        "eli/dl/proc/2025-2214"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/2214(INI) - European Semester for economic policy\ncoordination 2026",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2025-12-05-514568_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-01-28-528716",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2026/0004(BUD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0004",
+      "refers_to": [
+        "eli/dl/proc/2026-0004"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0004(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-01-28-528716_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-03-530994",
+      "date": "2026-02-03",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0207(COD) - 03-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0207",
+      "refers_to": [
+        "eli/dl/proc/2025-0207"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0207(COD) - European Chemicals Agency and amending\nRegulations (EC)",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-03-530994_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-03-530998",
+      "date": "2026-02-03",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0287(NLE) - 03-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0287",
+      "refers_to": [
+        "eli/dl/proc/2025-0287"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0287(NLE) - Conclusion, on behalf of the Union, of the\nProtocol on ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-03-530998_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-11-533291",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0227(COD) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0227(COD) - Establishing Global Europe\nConflict of interest\nI am no",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-11-533291_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-11-533293",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0235(COD) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0235",
+      "refers_to": [
+        "eli/dl/proc/2025-0235"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0235(COD) - Establishing the conditions for the\nimplementation of t",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-11-533293_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-11-533295",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0239(COD) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0239",
+      "refers_to": [
+        "eli/dl/proc/2025-0239"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0239(COD) - Establishing the European Social Fund as part of\nthe Na",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-11-533295_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-11-533296",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0542(COD) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0542",
+      "refers_to": [
+        "eli/dl/proc/2025-0542"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0542(COD) - Establishing the Union support for internal\nsecurity fo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-11-533296_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-11-533298",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0268(NLE) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0268",
+      "refers_to": [
+        "eli/dl/proc/2025-0268"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0268(NLE) - Nuclear decommissioning assistance programme\nof the Ign",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-11-533298_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-11-533300",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0265(CNS) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0265",
+      "refers_to": [
+        "eli/dl/proc/2025-0265"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0265(CNS) - Establishing the Instrument for Nuclear Safety\nCooperat",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-11-533300_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-26-537891",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2025/2213(INI) - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2213",
+      "refers_to": [
+        "eli/dl/proc/2025-2213"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/2213(INI) - Financial activities of the European Investment\nBank Group – annual",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-26-537891_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-26-537894",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2026/0038(BUD) - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0038",
+      "refers_to": [
+        "eli/dl/proc/2026-0038"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0038(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-26-537894_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-02-26-537895",
+      "date": "2026-02-26",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2026/0037(BUD) - 26-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0037",
+      "refers_to": [
+        "eli/dl/proc/2026-0037"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0037(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-02-26-537895_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-03-16-541452",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2026/0066(BUD) - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0066",
+      "refers_to": [
+        "eli/dl/proc/2026-0066"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0066(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-03-16-541452_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-03-16-541496",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0223(COD) - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0223",
+      "refers_to": [
+        "eli/dl/proc/2025-0223"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0223(COD) - Union Civil Protection Mechanism and Union\nsupport for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-03-16-541496_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-03-25-544694",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0550(COD) - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0550(COD) - Establishing the 'AgoraEU' programme for the\nperiod 202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-03-25-544694_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-03-25-544725",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Member participating in an official delegation - Committee on Budgets - - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nMission or delegation: BUDG mission to United Kingdom - March-April 2026\nConflict of interest\nI am not aw",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-03-25-544725_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-03-25-544726",
+      "date": "2026-03-25",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Member participating in an official delegation - Delegation to the Euronest Parliamentary Assembly - - 25-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEPA - Delegation to the Euronest Parliamentary Assembly\nparliamentary procedure or negotiations: ASSEMBLÉE PARLEMENTAIRE EURONEST - ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-03-25-544726_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-04-09-548050",
+      "date": "2026-04-09",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0383(COD) - 09-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0383",
+      "refers_to": [
+        "eli/dl/proc/2025-0383"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0383(COD) - Amending Regulations (EU) No 1095/2010, No\n648/2012, No",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-04-09-548050_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-05-05-555449",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2026/0097(BUD) - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0097",
+      "refers_to": [
+        "eli/dl/proc/2026-0097"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0097(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for Disp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-05-05-555449_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-05-05-555456",
+      "date": "2026-05-05",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for opinion - Committee on Budgets - 2025/0255(COD) - 05-05-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0255",
+      "refers_to": [
+        "eli/dl/proc/2025-0255"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0255(COD) - Establishing the Justice programme for the\nperiod 2028-",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-05-05-555456_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-06-02-563172",
+      "date": "2026-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2026/0120(BUD) - 02-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0120",
+      "refers_to": [
+        "eli/dl/proc/2026-0120"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0120(BUD) - Mobilisation of the European Union Solidarity\nFund to provide assis",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-06-02-563172_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256896-2026-06-02-563174",
+      "date": "2026-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Angéline FURET - Shadow rapporteur for report - Committee on Budgets - 2026/0126(BUD) - 02-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0126",
+      "refers_to": [
+        "eli/dl/proc/2026-0126"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname FURET\nFirst name Angéline\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0126(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund: Applica",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256896-2026-06-02-563174_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 52,
+    "conflict_declaration_count": 49
+  },
+  "voting": {
+    "rcv_participated": 4909,
+    "rebel_votes": 402,
+    "group_code": "PFE",
+    "rebel_rate": 0.0819
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256896",
+    "parltrack": "https://parltrack.eu/meps/256896"
+  }
+}

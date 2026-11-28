@@ -1,0 +1,105 @@
+{
+  "id": "256927",
+  "name": "Carola RACKETE",
+  "country": "",
+  "political_group": "The Left",
+  "national_party": "Independent",
+  "status": "published",
+  "initials": "CR",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256927",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256927/CAROLA_RACKETE/declarations",
+  "summary": "Auto-triangulated profile. WMM: no. 0 paid role(s), 0 meeting(s), 6 financial PDF(s), 2 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "6 financial declaration PDF(s) on EP profile",
+    "2 conflict-of-interest declaration(s) on record (0 with declared conflict)",
+    "Mandate ended 2025-09-15 (EP API)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [],
+  "mandate_active": false,
+  "mandate_ended": "2025-09-15",
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": null,
+    "declared_outside_income_eur_max": null,
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 2
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": null,
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256927",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": false,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 2,
+  "conflict_pdf_count": 2,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256927-2024-09-18-398009",
+      "date": "2024-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Carola RACKETE - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 18-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RACKETE\nFirst name Carola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Soil Monitoring Law Shadow: Carola Rackete fo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256927-2024-09-18-398009_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256927-2024-09-27-401224",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Carola RACKETE - Member participating in an official delegation - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname RACKETE\nFirst name Carola\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: ENVI Mission to the 16th Conference of the Parties to the United Nations\nConvention on Biological Diversity, Cali, Colombia 28 October - 31 October 202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256927-2024-09-27-401224_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 6,
+    "conflict_declaration_count": 2
+  },
+  "voting": {
+    "rcv_participated": 2034,
+    "rebel_votes": 152,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.0747
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256927",
+    "parltrack": "https://parltrack.eu/meps/256927"
+  }
+}

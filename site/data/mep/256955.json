@@ -1,0 +1,159 @@
+{
+  "id": "256955",
+  "name": "Maria ZACHARIA",
+  "country": "GR",
+  "political_group": "NI",
+  "national_party": "Plefsi Eleftherias",
+  "status": "published",
+  "initials": "MZ",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256955",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256955/MARIA_ZACHARIA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 4 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €900–990/yr (WMM)",
+    "Receives €900/yr — Elected trade unionist in the General Council of ΓΣΕΕ",
+    "4 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Elected trade unionist in the General Council of ΓΣΕΕ",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 900,
+      "currency": "EUR",
+      "income_band_eur": "900",
+      "date": null,
+      "plain_label": "Elected trade unionist in the General Council of ΓΣΕΕ — €900/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256955",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Owner of professional tourist yacht",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Owner of professional tourist yacht — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256955",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "General Secretary of the Εργατοϋπαλληλικού Κέντρου Πειραιά",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "General Secretary of the Εργατοϋπαλληλικού Κέντρου Πειραιά — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256955",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "General secretary of the Πανελλήνιου Συνδέσμου Εργαζομένων στη Ναυτιλία και τον ",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "General secretary of the Πανελλήνιου Συνδέσμου Εργαζομένων στη Ναυτιλία και τον … — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256955",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Elected trade unionist in the General Council of ΓΣΕΕ",
+      "income_eur": 900,
+      "flow": "receives"
+    },
+    {
+      "role": "Owner of professional tourist yacht",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "General Secretary of the Εργατοϋπαλληλικού Κέντρου Πειραιά",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "General secretary of the Πανελλήνιου Συνδέσμου Εργαζομένων στη Ναυτιλία και τον …",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "PETI",
+    "D-MK",
+    "HOUS",
+    "D-TR",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 900,
+    "declared_outside_income_eur_max": 990,
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q126595838",
+    "citizenship": [
+      "gr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256955",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256955",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 4,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 4966,
+    "rebel_votes": 2265,
+    "group_code": "NI",
+    "rebel_rate": 0.4561
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256955",
+    "parltrack": "https://parltrack.eu/meps/256955"
+  }
+}

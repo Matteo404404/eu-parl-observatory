@@ -1,0 +1,153 @@
+{
+  "id": "256971",
+  "name": "Lukas SIEPER",
+  "country": "DE",
+  "political_group": "Renew",
+  "national_party": "PdF",
+  "status": "published",
+  "initials": "LS",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256971",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256971/LUKAS_SIEPER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 16 financial PDF(s), 3 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "16 financial declaration PDF(s) on EP profile",
+    "3 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Party spokesperson (Party chairman) Partei des Fortschritts (PdF)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Party spokesperson (Party chairman) Partei des Fortschritts (PdF) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256971",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Party spokesperson (Party chairman) Partei des Fortschritts (PdF)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "JURI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 3
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q126504150",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256971",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256971",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 3,
+  "conflict_pdf_count": 3,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256971-2024-11-05-411979",
+      "date": "2024-11-05",
+      "title": "Declaration on awareness of conflicts of interest - Lukas SIEPER - Shadow rapporteur for report - Committee on International Trade - 05-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SIEPER\nFirst name Lukas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: Mauritius Convention - consent file 2015/0012 (NLE)\nConflict of interest\nI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256971-2024-11-05-411979_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256971-2025-05-26-465171",
+      "date": "2025-05-26",
+      "title": "Declaration on awareness of conflicts of interest - Lukas SIEPER - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 26-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SIEPER\nFirst name Lukas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DLAT - Delegation to the Euro-Latin American\nParliamentary Assembly\nparliamentary procedure or negotiations: XVI Ordinary Plenary Sessi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256971-2025-05-26-465171_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256971-2025-10-08-498146",
+      "date": "2025-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Lukas SIEPER - Member participating in an official delegation - Delegation to the Euronest Parliamentary Assembly - 08-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname SIEPER\nFirst name Lukas\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEPA - Delegation to the Euronest Parliamentary Assembly\nparliamentary procedure or negotiations: 12th Ordinary Session of the Euronest",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256971-2025-10-08-498146_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 3
+  },
+  "voting": {
+    "rcv_participated": 4623,
+    "rebel_votes": 2495,
+    "group_code": "RENEW",
+    "rebel_rate": 0.5397
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256971",
+    "parltrack": "https://parltrack.eu/meps/256971"
+  }
+}

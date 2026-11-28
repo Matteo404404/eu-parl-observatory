@@ -1,0 +1,26 @@
+id: groups-ep
+title: EP political groups — declaration coverage
+intro: |
+  Counts below come from official EP / Where's My MEP data triangulated in this build.
+  They show how many MEPs per group have outside-income or lobby-meeting declarations on record.
+groups:
+  - code: PPE
+    name: European People's Party
+  - code: S&D
+    name: Progressive Alliance of Socialists and Democrats
+  - code: Renew
+    name: Renew Europe
+  - code: Greens/EFA
+    name: Greens / European Free Alliance
+  - code: Verts/ALE
+    name: The Greens / European Free Alliance
+  - code: ECR
+    name: European Conservatives and Reformists
+  - code: PfE
+    name: Patriots for Europe
+  - code: The Left
+    name: The Left
+  - code: NI
+    name: Non-attached
+  - code: ESN
+    name: Europe of Sovereign Nations

@@ -1,0 +1,421 @@
+{
+  "id": "257029",
+  "name": "Jorge MARTÍN FRÍAS",
+  "country": "SP",
+  "political_group": "PfE",
+  "national_party": "VOX",
+  "status": "published",
+  "initials": "JM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257029",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257029/JORGE_MARTIN_FRIAS/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 24 financial PDF(s), 20 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "24 financial declaration PDF(s) on EP profile",
+    "20 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Director Fundación Disenso",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Director Fundación Disenso — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257029",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "European political party",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Extended Board of PATRIOTS.EU - European political party — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257029",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Director Fundación Disenso",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of Extended Board of PATRIOTS.EU - European political party",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "DROI",
+    "ITRE",
+    "AFET",
+    "IMCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 24,
+    "conflict_declaration_count": 20
+  },
+  "europarty_funding": {
+    "party": "Patriots.eu",
+    "abbreviation": "Patriots.eu",
+    "contributions_legal_persons_eur": 117518.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 1981.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q127328445",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257029",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257029",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 20,
+  "conflict_pdf_count": 20,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257029-2024-09-23-399297",
+      "date": "2024-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 23-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: IMCO - Comisión de Mercado Interior y Protección\ndel Consumidor\nel procedimiento parlamentario:",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2024-09-23-399297_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2024-09-23-399299",
+      "date": "2024-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 23-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: IMCO - Comisión de Mercado Interior y Protección\ndel Consumidor\nel procedimiento parlamentario:",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2024-09-23-399299_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2024-10-07-404738",
+      "date": "2024-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 07-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: Early interv",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2024-10-07-404738_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2024-10-07-404739",
+      "date": "2024-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 07-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: Early interv",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2024-10-07-404739_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2024-10-07-404740",
+      "date": "2024-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 07-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: Deposit prot",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2024-10-07-404740_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2024-10-25-409681",
+      "date": "2024-10-25",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 25-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nPonente alternativo\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: Banking Unio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2024-10-25-409681_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-02-17-440843",
+      "date": "2025-02-17",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for opinion - Committee on Foreign Affairs - 2024/2078(INI) - 17-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2078",
+      "refers_to": [
+        "eli/dl/proc/2024-2078"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MARTÍN FRÍAS\nFirst name Jorge\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2024/2078(INI) - The Commission’s 2024 Rule of Law report\nCo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-02-17-440843_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-03-06-445151",
+      "date": "2025-03-06",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/2009(INI) - 06-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2009",
+      "refers_to": [
+        "eli/dl/proc/2025-2009"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname MARTÍN FRÍAS\nFirst name Jorge\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/2009(INI) - Implementation and streamli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-03-06-445151_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-04-10-455432",
+      "date": "2025-04-10",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Rapporteur - Committee on Economic and Monetary Affairs - 2025/2072(INI) - 10-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2072",
+      "refers_to": [
+        "eli/dl/proc/2025-2072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: 2025/2072(INI) - Acceso ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-04-10-455432_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-05-08-461173",
+      "date": "2025-05-08",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0077(COD) - 08-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0077",
+      "refers_to": [
+        "eli/dl/proc/2025-0077"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: 2025/0077(",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-05-08-461173_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-05-08-461289",
+      "date": "2025-05-08",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Rapporteur - Committee on Economic and Monetary Affairs - 2025/2072(INI) - 08-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2072",
+      "refers_to": [
+        "eli/dl/proc/2025-2072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: 2025/2072(INI) - Acceso ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-05-08-461289_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-06-13-471914",
+      "date": "2025-06-13",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0158(CNS) - 13-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0158",
+      "refers_to": [
+        "eli/dl/proc/2023-0158"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: 2023/0158(",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-06-13-471914_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-07-15-481635",
+      "date": "2025-07-15",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2049(INI) - 15-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2049",
+      "refers_to": [
+        "eli/dl/proc/2025-2049"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: AFET - Comisión de Asuntos Exteriores\nel procedimiento parlamentario: 2025/2049(INI) - Lucha ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-07-15-481635_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-09-29-495811",
+      "date": "2025-09-29",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0130(COD) - 29-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0130",
+      "refers_to": [
+        "eli/dl/proc/2025-0130"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: 2025/0130(",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-09-29-495811_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-09-29-495814",
+      "date": "2025-09-29",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0131(COD) - 29-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0131",
+      "refers_to": [
+        "eli/dl/proc/2025-0131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: ECON - Comisión de Asuntos Económicos y\nMonetarios\nel procedimiento parlamentario: 2025/0131(",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-09-29-495814_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-10-02-497083",
+      "date": "2025-10-02",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2073(INI) - 02-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2073",
+      "refers_to": [
+        "eli/dl/proc/2025-2073"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: AFET - Comisión de Asuntos Exteriores\nel procedimiento parlamentario: 2025/2073(INI) - Global",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-10-02-497083_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-11-06-504521",
+      "date": "2025-11-06",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2073(INI) - 06-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2073",
+      "refers_to": [
+        "eli/dl/proc/2025-2073"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: AFET - Comisión de Asuntos Exteriores\nel procedimiento parlamentario: 2025/2073(INI) - Global",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-11-06-504521_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2025-12-17-519112",
+      "date": "2025-12-17",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/0227(COD) - 17-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: AFET - Comisión de Asuntos Exteriores\nel procedimiento parlamentario: 2025/0227(COD) - Establ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2025-12-17-519112_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2026-02-11-533466",
+      "date": "2026-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2050(INI) - 11-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2050",
+      "refers_to": [
+        "eli/dl/proc/2025-2050"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nponente alternativo/a\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: AFET - Comisión de Asuntos Exteriores\nel procedimiento parlamentario: 2025/2050(INI) - Estrat",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2026-02-11-533466_es.pdf"
+    },
+    {
+      "doc_id": "DCI-257029-2026-05-06-555737",
+      "date": "2026-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Jorge MARTÍN FRÍAS - Member participating in an official delegation - Delegation to the Euro-Latin American Parliamentary Assembly - 06-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) MARTÍN FRÍAS\nNombre de pila Jorge\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: DLAT - Delegación en la Asamblea Parlamentaria\nEuro-Latinoamericana\nel proce",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257029-2026-05-06-555737_es.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 24,
+    "conflict_declaration_count": 20
+  },
+  "voting": {
+    "rcv_participated": 3687,
+    "rebel_votes": 703,
+    "group_code": "PFE",
+    "rebel_rate": 0.1907
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257029",
+    "parltrack": "https://parltrack.eu/meps/257029"
+  }
+}

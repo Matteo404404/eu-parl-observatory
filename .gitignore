@@ -1,0 +1,66 @@
+# =============================================================================
+# EU Parl Observatory — .gitignore
+# Goal: keep the git repo lean (code + curated content + built site JSON).
+# Large downloads stay local; regenerate with transparent-scrape + euparl build.
+# =============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# --- Secrets / local env (never commit) ---
+.env
+.env.*
+*.pem
+credentials.json
+secrets.*
+
+# --- Raw institutional downloads (~2 GB locally) ---
+# XML, PDF, XLSX, ZIP from EU registers and EP declarations.
+data/raw/
+
+# --- Parsed JSON from transparent-scrape (~100–150 MB) ---
+# Includes conflict metadata, lobby orgs, WMM, APPF, EC meetings.
+# Regenerate: tscrape run … then python -m euparl.cli build
+data/parsed/
+
+# --- Intermediate triangulation (~50 MB) ---
+# Rebuilt by euparl build from parsed + content/
+data/processed/
+
+# --- Built site payloads ---
+# Default: commit site/data/ after build (~50 MB) so GitHub Pages works
+# without re-running the full scrape. To ignore built JSON, uncomment:
+# site/data/
+# !site/data/.gitkeep
+
+# Legacy / duplicate exports (large; always ignore)
+site/data/organizations_tagged.json
+
+# --- Curated content scratch ---
+content/meps/*-scaffold.yaml
+
+# --- Local notes (not for publication) ---
+docs/internal/
+*.local.md
+PLAN.md
+notes/
+scratch/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~

@@ -1,0 +1,484 @@
+{
+  "id": "197444",
+  "name": "Svenja HAHN",
+  "country": "DE",
+  "political_group": "Renew",
+  "national_party": "FDP",
+  "status": "published",
+  "initials": "SH",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197444",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197444/SVENJA_HAHN/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 27 financial PDF(s), 21 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "27 financial declaration PDF(s) on EP profile",
+    "21 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "co-opted Board Member FDP Hamburg (since May 2022)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "co-opted Board Member FDP Hamburg (since May 2022) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197444",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member State Specialist Committee Europe and International Politics of FDP Lande",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member State Specialist Committee Europe and International Politics of FDP Lande… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197444",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Chairwoman of the Federal Specialist Committee International Politics (since May",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Chairwoman of the Federal Specialist Committee International Politics (since May… — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197444",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "ALDE Partei",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "President (since October 2024) - ALDE Partei — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197444",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "FDP",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Deputy Federal Chairwoman (since April 2025) - FDP — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197444",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "co-opted Board Member FDP Hamburg (since May 2022)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member State Specialist Committee Europe and International Politics of FDP Lande…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Chairwoman of the Federal Specialist Committee International Politics (since May…",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "President (since October 2024) - ALDE Partei",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Deputy Federal Chairwoman (since April 2025) - FDP",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "INTA",
+    "IMCO"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 27,
+    "conflict_declaration_count": 21
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q63348799",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197444",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197444",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 21,
+  "conflict_pdf_count": 21,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197444-2024-09-18-398203",
+      "date": "2024-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Rapporteur for the opinion - Committee on the Internal Market and Consumer Protection - 2024/0017(COD) - 18-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2024/0017",
+      "refers_to": [
+        "eli/dl/proc/2024-0017"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Proposal for a Regulation of the European Parl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2024-09-18-398203_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2024-09-18-398204",
+      "date": "2024-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 18-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: Proposal for a Directive of the Europea",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2024-09-18-398204_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-02-06-437392",
+      "date": "2025-02-06",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for opinion - Committee on International Trade - 06-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA opinion to the IMCO own-initiative report on public\nprocur",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-02-06-437392_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-02-18-441235",
+      "date": "2025-02-18",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Rapporteur - Committee on International Trade - 2025/0009(NLE) - 18-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0009",
+      "refers_to": [
+        "eli/dl/proc/2025-0009"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0009(NLE) - Digital Trade Agreement between the European\nUnion and the Republ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-02-18-441235_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-03-13-447262",
+      "date": "2025-03-13",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for opinion - Committee on International Trade - 2024/2103(INI) - 13-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2103",
+      "refers_to": [
+        "eli/dl/proc/2024-2103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2024/2103(INI) - Public procurement\nConflict of interest\nI am n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-03-13-447262_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-04-03-453169",
+      "date": "2025-04-03",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for opinion - Committee on International Trade - 2025/2037(INI) - 03-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2037",
+      "refers_to": [
+        "eli/dl/proc/2025-2037"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/2037(INI) - Product safety and regulatory compliance in e-",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-04-03-453169_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-04-16-457038",
+      "date": "2025-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for opinion - Committee on International Trade - 2025/0045(COD) - 16-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 2013/34/\nEU, (",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-04-16-457038_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-04-28-459305",
+      "date": "2025-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2024/0301(COD) - 28-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0301",
+      "refers_to": [
+        "eli/dl/proc/2024-0301"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2024/0301(COD) - Public interface connected to the ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-04-28-459305_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-04-28-459306",
+      "date": "2025-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/2059(INI) - 28-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2059",
+      "refers_to": [
+        "eli/dl/proc/2025-2059"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/2059(INI) - Strengthening social c",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-04-28-459306_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-10-14-499159",
+      "date": "2025-10-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/2133(INI) - 14-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2133",
+      "refers_to": [
+        "eli/dl/proc/2025-2133"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/2133(INI) - Addressing subcontract",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-10-14-499159_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507467",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 2025/0322(COD) - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0322",
+      "refers_to": [
+        "eli/dl/proc/2025-0322"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0322(COD) - Implementing the bilateral safeguard clause\nof the EU-Merc",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507467_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507471",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 2025/0192(NLE) - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0192",
+      "refers_to": [
+        "eli/dl/proc/2025-0192"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0192(NLE) - Conclusion, on behalf of the European Union, of\nthe Partne",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507471_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507473",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Rapporteur - Committee on International Trade - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA Standing rapporteur/shadow rapporteurs - Singapore\nConflict of interest\nI am ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507473_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507475",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA Standing rapporteur/shadow rapporteurs - Philippines\nConflict of inter",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507475_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507476",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA Standing rapporteur/shadow rapporteurs - Mercosur\nConflict of interest",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507476_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507479",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA Standing rapporteur/shadow rapporteurs - India\nConflict of interest\nI ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507479_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507480",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA Standing rapporteur/shadow rapporteurs - Canada\nConflict of interest\nI",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507480_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507482",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA Standing rapporteur/shadow rapporteurs - E-commerce and\ndigital trade\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507482_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507484",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: INTA Standing rapporteur/shadow rapporteurs - Forced Labour and\nCSDDD\nConfl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507484_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2025-11-14-507501",
+      "date": "2025-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on International Trade - 2025/0184(NLE) - 14-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0184",
+      "refers_to": [
+        "eli/dl/proc/2025-0184"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nparliamentary procedure or negotiations: 2025/0184(NLE) - Conclusion, on behalf of the European Union,\nof the Interi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2025-11-14-507501_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197444-2026-01-28-528768",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Svenja HAHN - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0359(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0359",
+      "refers_to": [
+        "eli/dl/proc/2025-0359"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname HAHN\nFirst name Svenja\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: IMCO - Committee on the Internal Market and Consumer\nProtection\nparliamentary procedure or negotiations: 2025/0359(COD) - Amending Regulations (EU) 2024/168",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197444-2026-01-28-528768_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 27,
+    "conflict_declaration_count": 21
+  },
+  "voting": {
+    "rcv_participated": 23606,
+    "rebel_votes": 2652,
+    "group_code": "RENEW",
+    "rebel_rate": 0.1123
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197444",
+    "parltrack": "https://parltrack.eu/meps/197444"
+  }
+}

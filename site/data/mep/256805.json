@@ -1,0 +1,613 @@
+{
+  "id": "256805",
+  "name": "Li ANDERSSON",
+  "country": "FI",
+  "political_group": "The Left",
+  "national_party": "VAS",
+  "status": "published",
+  "initials": "LA",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256805",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256805/LI_ANDERSSON/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 3 paid role(s), 0 meeting(s), 34 financial PDF(s), 30 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €2.940–3.234/yr (WMM)",
+    "Receives €1.500/yr — Member of the City Council of Turun Kaupunki",
+    "34 financial declaration PDF(s) on EP profile",
+    "30 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of the City Council of Turun Kaupunki",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1500,
+      "currency": "EUR",
+      "income_band_eur": "1500",
+      "date": null,
+      "plain_label": "Member of the City Council of Turun Kaupunki — €1,500/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256805",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "VARHA",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 1300,
+      "currency": "EUR",
+      "income_band_eur": "1300",
+      "date": null,
+      "plain_label": "Regional Council for Social and HealthCare - VARHA — €1,300/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256805",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the Regional Council of Southwest Finland",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 140,
+      "currency": "EUR",
+      "income_band_eur": "140",
+      "date": null,
+      "plain_label": "Member of the Regional Council of Southwest Finland — €140/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256805",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "KÄÄNNE RY, Board Member",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "KÄÄNNE RY, Board Member — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256805",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "For the People, Co-Chair",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "For the People, Co-Chair — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256805",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of the City Council of Turun Kaupunki",
+      "income_eur": 1500,
+      "flow": "receives"
+    },
+    {
+      "role": "Regional Council for Social and HealthCare - VARHA",
+      "income_eur": 1300,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of the Regional Council of Southwest Finland",
+      "income_eur": 140,
+      "flow": "receives"
+    },
+    {
+      "role": "KÄÄNNE RY, Board Member",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "For the People, Co-Chair",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "EUDS",
+    "ENVI",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 2940,
+    "declared_outside_income_eur_max": 3234,
+    "financial_pdf_count": 34,
+    "conflict_declaration_count": 30
+  },
+  "europarty_funding": {
+    "party": "Party of the European Left",
+    "abbreviation": "EL",
+    "contributions_legal_persons_eur": 201762.56,
+    "contributions_natural_persons_eur": 286.0,
+    "donations_legal_persons_eur": 5068.51,
+    "donations_natural_persons_eur": 161.71
+  },
+  "opensanctions": {
+    "id": "Q4935864",
+    "citizenship": [
+      "fi"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256805",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256805",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 30,
+  "conflict_pdf_count": 30,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256805-2024-07-19-386828",
+      "date": "2024-07-19",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Committee Chair - Committee on Employment and Social Affairs - 19-07-2024",
+      "awareness_of_conflict": false,
+      "role": "chair committee",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nCommittee Chair\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2024-07-19-386828_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2024-09-04-395226",
+      "date": "2024-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Rapporteur - Committee on Employment and Social Affairs - 04-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: Guidelines for the employment policies of the Member States\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2024-09-04-395226_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2024-10-16-407318",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: EMPL Mission to Poland 27.-29. October 2024\nConflict of interest\nI am not aware of having a conflict of interest in relation to my responsibilities as of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2024-10-16-407318_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2024-10-16-407321",
+      "date": "2024-10-16",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2023/0266(COD) - 16-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0266",
+      "refers_to": [
+        "eli/dl/proc/2023-0266"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Public Health and\nFood Safety\nparliamentary procedure or negotiations: Accounting of greenhouse gas emissions (2023/02",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2024-10-16-407321_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-01-27-433402",
+      "date": "2025-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in interinstitutional negotiations - Committee on Employment and Social Affairs - 2023/0008(COD) - 27-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2023/0008",
+      "refers_to": [
+        "eli/dl/proc/2023-0008"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: Statistics on population and housin",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-01-27-433402_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-01-27-433411",
+      "date": "2025-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in interinstitutional negotiations - Committee on Employment and Social Affairs - 2024/0006(COD) - 27-01-2025",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2024/0006",
+      "refers_to": [
+        "eli/dl/proc/2024-0006"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: Amending Directive 2009/38/EC as re",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-01-27-433411_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-04-07-454250",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: EMPL delegation to Porto Social Forum on 15-16 May 2025\nConfli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-04-07-454250_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-04-07-454253",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: EMPL mission to Copenhagen, Denmark\nConflict of interest\nI am ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-04-07-454253_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-04-07-454254",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: Employment Committee Delegation to the UNCRPD COSP (Joint EMPL",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-04-07-454254_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-04-16-457024",
+      "date": "2025-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Rapporteur - Committee on Employment and Social Affairs - 2025/2654(RSP) - 16-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/2654",
+      "refers_to": [
+        "eli/dl/proc/2025-2654"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/2654(RSP) - Second World Summit for Social Development\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-04-16-457024_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-04-16-457026",
+      "date": "2025-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Rapporteur for the opinion - Committee on Employment and Social Affairs - 2025/0045(COD) - 16-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006/43/EC, 2013/34/\nE",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-04-16-457026_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-04-16-457029",
+      "date": "2025-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0045(COD) - 16-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0045",
+      "refers_to": [
+        "eli/dl/proc/2025-0045"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0045(COD) - Amending Directives 2006",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-04-16-457029_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-04-16-457030",
+      "date": "2025-04-16",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/2584(RSP) - 16-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2584",
+      "refers_to": [
+        "eli/dl/proc/2025-2584"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/2584(RSP) - Objection pursuant to Rule 115(2) an",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-04-16-457030_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-07-02-477780",
+      "date": "2025-07-02",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2023/0266(COD) - 02-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0266",
+      "refers_to": [
+        "eli/dl/proc/2023-0266"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2023/0266(COD) - Accounting of greenhouse gas emissio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-07-02-477780_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-07-02-477781",
+      "date": "2025-07-02",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0090(COD) - 02-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0090",
+      "refers_to": [
+        "eli/dl/proc/2025-0090"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0090(COD) - Conservation and sustainable use of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-07-02-477781_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-09-08-490437",
+      "date": "2025-09-08",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Rapporteur - Committee on Employment and Social Affairs - 2025/0154(NLE) - 08-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0154",
+      "refers_to": [
+        "eli/dl/proc/2025-0154"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0154(NLE) - Guidelines for the employment policies of the\nMember S",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-09-08-490437_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-10-27-501989",
+      "date": "2025-10-27",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - 27-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: EMPL mission to Cyprus\nConflict of interest\nI am not aware of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-10-27-501989_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-10-27-501991",
+      "date": "2025-10-27",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - 27-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: Second World Summit for Social Development, 4 - 6 November 202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-10-27-501991_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-12-12-516860",
+      "date": "2025-12-12",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0380(COD) - 12-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0380",
+      "refers_to": [
+        "eli/dl/proc/2025-0380"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0380(COD) - Amending Decision (EU) 2015/1814 as ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-12-12-516860_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-12-12-516861",
+      "date": "2025-12-12",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Rapporteur for the opinion - Committee on Employment and Social Affairs - 2025/0545(COD) - 12-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure tracking",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-12-12-516861_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2025-12-12-516862",
+      "date": "2025-12-12",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Rapporteur for the opinion - Committee on Employment and Social Affairs - 2025/0240(COD) - 12-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0240",
+      "refers_to": [
+        "eli/dl/proc/2025-0240"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0240(COD) - Establishing the European Fund for economi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2025-12-12-516862_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-01-28-528808",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: EMPL Informal EPSCO 12-13 February 2026 in Nicosia, Cyprus\nCon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-01-28-528808_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-01-28-528809",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: EMPL Mission to Eurofound\nConflict of interest\nI am not aware ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-01-28-528809_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-01-28-528816",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for opinion - Committee on the Environment, Climate and Food Safety - 2025/0555(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0555",
+      "refers_to": [
+        "eli/dl/proc/2025-0555"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0555(COD) - Establishing the Europea",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-01-28-528816_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-02-03-530993",
+      "date": "2026-02-03",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for report - Committee on Employment and Social Affairs - - 03-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: Psychosocial risk, stress and mental health at work\nConflict of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-02-03-530993_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-03-03-538882",
+      "date": "2026-03-03",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0380(COD) - 03-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0380",
+      "refers_to": [
+        "eli/dl/proc/2025-0380"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0380(COD) - Amending Decision (EU) 2015/1814 as ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-03-03-538882_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-03-18-542703",
+      "date": "2026-03-18",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Shadow rapporteur for report - Committee on the Environment, Climate and Food Safety - 2025/0421(COD) - 18-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0421",
+      "refers_to": [
+        "eli/dl/proc/2025-0421"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0421(COD) - Clean corporate vehicles\nConflict of",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-03-18-542703_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-03-18-542705",
+      "date": "2026-03-18",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - - 18-03-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: EMPL mission to Italy\nConflict of interest\nI am not aware of h",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-03-18-542705_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-03-19-542970",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Rapporteur for the opinion - Committee on the Environment, Climate and Food Safety - 2025/0385(COD) - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0385",
+      "refers_to": [
+        "eli/dl/proc/2025-0385"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: ENVI - Committee on the Environment, Climate and Food\nSafety\nparliamentary procedure or negotiations: 2025/0385(COD) - Amending Regulation (EU) 2024/1",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-03-19-542970_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256805-2026-05-12-557152",
+      "date": "2026-05-12",
+      "title": "Declaration on awareness of conflicts of interest - Li ANDERSSON - Member participating in an official delegation - Committee on Employment and Social Affairs - 12-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ANDERSSON\nFirst name Li\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nMission or delegation: Joint EMPL, LIBE and PETI Delegation to the 19th session of th",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256805-2026-05-12-557152_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 34,
+    "conflict_declaration_count": 30
+  },
+  "voting": {
+    "rcv_participated": 4600,
+    "rebel_votes": 540,
+    "group_code": "GUE_NGL",
+    "rebel_rate": 0.1174
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256805",
+    "parltrack": "https://parltrack.eu/meps/256805"
+  }
+}

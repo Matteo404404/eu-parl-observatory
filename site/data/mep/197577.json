@@ -1,0 +1,691 @@
+{
+  "id": "197577",
+  "name": "Gilles BOYER",
+  "country": "FR",
+  "political_group": "Renew",
+  "national_party": "Hor",
+  "status": "published",
+  "initials": "GB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197577",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197577/GILLES_BOYER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 41 financial PDF(s), 37 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €40.000–44.000/yr (WMM)",
+    "Receives €40.000/yr — Editions Lattès",
+    "41 financial declaration PDF(s) on EP profile",
+    "37 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Editions Lattès",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 40000,
+      "currency": "EUR",
+      "income_band_eur": "40000",
+      "date": null,
+      "plain_label": "Copyright - Editions Lattès — €40,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197577",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Treasurer of the association Nouveaux européens",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Treasurer of the association Nouveaux européens — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197577",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "General delegate of Horizons",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "General delegate of Horizons — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197577",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Copyright - Editions Lattès",
+      "income_eur": 40000,
+      "flow": "receives"
+    },
+    {
+      "role": "Treasurer of the association Nouveaux européens",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "General delegate of Horizons",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFCO",
+    "ECON",
+    "CONT",
+    "FISC"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 40000,
+    "declared_outside_income_eur_max": 44000,
+    "financial_pdf_count": 41,
+    "conflict_declaration_count": 37
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q21634444",
+    "citizenship": [
+      "fr"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197577",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197577",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 37,
+  "conflict_pdf_count": 37,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197577-2024-10-08-404861",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: Benchmark Regulation Review 2023/0379 (COD) REGU",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-08-404861_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-08-404891",
+      "date": "2024-10-08",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 08-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: Single Currency Package: - Regulation establishi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-08-404891_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-09-405215",
+      "date": "2024-10-09",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Subcommittee on Tax Matters - 09-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: FISC - Sous-commission des affaires fiscales\nprocédure parlementaire: Faster and Safer Tax Relief of Excess Withholding Taxes (FAS",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-09-405215_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-17-407614",
+      "date": "2024-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 17-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: Labour Market Statistics for Businesses\nConflit ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-17-407614_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-17-407772",
+      "date": "2024-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0112(COD) - 17-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0112",
+      "refers_to": [
+        "eli/dl/proc/2023-0112"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: BRRD 3 - Amending Directive 2014/59/EU as regard",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-17-407772_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-17-407773",
+      "date": "2024-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0111(COD) - 17-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0111",
+      "refers_to": [
+        "eli/dl/proc/2023-0111"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: 2. SRMR 3 - Amending Regulation (EU) No 806/2014",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-17-407773_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-17-407774",
+      "date": "2024-10-17",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2023/0115(COD) - 17-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0115",
+      "refers_to": [
+        "eli/dl/proc/2023-0115"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: 3. DGSD 2 - Amending Directive 2014/49/EU as reg",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-17-407774_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-21-408860",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2024/2030(DEC) - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2030",
+      "refers_to": [
+        "eli/dl/proc/2024-2030"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/2030(DEC) 2023 Discharge – Decentralised Agencies\nConflit d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-21-408860_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-21-408863",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2024/2029(DEC) - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2029",
+      "refers_to": [
+        "eli/dl/proc/2024-2029"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/2029(DEC) 2023 discharge: General budget of the EU - Europe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-21-408863_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-10-21-408866",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Rapporteur - Committee on Budgetary Control - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: INI report on Protection of the European Union's financial interests – ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-10-21-408866_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-11-04-411068",
+      "date": "2024-11-04",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2024/2022(DEC) - 04-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2022",
+      "refers_to": [
+        "eli/dl/proc/2024-2022"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/2022(DEC) 2023 discharge: General budget of the EU - Court ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-11-04-411068_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-11-13-414625",
+      "date": "2024-11-13",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2024/0804(NLE) - 13-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0804",
+      "refers_to": [
+        "eli/dl/proc/2024-0804"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/0804(NLE) Partial renewal of Members of the Court of Audito",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-11-13-414625_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-12-03-420490",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Constitutional Affairs - 2024/2021(DEC) - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2021",
+      "refers_to": [
+        "eli/dl/proc/2024-2021"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: 2023 discharge: General budget of the EU - European Cou",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-12-03-420490_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2024-12-03-420493",
+      "date": "2024-12-03",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Constitutional Affairs - 2024/2020(DEC) - 03-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2020",
+      "refers_to": [
+        "eli/dl/proc/2024-2020"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: 2023 discharge: General budget of the EU - European Par",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2024-12-03-420493_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-02-03-435616",
+      "date": "2025-02-03",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for opinion - Committee on Constitutional Affairs - 2024/2110(BUI) - 03-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2110",
+      "refers_to": [
+        "eli/dl/proc/2024-2110"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: AFCO - Commission des affaires constitutionnelles\nprocédure parlementaire: AFCO opinion on Guidelines for the 2026 Budge",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-02-03-435616_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-02-06-434140",
+      "date": "2025-02-06",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 06-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nrapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: INI report \"A coherent tax framework for the EU'",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-02-06-434140_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-02-11-438583",
+      "date": "2025-02-11",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 11-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: Directive on \"Business in Europe: Framework for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-02-11-438583_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-02-24-443248",
+      "date": "2025-02-24",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Rapporteur - Committee on Budgetary Control - 24-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: Rapporteur permanent - Architecture antifraude: le Parquet européen\nCon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-02-24-443248_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-04-01-452568",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for opinion - Committee on Budgetary Control - 2024/2106(INI) - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2106",
+      "refers_to": [
+        "eli/dl/proc/2024-2106"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/2106(INI) - Possibilités de simplification des fo",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-04-01-452568_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-04-08-454749",
+      "date": "2025-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2025/0802(NLE) - 08-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0802",
+      "refers_to": [
+        "eli/dl/proc/2025-0802"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0802(NLE) - Renouvellement partiel des membres de la Cour d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-04-08-454749_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-05-06-460767",
+      "date": "2025-05-06",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0077(COD) - 06-05-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0077",
+      "refers_to": [
+        "eli/dl/proc/2025-0077"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: 2025/0077(COD) - Modification du règlement (UE) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-05-06-460767_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-06-12-471717",
+      "date": "2025-06-12",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2025/0804(NLE) - 12-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0804",
+      "refers_to": [
+        "eli/dl/proc/2025-0804"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0804(NLE) - Renouvellement partiel des membres de la Cour d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-06-12-471717_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-06-12-471718",
+      "date": "2025-06-12",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2025/0805(NLE) - 12-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0805",
+      "refers_to": [
+        "eli/dl/proc/2025-0805"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0805(NLE) - Renouvellement partiel des membres de la Cour d",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-06-12-471718_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-09-03-489614",
+      "date": "2025-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2024/2030(DEC) - 03-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2030",
+      "refers_to": [
+        "eli/dl/proc/2024-2030"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2024/2030(DEC) - Décharge 2023: Budget général de l'UE - Agences",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-09-03-489614_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-09-03-489616",
+      "date": "2025-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2156(DEC) - 03-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2156(DEC) - Décharge 2024: Budget général de l'UE - Agences",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-09-03-489616_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-09-23-494276",
+      "date": "2025-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0825(COD) - 23-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0825",
+      "refers_to": [
+        "eli/dl/proc/2025-0825"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: 2025/0825(COD) - Modification du règlement (UE) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-09-23-494276_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-09-23-494277",
+      "date": "2025-09-23",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/0826(COD) - 23-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0826",
+      "refers_to": [
+        "eli/dl/proc/2025-0826"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: 2025/0826(COD) - Modification du règlement (UE) ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-09-23-494277_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-09-26-495328",
+      "date": "2025-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Rapporteur - Committee on Budgetary Control - 2025/0807(NLE) - 26-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0807",
+      "refers_to": [
+        "eli/dl/proc/2025-0807"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0807(NLE) - Renouvellement partiel des membres de la Cour des comp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-09-26-495328_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-09-26-495330",
+      "date": "2025-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2148(DEC) - 26-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2148",
+      "refers_to": [
+        "eli/dl/proc/2025-2148"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2148(DEC) - Décharge 2024: Budget général de l'UE - Cour de",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-09-26-495330_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-09-26-495331",
+      "date": "2025-09-26",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2155(DEC) - 26-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2155",
+      "refers_to": [
+        "eli/dl/proc/2025-2155"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2155(DEC) - Décharge 2024: Budget général de l'UE - Parquet",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-09-26-495331_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-11-03-503259",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/2136(INI) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2136",
+      "refers_to": [
+        "eli/dl/proc/2025-2136"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: 2025/2136(INI) - Union bancaire - rapport annuel",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-11-03-503259_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2025-11-03-503360",
+      "date": "2025-11-03",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Economic and Monetary Affairs - 2025/2208(INI) - 03-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2208",
+      "refers_to": [
+        "eli/dl/proc/2025-2208"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: 2025/2208(INI) - Actifs numériques – Défis pour ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2025-11-03-503360_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2026-01-20-522012",
+      "date": "2026-01-20",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for opinion - Committee on Budgetary Control - 2025/0571(APP) - 20-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0571",
+      "refers_to": [
+        "eli/dl/proc/2025-0571"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0571(APP) - Fixation du cadre financier pluriannu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2026-01-20-522012_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2026-01-20-527019",
+      "date": "2026-01-20",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for opinion - Committee on Budgetary Control - - 20-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0571R(APP) - Rapport intérimaire sur la propositi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2026-01-20-527019_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2026-01-20-527022",
+      "date": "2026-01-20",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Rapporteur for the opinion - Committee on Budgetary Control - 2025/0348(CNS) - 20-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0348",
+      "refers_to": [
+        "eli/dl/proc/2025-0348"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/0348(CNS) - Modification du règlement (UE) nº 904/2010 e",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2026-01-20-527022_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2026-01-20-527028",
+      "date": "2026-01-20",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Shadow rapporteur for report - Committee on Budgetary Control - 2025/2238(INI) - 20-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2238",
+      "refers_to": [
+        "eli/dl/proc/2025-2238"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur fictif\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: CONT - Commission du contrôle budgétaire\nprocédure parlementaire: 2025/2238(INI) - Protection des intérêts financiers de l’Union –",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2026-01-20-527028_fr.pdf"
+    },
+    {
+      "doc_id": "DCI-197577-2026-01-21-527251",
+      "date": "2026-01-21",
+      "title": "Declaration on awareness of conflicts of interest - Gilles BOYER - Rapporteur for the opinion - Committee on Economic and Monetary Affairs - 2025/0590(COD) - 21-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0590",
+      "refers_to": [
+        "eli/dl/proc/2025-0590"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DÉCLARATIONS DE CONNAISSANCE DE CONFLITS D’INTÉRÊTS\nCONFORMÉMENT À L’ARTICLE 3 DE L’ANNEXE I DU RÈGLEMENT INTÉRIEUR DU PARLEMENT EUROPÉEN\nNom BOYER\nPrénom Gilles\nPar la présente, je confirme mon engagement de respecter l’article 3 du code de conduite des députés au Parlement européen\nen matière d’intégrité et de transparence.\nJe fais la présente déclaration en qualité de:\nRapporteur pour avis\ny compris, le cas échéant,\ncommission ou délégation parlementaire concernée: ECON - Commission des affaires économiques et\nmonétaires\nprocédure parlementaire: 2025/0590(COD) - Établissement du programme «",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197577-2026-01-21-527251_fr.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 41,
+    "conflict_declaration_count": 37
+  },
+  "voting": {
+    "rcv_participated": 23991,
+    "rebel_votes": 1206,
+    "group_code": "RENEW",
+    "rebel_rate": 0.0503
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197577",
+    "parltrack": "https://parltrack.eu/meps/197577"
+  }
+}

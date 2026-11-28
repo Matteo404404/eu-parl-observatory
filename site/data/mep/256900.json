@@ -1,0 +1,82 @@
+{
+  "id": "256900",
+  "name": "Fernand KARTHEISER",
+  "country": "LU",
+  "political_group": "NI",
+  "national_party": "ADR",
+  "status": "published",
+  "initials": "FK",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256900",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256900/FERNAND_KARTHEISER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 7 financial PDF(s), 0 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "7 financial declaration PDF(s) on EP profile"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "FEMM",
+    "ENVI",
+    "ECON"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 7,
+    "conflict_declaration_count": 0
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q639734",
+    "citizenship": [
+      "lu"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256900",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256900",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": false,
+    "conflicts_pdf": false,
+    "financial_pdf": true
+  },
+  "conflict_count": 0,
+  "conflict_pdf_count": 0,
+  "conflicts": [],
+  "declarations_meta": {
+    "financial_pdf_count": 7,
+    "conflict_declaration_count": 0
+  },
+  "voting": {
+    "rcv_participated": 4727,
+    "rebel_votes": 1670,
+    "group_code": "NI",
+    "rebel_rate": 0.3533
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256900",
+    "parltrack": "https://parltrack.eu/meps/256900"
+  }
+}

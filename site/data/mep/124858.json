@@ -1,0 +1,198 @@
+{
+  "id": "124858",
+  "name": "Fabio DE MASI",
+  "country": "DE",
+  "political_group": "NI",
+  "national_party": "BSW",
+  "status": "published",
+  "initials": "FD",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/124858",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/124858/FABIO_DE_MASI/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 1 paid role(s), 0 meeting(s), 19 financial PDF(s), 3 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €52.229–57.452/yr (WMM)",
+    "Receives €25.000/yr — Sperl GmbH",
+    "19 financial declaration PDF(s) on EP profile",
+    "3 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Sperl GmbH",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 25000,
+      "currency": "EUR",
+      "income_band_eur": "25000",
+      "date": null,
+      "plain_label": "Film production consulting (expected in second half of 2024) - Sperl GmbH — €25,000/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124858",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Expert Digital Euro Association",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Expert Digital Euro Association — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124858",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Advisory board Berliner Steuergespräche e.V.",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Advisory board Berliner Steuergespräche e.V. — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124858",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of the party board of BSW",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of the party board of BSW — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/124858",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Film production consulting (expected in second half of 2024) - Sperl GmbH",
+      "income_eur": 25000,
+      "flow": "receives"
+    },
+    {
+      "role": "Expert Digital Euro Association",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Advisory board Berliner Steuergespräche e.V.",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    },
+    {
+      "role": "Member of the party board of BSW",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "INTA",
+    "FISC",
+    "ECON"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 52229,
+    "declared_outside_income_eur_max": 57452,
+    "financial_pdf_count": 19,
+    "conflict_declaration_count": 3
+  },
+  "europarty_funding": null,
+  "opensanctions": {
+    "id": "Q16999689",
+    "citizenship": [
+      "de"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/124858",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/124858",
+      "publisher": "Where's My MEP"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 3,
+  "conflict_pdf_count": 3,
+  "conflicts": [
+    {
+      "doc_id": "DCI-124858-2025-03-27-451360",
+      "date": "2025-03-27",
+      "title": "Declaration on awareness of conflicts of interest - Fabio DE MASI - Member participating in an official delegation - Subcommittee on Tax Matters - 27-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DE MASI\nFirst name Fabio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: FISC - Subcommittee on Tax Matters\nMission or delegation: FISC Mission to Abu Dhabi and Dubai 26-28 May 2025\nConflict of interest\nI am",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124858-2025-03-27-451360_en.pdf"
+    },
+    {
+      "doc_id": "DCI-124858-2026-05-11-555657",
+      "date": "2026-05-11",
+      "title": "Declaration on awareness of conflicts of interest - Fabio DE MASI - Member participating in an official delegation - Committee on International Trade - 11-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DE MASI\nFirst name Fabio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: INTA - Committee on International Trade\nMission or delegation: Mission to Pretoria, Johannesburg and Cape Town, South Africa, 25-27 Ma",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124858-2026-05-11-555657_en.pdf"
+    },
+    {
+      "doc_id": "DCI-124858-2026-05-18-558127",
+      "date": "2026-05-18",
+      "title": "Declaration on awareness of conflicts of interest - Fabio DE MASI - Member participating in an official delegation - Committee on Economic and Monetary Affairs - 18-05-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DE MASI\nFirst name Fabio\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: ECON - Committee on Economic and Monetary Affairs\nMission or delegation: Ad hoc mission to IMF Annual Meetings in Bangkok (Thailand)\nC",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-124858-2026-05-18-558127_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 19,
+    "conflict_declaration_count": 3
+  },
+  "voting": {
+    "rcv_participated": 4987,
+    "rebel_votes": 1289,
+    "group_code": "NI",
+    "rebel_rate": 0.2585
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/124858",
+    "parltrack": "https://parltrack.eu/meps/124858"
+  }
+}

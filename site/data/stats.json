@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-11-28T12:14:27.088702+00:00",
+  "lobby_organizations": 18144,
+  "lobby_tagged": 11525,
+  "mep_count": 747,
+  "curated_meps": 740,
+  "mep_profiles_total": 747,
+  "mep_profiles_wmm": 718,
+  "mep_profiles_scaffold": 1,
+  "curated_orgs": 0,
+  "tag_counts": {
+    "defense": 3645,
+    "agriculture": 5322,
+    "finance": 3313,
+    "fossil_fuels": 802,
+    "big_tech": 1825,
+    "pharma": 1115,
+    "tobacco": 193,
+    "russia_energy": 441,
+    "israel_palestine": 123,
+    "gambling": 35
+  },
+  "accredited_total": 8864,
+  "tag_labels": {
+    "israel_palestine": "Israel / Palestine",
+    "russia_energy": "Russia / energy",
+    "tobacco": "Tobacco",
+    "defense": "Defence",
+    "big_tech": "Big tech",
+    "finance": "Finance",
+    "agriculture": "Agriculture",
+    "fossil_fuels": "Fossil fuels",
+    "pharma": "Pharma",
+    "gambling": "Gambling"
+  },
+  "group_colors": {
+    "PPE": "#3b82f6",
+    "S&D": "#f43f5e",
+    "Renew": "#eab308",
+    "Greens/EFA": "#22c55e",
+    "Verts/ALE": "#a855f7",
+    "ECR": "#06b6d4",
+    "PfE": "#6366f1",
+    "The Left": "#ef4444",
+    "NI": "#94a3b8",
+    "ESN": "#64748b"
+  },
+  "vote_count": 24313,
+  "voting_mep_count": 1269,
+  "conflict_declarations": 10803,
+  "conflict_aware": 33
+}

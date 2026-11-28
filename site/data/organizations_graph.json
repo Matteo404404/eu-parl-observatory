@@ -1,0 +1,1347 @@
+{
+  "generated_at": "2026-11-28T12:13:57.138775+00:00",
+  "organizations": [
+    {
+      "register_id": "366117914426-10",
+      "name": "Amazon Europe Core SARL",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "588327811384-96",
+      "name": "Apple Inc.",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "0801162959-21",
+      "name": "Microsoft Corporation",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "288119192442-46",
+      "name": "EUROFI",
+      "acronym": "EUROFI",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "3978240953-79",
+      "name": "BUSINESSEUROPE",
+      "acronym": "",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "33213703459-54",
+      "name": "Insurance Europe",
+      "acronym": "Insurance Europe",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "38526121292-88",
+      "name": "European Federation of Pharmaceutical Industries and Associations",
+      "acronym": "EFPIA",
+      "tags": [
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "65110063986-76",
+      "name": "Association for Financial Markets in Europe",
+      "acronym": "AFME",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "3523776801-85",
+      "name": "Bayer AG",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "finance",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "215793594746-74",
+      "name": "Anna Lindh Foundation for Dialogue between Cultures",
+      "acronym": "ALF",
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "register_id": "03181945560-59",
+      "name": "Google Ireland Limited and its affiliates",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "0649790813-47",
+      "name": "Association des Constructeurs Européens d'Automobiles",
+      "acronym": "ACEA",
+      "tags": [
+        "big_tech",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "7410939793-88",
+      "name": "BASF SE",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "4722660838-23",
+      "name": "European Banking Federation",
+      "acronym": "EBF",
+      "tags": [
+        "big_tech",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "22400601191-42",
+      "name": "Deutsche Industrie- und Handelskammer",
+      "acronym": "DIHK",
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "register_id": "77659588648-75",
+      "name": "Hydrogen Europe",
+      "acronym": "HE",
+      "tags": [
+        "finance",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "15423437054-40",
+      "name": "Verband der Chemischen Industrie e.V.",
+      "acronym": "VCI",
+      "tags": [
+        "agriculture",
+        "defense",
+        "fossil_fuels",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "05032108616-26",
+      "name": "Shell Companies",
+      "acronym": "Shell",
+      "tags": [
+        "defense",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "00358442856-45",
+      "name": "QUALCOMM Incorporated",
+      "acronym": "QCOM (NASDAQ)",
+      "tags": [
+        "big_tech",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "64270747023-20",
+      "name": "DIGITALEUROPE",
+      "acronym": "",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "1771817758-48",
+      "name": "Bundesverband der Deutschen Industrie e.V.",
+      "acronym": "BDI",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "0745650927-75",
+      "name": "ExxonMobil Petroleum  Chemical",
+      "acronym": "EMPC",
+      "tags": [
+        "defense",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "454264611835-56",
+      "name": "Plastics Europe",
+      "acronym": "",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "2427500988-58",
+      "name": "British American Tobacco",
+      "acronym": "BAT",
+      "tags": [
+        "agriculture",
+        "defense",
+        "tobacco"
+      ]
+    },
+    {
+      "register_id": "4266797770-31",
+      "name": "Siemens AG",
+      "acronym": "SAG",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "20457441380-38",
+      "name": "BDEW Bundesverband der Energie- und Wasserwirtschaft e. V.",
+      "acronym": "BDEW",
+      "tags": [
+        "agriculture",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "09245221105-30",
+      "name": "Fédération bancaire française",
+      "acronym": "FBF",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "19920706471-21",
+      "name": "WindEurope",
+      "acronym": "",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "30988577529-37",
+      "name": "GSMA Europe",
+      "acronym": "GSMA Europe",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "6437280268-55",
+      "name": "Gesamtverband der Deutschen Versicherungswirtschaft e.V.",
+      "acronym": "GDV",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "1849405799-88",
+      "name": "TotalEnergies SE",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "0767788931-41",
+      "name": "Bundesverband Öffentlicher Banken Deutschlands eV",
+      "acronym": "VÖB",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "8631166100665-27",
+      "name": "ECOFACTOR CHARGE LTD",
+      "acronym": "ECOFACTOR",
+      "tags": [
+        "russia_energy"
+      ]
+    },
+    {
+      "register_id": "483024821178-51",
+      "name": "Chamber of Commerce of the United States of America",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "defense",
+        "finance",
+        "fossil_fuels",
+        "russia_energy"
+      ]
+    },
+    {
+      "register_id": "3373670692-24",
+      "name": "European Fund and Asset Management Association",
+      "acronym": "EFAMA",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "18191445640-83",
+      "name": "European Biogas Association",
+      "acronym": "EBA",
+      "tags": [
+        "agriculture",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "51925911965-76",
+      "name": "Philip Morris International Inc.",
+      "acronym": "PMI",
+      "tags": [
+        "agriculture",
+        "pharma",
+        "tobacco"
+      ]
+    },
+    {
+      "register_id": "6504541970-40",
+      "name": "Volkswagen Aktiengesellschaft",
+      "acronym": "VOLKSWAGEN AG",
+      "tags": [
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "296711210890-30",
+      "name": "Investment Company Institute",
+      "acronym": "ICI",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "22330076571-75",
+      "name": "Bundesverband der Deutschen Volksbanken und Raiffeisenbanken",
+      "acronym": "BVR",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "10405322962-08",
+      "name": "Wirtschaftskammer Österreich",
+      "acronym": "WKÖ",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "91269481588-28",
+      "name": "Novartis International AG",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "72760517350-57",
+      "name": "E.ON SE",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "9765362691-45",
+      "name": "VDMA e.V.",
+      "acronym": "VDMA",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "48544465107-88",
+      "name": "DHL Group",
+      "acronym": "DHL",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "38235121060-73",
+      "name": "Dow",
+      "acronym": "Dow",
+      "tags": [
+        "agriculture",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "04437556781-76",
+      "name": "Bristol-Myers Squibb Company",
+      "acronym": "BMS",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "4447605981-76",
+      "name": "Equinor ASA",
+      "acronym": "EQNR",
+      "tags": [
+        "defense",
+        "finance",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "0223480577-59",
+      "name": "International Capital Market Association",
+      "acronym": "ICMA",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "2680046412-48",
+      "name": "EPIA SolarPower Europe",
+      "acronym": "SPE",
+      "tags": [
+        "agriculture",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "5749958415-41",
+      "name": "Confederation of Danish Industry",
+      "acronym": "DI",
+      "tags": [
+        "agriculture",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "5149794935-37",
+      "name": "Fédération Française de l'Assurance",
+      "acronym": "France Assureurs",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "0764199368-97",
+      "name": "Bundesverband deutscher Banken e.V.",
+      "acronym": "Bankenverband",
+      "tags": [
+        "big_tech",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "8999533555-91",
+      "name": "Robert Bosch GmbH",
+      "acronym": "Bosch",
+      "tags": [
+        "big_tech"
+      ]
+    },
+    {
+      "register_id": "05503341949-54",
+      "name": "Allianz SE",
+      "acronym": "Allianz",
+      "tags": [
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "105450620110-21",
+      "name": "ORLEN S.A.",
+      "acronym": "ORLEN S.A.",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance",
+        "fossil_fuels",
+        "tobacco"
+      ]
+    },
+    {
+      "register_id": "71175716023-03",
+      "name": "JT International",
+      "acronym": "JTI",
+      "tags": [
+        "agriculture",
+        "tobacco"
+      ]
+    },
+    {
+      "register_id": "24967486965-09",
+      "name": "European Mortgage Federation - European Covered Bond Council",
+      "acronym": "EMF-ECBC",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "39966101835-69",
+      "name": "ELECTRICITE DE FRANCE",
+      "acronym": "EDF",
+      "tags": [
+        "big_tech",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "52431421-12",
+      "name": "Telefonica, S.A.",
+      "acronym": "TEF",
+      "tags": [
+        "big_tech",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "7193977808-18",
+      "name": "Bayerische Motoren Werke Aktiengesellschaft",
+      "acronym": "BMW Group",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "90947457424-20",
+      "name": "ENGIE",
+      "acronym": "ENGIE",
+      "tags": [
+        "finance",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "165202837974-32",
+      "name": "TikTok Technology Ltd",
+      "acronym": "TikTok",
+      "tags": [
+        "big_tech",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "2732167674-76",
+      "name": "Airbus",
+      "acronym": "",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "494613715191-85",
+      "name": "Cisco Systems Inc.",
+      "acronym": "Cisco",
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "register_id": "16094042309-21",
+      "name": "LVMH - Moët Hennessy Louis Vuitton",
+      "acronym": "LVMH",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "18940431725-51",
+      "name": "F. Hoffmann-La Roche Ltd",
+      "acronym": "Roche",
+      "tags": [
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "974875639237-65",
+      "name": "Siemens Energy AG",
+      "acronym": "",
+      "tags": [
+        "defense",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "3394026642-58",
+      "name": "BP p.l.c.",
+      "acronym": "bp",
+      "tags": [
+        "defense",
+        "fossil_fuels",
+        "russia_energy"
+      ]
+    },
+    {
+      "register_id": "11362308587-10",
+      "name": "Euroseeds",
+      "acronym": "Euroseeds",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "289777818743-24",
+      "name": "Boehringer Ingelheim",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "29570313329-11",
+      "name": "Novo Nordisk A/S",
+      "acronym": "",
+      "tags": [
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "260256215861-19",
+      "name": "Otsuka Novel Products GmbH",
+      "acronym": "ONPG",
+      "tags": [
+        "defense",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "75311753240-67",
+      "name": "Honeywell Europe NV",
+      "acronym": "HON",
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "register_id": "8765978796-80",
+      "name": "European Savings and Retail Banking Group",
+      "acronym": "ESBG",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "90142503473-81",
+      "name": "Vodafone Belgium SA",
+      "acronym": "VBSA",
+      "tags": [
+        "big_tech",
+        "defense",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "09824113589-92",
+      "name": "Merck Sharp  Dohme Europe Belgium SRL",
+      "acronym": "MSD",
+      "tags": [
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "915519211566-03",
+      "name": "Associazione Bancaria Italiana",
+      "acronym": "ABI",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "7721359944-96",
+      "name": "IBM Corporation",
+      "acronym": "IBM",
+      "tags": [
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "37943526882-24",
+      "name": "Finance Watch",
+      "acronym": "",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "49654992078-52",
+      "name": "Merck",
+      "acronym": "",
+      "tags": [
+        "defense",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "2349218828-41",
+      "name": "Mercedes-Benz Group AG",
+      "acronym": "MBG",
+      "tags": [
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "4713568401-18",
+      "name": "Accountancy Europe",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "16822412339-79",
+      "name": "Syngenta Crop Protection AG",
+      "acronym": "",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "62379064909-15",
+      "name": "Deutscher Sparkassen-und Giroverband",
+      "acronym": "DSGV",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "77608353460-77",
+      "name": "RWE AG",
+      "acronym": "RWE AG",
+      "tags": [
+        "finance",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "20705158207-35",
+      "name": "Finance Denmark",
+      "acronym": "FIDA",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "46643241096-93",
+      "name": "International Swaps and Derivatives Association",
+      "acronym": "ISDA",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "4172526951-19",
+      "name": "European Association of Co-operative Banks",
+      "acronym": "EACB",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "668939195362-59",
+      "name": "Eurasia Group Ltd.",
+      "acronym": "",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "5265780509-97",
+      "name": "American Chamber of Commerce to the European Union",
+      "acronym": "AmCham EU",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "defense",
+        "finance",
+        "fossil_fuels",
+        "russia_energy"
+      ]
+    },
+    {
+      "register_id": "93288301615-56",
+      "name": "EBU-UER (European Broadcasting Union)",
+      "acronym": "EBU-UER",
+      "tags": [
+        "big_tech"
+      ]
+    },
+    {
+      "register_id": "433743725252-26",
+      "name": "MedTech Europe",
+      "acronym": "MTE",
+      "tags": [
+        "big_tech",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "68208004617-79",
+      "name": "YARA  BELGIUM S.A.",
+      "acronym": "YARA BELGIUM S.A.",
+      "tags": [
+        "agriculture",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "51894741860-19",
+      "name": "Nederlandse Vereniging van Banken / Dutch Banking Association",
+      "acronym": "NVB",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "96816064173-47",
+      "name": "BVI Bundesverband Investment und Asset Management e.V.",
+      "acronym": "BVI",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "479468313744-50",
+      "name": "Ibec",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "08957111909-85",
+      "name": "Connect Europe",
+      "acronym": "",
+      "tags": [
+        "big_tech"
+      ]
+    },
+    {
+      "register_id": "271912611231-56",
+      "name": "Deutsche Bank AG",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "78787381113-69",
+      "name": "BNP PARIBAS",
+      "acronym": "BNPP",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "035366013790-68",
+      "name": "Koninklijke Philips",
+      "acronym": "Philips",
+      "tags": [
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "61291462764-77",
+      "name": "SANOFI",
+      "acronym": "",
+      "tags": [
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "34369111614-57",
+      "name": "Société Générale",
+      "acronym": "",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "041415315167-65",
+      "name": "Managed Funds Association",
+      "acronym": "MFA",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "302141215278-05",
+      "name": "Association of Cities and Regions for sustainable Resource management",
+      "acronym": "ACR+",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "701266814986-18",
+      "name": "The Goldman Sachs Group, Inc.",
+      "acronym": "GS",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "603938091767-23",
+      "name": "European Telecommunications Standards Institute",
+      "acronym": "ETSI",
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "register_id": "9607286101431-75",
+      "name": "LAT Nitrogen AT",
+      "acronym": "",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "400736830441-25",
+      "name": "Vereniging van de Nederlandse Pluimveeverwerkende Industrie",
+      "acronym": "NEPLUVI",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "55820581197-35",
+      "name": "SMEunited aisbl",
+      "acronym": "SMEunited",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "0014082722-83",
+      "name": "EUROCHAMBRES – Association of European Chambers of Commerce and Industry",
+      "acronym": "eurochambres",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "5189667783-94",
+      "name": "Zentralverband des Deutschen Handwerks e.V.",
+      "acronym": "ZDH",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "99578067285-35",
+      "name": "Eni S.p.A.",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "defense",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "62722978644-95",
+      "name": "European Association of Mining Industries, Metal Ores & Industrial Minerals",
+      "acronym": "Euromines",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "13324391892-74",
+      "name": "EnBW Energie Baden-Württemberg AG",
+      "acronym": "EnBW",
+      "tags": [
+        "defense",
+        "finance",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "0711626572-26",
+      "name": "CropLife Europe",
+      "acronym": "",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "4016736872-59",
+      "name": "General Electric Company",
+      "acronym": "GE Aerospace",
+      "tags": [
+        "big_tech",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "60975211600-74",
+      "name": "Invest Europe",
+      "acronym": "Invest Europe",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "673689748475-53",
+      "name": "Fédération Européenne d'Associations Nationales Travaillant avec les Sans-Abri",
+      "acronym": "FEANTSA",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "76704342721-41",
+      "name": "Orange",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "1413466815-09",
+      "name": "Manufacture Française des Pneumatiques Michelin",
+      "acronym": "MFPM",
+      "tags": [
+        "agriculture",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "6256831207-27",
+      "name": "ENEL SpA",
+      "acronym": "",
+      "tags": [
+        "big_tech",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "60052162589-72",
+      "name": "Deutsche Telekom",
+      "acronym": "DT",
+      "tags": [
+        "big_tech",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "45060553191-59",
+      "name": "Norsk Hydro",
+      "acronym": "",
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "register_id": "38589651649-14",
+      "name": "Stichting European Federation of Energy Traders  (We operate under the name Energy Traders Europe)",
+      "acronym": "Energy Traders Europe",
+      "tags": [
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "15366395387-57",
+      "name": "Nestlé S.A.",
+      "acronym": "Nestlé (SIX: NESN)",
+      "tags": [
+        "agriculture",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "383658039791-39",
+      "name": "Schwarz Corporate Affairs International GmbH",
+      "acronym": "Schwarz Gruppe",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "23527541824-60",
+      "name": "ArcelorMittal",
+      "acronym": "AM",
+      "tags": [
+        "defense",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "1095068839-59",
+      "name": "Ingka Services A.B.",
+      "acronym": "Ingka Group | IKEA",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "83370363079-88",
+      "name": "Commerzbank AG",
+      "acronym": "",
+      "tags": [
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "600525713796-88",
+      "name": "Assicurazioni Generali S.p.A",
+      "acronym": "",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "36423781099-10",
+      "name": "AXA",
+      "acronym": "",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "550494915045-08",
+      "name": "London Stock Exchange Group",
+      "acronym": "LSEG",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "146537115285-34",
+      "name": "Booking.com B.V.",
+      "acronym": "",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "4263301811-33",
+      "name": "Pfizer Inc.",
+      "acronym": "PFE",
+      "tags": [
+        "defense",
+        "pharma"
+      ]
+    },
+    {
+      "register_id": "002278013515-26",
+      "name": "Uber",
+      "acronym": "",
+      "tags": [
+        "big_tech"
+      ]
+    },
+    {
+      "register_id": "45013506457-28",
+      "name": "TÜV-Verband e. V.",
+      "acronym": "",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "07234236863-59",
+      "name": "Unione Regionale delle Camere di Commercio del Veneto",
+      "acronym": "UCV",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "179370613236-62",
+      "name": "BPCE",
+      "acronym": "BPCE",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "283282925136-45",
+      "name": "Europäischer Verband Beruflicher Bildungsträger",
+      "acronym": "EVBB",
+      "tags": [
+        "agriculture",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "833776942438-09",
+      "name": "The Malta Institute of Accountants",
+      "acronym": "MIA",
+      "tags": [
+        "agriculture",
+        "defense",
+        "finance"
+      ]
+    },
+    {
+      "register_id": "962717910722-61",
+      "name": "Institutional Investors Group on Climate Change",
+      "acronym": "IIGCC",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "579895440724-39",
+      "name": "Viasat, Inc",
+      "acronym": "",
+      "tags": [
+        "agriculture",
+        "defense"
+      ]
+    },
+    {
+      "register_id": "1405509106598-72",
+      "name": "Macq n.v. / s.a.",
+      "acronym": "",
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "register_id": "51022176260-12",
+      "name": "European Cancer Organisation",
+      "acronym": "E.C.O.",
+      "tags": [
+        "agriculture",
+        "big_tech",
+        "pharma",
+        "tobacco"
+      ]
+    },
+    {
+      "register_id": "3954187491-70",
+      "name": "International Association of Oil  Gas Producers Europe",
+      "acronym": "IOGP Europe",
+      "tags": [
+        "defense",
+        "fossil_fuels"
+      ]
+    },
+    {
+      "register_id": "358284014848-82",
+      "name": "industriAll European Trade Union",
+      "acronym": "industriAll Europe",
+      "tags": [
+        "defense",
+        "tobacco"
+      ]
+    },
+    {
+      "register_id": "7955861942-03",
+      "name": "HOTREC, Hotels, Restaurants & Cafés in Europe",
+      "acronym": "HOTREC",
+      "tags": [
+        "agriculture"
+      ]
+    },
+    {
+      "register_id": "16549972091-86",
+      "name": "AGE Platform Europe",
+      "acronym": "AGE",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "register_id": "72103751229-92",
+      "name": "Veolia Environnement",
+      "acronym": "Veolia",
+      "tags": [
+        "agriculture",
+        "fossil_fuels"
+      ]
+    }
+  ]
+}

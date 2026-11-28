@@ -1,0 +1,338 @@
+{
+  "id": "257085",
+  "name": "Krzysztof ŚMISZEK",
+  "country": "PO",
+  "political_group": "S&D",
+  "national_party": "NL",
+  "status": "published",
+  "initials": "KM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257085",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257085/KRZYSZTOF_SMISZEK/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 22 financial PDF(s), 16 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "22 financial declaration PDF(s) on EP profile",
+    "16 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Vice Chairman of Nowa Lewica",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Vice Chairman of Nowa Lewica — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/257085",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Vice Chairman of Nowa Lewica",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFCO",
+    "JURI",
+    "LIBE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 16
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q28123976",
+    "citizenship": [
+      "pl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257085",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257085",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 16,
+  "conflict_pdf_count": 16,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257085-2024-09-03-394930",
+      "date": "2024-09-03",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Rapporteur - Committee on Constitutional Affairs - 03-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: standing rapporteur for the immunities\nConflict of interest\nI am not awar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2024-09-03-394930_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2024-09-04-395244",
+      "date": "2024-09-04",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Rapporteur - Committee on Legal Affairs - 04-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: standing rapporteur for the immunities\nConflict of interest\nI am not aware of havi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2024-09-04-395244_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2024-09-27-401108",
+      "date": "2024-09-27",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 27-09-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: Equal treatment Directive.\nConflict of interest",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2024-09-27-401108_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2024-11-07-413110",
+      "date": "2024-11-07",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Shadow rapporteur for report - Committee on Legal Affairs - 07-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: Shadow Rapporteur on Joint dossiers: 1. Jurisdiction, applicable\nlaw, recog",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2024-11-07-413110_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-03-31-451758",
+      "date": "2025-03-31",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Member participating in an official delegation - Committee on Civil Liberties, Justice and Home Affairs - 31-03-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nMission or delegation: Mission to Budapest, Hungary, (14 to 16 April",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-03-31-451758_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-04-07-454299",
+      "date": "2025-04-07",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Member participating in an official delegation - Committee on Legal Affairs - 07-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nMission or delegation: JURI Extraordinary Committee meeting in Luxembourg, 10 April 2025\nConflic",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-04-07-454299_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-07-16-482422",
+      "date": "2025-07-16",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Member participating in an official delegation - Delegation for relations with Australia and New Zealand - 16-07-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DANZ - Delegation for relations with Australia and New\nZealand\nparliamentary procedure or negotiations: DANZ mission to New Zealan",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-07-16-482422_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-09-02-488927",
+      "date": "2025-09-02",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Member participating in an official delegation - Committee on Legal Affairs - 02-09-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nMission or delegation: JURI Mission to Slovenia\nConflict of interest\nI am not aware of having a ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-09-02-488927_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-09-11-491237",
+      "date": "2025-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2018/0902(NLE) - 11-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2018/0902",
+      "refers_to": [
+        "eli/dl/proc/2018-0902"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2018/0902(NLE) - Proposal for a Council decisio",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-09-11-491237_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-11-06-504464",
+      "date": "2025-11-06",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0255(COD) - 06-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0255",
+      "refers_to": [
+        "eli/dl/proc/2025-0255"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0255(COD) - Establishing the Justice programme for the\nperiod 2028-203",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-11-06-504464_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-12-10-516467",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Rapporteur - Committee on Civil Liberties, Justice and Home Affairs - 2025/0550(COD) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0550(COD) - Establishing the 'AgoraEU' programme ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-12-10-516467_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-12-10-516469",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0145(NLE) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0145",
+      "refers_to": [
+        "eli/dl/proc/2025-0145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0145(NLE) - Conclusion, on behalf of the E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-12-10-516469_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2025-12-10-516470",
+      "date": "2025-12-10",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0156(NLE) - 10-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0156",
+      "refers_to": [
+        "eli/dl/proc/2025-0156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0156(NLE) - Conclusion, on behalf of the E",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2025-12-10-516470_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2026-01-15-525331",
+      "date": "2026-01-15",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Shadow rapporteur for report - Committee on Legal Affairs - 2025/0233(NLE) - 15-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0233",
+      "refers_to": [
+        "eli/dl/proc/2025-0233"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: JURI - Committee on Legal Affairs\nparliamentary procedure or negotiations: 2025/0233(NLE) - United Nations Convention on the International\nEffects of ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2026-01-15-525331_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2026-01-20-526966",
+      "date": "2026-01-20",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Member participating in an official delegation - Committee on Civil Liberties, Justice and Home Affairs - - 20-01-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nMission or delegation: 18th JPSG Mission to Nicosia Cyprus 4 to 5 Fe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2026-01-20-526966_en.pdf"
+    },
+    {
+      "doc_id": "DCI-257085-2026-06-02-563110",
+      "date": "2026-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof ŚMISZEK - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2025/0343(NLE) - 02-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0343",
+      "refers_to": [
+        "eli/dl/proc/2025-0343"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŚMISZEK\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/0343(NLE) - Conclusion of an agreement bet",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257085-2026-06-02-563110_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 22,
+    "conflict_declaration_count": 16
+  },
+  "voting": {
+    "rcv_participated": 4314,
+    "rebel_votes": 105,
+    "group_code": "SD",
+    "rebel_rate": 0.0243
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257085",
+    "parltrack": "https://parltrack.eu/meps/257085"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "id": "197579",
+  "name": "Klára DOBREV",
+  "country": "HU",
+  "political_group": "S&D",
+  "national_party": "DK",
+  "status": "published",
+  "initials": "KD",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/197579",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/197579/KLARA_DOBREV/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 17 financial PDF(s), 11 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "17 financial declaration PDF(s) on EP profile",
+    "11 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "board chairman",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Új Köztártsaságért Alapítvány - board chairman — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/197579",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Új Köztártsaságért Alapítvány - board chairman",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFCO",
+    "REGI",
+    "D-UK",
+    "EMPL"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 17,
+    "conflict_declaration_count": 11
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q716486",
+    "citizenship": [
+      "hu"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/197579",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/197579",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 11,
+  "conflict_pdf_count": 11,
+  "conflicts": [
+    {
+      "doc_id": "DCI-197579-2024-08-30-394206",
+      "date": "2024-08-30",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Shadow rapporteur for report - Committee on Employment and Social Affairs - 30-08-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: I was appointed as S&D shadow rapporteur on the following report",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2024-08-30-394206_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2024-09-25-400679",
+      "date": "2024-09-25",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Parliamentary delegation vice-chair - Delegation to the EU-UK Parliamentary Partnership Assembly - 25-09-2024",
+      "awareness_of_conflict": false,
+      "role": "chair vice delegation",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nDelegation Vice-Chair\nIf applicable,\nrelevant parliamentary committee or delegation: D-UK - Delegation to the EU-UK Parliamentary Partnership\nAssembly\nConflict of interest\nI am not aware of having a conflict of interest in relation to m",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2024-09-25-400679_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2024-10-02-402995",
+      "date": "2024-10-02",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Shadow rapporteur for report - Committee on Employment and Social Affairs - 02-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: I am filling this declaration for the appointment as shadow\nrapp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2024-10-02-402995_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2024-10-02-402999",
+      "date": "2024-10-02",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Shadow rapporteur for report - Committee on Employment and Social Affairs - 02-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: I am submitting this declaration for the appointment as shadow\nr",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2024-10-02-402999_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2024-10-22-409087",
+      "date": "2024-10-22",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Shadow rapporteur for report - Committee on Regional Development - 22-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: REGI - Committee on Regional Development\nparliamentary procedure or negotiations: I am submitting this declaration on awareness of conflicts of interest\n(D",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2024-10-22-409087_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2024-11-12-414289",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Member participating in an official delegation - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nmission type and destination: I will participate in an ad hoc AFCO delegation to Washington, DC between\n19th and 22ndof November.\nConflict of interest\nI am not aware of having a confl",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2024-11-12-414289_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2025-02-21-442986",
+      "date": "2025-02-21",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2012(INI) - 21-02-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2012",
+      "refers_to": [
+        "eli/dl/proc/2025-2012"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2012(INI) - Stock-taking of the European elections 2024\nConflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2025-02-21-442986_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2025-03-21-449813",
+      "date": "2025-03-21",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Shadow rapporteur for opinion - Committee on Employment and Social Affairs - 2024/2121(INI) - 21-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2024/2121",
+      "refers_to": [
+        "eli/dl/proc/2024-2121"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2024/2121(INI) - The role of cohesion policy in supp",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2025-03-21-449813_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2025-04-29-459629",
+      "date": "2025-04-29",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Shadow rapporteur for report - Committee on Constitutional Affairs - 2025/2012(INI) - 29-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2012",
+      "refers_to": [
+        "eli/dl/proc/2025-2012"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFCO - Committee on Constitutional Affairs\nparliamentary procedure or negotiations: 2025/2012(INI) - Stock-taking of the European elections 2024\nConflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2025-04-29-459629_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2025-07-03-478585",
+      "date": "2025-07-03",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Shadow rapporteur for report - Committee on Employment and Social Affairs - 2025/2131(INL) - 03-07-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2131",
+      "refers_to": [
+        "eli/dl/proc/2025-2131"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/2131(INL) - Just transition directive in the world of work:",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2025-07-03-478585_en.pdf"
+    },
+    {
+      "doc_id": "DCI-197579-2025-12-09-515881",
+      "date": "2025-12-09",
+      "title": "Declaration on awareness of conflicts of interest - Klára DOBREV - Rapporteur for the opinion - Committee on Employment and Social Affairs - 09-12-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname DOBREV\nFirst name Klára\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: EMPL - Committee on Employment and Social Affairs\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for the\nmu",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-197579-2025-12-09-515881_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 17,
+    "conflict_declaration_count": 11
+  },
+  "voting": {
+    "rcv_participated": 19342,
+    "rebel_votes": 1071,
+    "group_code": "SD",
+    "rebel_rate": 0.0554
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/197579",
+    "parltrack": "https://parltrack.eu/meps/197579"
+  }
+}

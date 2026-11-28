@@ -1,0 +1,237 @@
+{
+  "id": "251324",
+  "name": "Krzysztof BREJZA",
+  "country": "PO",
+  "political_group": "PPE",
+  "national_party": "KO",
+  "status": "published",
+  "initials": "KB",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/251324",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/251324/KRZYSZTOF_BREJZA/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 2 paid role(s), 0 meeting(s), 11 financial PDF(s), 6 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €7.278–8.006/yr (WMM)",
+    "Receives €7.043/yr — apartments",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "11 financial declaration PDF(s) on EP profile",
+    "6 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "apartments",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 7043,
+      "currency": "EUR",
+      "income_band_eur": "7043",
+      "date": null,
+      "plain_label": "Rental - apartments — €7,043.08/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/251324",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "agricultural land",
+      "flow": "receives",
+      "link_type": "network",
+      "amount": 234,
+      "currency": "EUR",
+      "income_band_eur": "234",
+      "date": null,
+      "plain_label": "Lease - agricultural land — €234.77/year",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/251324",
+      "source_title": "Where's My MEP — financial declarations"
+    },
+    {
+      "organization": "Member of Platforma Obywatelska RP (Political Party)",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of Platforma Obywatelska RP (Political Party) — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/251324",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Rental - apartments",
+      "income_eur": 7043,
+      "flow": "receives"
+    },
+    {
+      "role": "Lease - agricultural land",
+      "income_eur": 234,
+      "flow": "receives"
+    },
+    {
+      "role": "Member of Platforma Obywatelska RP (Political Party)",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "LIBE"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 7278,
+    "declared_outside_income_eur_max": 8006,
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 6
+  },
+  "europarty_funding": {
+    "party": "European People's Party",
+    "abbreviation": "EPP",
+    "contributions_legal_persons_eur": 1483572.25,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 270.0
+  },
+  "opensanctions": {
+    "id": "Q6440112",
+    "citizenship": [
+      "pl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/251324",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/251324",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 6,
+  "conflict_pdf_count": 6,
+  "conflicts": [
+    {
+      "doc_id": "DCI-251324-2024-12-13-423845",
+      "date": "2024-12-13",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof BREJZA - Shadow rapporteur for report - Committee on Civil Liberties, Justice and Home Affairs - 2024/0248(CNS) - 13-12-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/0248",
+      "refers_to": [
+        "eli/dl/proc/2024-0248"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BREJZA\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: nomination as Shadow Rapporteur for the file on ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251324-2024-12-13-423845_en.pdf"
+    },
+    {
+      "doc_id": "DCI-251324-2025-04-24-458714",
+      "date": "2025-04-24",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof BREJZA - Member participating in an official delegation - Committee on Civil Liberties, Justice and Home Affairs - 24-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BREJZA\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nMission or delegation: LIBE Delegation to Canary Islands 26- 28 May 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251324-2025-04-24-458714_en.pdf"
+    },
+    {
+      "doc_id": "DCI-251324-2025-05-13-461885",
+      "date": "2025-05-13",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof BREJZA - Member participating in an official delegation - Committee on Civil Liberties, Justice and Home Affairs - 13-05-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BREJZA\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nMission or delegation: LIBE Delegation to Canary Islands 26- 28 May 2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251324-2025-05-13-461885_en.pdf"
+    },
+    {
+      "doc_id": "DCI-251324-2025-06-03-468689",
+      "date": "2025-06-03",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof BREJZA - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2025/2080(INL) - 03-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2080",
+      "refers_to": [
+        "eli/dl/proc/2025-2080"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BREJZA\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2025/2080(INL) - Digitalisation, art",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251324-2025-06-03-468689_en.pdf"
+    },
+    {
+      "doc_id": "DCI-251324-2025-10-20-500957",
+      "date": "2025-10-20",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof BREJZA - Member participating in an official delegation - Delegation to the Euronest Parliamentary Assembly - 20-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BREJZA\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DEPA - Delegation to the Euronest Parliamentary Assembly\nparliamentary procedure or negotiations: -\nConflict of interest\nI am not a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251324-2025-10-20-500957_en.pdf"
+    },
+    {
+      "doc_id": "DCI-251324-2026-02-10-533139",
+      "date": "2026-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Krzysztof BREJZA - Shadow rapporteur for opinion - Committee on Civil Liberties, Justice and Home Affairs - 2026/0013(COD) - 10-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2026/0013",
+      "refers_to": [
+        "eli/dl/proc/2026-0013"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname BREJZA\nFirst name Krzysztof\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: LIBE - Committee on Civil Liberties, Justice and Home\nAffairs\nparliamentary procedure or negotiations: 2026/0013(COD) - Digital networks, a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-251324-2026-02-10-533139_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 11,
+    "conflict_declaration_count": 6
+  },
+  "voting": {
+    "rcv_participated": 6002,
+    "rebel_votes": 462,
+    "group_code": "EPP",
+    "rebel_rate": 0.077
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/251324",
+    "parltrack": "https://parltrack.eu/meps/251324"
+  }
+}

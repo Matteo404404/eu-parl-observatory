@@ -1,0 +1,351 @@
+{
+  "id": "257080",
+  "name": "Piotr MÜLLER",
+  "country": "PO",
+  "political_group": "ECR",
+  "national_party": "PiS",
+  "status": "published",
+  "initials": "PM",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/257080",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/257080/PIOTR_MULLER/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 21 financial PDF(s), 18 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "21 financial declaration PDF(s) on EP profile",
+    "18 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [],
+  "meetings_sample": [],
+  "outside_activities": [],
+  "gifts_hospitality": [],
+  "committees": [
+    "IMCO",
+    "PECH"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 21,
+    "conflict_declaration_count": 18
+  },
+  "europarty_funding": {
+    "party": "European Conservatives and Reformists Party",
+    "abbreviation": "ECRP",
+    "contributions_legal_persons_eur": 344212.0,
+    "contributions_natural_persons_eur": 46841.5,
+    "donations_legal_persons_eur": 123258.0,
+    "donations_natural_persons_eur": 33706.09
+  },
+  "opensanctions": {
+    "id": "Q48862378",
+    "citizenship": [
+      "pl"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/257080",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/257080",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 18,
+  "conflict_pdf_count": 18,
+  "conflicts": [
+    {
+      "doc_id": "DCI-257080-2024-10-21-408080",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0290(COD) - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0290",
+      "refers_to": [
+        "eli/dl/proc/2023-0290"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: Proposal for a Regulation of the European Parliament and of the Council on the",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-10-21-408080_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2024-10-21-408082",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0314(COD) - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0314",
+      "refers_to": [
+        "eli/dl/proc/2023-0314"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: Proposal for a Regulation of the European Parliament and of the Council\namendi",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-10-21-408082_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2024-10-21-408083",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2023/0284(COD) - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2023/0284",
+      "refers_to": [
+        "eli/dl/proc/2023-0284"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: Proposal for a Regulation of the European Parliament and of the Council on\ncir",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-10-21-408083_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2024-10-21-408084",
+      "date": "2024-10-21",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 21-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: Proposal for a Regulation of the European Parliament and of the Council laying",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-10-21-408084_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2024-11-21-416654",
+      "date": "2024-11-21",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Rapporteur for the opinion - Committee on the Internal Market and Consumer Protection - 2024/2051(INI) - 21-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: A revamped long-term budget for the Union in a changing world",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-11-21-416654_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2024-11-21-417018",
+      "date": "2024-11-21",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Rapporteur - Committee on the Internal Market and Consumer Protection - 21-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: Own-initiative report on public procurement 2024/2103 (INI)\nKonflikt interesów\nNie ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-11-21-417018_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2024-11-25-417554",
+      "date": "2024-11-25",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2024/2051(INI) - 25-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2051",
+      "refers_to": [
+        "eli/dl/proc/2024-2051"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: IMCO opinion to the BUDG INI on A revamped long-term budget for the Union in\na",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2024-11-25-417554_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2025-01-16-431261",
+      "date": "2025-01-16",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on Fisheries - 2024/2127(INI) - 16-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2024/2127",
+      "refers_to": [
+        "eli/dl/proc/2024-2127"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: PECH - Komisja Rybołówstwa\nprocedura parlamentarna: 2024/2127(INI) - The multiannual plan for the Baltic Sea and ways forward\nKonflikt interesów\nNie wiem o kon",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2025-01-16-431261_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2025-02-14-439939",
+      "date": "2025-02-14",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - 14-02-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nMisja lub delegacja: Wyjazd delegacji ad hoc komisji IMCO do Waszyngtonu (Dys",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2025-02-14-439939_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2025-06-24-474390",
+      "date": "2025-06-24",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 24-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: Budżet ogólny Unii Europejskiej na rok budżetowy 2026 – w",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2025-06-24-474390_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2025-11-10-503972",
+      "date": "2025-11-10",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Rapporteur - Committee on the Internal Market and Consumer Protection - 2025/0531(COD) - 10-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0531",
+      "refers_to": [
+        "eli/dl/proc/2025-0531"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: 2025/0531(COD) - Zmiana rozporządzeń (WE) nr 1272/2008, (WE) nr 122",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2025-11-10-503972_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2026-01-27-527770",
+      "date": "2026-01-27",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0359(COD) - 27-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0359",
+      "refers_to": [
+        "eli/dl/proc/2025-0359"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: 2025/0359(COD) - Zmiana rozporządzeń (UE) 2024/1689 i (UE",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-01-27-527770_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2026-01-28-529006",
+      "date": "2026-01-28",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for report - Committee on the Internal Market and Consumer Protection - 2025/0359(COD) - 28-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0359",
+      "refers_to": [
+        "eli/dl/proc/2025-0359"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: 2025/0359(COD) - Zmiana rozporządzeń (UE) 2024/1689 i (UE",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-01-28-529006_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2026-02-24-535978",
+      "date": "2026-02-24",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Member participating in an official delegation - Committee on the Internal Market and Consumer Protection - - 24-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nUczestnik/Uczestniczka oficjalnej delegacji\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nMisja lub delegacja: Wyjazd komisji IMCO do Pekinu i Szanghaju (Chiny) w term",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-02-24-535978_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2026-03-16-541387",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Rapporteur for the opinion - Committee on the Internal Market and Consumer Protection - 2025/0360(COD) - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0360",
+      "refers_to": [
+        "eli/dl/proc/2025-0360"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: 2025/0360(COD) - Zmiana rozporządzeń (UE) 201",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-03-16-541387_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2026-03-16-541388",
+      "date": "2026-03-16",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - - 16-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: 2025/0162R(NLE) - Wstępne sprawozda",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-03-16-541388_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2026-04-23-551549",
+      "date": "2026-04-23",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Shadow rapporteur for opinion - Committee on the Internal Market and Consumer Protection - 2025/0360(COD) - 23-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0360",
+      "refers_to": [
+        "eli/dl/proc/2025-0360"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nKontrsprawozdawca/Kontrsprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: 2025/0360(COD) - Zmiana rozporządze",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-04-23-551549_pl.pdf"
+    },
+    {
+      "doc_id": "DCI-257080-2026-06-08-564624",
+      "date": "2026-06-08",
+      "title": "Declaration on awareness of conflicts of interest - Piotr MÜLLER - Rapporteur for the opinion - Committee on the Internal Market and Consumer Protection - 08-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "OŚWIADCZENIE O ŚWIADOMOŚCI KONFLIKTÓW INTERESÓW\nZGODNIE Z ART. 3 ZAŁĄCZNIKA I DO REGULAMINU PARLAMENTU EUROPEJSKIEGO\nNazwisko MÜLLER\nImię Piotr\nPotwierdzam, że zobowiązuje się stosować do art. 3 Kodeksu postępowania posłów do Parlamentu Europejskiego w\nzakresie uczciwości i przejrzystości.\nFunkcja, w związku z którą składam oświadczenie:\nSprawozdawca/Sprawozdawczyni komisji opiniodawczej\nw tym, jeżeli dotyczy,\nwłaściwa komisja parlamentarna lub delegacja parlamentarna: IMCO - Komisja Rynku Wewnętrznego i\nOchrony Konsumentów\nprocedura parlamentarna: Budżet ogólny Unii Europejskiej na rok budżet",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-257080-2026-06-08-564624_pl.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 21,
+    "conflict_declaration_count": 18
+  },
+  "voting": {
+    "rcv_participated": 4543,
+    "rebel_votes": 371,
+    "group_code": "ECR",
+    "rebel_rate": 0.0817
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/257080",
+    "parltrack": "https://parltrack.eu/meps/257080"
+  }
+}

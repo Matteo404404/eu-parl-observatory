@@ -1,0 +1,475 @@
+{
+  "id": "256997",
+  "name": "Sandra GÓMEZ LÓPEZ",
+  "country": "SP",
+  "political_group": "S&D",
+  "national_party": "PSOE",
+  "status": "published",
+  "initials": "SG",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256997",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256997/SANDRA_GOMEZ_LOPEZ/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 28 financial PDF(s), 25 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "No disclosed lobby meetings in last 6 months (WMM)",
+    "28 financial declaration PDF(s) on EP profile",
+    "25 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Valencia",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "General Secretary of PSOE - Valencia — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256997",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "General Secretary of PSOE - Valencia",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "AFET",
+    "BUDG",
+    "DROI",
+    "PETI"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 28,
+    "conflict_declaration_count": 25
+  },
+  "europarty_funding": {
+    "party": "Party of European Socialists",
+    "abbreviation": "PES",
+    "contributions_legal_persons_eur": 1114450.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 0.0,
+    "donations_natural_persons_eur": 0.0
+  },
+  "opensanctions": {
+    "id": "Q28708049",
+    "citizenship": [
+      "es"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256997",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256997",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 25,
+  "conflict_pdf_count": 25,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256997-2024-10-28-410405",
+      "date": "2024-10-28",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Member participating in interinstitutional negotiations - Committee on Budgets - 28-10-2024",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Budgetary conciliation\nConflict of interest\nI am no",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2024-10-28-410405_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2024-10-28-410407",
+      "date": "2024-10-28",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Rapporteur - Committee on Budgets - 28-10-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Own Resources\nConflict of interest\nI am not aware of having a conflict of interest in r",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2024-10-28-410407_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2024-11-12-414165",
+      "date": "2024-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Rapporteur - Committee on Budgets - 12-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: budgetary assessment RESTORE\nConflict of interest\nI am not aware of having a conflict o",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2024-11-12-414165_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-01-29-434212",
+      "date": "2025-01-29",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for report - Committee on Petitions - 29-01-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nparliamentary procedure or negotiations: PETI annual report 2023\nConflict of interest\nI am not aware of having a confli",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-01-29-434212_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-03-26-450919",
+      "date": "2025-03-26",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Rapporteur for the opinion - Committee on Budgets - 2025/0039(COD) - 26-03-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0039",
+      "refers_to": [
+        "eli/dl/proc/2025-0039"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0039(COD) - Amending Regulation (EU) 2023/956 as regards\nsimplifying a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-03-26-450919_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-04-01-452558",
+      "date": "2025-04-01",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Member participating in an official delegation - 01-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nparliamentary procedure or negotiations: (It does not appear as an option) EMPL-LIBE-PETI delegation\nto the 18th session of the Conference of States Parties to the CRPD (COSP18)",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-04-01-452558_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-04-28-459234",
+      "date": "2025-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Member participating in an official delegation - Delegation for relations with Japan - 28-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARACIÓN SOBRE CONOCIMIENTO DE CONFLICTOS DE INTERESES\nDE CONFORMIDAD CON EL ARTÍCULO 3 DEL ANEXO I DEL REGLAMENTO INTERNO DEL PARLAMENTO EUROPEO\nApellido(s) GÓMEZ LÓPEZ\nNombre de pila Sandra\nPor la presente confirmo mi compromiso de cumplir el artículo 3 del Código de conducta de los diputados al Parlamento\nEuropeo en materia de integridad y transparencia.\nCalidad en la que se realiza la declaración:\nparticipante en una delegación oficial\nIndique, en su caso,\nla comisión o delegación parlamentaria correspondiente: D-JP - Delegación para las Relaciones con Japón\nel procedimiento parlamentar",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-04-28-459234_es.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-04-28-459259",
+      "date": "2025-04-28",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Member participating in an official delegation - 28-04-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nparliamentary procedure or negotiations: EMPL-LIBE-PETI delegation to the 18th session of the Conference\nof States Parties to the CRPD (COSP18), UN Headquarters, NY, 10-12 June ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-04-28-459259_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-04-30-459888",
+      "date": "2025-04-30",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for opinion - Committee on Budgets - 2023/0321(CNS) - 30-04-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2023/0321",
+      "refers_to": [
+        "eli/dl/proc/2023-0321"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2023/0321(CNS) - Business in Europe: Framework for Income\nTaxation (",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-04-30-459888_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-09-11-491337",
+      "date": "2025-09-11",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Rapporteur for the opinion - Committee on Petitions - 2025/2016(INI) - 11-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/2016",
+      "refers_to": [
+        "eli/dl/proc/2025-2016"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: PETI - Committee on Petitions\nparliamentary procedure or negotiations: 2025/2016(INI) - Monitoring the application of European Union law\nin 2023",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-09-11-491337_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-09-18-493107",
+      "date": "2025-09-18",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/0262(COD) - 18-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0262",
+      "refers_to": [
+        "eli/dl/proc/2025-0262"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/0262(COD) - Amending Regulation (EU) 2021/947 as regards\nincreased ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-09-18-493107_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-10-07-497727",
+      "date": "2025-10-07",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Rapporteur - Committee on Budgets - 2025/0318(BUD) - 07-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": "2025/0318",
+      "refers_to": [
+        "eli/dl/proc/2025-0318"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0318(BUD) - Mobilisation of the European Union Solidarity\nFund to provide assistan",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-10-07-497727_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-10-27-502085",
+      "date": "2025-10-27",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for opinion - Committee on Budgets - 2025/0261(COD) - 27-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0261",
+      "refers_to": [
+        "eli/dl/proc/2025-0261"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0261(COD) - Adjustment of customs duties on the import\nof certa",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-10-27-502085_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2025-10-27-502086",
+      "date": "2025-10-27",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Rapporteur for the opinion - Committee on Budgets - 2025/0260(COD) - 27-10-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0260",
+      "refers_to": [
+        "eli/dl/proc/2025-0260"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0260(COD) - Non-application of customs duties on imports of\ncertain go",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2025-10-27-502086_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-01-13-524196",
+      "date": "2026-01-13",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for opinion - Committee on Foreign Affairs - 2025/0571(APP) - 13-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0571",
+      "refers_to": [
+        "eli/dl/proc/2025-0571"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/0571(APP) - Laying down the multiannual financial\nframe",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-01-13-524196_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-01-14-525111",
+      "date": "2026-01-14",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for opinion - Committee on Foreign Affairs - - 14-01-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/0571R(APP) - Interim report on the proposal for the\nmul",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-01-14-525111_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-02-02-529857",
+      "date": "2026-02-02",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for report - Committee on Foreign Affairs - 2025/2169(INI) - 02-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2169",
+      "refers_to": [
+        "eli/dl/proc/2025-2169"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: 2025/2169(INI) - Recommendation for the Council, for the\nCommission and ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-02-02-529857_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-02-06-531971",
+      "date": "2026-02-06",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for report - Committee on Budgets - - 06-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: Standing rapporteur - Budget 2027 - Other Sections\nConflict of interest\nI am not",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-02-06-531971_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-02-25-537765",
+      "date": "2026-02-25",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Rapporteur for the opinion - Committee on Budgets - 2025/0550(COD) - 25-02-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0550(COD) - Establishing the 'AgoraEU' programme for the\nperiod 2028-2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-02-25-537765_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-03-19-542983",
+      "date": "2026-03-19",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Rapporteur for the opinion - Committee on Budgets - 2025/0550(COD) - 19-03-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0550",
+      "refers_to": [
+        "eli/dl/proc/2025-0550"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0550(COD) - Establishing the 'AgoraEU' programme for the\nperiod 2028-2",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-03-19-542983_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-04-08-547663",
+      "date": "2026-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for opinion - Committee on Budgets - 2025/0227(COD) - 08-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0227",
+      "refers_to": [
+        "eli/dl/proc/2025-0227"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0227(COD) - Establishing Global Europe\nConflict of interest\nI a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-04-08-547663_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-04-08-547665",
+      "date": "2026-04-08",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for opinion - Committee on Budgets - 2025/0264(CNS) - 08-04-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0264",
+      "refers_to": [
+        "eli/dl/proc/2025-0264"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2025/0264(CNS) - Amending Decision (EU) 2021/1764 on the\nAssociation",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-04-08-547665_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-06-02-563091",
+      "date": "2026-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for report - Committee on Budgets - 2026/0097(BUD) - 02-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0097",
+      "refers_to": [
+        "eli/dl/proc/2026-0097"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0097(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund for ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-06-02-563091_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-06-02-563372",
+      "date": "2026-06-02",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for report - Committee on Budgets - 2026/0120(BUD) - 02-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0120",
+      "refers_to": [
+        "eli/dl/proc/2026-0120"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0120(BUD) - Mobilisation of the European Union Solidarity\nFund to provide a",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-06-02-563372_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256997-2026-06-03-563538",
+      "date": "2026-06-03",
+      "title": "Declaration on awareness of conflicts of interest - Sandra GÓMEZ LÓPEZ - Shadow rapporteur for report - Committee on Budgets - 2026/0126(BUD) - 03-06-2026",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2026/0126",
+      "refers_to": [
+        "eli/dl/proc/2026-0126"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname GÓMEZ LÓPEZ\nFirst name Sandra\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: BUDG - Committee on Budgets\nparliamentary procedure or negotiations: 2026/0126(BUD) - Mobilisation of the European Globalisation\nAdjustment Fund: App",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256997-2026-06-03-563538_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 28,
+    "conflict_declaration_count": 25
+  },
+  "voting": {
+    "rcv_participated": 4321,
+    "rebel_votes": 127,
+    "group_code": "SD",
+    "rebel_rate": 0.0294
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256997",
+    "parltrack": "https://parltrack.eu/meps/256997"
+  }
+}

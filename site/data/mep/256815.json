@@ -1,0 +1,304 @@
+{
+  "id": "256815",
+  "name": "Marjan ŠAREC",
+  "country": "SL",
+  "political_group": "Renew",
+  "national_party": "GS",
+  "status": "published",
+  "initials": "MA",
+  "profile_url": "https://www.europarl.europa.eu/meps/en/256815",
+  "declarations_url": "https://www.europarl.europa.eu/meps/en/256815/MARJAN_SAREC/declarations",
+  "summary": "Auto-triangulated profile. WMM: yes. 0 paid role(s), 0 meeting(s), 16 financial PDF(s), 13 conflict row(s).",
+  "badges": [],
+  "money_at_a_glance": [
+    "Declared outside income €0/yr (WMM / EP declarations)",
+    "16 financial declaration PDF(s) on EP profile",
+    "13 conflict-of-interest declaration(s) on record (0 with declared conflict)"
+  ],
+  "lobby_links": [
+    {
+      "organization": "Member of GS Party Council",
+      "flow": "member_unpaid",
+      "link_type": "network",
+      "amount": null,
+      "currency": null,
+      "income_band_eur": "unpaid",
+      "date": null,
+      "plain_label": "Member of GS Party Council — Unpaid",
+      "evidence_level": "aggregated",
+      "source_url": "https://www.wheresmymep.eu/mep/256815",
+      "source_title": "Where's My MEP — financial declarations"
+    }
+  ],
+  "meetings_sample": [],
+  "outside_activities": [
+    {
+      "role": "Member of GS Party Council",
+      "income_eur": 0,
+      "flow": "member_unpaid"
+    }
+  ],
+  "gifts_hospitality": [],
+  "committees": [
+    "SEDE",
+    "AFET",
+    "TRAN",
+    "D-ME"
+  ],
+  "mandate_active": null,
+  "mandate_ended": null,
+  "totals": {
+    "declared_lobby_meetings_count": 0,
+    "declared_outside_income_eur_min": 0,
+    "declared_outside_income_eur_max": 0,
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 13
+  },
+  "europarty_funding": {
+    "party": "Alliance of Liberals and Democrats for Europe Party",
+    "abbreviation": "ALDE",
+    "contributions_legal_persons_eur": 333000.0,
+    "contributions_natural_persons_eur": 0.0,
+    "donations_legal_persons_eur": 125000.0,
+    "donations_natural_persons_eur": 793.35
+  },
+  "opensanctions": {
+    "id": "Q12795878",
+    "citizenship": [
+      "si"
+    ],
+    "topics": [
+      "role.pep"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EP Open Data",
+      "url": "https://www.europarl.europa.eu/meps/en/256815",
+      "publisher": "European Parliament"
+    },
+    {
+      "title": "Where's My MEP",
+      "url": "https://www.wheresmymep.eu/mep/256815",
+      "publisher": "Where's My MEP"
+    },
+    {
+      "title": "APPF europarty funding",
+      "url": "https://www.appf.europa.eu/",
+      "publisher": "APPF"
+    }
+  ],
+  "data_layers": {
+    "ep_enrich": true,
+    "wmm": true,
+    "financial": true,
+    "conflicts_metadata": true,
+    "conflicts_pdf": true,
+    "financial_pdf": true
+  },
+  "conflict_count": 13,
+  "conflict_pdf_count": 13,
+  "conflicts": [
+    {
+      "doc_id": "DCI-256815-2024-11-14-415065",
+      "date": "2024-11-14",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Rapporteur - Committee on Foreign Affairs - 14-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nparliamentary procedure or negotiations: AFET standing rapporteur for Montenegro\nConflict of interest\nI am not aware of having",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2024-11-14-415065_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2024-11-28-418675",
+      "date": "2024-11-28",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Shadow rapporteur for opinion - Committee on Transport and Tourism - 28-11-2024",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2023 discharge: General budget of the EU – Commission –\n2024",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2024-11-28-418675_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-06-03-468677",
+      "date": "2025-06-03",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Rapporteur for the opinion - Committee on Transport and Tourism - 2025/0103(COD) - 03-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur opinion",
+      "procedure": "2025/0103",
+      "refers_to": [
+        "eli/dl/proc/2025-0103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nRapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0103(COD) - Amending Regulations (EU) 2021/694, (EU)\n2021/695,",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-06-03-468677_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-06-13-471911",
+      "date": "2025-06-13",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Shadow rapporteur for opinion - Committee on Security and Defence - 2025/0103(COD) - 13-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0103",
+      "refers_to": [
+        "eli/dl/proc/2025-0103"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: SEDE - Committee on Security and Defence\nparliamentary procedure or negotiations: 2025/0103(COD) - Amending Regulations (EU) 2021/694, (EU)\n202",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-06-13-471911_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-06-20-473187",
+      "date": "2025-06-20",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Shadow rapporteur for report - Committee on Transport and Tourism - 2025/2120(INI) - 20-06-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/2120",
+      "refers_to": [
+        "eli/dl/proc/2025-2120"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2120(INI) - Enhancing connectivity, preserving cultural\nheritage an",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-06-20-473187_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-09-10-490959",
+      "date": "2025-09-10",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Shadow rapporteur for report - Committee on Security and Defence - 2025/0176(COD) - 10-09-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow report",
+      "procedure": "2025/0176",
+      "refers_to": [
+        "eli/dl/proc/2025-0176"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur\nIf applicable,\nrelevant parliamentary committee or delegation: SEDE - Committee on Security and Defence\nparliamentary procedure or negotiations: 2025/0176(COD) - Amending Regulations (EC) No 1907/2006,\n(EC) No 1272/200",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-09-10-490959_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-10-01-496530",
+      "date": "2025-10-01",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Member participating in an official delegation - Delegation for relations with the NATO Parliamentary Assembly - 01-10-2025",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: DNAT - Delegation for relations with the NATO\nParliamentary Assembly\nparliamentary procedure or negotiations: DNAT: 71st NATO PA Annual",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-10-01-496530_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-11-12-506923",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2156(DEC) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2156",
+      "refers_to": [
+        "eli/dl/proc/2025-2156"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2156(DEC) - Discharge 2024: General budget of the EU -\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-11-12-506923_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-11-12-506925",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2157(DEC) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2157",
+      "refers_to": [
+        "eli/dl/proc/2025-2157"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2157(DEC) - Discharge 2024: General budget of the EU - ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-11-12-506925_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-11-12-506926",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/2145(DEC) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/2145",
+      "refers_to": [
+        "eli/dl/proc/2025-2145"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/2145(DEC) - Discharge 2024: General budget of the EU -\n",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-11-12-506926_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2025-11-12-507007",
+      "date": "2025-11-12",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Shadow rapporteur for opinion - Committee on Transport and Tourism - 2025/0545(COD) - 12-11-2025",
+      "awareness_of_conflict": false,
+      "role": "rapporteur shadow opinion",
+      "procedure": "2025/0545",
+      "refers_to": [
+        "eli/dl/proc/2025-0545"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nShadow rapporteur for opinion\nIf applicable,\nrelevant parliamentary committee or delegation: TRAN - Committee on Transport and Tourism\nparliamentary procedure or negotiations: 2025/0545(COD) - Establishing a budget expenditure tracking ",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2025-11-12-507007_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2026-02-04-531391",
+      "date": "2026-02-04",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Member participating in an official delegation - Committee on Foreign Affairs - - 04-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member delegation official",
+      "procedure": null,
+      "refers_to": [],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in an official delegation\nIf applicable,\nrelevant parliamentary committee or delegation: AFET - Committee on Foreign Affairs\nMission or delegation: AFET Mission to Montenegro and Albania, from 16 to 18 February 2026\nConflict",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2026-02-04-531391_en.pdf"
+    },
+    {
+      "doc_id": "DCI-256815-2026-02-10-533062",
+      "date": "2026-02-10",
+      "title": "Declaration on awareness of conflicts of interest - Marjan ŠAREC - Member participating in interinstitutional negotiations - - 10-02-2026",
+      "awareness_of_conflict": false,
+      "role": "member negotiation interinstitutional",
+      "procedure": "2013/0072",
+      "refers_to": [
+        "eli/dl/proc/2013-0072"
+      ],
+      "has_pdf_text": true,
+      "pdf_excerpt": "DECLARATION ON AWARENESS OF CONFLICTS OF INTEREST\nPURSUANT TO ARTICLE 3 OF ANNEX I TO THE EUROPEAN PARLIAMENT’S RULES OF PROCEDURE\nSurname ŠAREC\nFirst name Marjan\nI hereby confirm my commitment to complying with Article 3 of the Code of conduct for Members of the European\nParliament regarding integrity and transparency.\nCapacity in which I make the declaration:\nParticipant in interinstitutional negociations\nIf applicable,\nparliamentary procedure or negotiations: EP delegation to the Conciliation Committee on Air Passenger\nRights 2013/0072(COD)\nConflict of interest\nI am not aware of having a co",
+      "pdf_pages": 2,
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/DCI-256815-2026-02-10-533062_en.pdf"
+    }
+  ],
+  "declarations_meta": {
+    "financial_pdf_count": 16,
+    "conflict_declaration_count": 13
+  },
+  "voting": {
+    "rcv_participated": 4388,
+    "rebel_votes": 81,
+    "group_code": "RENEW",
+    "rebel_rate": 0.0185
+  },
+  "external_links": {
+    "howtheyvote": "https://howtheyvote.eu/meps/256815",
+    "parltrack": "https://parltrack.eu/meps/256815"
+  }
+}
