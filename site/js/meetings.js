@@ -17,8 +17,8 @@ cab.value = param("cabinet");
 document.getElementById("src").innerHTML = "Source: " + sourceLink(data.source_url, "Commission transparency log") + ", downloaded " + esc((data.fetched_at || "").slice(0, 10)) + ".";
 if (summary?.by_cabinet?.length)
   document.getElementById("cabinets").innerHTML = bars(
-    summary.by_cabinet.slice(0, 15).map((c) => ({ label: decode(c.cabinet), value: c.meeting_count })),
-    { title: "Meetings per Commission office, top 15", sub: "Number of meetings with interest representatives logged by each Commissioner’s cabinet or directorate-general." }
+    summary.by_cabinet.slice(0, 20).map((c) => ({ label: decode(c.cabinet).replace(/^Cabinet of (Commissioner )?/, ""), value: c.meeting_count, href: "meetings.html?cabinet=" + encodeURIComponent(c.cabinet) })),
+    { title: "Meetings per Commissioner’s cabinet", sub: "Number of meetings with interest representatives logged by each cabinet. Select one to list its meetings." }
   );
 let shown = 50;
 

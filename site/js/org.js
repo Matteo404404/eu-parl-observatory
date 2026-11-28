@@ -32,7 +32,7 @@ function render(o, f, tagLabels) {
       source: "Source: " + sourceLink(reg, "this organisation’s entry in the EU Transparency Register") + ". Everything on this page is self-declared by the organisation unless stated otherwise.",
     }) +
     '<div class="fact-row">' +
-    fact(f?.lobby_costs ? eurRange(f.lobby_costs) : o.budget_max_eur ? "up to " + eur(o.budget_max_eur) : "—", "declared lobbying costs, latest closed year") +
+    fact(f?.lobby_costs ? eurRange(f.lobby_costs) : o.budget_max_eur ? "up to " + eur(o.budget_max_eur) : "not declared", "lobbying costs, latest closed year") +
     fact(fmt(o.accredited_persons || 0), "EP access passes") +
     fact(fmt(o.ec_meeting_count || 0), "meetings with the Commission") +
     fact(fmt((o.meps || []).length), "MEPs naming it in declarations") +
