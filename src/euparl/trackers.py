@@ -7,8 +7,11 @@ nothing about the organisation's position on it.
 
 Member ties count only documented items:
 - an event declaration whose paying third party gives that organisation's register id;
-- a line in the member's declaration of private interests that contains the
-  organisation's full registered name (12+ characters, whole words);
+- a line in the member's declaration of private interests that names the organisation
+  and also gives its register number, or its acronym, or a full registered name that no
+  other registered organisation shares and that is not a known homonym
+  (content/trackers/homonyms.yaml). Other name matches are listed apart as
+  "name match, not confirmed" and not counted;
 - a declared meeting with that organisation, when meetings are collected.
 Press reporting from the YAML file is listed apart and never counted.
 """
@@ -64,8 +67,49 @@ def _whole_name_hit(p: re.Pattern, text: str) -> bool:
     return False
 
 
-def member_ties(org_ids: set[str], orgs_by_id: dict[str, dict], profiles: list[dict], interests: dict[str, dict]) -> list[dict]:
+def _key(name: str) -> str:
+    return re.sub(r"\s+", " ", name or "").strip().casefold()
+
+
+def load_homonyms(content_dir: Path) -> dict[str, str]:
+    path = content_dir / "trackers" / "homonyms.yaml"
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8") as f:
+        doc = yaml.safe_load(f) or {}
+    return {_key(h["name"]): " ".join((h.get("note") or "").split()) for h in doc.get("homonyms") or []}
+
+
+def name_tie_basis(text: str, org: dict, name_counts: Counter, homonyms: dict[str, str]) -> tuple[bool, str]:
+    """(confirmed, basis) for a declaration line that contains an organisation's full name."""
+    rid = org.get("register_id") or ""
+    if rid and rid in text:
+        return True, "register number in the declaration"
+    acr = (org.get("acronym") or "").strip()
+    if len(acr) >= 3 and re.search(r"(?<!\w)" + re.escape(acr) + r"(?!\w)", text):
+        return True, f"acronym {acr} with the name"
+    key = _key(org.get("name"))
+    if key in homonyms:
+        return False, "known homonym: " + homonyms[key]
+    if name_counts.get(key, 0) > 1:
+        return False, "another registered organisation has the same name"
+    return True, "full registered name, unique in the register"
+
+
+def member_ties(
+    org_ids: set[str],
+    orgs_by_id: dict[str, dict],
+    profiles: list[dict],
+    interests: dict[str, dict],
+    *,
+    name_counts: Counter | None = None,
+    homonyms: dict[str, str] | None = None,
+) -> tuple[list[dict], list[dict]]:
+    """(confirmed ties, name matches that could not be confirmed)."""
+    name_counts = name_counts if name_counts is not None else Counter(_key(o.get("name")) for o in orgs_by_id.values())
+    homonyms = homonyms or {}
     ties: list[dict] = []
+    unconfirmed: list[dict] = []
     patterns = {rid: p for rid in org_ids if (p := _name_pattern(orgs_by_id[rid].get("name")))}
     for m in profiles:
         mid = str(m.get("mep_identifier"))
@@ -75,22 +119,28 @@ def member_ties(org_ids: set[str], orgs_by_id: dict[str, dict], profiles: list[d
             for t in a.get("third_parties") or []:
                 if t["register_id"] in org_ids:
                     ties.append({**base, "kind": "declared event paid by the organisation", "register_id": t["register_id"],
-                                 "date": a.get("attended_from"), "source_line": t.get("source_line"), "source_url": a.get("pdf_url")})
+                                 "date": a.get("attended_from"), "source_line": t.get("source_line"), "source_url": a.get("pdf_url"),
+                                 "basis": "register number in the event declaration"})
         for section, label in DPI_TIE_SECTIONS.items():
             for item in (s.get("sections") or {}).get(section) or []:
                 text = item.get("source_line") or ""
                 for rid, p in patterns.items():
-                    if _whole_name_hit(p, text):
-                        ties.append({**base, "kind": label, "register_id": rid, "date": s.get("declared_on"),
-                                     "source_line": text, "source_url": s.get("dpi_url")})
+                    if not _whole_name_hit(p, text):
+                        continue
+                    ok, basis = name_tie_basis(text, orgs_by_id[rid], name_counts, homonyms)
+                    (ties if ok else unconfirmed).append(
+                        {**base, "kind": label, "register_id": rid, "date": s.get("declared_on"),
+                         "source_line": text, "source_url": s.get("dpi_url"), "basis": basis}
+                    )
         for mt in (m.get("ep_meetings") or {}).get("meetings") or []:
             for att in mt.get("attendees") or []:
                 if att.get("register_id") in org_ids:
                     ties.append({**base, "kind": "declared meeting", "register_id": att["register_id"], "date": mt.get("date"),
-                                 "source_line": mt.get("title"), "source_url": (m.get("ep_meetings") or {}).get("source_url")})
-    for t in ties:
+                                 "source_line": mt.get("title"), "source_url": (m.get("ep_meetings") or {}).get("source_url"),
+                                 "basis": "register entry linked on the EP page" if att.get("link_basis") == "ep_page_link" else "exact name on the EP page"})
+    for t in ties + unconfirmed:
         t["organisation"] = orgs_by_id[t["register_id"]].get("name")
-    return ties
+    return ties, unconfirmed
 
 
 def build_tracker(
@@ -104,6 +154,8 @@ def build_tracker(
     interests: dict[str, dict],
     *,
     recent_meetings: int = 300,
+    homonyms: dict[str, str] | None = None,
+    name_counts: Counter | None = None,
 ) -> dict[str, Any]:
     orgs_by_id = {o["register_id"]: o for o in organizations if o.get("register_id")}
     exclude = {str(e["register_id"]): e.get("reason") for e in config.get("exclude") or []}
@@ -141,7 +193,11 @@ def build_tracker(
             meetings.append({"date": mt.get("date"), "subject": (mt.get("subject") or "")[:240], "cabinet": mt.get("cabinet"),
                              "register_id": rid, "organisation": orgs_by_id[rid].get("name")})
     meetings.sort(key=lambda m: m.get("date") or "", reverse=True)
-    ties = member_ties(ids, orgs_by_id, profiles, interests)
+    ties, unconfirmed = member_ties(ids, orgs_by_id, profiles, interests, name_counts=name_counts, homonyms=homonyms)
+    # show how thin or strong each organisation's link to the topic is, next to every tie
+    why = {r["register_id"]: r["why"][0] if r["why"] else None for r in rows}
+    for x in ties + unconfirmed:
+        x["org_why"] = why.get(x["register_id"])
     by_mep: dict[str, dict] = defaultdict(lambda: {"ties": 0})
     for t in ties:
         b = by_mep[t["mep_id"]]
@@ -166,6 +222,7 @@ def build_tracker(
         "meetings_by_month": dict(sorted((k, v) for k, v in months.items() if k)),
         "recent_meetings": meetings[:recent_meetings],
         "member_ties": sorted(ties, key=lambda t: (t["name"] or "", t.get("date") or "")),
+        "unconfirmed_name_matches": sorted(unconfirmed, key=lambda t: (t["name"] or "", t.get("date") or "")),
         "members": sorted(by_mep.values(), key=lambda b: -b["ties"]),
         "reported_elsewhere": config.get("reported_elsewhere") or [],
     }

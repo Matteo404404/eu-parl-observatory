@@ -43,3 +43,37 @@ def test_member_ties_need_register_id_or_full_name():
     assert {x["mep_id"] for x in t["member_ties"]} == {"7"}  # "Associations Club" is not the same name
     assert t["members"][0]["ties"] == 2
     assert t["reported_elsewhere"][0]["outlet"] == "X" and t["totals"]["member_ties"] == 2
+
+
+def test_homonyms_and_shared_names_are_not_confirmed():
+    from collections import Counter
+
+    from euparl.trackers import _key, member_ties
+
+    orgs = {
+        "4658-62": {"register_id": "4658-62", "name": "European Leadership Network", "acronym": "ELNET"},
+        "7136-87": {"register_id": "7136-87", "name": "European Leadership Network", "acronym": "ELN"},
+        "1-01": {"register_id": "1-01", "name": "Example Defence Industry Association", "acronym": "EDIA"},
+    }
+    counts = Counter(_key(o["name"]) for o in orgs.values())
+    homonyms = {_key("European Leadership Network"): "two organisations"}
+    lines = [
+        "1. Senior member, European Leadership Network",  # shared name: not confirmed
+        "2. Board, ELNET - European Leadership Network",  # acronym with the name: confirmed
+        "3. Advisor, European Leadership Network 4658-62",  # register number: confirmed
+        "4. Member, Example Defence Industry Association",  # unique name: confirmed
+    ]
+    interests = {"7": {"dpi_url": "u", "sections": {"memberships_and_other_activities": [{"source_line": x} for x in lines]}}}
+    ties, unconfirmed = member_ties({"4658-62", "1-01"}, orgs, [{"mep_identifier": "7", "name": "A"}], interests,
+                                    name_counts=counts, homonyms=homonyms)
+    assert sorted(t["source_line"][:2] for t in ties) == ["2.", "3.", "4."]
+    assert [t["source_line"][:2] for t in unconfirmed] == ["1."]
+    assert unconfirmed[0]["basis"].startswith("known homonym")
+    bases = {t["source_line"][:2]: t["basis"] for t in ties}
+    assert bases["2."] == "acronym ELNET with the name" and bases["3."] == "register number in the declaration"
+
+
+def test_tie_shows_why_the_organisation_is_in_the_tracker():
+    t = build_tracker("defense", "Defence", CONFIG, ORGS, FIN, EC, PROFILES, INTERESTS)
+    assert t["member_ties"][0]["org_why"]["term"] == "Defence Industry"
+    assert t["unconfirmed_name_matches"] == []

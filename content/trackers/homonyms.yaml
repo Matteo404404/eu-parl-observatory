@@ -1,0 +1,13 @@
+# Organisation names that also belong to someone else, inside or outside the register.
+# A line in a member's declaration that only contains such a name is not tied to a
+# register entry; it is listed as "name match, not confirmed" and not counted.
+# Ties still count when the line gives the register number, or the acronym with the name.
+# name: as registered; note: who else uses it, with a source a reader can check.
+homonyms:
+  - name: European Leadership Network
+    note: >-
+      Two different organisations use this name: ELNET (register 465822925861-62, Brussels),
+      which works on European-Israeli relations, and the European Leadership Network (ELN,
+      register 713668418770-87, London), a defence and security think tank with a "Senior
+      Network" of members.
+    source: https://www.europeanleadershipnetwork.org/

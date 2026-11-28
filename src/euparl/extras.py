@@ -13,7 +13,7 @@ from euparl.assistants import load_assistants
 from euparl.files import build_files
 from euparl.insights import TAG_LABELS, build_org_finance
 from euparl.interests import summarise
-from euparl.trackers import build_tracker, load_topic_config
+from euparl.trackers import _key, build_tracker, load_homonyms, load_topic_config
 
 
 def write_compact(path: Path, obj: Any) -> None:
@@ -104,12 +104,15 @@ def build_stage2(
     ec_by = ec.get("by_register_id") or {}
     _reset_dir(site_data / "trackers")
     tracker_index = []
+    content = content_dir or parsed_dir.parent.parent / "content"
+    homonyms = load_homonyms(content)
+    name_counts = Counter(_key(o.get("name")) for o in organizations)
     for topic, label in TAG_LABELS.items():
-        cfg = load_topic_config(content_dir or parsed_dir.parent.parent / "content", topic)
-        t = build_tracker(topic, label, cfg, organizations, finance, ec_by, profiles, interests)
+        cfg = load_topic_config(content, topic)
+        t = build_tracker(topic, label, cfg, organizations, finance, ec_by, profiles, interests, homonyms=homonyms, name_counts=name_counts)
         t["generated_at"] = now
         write_compact(site_data / "trackers" / f"{topic}.json", t)
-        tracker_index.append({"id": topic, "title": t["title"], "terms": t["terms"], **t["totals"], "reported_elsewhere": len(t["reported_elsewhere"])})
+        tracker_index.append({"id": topic, "title": t["title"], "terms": t["terms"], **t["totals"], "unconfirmed_name_matches": len(t["unconfirmed_name_matches"]), "reported_elsewhere": len(t["reported_elsewhere"])})
     write_compact(site_data / "trackers" / "index.json", {"generated_at": now, "trackers": tracker_index})
 
     # 5. Commission meetings: timeline and subject search
