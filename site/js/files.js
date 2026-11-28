@@ -108,7 +108,7 @@ async function renderFile(k) {
       { key: "name", label: "MEP", render: (d) => `<a href="${mepHref(d.mep_id)}#conflicts">${esc(d.name)}</a>` },
       { key: "group", label: "Group" },
       { key: "role", label: "Role" },
-      { key: "date", label: "Date" },
+      { key: "date", label: "Date", nowrap: true },
       { key: "aware", label: "Declared conflict", sort: (d) => (d.aware ? 1 : 0), render: (d) => (d.aware ? "Yes" : "No") },
       { key: "match", label: "How tied to the file", render: (d) => esc(METHOD[d.match] || d.match || "") },
       { key: "source_url", label: "Source", render: (d) => sourceLink(d.source_url, "Declaration PDF") },
