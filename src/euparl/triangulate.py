@@ -13,6 +13,8 @@ import yaml
 
 from transparent_scrape.sources.ep_api import _mep_web_urls
 
+from euparl.procedures import ProcedureIndex
+
 WMM_BASE = "https://www.wheresmymep.eu/mep"
 
 
@@ -45,18 +47,6 @@ def _role_label(capacity: str) -> str:
     return tail.replace("_", " ").lower()
 
 
-def _procedure_code(title: str | None, refers_to: list | None) -> str | None:
-    for ref in refers_to or []:
-        if "proc/" in ref:
-            code = ref.split("proc/")[-1]
-            return code.replace("-", "/").upper()
-    if title:
-        m = re.search(r"(\d{4}/\d{4}\([^)]+\))", title)
-        if m:
-            return m.group(1)
-    return None
-
-
 class ParsedIndex:
     """In-memory index of parsed/ data."""
 
@@ -68,6 +58,10 @@ class ParsedIndex:
             year = int(path.stem.split("_")[1])
             self.appf_by_year[year] = _load_json(path)
         self.ec_meetings = _load_json(parsed_dir / "ec_meetings" / "2429.json")
+        self.procedures = ProcedureIndex.from_htv(parsed_dir.parent / "raw" / "howtheyvote" / "votes.csv.gz")
+
+    def structured(self, mep_id: str) -> dict[str, Any]:
+        return _load_json(self.parsed_dir / "declarations" / "structured" / f"{mep_id}.json")
 
     def ep_meta(self, mep_id: str) -> dict[str, Any]:
         return _load_json(self.parsed_dir / "meps" / f"{mep_id}.json")
@@ -185,6 +179,7 @@ def build_mep_profile(mep_id: str, index: ParsedIndex) -> dict[str, Any]:
     conflict_rows = []
     for d in conflicts.get("declarations") or []:
         pdf_text = (d.get("pdf_text") or "").strip()
+        proc, proc_method = index.procedures.resolve(d)
         conflict_rows.append(
             {
                 "doc_id": d.get("doc_id"),
@@ -192,7 +187,8 @@ def build_mep_profile(mep_id: str, index: ParsedIndex) -> dict[str, Any]:
                 "title": (d.get("title") or "")[:280],
                 "awareness_of_conflict": d.get("awareness_of_conflict"),
                 "role": _role_label(d.get("capacity_role") or ""),
-                "procedure": _procedure_code(d.get("title"), d.get("refers_to")),
+                "procedure": proc,
+                "procedure_method": proc_method,
                 "refers_to": d.get("refers_to") or [],
                 "has_pdf_text": len(pdf_text) > 100,
                 "pdf_excerpt": pdf_text[:600] if len(pdf_text) > 100 else None,
@@ -265,6 +261,7 @@ def build_mep_profile(mep_id: str, index: ParsedIndex) -> dict[str, Any]:
             "conflicts_of_interest": conflict_rows,
         },
         "lobby_links": lobby_links,
+        "declarations_structured": index.structured(mep_id) or None,
         "totals": {
             "declared_lobby_meetings_count": None,  # set in build from ep_meetings
             "declared_outside_income_eur_min": wmm.get("income_min_eur"),
