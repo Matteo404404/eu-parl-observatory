@@ -71,9 +71,15 @@ async function renderTracker(id) {
 
     <section class="page-section">
       <h2>Members with documented ties</h2>
-      <p class="meta">Only declarations count: an event whose travel or stay the organisation paid, as declared by the member with the organisation’s register number, or a line in the member’s declaration of private interests that contains the organisation’s full registered name. Each tie shows the exact line and the PDF.</p>
+      <p class="meta">Only declarations count: an event whose travel or stay the organisation paid, declared with the organisation’s register number, or a line in the member’s declaration of private interests that names the organisation and also gives its register number, its acronym, or a registered name no other organisation shares. Each tie shows the exact line, the PDF, and why the organisation is in this tracker, so a thin topic link is visible.</p>
       <div class="page-toolbar"><button type="button" class="btn btn-ghost btn-sm" id="tcsv">Download CSV</button></div>
       <div id="ties"></div>
+    </section>
+
+    <section class="page-section">
+      <h2>Name matches, not confirmed</h2>
+      <p class="meta">Declaration lines that contain an organisation’s name but cannot be tied to its register entry: another organisation has the same or a translated name, and the line gives neither a register number nor an acronym. They are not counted above.</p>
+      <div id="unconfirmed"></div>
     </section>
 
     <section class="page-section">
@@ -142,8 +148,17 @@ async function renderTracker(id) {
     { key: "organisation", label: "Organisation", render: (x) => `<a href="${orgHref(x.register_id)}">${esc(x.organisation)}</a>` },
     { key: "date", label: "Date" },
     { key: "source_line", label: "Exact source line", render: (x) => `<span class="source-line">${esc(x.source_line || "")}</span>` },
+    { key: "basis", label: "How it is tied" },
+    {
+      key: "org_why",
+      label: "Why the organisation is in this tracker",
+      sort: (x) => x.org_why?.field,
+      render: (x) => (x.org_why ? `<span class="meta">${esc(FIELD[x.org_why.field] || x.org_why.field)}: <strong>${esc(x.org_why.term)}</strong>${x.org_why.excerpt && x.org_why.field !== "name" ? ` · “${esc(x.org_why.excerpt)}”` : ""}</span>` : "—"),
+      csv: (x) => (x.org_why ? `${x.org_why.field}: ${x.org_why.term} | ${x.org_why.excerpt || ""}` : ""),
+    },
     { key: "source_url", label: "Source", render: (x) => sourceLink(x.source_url, "PDF"), csv: (x) => x.source_url },
   ];
   sortableTable(document.getElementById("ties"), tieCols, t.member_ties, { sortKey: "name", desc: false, empty: "No member has a documented tie to these organisations in the collected declarations." });
+  sortableTable(document.getElementById("unconfirmed"), tieCols, t.unconfirmed_name_matches || [], { sortKey: "name", desc: false, empty: "None." });
   document.getElementById("tcsv").addEventListener("click", () => csvDownload(`tracker-${t.id}-member-ties.csv`, tieCols, t.member_ties));
 }
