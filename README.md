@@ -2,6 +2,9 @@
 
 A source-linked archive of European Parliament transparency data: the EU Transparency Register, MEP financial and conflict-of-interest declarations, Commission lobby meetings and europarty funding (APPF), published as a static site.
 
+![Pipeline: transparent-scrape fetches and parses EU sources into data/, euparl build merges them with curated YAML into site/data JSON, and GitHub Pages serves the static site](docs/diagram.png)
+*How it works, as of 17 Dec 2026. Source: [docs/diagram.html](docs/diagram.html).*
+
 Live site: [matteo404404.github.io/eu-parl-observatory](https://matteo404404.github.io/eu-parl-observatory/)
 
 This is an independent civic project, not affiliated with the European Parliament or the European Commission. Registered lobbying is legal. The archive maps declared ties and public records and makes no criminal accusations.

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How the EU Parliament observatory is built</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #f1f0ec;
+      --color-ink: #111216;
+      --color-muted: #63646c;
+      --font-sans: 'Bricolage Grotesque', system-ui, sans-serif;
+      --font-mono: 'Geist Mono', ui-monospace, monospace;
+    }
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+    .frame { max-width: 1280px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    h1 {
+      font-family: var(--font-sans);
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+    }
+    .colophon {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-muted);
+      border-top: 1px solid rgba(17,18,22,0.14);
+      margin-top: 1rem;
+      padding-top: 0.75rem;
+    }
+    svg { width: 100%; min-width: 1280px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1>How the EU Parliament observatory is built</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="eu-parl-observatory-diagram-title eu-parl-observatory-diagram-desc">
+        <title id="eu-parl-observatory-diagram-title">How the EU Parliament observatory is built</title>
+        <desc id="eu-parl-observatory-diagram-desc">Public EU sources are fetched and parsed by transparent-scrape into data/raw and data/parsed, then euparl build merges them with curated YAML into the static JSON that GitHub Pages serves.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#63646c"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2b3fff"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1f2bb8"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#f1f0ec"/>
+<!-- zones -->
+<rect x="296" y="40" width="392" height="112" rx="8" fill="rgba(17,18,22,0.02)" stroke="rgba(17,18,22,0.10)" stroke-width="0.8"/>
+<rect x="308" y="44" width="108" height="12" rx="2" fill="#f1f0ec"/>
+<text x="362" y="53" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.14em">TRANSPARENT-SCRAPE</text>
+<rect x="704" y="40" width="392" height="272" rx="8" fill="rgba(17,18,22,0.02)" stroke="rgba(17,18,22,0.10)" stroke-width="0.8"/>
+<rect x="716" y="44" width="116" height="12" rx="2" fill="#f1f0ec"/>
+<text x="774" y="53" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.14em">EU-PARL-OBSERVATORY</text>
+<!-- arrows (before nodes) -->
+<path d="M 216,104 H 312" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 216,264 H 384 Q 392,264 392,256 V 136" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 472,104 H 512" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 672,104 H 720" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 800,232 V 136" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 880,104 H 920" fill="none" stroke="#2b3fff" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+<path d="M 1080,104 H 1112" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<!-- arrow labels -->
+<rect x="226" y="84" width="76" height="12" rx="2" fill="#f1f0ec"/>
+<text x="264" y="93" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">EUPARL FETCH</text>
+<rect x="266" y="244" width="68" height="12" rx="2" fill="#f1f0ec"/>
+<text x="300" y="253" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">TSCRAPE RUN</text>
+<rect x="808" y="178" width="36" height="12" rx="2" fill="#f1f0ec"/>
+<text x="826" y="187" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">MERGE</text>
+<!-- nodes -->
+<rect x="40" y="72" width="176" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="40" y="72" width="176" height="64" rx="6" fill="rgba(17,18,22,0.03)" stroke="rgba(17,18,22,0.30)" stroke-width="1"/>
+<rect x="48" y="78" width="24" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.30)" stroke-width="0.8"/>
+<text x="60" y="87" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">SRC</text>
+<text x="128" y="110" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Registers + EP API</text>
+<text x="128" y="125" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">lobby · MEPs · APPF · EC</text>
+<rect x="40" y="232" width="176" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="40" y="232" width="176" height="64" rx="6" fill="rgba(17,18,22,0.03)" stroke="rgba(17,18,22,0.30)" stroke-width="1"/>
+<rect x="48" y="238" width="24" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.30)" stroke-width="0.8"/>
+<text x="60" y="247" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">SRC</text>
+<text x="128" y="270" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Declarations + votes</text>
+<text x="128" y="285" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">PDFs · WMM · HowTheyVote</text>
+<rect x="312" y="72" width="160" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="312" y="72" width="160" height="64" rx="6" fill="#ffffff" stroke="#111216" stroke-width="1"/>
+<rect x="320" y="78" width="20" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.40)" stroke-width="0.8"/>
+<text x="330" y="87" fill="#111216" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">PY</text>
+<text x="392" y="110" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Fetch + parse</text>
+<text x="392" y="125" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">run_sources()</text>
+<rect x="512" y="72" width="160" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="512" y="72" width="160" height="64" rx="6" fill="rgba(17,18,22,0.05)" stroke="#63646c" stroke-width="1"/>
+<rect x="520" y="78" width="28" height="12" rx="2" fill="transparent" stroke="rgba(99,100,108,0.50)" stroke-width="0.8"/>
+<text x="534" y="87" fill="#63646c" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">DATA</text>
+<text x="592" y="110" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">data/raw + parsed</text>
+<text x="592" y="125" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">XML · PDF · JSON</text>
+<rect x="720" y="72" width="160" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="720" y="72" width="160" height="64" rx="6" fill="rgba(43,63,255,0.08)" stroke="#2b3fff" stroke-width="1"/>
+<rect x="728" y="78" width="36" height="12" rx="2" fill="transparent" stroke="rgba(43,63,255,0.50)" stroke-width="0.8"/>
+<text x="746" y="87" fill="#2b3fff" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">BUILD</text>
+<text x="800" y="110" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">euparl build</text>
+<text x="800" y="125" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">triangulate + merge</text>
+<rect x="720" y="232" width="160" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="720" y="232" width="160" height="64" rx="6" fill="rgba(99,100,108,0.10)" stroke="#5a5b63" stroke-width="1"/>
+<rect x="728" y="238" width="28" height="12" rx="2" fill="transparent" stroke="rgba(90,91,99,0.50)" stroke-width="0.8"/>
+<text x="742" y="247" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">YAML</text>
+<text x="800" y="270" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">content/*.yaml</text>
+<text x="800" y="285" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">curated ties · trackers</text>
+<rect x="920" y="72" width="160" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="920" y="72" width="160" height="64" rx="6" fill="rgba(17,18,22,0.05)" stroke="#63646c" stroke-width="1"/>
+<rect x="928" y="78" width="28" height="12" rx="2" fill="transparent" stroke="rgba(99,100,108,0.50)" stroke-width="0.8"/>
+<text x="942" y="87" fill="#63646c" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">JSON</text>
+<text x="1000" y="110" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">site/data/*.json</text>
+<text x="1000" y="125" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">committed, ~80 MB</text>
+<rect x="1112" y="72" width="128" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="1112" y="72" width="128" height="64" rx="6" fill="rgba(17,18,22,0.03)" stroke="rgba(17,18,22,0.30)" stroke-width="1"/>
+<rect x="1120" y="78" width="24" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.30)" stroke-width="0.8"/>
+<text x="1132" y="87" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">WEB</text>
+<text x="1176" y="110" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">GitHub Pages</text>
+<text x="1176" y="125" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">static site</text>
+<text x="1112" y="168" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.14em">IN THE BUILD</text>
+<text x="1112" y="186" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">18,144 register orgs</text>
+<text x="1112" y="200" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">747 MEPs, 10th term</text>
+<text x="1112" y="214" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">10,803 conflict rows</text>
+<line x1="40" y1="344" x2="1240" y2="344" stroke="rgba(17,18,22,0.10)" stroke-width="0.8"/>
+<text x="40" y="368" fill="#63646c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND</text>
+<rect x="120" y="360" width="14" height="10" rx="2" fill="rgba(43,63,255,0.08)" stroke="#2b3fff" stroke-width="1"/>
+<text x="140" y="368" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Build step</text>
+<rect x="224" y="360" width="14" height="10" rx="2" fill="#ffffff" stroke="#111216" stroke-width="1"/>
+<text x="244" y="368" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Code</text>
+<rect x="296" y="360" width="14" height="10" rx="2" fill="rgba(17,18,22,0.05)" stroke="#63646c" stroke-width="1"/>
+<text x="316" y="368" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Files</text>
+<rect x="372" y="360" width="14" height="10" rx="2" fill="rgba(99,100,108,0.10)" stroke="#5a5b63" stroke-width="1"/>
+<text x="392" y="368" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Curated input</text>
+<rect x="492" y="360" width="14" height="10" rx="2" fill="rgba(17,18,22,0.03)" stroke="rgba(17,18,22,0.30)" stroke-width="1"/>
+<text x="512" y="368" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Source / host</text>
+<line x1="612" y1="365" x2="636" y2="365" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="642" y="368" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Data flow</text>
+<line x1="720" y1="365" x2="744" y2="365" stroke="#2b3fff" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+<text x="750" y="368" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Site export</text>
+      </svg>
+    </div>
+    <p class="colophon">Sources: README.md, docs/ARCHITECTURE.md, src/euparl/build.py. Counts as stated in the README. State as of 17 Dec 2026.</p>
+  </div>
+</body>
+</html>
